@@ -98,6 +98,10 @@ body { padding: 20px 16px 60px; max-width: 1200px; margin: 0 auto; }
 .tt tr.me td { font-weight: var(--cds-font-weight-medium); background: var(--color-bg); }
 .tt .alertbody { display: flex; flex-direction: column; gap: 4px; }
 .tt .alertmove { display: flex; flex-wrap: wrap; gap: 4px; }
+.tt .worth { font-weight: var(--cds-font-weight-medium); font-variant-numeric: tabular-nums; }
+.tt .delta.up { color: var(--color-ok); } .tt .delta.down { color: var(--color-bad); }
+.tt .delta { font-variant-numeric: tabular-nums; font-weight: var(--cds-font-weight-medium); white-space: nowrap; }
+.tt .deltas { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: baseline; }
 </style></head><body>
 <script>
 (() => {
@@ -130,7 +134,7 @@ body { padding: 20px 16px 60px; max-width: 1200px; margin: 0 auto; }
 
   <section id="alerts" data-embeddable>
     <h2>Alerts</h2>
-    <p class="sub">What needs your attention before the next game. Moves are capped at 15 adds per week (resets Monday).</p>
+    <p class="sub">What needs your attention before the next game. Moves are capped at 15 adds per week (resets Monday). For each streamer: ▲ the categories the move helps most, ▼ the ones it hurts, and how many extra categories you'd expect to win this week.</p>
     <div class="alerts dash-skeleton" data-draw="alerts" data-source="alerts"></div>
   </section>
 
@@ -513,6 +517,20 @@ dash.draw('alerts', (el) => {
       mv.appendChild(window.ttEl('span', 'pill bad', '➖ Drop ' + r.drop));
       if (r.drop_alt) mv.appendChild(window.ttEl('span', 'pill muted', '🔒 Keeps trade pieces: drop ' + r.drop_alt));
       body.appendChild(mv);
+      const parse = (list) => String(list || '').split('|').filter(Boolean).map((t) => { const i = t.lastIndexOf(':'); return { cat: t.slice(0, i), d: +t.slice(i + 1) }; });
+      const summary = (list, gain, label) => {
+        const all = parse(list);
+        const helps = all.filter((c) => c.d >= 3).sort((x, y) => y.d - x.d).slice(0, 3).map((c) => c.cat);
+        const hurts = all.filter((c) => c.d <= -3).sort((x, y) => x.d - y.d).slice(0, 3).map((c) => c.cat);
+        const w = window.ttEl('div', 'deltas');
+        if (label) w.appendChild(window.ttEl('span', 'meta', label));
+        if (helps.length) w.appendChild(window.ttEl('span', 'delta up', '▲ Helps ' + helps.join(', ')));
+        if (hurts.length) w.appendChild(window.ttEl('span', 'delta down', '▼ Hurts ' + hurts.join(', ')));
+        if (gain != null) w.appendChild(window.ttEl('span', 'worth', 'Worth ' + (gain >= 0 ? '+' : '') + gain.toFixed(1) + ' categories'));
+        return w;
+      };
+      body.appendChild(summary(r.changes, r.exp_gain, ''));
+      if (r.drop_alt) body.appendChild(summary(r.alt_changes, r.alt_exp_gain, 'Backup, drop ' + r.drop_alt + ':'));
       if (r.others) body.appendChild(window.ttEl('span', 'meta', 'Other streamers: ' + r.others));
     }
     a.appendChild(body); return a;
