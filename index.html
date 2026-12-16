@@ -96,6 +96,8 @@ body { padding: 20px 16px 60px; max-width: 1200px; margin: 0 auto; }
 .tt .plans { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: var(--cds-gap-md); margin-top: var(--cds-gap-md); min-height: 80px; }
 .tt .step { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; font-size: var(--cds-font-size-caption); border-top: 1px solid var(--color-border-line); padding-top: 8px; }
 .tt tr.me td { font-weight: var(--cds-font-weight-medium); background: var(--color-bg); }
+.tt .alertbody { display: flex; flex-direction: column; gap: 4px; }
+.tt .alertmove { display: flex; flex-wrap: wrap; gap: 4px; }
 </style></head><body>
 <script>
 (() => {
@@ -198,7 +200,7 @@ body { padding: 20px 16px 60px; max-width: 1200px; margin: 0 auto; }
 
   <section id="streaming" data-embeddable>
     <h2>Daily streaming planner</h2>
-    <p class="sub">Open lineup spots each night with your current roster, and the best free agents who play that night and fit a spot. Waiver players need a claim a day ahead. Light nights (few NBA games) are where streaming pays.</p>
+    <p class="sub">Open lineup spots each night with your current roster, the best free agents who play that night and fit a spot, and who to drop for the top one (the drop that wins the most categories that week). Waiver players need a claim a day ahead. Light nights (few NBA games) are where streaming pays.</p>
     <div class="tblwrap">
       <table data-source="streaming" data-row-key="date">
         <thead><tr>
@@ -208,6 +210,7 @@ body { padding: 20px 16px 60px; max-width: 1200px; margin: 0 auto; }
           <th class="r" data-field="open_slots">Open spots</th>
           <th data-field="verdict">Action</th>
           <th data-field="best_streamers">Best streamers</th>
+          <th data-field="best_drop">Best drop</th>
         </tr></thead>
         <tbody data-draw="st-body" class="dash-skeleton"></tbody>
       </table>
@@ -501,7 +504,19 @@ dash.draw('alerts', (el) => {
   if (d.status === 'error') return failBox(el, 'Could not load alerts.');
   if (d.status !== 'ok') { el.replaceChildren(); return; }
   const icon = { High: '⛔', Watch: '🩹', Gap: '🕳️', Plan: '📌', Info: 'ℹ️' };
-  el.replaceChildren(...d.data.map((r) => { const a = window.ttEl('div', 'alert ' + r.level); a.appendChild(window.ttEl('span', null, icon[r.level] || '•')); a.appendChild(window.ttEl('span', null, r.text)); return a; }));
+  el.replaceChildren(...d.data.map((r) => {
+    const a = window.ttEl('div', 'alert ' + r.level); a.appendChild(window.ttEl('span', null, icon[r.level] || '•'));
+    const body = window.ttEl('div', 'alertbody'); body.appendChild(window.ttEl('span', null, r.text));
+    if (r.add) {
+      const mv = window.ttEl('div', 'alertmove');
+      mv.appendChild(window.ttEl('span', 'pill ok', '➕ Add ' + r.add));
+      mv.appendChild(window.ttEl('span', 'pill bad', '➖ Drop ' + r.drop));
+      if (r.drop_alt) mv.appendChild(window.ttEl('span', 'pill muted', '🔒 Keeps trade pieces: drop ' + r.drop_alt));
+      body.appendChild(mv);
+      if (r.others) body.appendChild(window.ttEl('span', 'meta', 'Other streamers: ' + r.others));
+    }
+    a.appendChild(body); return a;
+  }));
 });
 
 dash.draw('wk-tiles', (el) => {
@@ -555,7 +570,7 @@ dash.draw('plans', (el) => {
 dash.draw('st-body', (el) => {
   const d = dash.data('streaming');
   if (d.status !== 'loading') el.classList.remove('dash-skeleton');
-  if (d.status === 'error') return failRow(el, 'Could not load the planner.', 6);
+  if (d.status === 'error') return failRow(el, 'Could not load the planner.', 7);
   if (d.status !== 'ok') { el.replaceChildren(); return; }
   const day = (s) => new Date(s + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
   const vp = { Stream: 'pill warn', Full: 'pill ok', 'Small gap': 'pill muted', 'No NBA games': 'pill muted' };
@@ -570,6 +585,7 @@ dash.draw('st-body', (el) => {
     tr.appendChild(window.ttEl('td', 'r num ' + (r.open_slots > 0 && r.nba_games ? 'up' : 'flat'), String(r.open_slots)));
     const v = window.ttEl('td'); v.appendChild(window.ttEl('span', vp[r.verdict] || 'pill muted', r.verdict)); tr.appendChild(v);
     tr.appendChild(window.ttMark(window.ttEl('td', null, r.best_streamers || '—'), 'streaming', 'best_streamers', r.date, 'date'));
+    const dtd = window.ttEl('td'); if (r.best_drop) { dtd.appendChild(window.ttMark(window.ttEl('span', 'dropname', r.best_drop), 'streaming', 'best_drop', r.date, 'date')); if (r.drop_note) dtd.appendChild(window.ttEl('div', 'meta', r.drop_note)); } else dtd.textContent = '—'; tr.appendChild(dtd);
     return tr;
   }));
 });

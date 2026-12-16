@@ -5,7 +5,10 @@
 "your_starters": 3,
 "open_slots": 7,
 "best_streamers": "Kelly Oubre Jr. (IND)",
-"verdict": "Stream"
+"verdict": "Stream",
+"add": "Kelly Oubre Jr.",
+"best_drop": "Jonathan Kuminga",
+"drop_note": "or Norman Powell to keep your trade pieces"
 },
 {
 "date": "2026-12-18",
@@ -13,7 +16,9 @@
 "your_starters": 10,
 "open_slots": 0,
 "best_streamers": "",
-"verdict": "Full"
+"verdict": "Full",
+"best_drop": "",
+"drop_note": ""
 },
 {
 "date": "2026-12-19",
@@ -21,7 +26,10 @@
 "your_starters": 6,
 "open_slots": 4,
 "best_streamers": "Jalen Smith (CHI, waiver), Wendell Carter Jr. (ORL), Grayson Allen (CHA)",
-"verdict": "Stream"
+"verdict": "Stream",
+"add": "Jalen Smith",
+"best_drop": "Jonathan Kuminga",
+"drop_note": "or Norman Powell to keep your trade pieces"
 },
 {
 "date": "2026-12-20",
@@ -29,7 +37,10 @@
 "your_starters": 7,
 "open_slots": 3,
 "best_streamers": "Dillon Brooks (PHX, waiver), Ace Bailey (UTA), De'Andre Hunter (SAC)",
-"verdict": "Stream"
+"verdict": "Stream",
+"add": "Dillon Brooks",
+"best_drop": "Jonathan Kuminga",
+"drop_note": "or Norman Powell to keep your trade pieces"
 },
 {
 "date": "2026-12-21",
@@ -37,7 +48,9 @@
 "your_starters": 10,
 "open_slots": 0,
 "best_streamers": "",
-"verdict": "Full"
+"verdict": "Full",
+"best_drop": "",
+"drop_note": ""
 },
 {
 "date": "2026-12-22",
@@ -45,7 +58,10 @@
 "your_starters": 4,
 "open_slots": 6,
 "best_streamers": "Jared McCain (OKC), Duncan Robinson (DET), Alex Caruso (OKC, waiver)",
-"verdict": "Stream"
+"verdict": "Stream",
+"add": "Jared McCain",
+"best_drop": "Domantas Sabonis",
+"drop_note": ""
 },
 {
 "date": "2026-12-23",
@@ -53,7 +69,9 @@
 "your_starters": 10,
 "open_slots": 0,
 "best_streamers": "",
-"verdict": "Full"
+"verdict": "Full",
+"best_drop": "",
+"drop_note": ""
 },
 {
 "date": "2026-12-24",
@@ -61,7 +79,9 @@
 "your_starters": 0,
 "open_slots": 10,
 "best_streamers": "",
-"verdict": "No NBA games"
+"verdict": "No NBA games",
+"best_drop": "",
+"drop_note": ""
 },
 {
 "date": "2026-12-25",
@@ -69,7 +89,10 @@
 "your_starters": 4,
 "open_slots": 6,
 "best_streamers": "Bones Hyland (MIN), Jared McCain (OKC), Neemias Queta (BOS)",
-"verdict": "Stream"
+"verdict": "Stream",
+"add": "Bones Hyland",
+"best_drop": "Domantas Sabonis",
+"drop_note": ""
 },
 {
 "date": "2026-12-26",
@@ -77,7 +100,9 @@
 "your_starters": 10,
 "open_slots": 0,
 "best_streamers": "",
-"verdict": "Full"
+"verdict": "Full",
+"best_drop": "",
+"drop_note": ""
 },
 {
 "date": "2026-12-27",
@@ -85,6 +110,8 @@
 "your_starters": 10,
 "open_slots": 0,
 "best_streamers": "",
-"verdict": "Full"
+"verdict": "Full",
+"best_drop": "",
+"drop_note": ""
 }
 ]

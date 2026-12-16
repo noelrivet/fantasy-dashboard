@@ -5,15 +5,27 @@
 },
 {
 "level": "Gap",
-"text": "2026-12-17: 7 of 10 slots empty. Best streamers: Kelly Oubre Jr. (IND)."
+"text": "Thu Dec 17: 7 of 10 lineup spots are empty.",
+"add": "Kelly Oubre Jr. (IND)",
+"drop": "Jonathan Kuminga",
+"drop_alt": "Norman Powell",
+"others": ""
 },
 {
 "level": "Gap",
-"text": "2026-12-19: 4 of 10 slots empty. Best streamers: Jalen Smith (CHI, waiver), Wendell Carter Jr. (ORL), Grayson Allen (CHA)."
+"text": "Sat Dec 19: 4 of 10 lineup spots are empty.",
+"add": "Jalen Smith (CHI, waiver)",
+"drop": "Jonathan Kuminga",
+"drop_alt": "Norman Powell",
+"others": "Wendell Carter Jr. (ORL), Grayson Allen (CHA)"
 },
 {
 "level": "Gap",
-"text": "2026-12-20: 3 of 10 slots empty. Best streamers: Dillon Brooks (PHX, waiver), Ace Bailey (UTA), De'Andre Hunter (SAC)."
+"text": "Sun Dec 20: 3 of 10 lineup spots are empty.",
+"add": "Dillon Brooks (PHX, waiver)",
+"drop": "Jonathan Kuminga",
+"drop_alt": "Norman Powell",
+"others": "Ace Bailey (UTA), De'Andre Hunter (SAC)"
 },
 {
 "level": "Info",
