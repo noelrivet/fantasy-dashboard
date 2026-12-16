@@ -1,0 +1,90 @@
+[
+{
+"date": "2026-12-17",
+"nba_games": 3,
+"your_starters": 3,
+"open_slots": 7,
+"best_streamers": "Kelly Oubre Jr. (IND)",
+"verdict": "Stream"
+},
+{
+"date": "2026-12-18",
+"nba_games": 12,
+"your_starters": 10,
+"open_slots": 0,
+"best_streamers": "",
+"verdict": "Full"
+},
+{
+"date": "2026-12-19",
+"nba_games": 4,
+"your_starters": 6,
+"open_slots": 4,
+"best_streamers": "Jalen Smith (CHI, waiver), Wendell Carter Jr. (ORL), Grayson Allen (CHA)",
+"verdict": "Stream"
+},
+{
+"date": "2026-12-20",
+"nba_games": 10,
+"your_starters": 7,
+"open_slots": 3,
+"best_streamers": "Dillon Brooks (PHX, waiver), Ace Bailey (UTA), De'Andre Hunter (SAC)",
+"verdict": "Stream"
+},
+{
+"date": "2026-12-21",
+"nba_games": 10,
+"your_starters": 10,
+"open_slots": 0,
+"best_streamers": "",
+"verdict": "Full"
+},
+{
+"date": "2026-12-22",
+"nba_games": 3,
+"your_starters": 4,
+"open_slots": 6,
+"best_streamers": "Jared McCain (OKC), Duncan Robinson (DET), Alex Caruso (OKC, waiver)",
+"verdict": "Stream"
+},
+{
+"date": "2026-12-23",
+"nba_games": 15,
+"your_starters": 10,
+"open_slots": 0,
+"best_streamers": "",
+"verdict": "Full"
+},
+{
+"date": "2026-12-24",
+"nba_games": 0,
+"your_starters": 0,
+"open_slots": 10,
+"best_streamers": "",
+"verdict": "No NBA games"
+},
+{
+"date": "2026-12-25",
+"nba_games": 5,
+"your_starters": 4,
+"open_slots": 6,
+"best_streamers": "Bones Hyland (MIN), Jared McCain (OKC), Neemias Queta (BOS)",
+"verdict": "Stream"
+},
+{
+"date": "2026-12-26",
+"nba_games": 8,
+"your_starters": 10,
+"open_slots": 0,
+"best_streamers": "",
+"verdict": "Full"
+},
+{
+"date": "2026-12-27",
+"nba_games": 12,
+"your_starters": 10,
+"open_slots": 0,
+"best_streamers": "",
+"verdict": "Full"
+}
+]

@@ -1,0 +1,74 @@
+[
+{
+"rank": 1,
+"team": "LaOne Seed",
+"record": "75-26-4",
+"pct": 0.733,
+"playoff_odds": 100,
+"avg_finish": 1.0,
+"you": ""
+},
+{
+"rank": 2,
+"team": "Extra chromosome strength",
+"record": "57-46-2",
+"pct": 0.552,
+"playoff_odds": 100,
+"avg_finish": 2.8,
+"you": ""
+},
+{
+"rank": 3,
+"team": "Panathinaikos B.C.",
+"record": "54-46-5",
+"pct": 0.538,
+"playoff_odds": 99,
+"avg_finish": 3.2,
+"you": ""
+},
+{
+"rank": 4,
+"team": "Kobe wagyu w/ side of curry",
+"record": "52-46-7",
+"pct": 0.529,
+"playoff_odds": 99,
+"avg_finish": 3.5,
+"you": ""
+},
+{
+"rank": 5,
+"team": "Luka & Bums Co.",
+"record": "45-51-9",
+"pct": 0.471,
+"playoff_odds": 74,
+"avg_finish": 5.7,
+"you": ""
+},
+{
+"rank": 6,
+"team": "Retirement Home",
+"record": "46-54-5",
+"pct": 0.462,
+"playoff_odds": 67,
+"avg_finish": 5.8,
+"you": ""
+},
+{
+"rank": 7,
+"team": "The Truth.",
+"record": "47-56-2",
+"pct": 0.457,
+"playoff_odds": 60,
+"avg_finish": 6.0,
+"you": "Yes"
+},
+{
+"rank": 8,
+"team": "Growling Carpetbaggers",
+"record": "24-75-6",
+"pct": 0.257,
+"playoff_odds": 0,
+"avg_finish": 8.0,
+"you": ""
+}
+]

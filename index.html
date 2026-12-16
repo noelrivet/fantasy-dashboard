@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Truth. · Fantasy dashboard</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏀</text></svg>">
+<style>
+:root { --color-bg:#f7f6f2; --color-panel:#ffffff; --color-fg:#1f1e1b; --color-fg-muted:#6b6862; --color-border-line:#e2dfd8; --color-ok:#2f8f4e; --color-warn:#c27a12; --color-bad:#c2453b;
+ --font-anthropic-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; --font-anthropic-serif: Georgia, "Times New Roman", serif;
+ --cds-font-size-title:28px; --cds-font-size-heading:19px; --cds-font-size-body:15px; --cds-font-size-caption:12.5px; --cds-font-weight-medium:600;
+ --cds-gap-sm:8px; --cds-gap-md:12px; --cds-gap-lg:20px; --cds-gap-xl:36px; --cds-pad-md:10px; --cds-pad-lg:14px; --cds-radius:10px; }
+@media (prefers-color-scheme: dark) { :root { --color-bg:#141413; --color-panel:#1f1e1c; --color-fg:#ecebe6; --color-fg-muted:#9d9a92; --color-border-line:#34332f; --color-ok:#5cc27a; --color-warn:#e3a33b; --color-bad:#ec6a5e; } }
+html,body { margin:0; background:var(--color-bg); }
+body { padding: 20px 16px 60px; max-width: 1200px; margin: 0 auto; }
+.dash-skeleton { min-height: 60px; background: linear-gradient(90deg, transparent, var(--color-border-line), transparent); background-size: 200% 100%; animation: sk 1.4s infinite; border-radius: var(--cds-radius); }
+@keyframes sk { from { background-position: 200% 0 } to { background-position: -200% 0 } }
+.dash-select { font: inherit; padding: 3px 6px; border-radius: 6px; border: 1px solid var(--color-border-line); background: var(--color-panel); color: var(--color-fg); }
+.tt .updated { font-size: 12px; color: var(--color-fg-muted); }
+@media (max-width: 640px) { body { padding: 12px 10px 40px; } .tt .grid, .tt .plans { grid-template-columns: 1fr; } }
+
+.tt { display: flex; flex-direction: column; gap: var(--cds-gap-xl); font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+.tt h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; }
+.tt h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; }
+.tt .sub { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin: 4px 0 0; line-height: 1.45; }
+.tt .lede { font-size: var(--cds-font-size-body); margin: var(--cds-gap-sm) 0 0; line-height: 1.5; }
+.tt .nav { display: flex; flex-wrap: wrap; gap: 6px; margin-top: var(--cds-gap-sm); }
+.tt .nav a { font-size: var(--cds-font-size-caption); padding: 3px 10px; border-radius: 999px; border: 1px solid var(--color-border-line); color: var(--color-fg); text-decoration: none; }
+.tt .holes { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: var(--cds-gap-sm); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.tt .chip { display: inline-block; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--color-border-line); font-size: var(--cds-font-size-caption); color: var(--color-fg); white-space: nowrap; }
+.tt .chip.hole { border-color: var(--color-bad); color: var(--color-bad); }
+.tt .chip.good { border-color: var(--color-ok); color: var(--color-ok); }
+.tt .sechead { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: var(--cds-gap-sm); }
+.tt .controls { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); align-items: center; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.tt .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: var(--cds-gap-md); margin-top: var(--cds-gap-md); min-height: 120px; }
+.tt .card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); display: flex; flex-direction: column; gap: 8px; }
+.tt .card .top { display: flex; gap: 10px; align-items: flex-start; }
+.tt .card .topmain { flex: 1; min-width: 0; }
+.tt .head { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; background: var(--color-bg); border: 1px solid var(--color-border-line); flex: none; }
+.tt .head.sm { width: 30px; height: 30px; }
+.tt .namerow { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.tt .name { font-weight: var(--cds-font-weight-medium); font-size: var(--cds-font-size-body); }
+.tt .meta { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.tt .badges { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
+.tt .pill { font-size: var(--cds-font-size-caption); padding: 1px 8px; border-radius: 999px; white-space: nowrap; font-weight: var(--cds-font-weight-medium); border: 1px solid currentColor; display: inline-flex; gap: 4px; align-items: center; }
+.tt .pill.add, .tt .pill.ok { color: var(--color-ok); }
+.tt .pill.watch, .tt .pill.muted { color: var(--color-fg-muted); }
+.tt .pill.risk, .tt .pill.warn { color: var(--color-warn); }
+.tt .pill.bad { color: var(--color-bad); }
+.tt .rank { font-variant-numeric: tabular-nums; font-weight: var(--cds-font-weight-medium); font-size: var(--cds-font-size-caption); padding: 1px 8px; border-radius: 999px; border: 1px solid var(--color-border-line); white-space: nowrap; }
+.tt .rank.podium { border-color: var(--color-ok); color: var(--color-ok); }
+.tt .rank.none { color: var(--color-fg-muted); }
+.tt .sched { font-size: var(--cds-font-size-caption); display: flex; flex-wrap: wrap; gap: 4px 12px; background: var(--color-bg); border-radius: var(--cds-radius); padding: 6px 8px; }
+.tt .sched b { font-weight: var(--cds-font-weight-medium); }
+.tt .cmp { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.tt .stat { font-variant-numeric: tabular-nums; }
+.tt .stat .lab { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); display: block; }
+.tt .stat .val { font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); }
+.tt .stat .was { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.tt .up { color: var(--color-ok); }
+.tt .down { color: var(--color-bad); }
+.tt .flat { color: var(--color-fg-muted); }
+.tt .note { font-size: var(--cds-font-size-caption); line-height: 1.45; margin: 0; }
+.tt .health { font-size: var(--cds-font-size-caption); line-height: 1.45; margin: 0; color: var(--color-fg-muted); }
+.tt .tags { display: flex; flex-wrap: wrap; gap: 4px; }
+.tt .swap { border-top: 1px solid var(--color-border-line); padding-top: 8px; display: flex; flex-direction: column; gap: 6px; font-size: var(--cds-font-size-caption); }
+.tt .opt { display: grid; grid-template-columns: auto 1fr; gap: 2px 8px; align-items: baseline; }
+.tt .opt .k { color: var(--color-fg-muted); white-space: nowrap; }
+.tt .dropname { font-weight: var(--cds-font-weight-medium); color: var(--color-bad); }
+.tt .num { font-variant-numeric: tabular-nums; font-weight: var(--cds-font-weight-medium); }
+.tt .tblwrap { overflow-x: auto; margin-top: var(--cds-gap-md); min-height: 120px; }
+.tt table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+.tt th, .tt td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--color-border-line); vertical-align: middle; }
+.tt th { color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); white-space: nowrap; }
+.tt td.r, .tt th.r { text-align: right; white-space: nowrap; }
+.tt .pcell { display: flex; align-items: center; gap: 8px; white-space: nowrap; }
+.tt .slots { display: inline-flex; gap: 2px; vertical-align: middle; }
+.tt .slot { width: 10px; height: 14px; border-radius: 2px; border: 1px solid var(--color-border-line); }
+.tt .slot.on { background: var(--color-ok); border-color: var(--color-ok); }
+.tt .slot.over { background: var(--color-warn); border-color: var(--color-warn); }
+.tt tr.wkbreak td { border-top: 2px solid var(--color-fg-muted); }
+.tt details { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); line-height: 1.5; }
+.tt details summary { cursor: pointer; color: var(--color-fg); }
+.tt .empty { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.tt .callout { border: 1px solid var(--color-warn); border-radius: var(--cds-radius); padding: var(--cds-pad-md); font-size: var(--cds-font-size-caption); line-height: 1.5; margin-top: var(--cds-gap-sm); }
+.tt .tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: var(--cds-gap-md); margin-top: var(--cds-gap-md); }
+.tt .tile { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-md); }
+.tt .tile .lab { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); display: block; }
+.tt .tile .big { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); font-variant-numeric: tabular-nums; }
+.tt .tile .small { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.tt .meter { position: relative; width: 90px; height: 8px; border-radius: 4px; background: var(--color-bg); border: 1px solid var(--color-border-line); overflow: hidden; flex: none; }
+.tt .meter > span { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 4px; }
+.tt .meter > span.ok { background: var(--color-ok); } .tt .meter > span.warn { background: var(--color-warn); } .tt .meter > span.bad { background: var(--color-bad); }
+.tt .meter .mid { position: absolute; left: 50%; top: -1px; bottom: -1px; width: 1px; background: var(--color-fg-muted); }
+.tt .alerts { display: flex; flex-direction: column; gap: 6px; margin-top: var(--cds-gap-sm); }
+.tt .alert { display: flex; gap: 8px; align-items: baseline; font-size: var(--cds-font-size-caption); line-height: 1.45; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: 6px 10px; background: var(--color-panel); }
+.tt .alert.High { border-color: var(--color-bad); } .tt .alert.Gap, .tt .alert.Watch { border-color: var(--color-warn); }
+.tt .plans { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: var(--cds-gap-md); margin-top: var(--cds-gap-md); min-height: 80px; }
+.tt .step { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; font-size: var(--cds-font-size-caption); border-top: 1px solid var(--color-border-line); padding-top: 8px; }
+.tt tr.me td { font-weight: var(--cds-font-weight-medium); background: var(--color-bg); }
+</style></head><body>
+<script>
+(() => {
+  const sets = ['waivers','trade_targets','my_roster','calendar','matchup','moves','streaming','next_week','playoffs','alerts','week_summary'];
+  const store = {}; const fns = {};
+  for (const s of sets) store[s] = { status: 'loading', data: null };
+  const run = (name) => { const f = fns[name]; if (!f) return; for (const el of document.querySelectorAll('[data-draw="' + name + '"]')) { try { f(el); } catch (e) { console.error(name, e); } } };
+  window.dash = {
+    data: (id) => store[id] || { status: 'error', data: null },
+    draw: (name, fn) => { if (fn) fns[name] = fn; run(name); },
+  };
+  const v = Date.now();
+  Promise.all(sets.map((s) => fetch('data/' + s + '.json?v=' + v).then((r) => r.ok ? r.json() : Promise.reject(r.status)).then((d) => { store[s] = { status: 'ok', data: d }; }).catch(() => { store[s] = { status: 'error', data: null }; })))
+    .then(() => { for (const n of Object.keys(fns)) run(n); });
+})();
+</script>
+<div class="tt">
+  <header id="top">
+    <h1>The Truth. · Waiver &amp; trade radar</h1>
+    <p class="sub"><span class="updated" id="upd"></span> Eurobums League · stats pulled from Yahoo on Dec 16, 2026 · schedules and injury reports from Yahoo and ESPN · "2 wks" = last 14 days</p>
+    <p class="lede">Best add right now: <b data-draw="topadd">—</b>. Most improved player on a rival roster: <b data-draw="toptrade">—</b>.</p>
+    <div class="holes"><span>Your holes:</span>
+      <span class="chip hole">FG%</span><span class="chip hole">3PM</span><span class="chip hole">3P%</span><span class="chip hole">AST</span><span class="chip hole">BLK</span><span class="chip hole">PTS</span>
+      <span>Already strong:</span><span class="chip good">REB</span><span class="chip good">DD</span><span class="chip good">STL</span>
+    </div>
+    <nav class="nav" aria-label="Sections">
+      <a href="#alerts">Alerts</a><a href="#pickups">Pickups</a><a href="#calendar">Open-slot calendar</a><a href="#matchup">This week's matchup</a><a href="#streaming">Streaming planner</a><a href="#nextweek">Next week</a><a href="#playoffs">Playoff odds</a><a href="#trades">Trade targets</a><a href="#roster">Your roster</a>
+    </nav>
+  </header>
+
+  <section id="alerts" data-embeddable>
+    <h2>Alerts</h2>
+    <p class="sub">What needs your attention before the next game. Moves are capped at 15 adds per week (resets Monday).</p>
+    <div class="alerts dash-skeleton" data-draw="alerts" data-source="alerts"></div>
+  </section>
+
+  <section id="pickups" data-embeddable>
+    <div class="sechead">
+      <div>
+        <h2>Best waiver pickups</h2>
+        <p class="sub">#1 = best add for your roster right now (players who are out aren't ranked). ✅ free agent, add today · ⏳ on waivers, claim before the date shown. 🔁 shows two drop options: the one that adds the most value and the one that keeps the most games. "Usable games" only counts nights you have an open lineup spot for him.</p>
+      </div>
+      <div class="controls">
+        <label>Sort <select class="dash-select" id="fa-sort" aria-label="Sort pickups">
+          <option value="fit">Best add (rank)</option>
+          <option value="trend">Hottest trend</option>
+          <option value="games">Most usable games</option>
+        </select></label>
+        <label><input type="checkbox" id="fa-healthy"> Healthy only</label>
+      </div>
+    </div>
+    <div class="grid dash-skeleton" data-draw="fa-cards" data-source="waivers"></div>
+  </section>
+
+  <section id="calendar" data-embeddable>
+    <h2>Open-slot calendar</h2>
+    <p class="sub">Your 10 starting spots each night, if you keep the current roster. Green = filled, empty = open spot (a pickup playing that night adds a usable game), orange = players with a game who have to sit on your bench.</p>
+    <div class="callout">Anthony Edwards is expected back around Dec 21. When he comes off IL you'll need a second roster spot, so plan on two drops.</div>
+    <div class="tblwrap">
+      <table data-source="calendar" data-row-key="date">
+        <thead><tr>
+          <th data-field="day">Day</th>
+          <th class="r" data-field="nba_games">NBA games</th>
+          <th class="r" data-field="players_with_games">Your players playing</th>
+          <th data-field="starters">Lineup</th>
+          <th class="r" data-field="open_slots">Open spots</th>
+          <th class="r" data-field="benched_with_game">Stuck on bench</th>
+          <th data-field="playing">Who plays</th>
+        </tr></thead>
+        <tbody data-draw="cal-body" class="dash-skeleton"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="matchup" data-embeddable>
+    <h2>This week vs LaOne Seed: projected final</h2>
+    <p class="sub">Week 8 (Dec 14–20), you trail 2–12–1. Each lineup is simulated night by night from tonight to Sunday, using a 50/50 blend of season and last-2-week stats, a 10-spot position limit, and nobody listed Out. Win chance is how often you'd take that category given normal game-to-game swings.</p>
+    <div class="tiles" data-draw="wk-tiles" data-source="week_summary"></div>
+    <div class="tblwrap">
+      <table data-source="matchup" data-row-key="category">
+        <thead><tr>
+          <th data-field="category">Cat</th>
+          <th class="r" data-field="now_you">Now you</th>
+          <th class="r" data-field="now_opp">Now them</th>
+          <th class="r" data-field="proj_you">Proj. you</th>
+          <th class="r" data-field="proj_opp">Proj. them</th>
+          <th data-field="win_pct">Win chance now</th>
+          <th data-field="win_pct_plan">With Plan A</th>
+          <th data-field="win_pct_plan_any">With Plan B</th>
+          <th data-field="advice">Advice</th>
+        </tr></thead>
+        <tbody data-draw="mu-body" class="dash-skeleton"></tbody>
+      </table>
+    </div>
+    <h2 style="margin-top:var(--cds-gap-lg)">Moves that help win losing categories</h2>
+    <p class="sub">Found by testing every free agent against every non-core player on your roster in the projection above, then adding the next best move on top. Flagg, Bane, Adebayo, Embiid, Ausar and Edwards are never dropped. Plan A also keeps Dybantsa, Kuminga, Reid and Buzelis, since your trade thread is shopping them. Each plan uses 3 of your 14 remaining adds. Gains are in expected categories won.</p>
+    <div class="plans dash-skeleton" data-draw="plans" data-source="moves"></div>
+    <p class="note" style="margin-top:var(--cds-gap-sm)">Bottom line: PTS, FGM, AST, STL and 3PM are out of reach this week, because LaOne Seed's lineup is simply bigger. Your realistic swing categories are BLK and REB (both move to coin-flip or better with these adds), and keeping FT% and TO. That can turn a 2–13 type loss into roughly 5–10. I can't make these moves for you; they're suggestions to make in Yahoo.</p>
+  </section>
+
+  <section id="streaming" data-embeddable>
+    <h2>Daily streaming planner</h2>
+    <p class="sub">Open lineup spots each night with your current roster, and the best free agents who play that night and fit a spot. Waiver players need a claim a day ahead. Light nights (few NBA games) are where streaming pays.</p>
+    <div class="tblwrap">
+      <table data-source="streaming" data-row-key="date">
+        <thead><tr>
+          <th data-field="date">Day</th>
+          <th class="r" data-field="nba_games">NBA games</th>
+          <th data-field="your_starters">Your lineup</th>
+          <th class="r" data-field="open_slots">Open spots</th>
+          <th data-field="verdict">Action</th>
+          <th data-field="best_streamers">Best streamers</th>
+        </tr></thead>
+        <tbody data-draw="st-body" class="dash-skeleton"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="nextweek" data-embeddable>
+    <h2>Next week preview: vs Luka &amp; Bums Co. (5th)</h2>
+    <p class="sub">Week 9 (Dec 21–27), with Edwards back from Dec 21 and your current roster. Luka &amp; Bums are one spot above you, so this is a direct playoff race game. Dec 24 has no NBA games.</p>
+    <div class="tiles" data-draw="nx-tiles" data-source="week_summary"></div>
+    <div class="tblwrap">
+      <table data-source="next_week" data-row-key="category">
+        <thead><tr>
+          <th data-field="category">Cat</th>
+          <th class="r" data-field="proj_you">Proj. you</th>
+          <th class="r" data-field="proj_opp">Proj. them</th>
+          <th data-field="win_pct">Win chance</th>
+          <th data-field="projection">Outlook</th>
+        </tr></thead>
+        <tbody data-draw="nx-body" class="dash-skeleton"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="playoffs" data-embeddable>
+    <h2>Standings and playoff odds</h2>
+    <p class="sub">Top 6 of 8 make the playoffs (weeks 20–22). Odds come from 20,000 simulated finishes: this week and next use the projections above, later weeks use each team's category win rate so far. Treat them as rough.</p>
+    <div class="tblwrap">
+      <table data-source="playoffs" data-row-key="team">
+        <thead><tr>
+          <th class="r" data-field="rank">#</th>
+          <th data-field="team">Team</th>
+          <th class="r" data-field="record">W-L-T</th>
+          <th class="r" data-field="pct">Pct</th>
+          <th data-field="playoff_odds">Playoff odds</th>
+          <th class="r" data-field="avg_finish">Avg finish</th>
+        </tr></thead>
+        <tbody data-draw="po-body" class="dash-skeleton"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="trades" data-embeddable>
+    <div class="sechead">
+      <div>
+        <h2>Rising players on rival rosters</h2>
+        <p class="sub">Production jumped over the last 2 weeks. "Buy low" means their owner may still value them at their season numbers. 💱 is a starting offer from your cold or low-value players; your trade thread is working out full packages.</p>
+      </div>
+      <div class="controls">
+        <label><input type="checkbox" id="tr-cheap"> Buy-low only</label>
+      </div>
+    </div>
+    <div class="grid dash-skeleton" data-draw="trade-cards" data-source="trade_targets"></div>
+  </section>
+
+  <section id="roster" data-embeddable>
+    <h2>Your roster: form, health and schedule</h2>
+    <p class="sub">Use the cold list to decide who to drop or include in a trade.</p>
+    <div class="tblwrap">
+      <table data-source="my_roster" data-row-key="player">
+        <thead><tr>
+          <th data-field="player">Player</th>
+          <th data-field="status">Form</th>
+          <th data-field="injury_flag">Health</th>
+          <th class="r" data-field="pts_season">Pts season</th>
+          <th class="r" data-field="pts_l14">Pts 2 wks</th>
+          <th data-field="next_game">Next game</th>
+          <th class="r" data-field="games_left_week">Left this wk</th>
+          <th data-field="note">Note</th>
+        </tr></thead>
+        <tbody data-draw="roster-body" class="dash-skeleton"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <details>
+    <summary>How the numbers work</summary>
+    <p>Fit: each player's per-game stats are compared with the 143 players rostered in your league (FG% and 3P% are weighted by attempts). Your holes count about 1.5x and your strengths about 0.6x. The blend is last 2 weeks 45%, season 30%, last week 25%. A fit of 0 is an average rostered player. Trend is how much the last 1–2 weeks beat the season.</p>
+    <p>Usable games: for each night, your lineup (PG, SG, G, SF, PF, F, C, C, Util, Util) is filled from players with a game, matching positions. A pickup only adds a game on nights when a spot would otherwise be empty. "This week" is Thu Dec 17–Sun Dec 20 (adds take effect tomorrow); "next week" is Mon Dec 21–Sun Dec 27. Players are assumed healthy unless listed out.</p>
+    <p>Health: games missed compares team games with games played (ESPN game logs). Multi-year concern means 25+ games missed in each of the last two seasons. Body parts come from recent ESPN injury reports, which only go back a couple of months, so older injuries won't be listed.</p>
+    <p>Headshots from Yahoo Sports. Ask Claude in the project to refresh this page. Nothing here changes your Yahoo team.</p>
+  </details>
+</div>
+
+<script>
+window.ttEnc = (v) => String(v).replace(/%/g, '%25').replace(/&/g, '%26').replace(/=/g, '%3D');
+window.ttNum = (v, d = 1) => (v == null || isNaN(v)) ? '–' : (+v).toFixed(d);
+window.ttPct = (v) => (v == null || isNaN(v)) ? '–' : (v * 100).toFixed(1) + '%';
+window.ttSigned = (v, d = 1) => (v == null || isNaN(v)) ? '–' : (v > 0 ? '+' : '') + (+v).toFixed(d);
+window.ttEl = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+window.ttMark = (e, src, field, key, keyName = 'player') => { e.setAttribute('data-source', src); e.setAttribute('data-field', field); e.setAttribute('data-where', keyName + '=' + window.ttEnc(key)); return e; };
+window.ttStat = (label, src, field, player, val, fmt, wasVal, wasField) => {
+  const s = window.ttEl('div', 'stat');
+  s.appendChild(window.ttEl('span', 'lab', label));
+  const v = window.ttMark(window.ttEl('span', 'val', fmt(val)), src, field, player);
+  if (wasVal != null && val != null && val !== wasVal) v.classList.add(val > wasVal ? 'up' : 'down');
+  s.appendChild(v);
+  if (wasField) {
+    const w = window.ttEl('span', 'was', ' vs ');
+    w.appendChild(window.ttMark(window.ttEl('span', null, fmt(wasVal)), src, wasField, player));
+    s.appendChild(w);
+  }
+  return s;
+};
+window.ttHead = (url, name, small) => {
+  const img = document.createElement('img');
+  img.className = 'head' + (small ? ' sm' : '');
+  img.alt = name;
+  img.loading = 'lazy';
+  if (typeof url === 'string' && (url.startsWith('img/'))) img.src = url;
+  return img;
+};
+window.ttHealth = { 'Healthy': ['ok', '✅ Healthy'], 'Out': ['bad', '⛔ Out'], 'Day-to-day': ['warn', '🩹 Day-to-day'], 'Recent issue': ['warn', '⚠️ Recent issue'], 'Multi-year concern': ['bad', '🗓️ Multi-year concern'], 'Missed time': ['muted', '🩹 Missed time'], 'Unknown': ['muted', '❔ Unknown'] };
+window.ttHealthPill = (src, r) => {
+  const h = window.ttHealth[r.injury_flag] || ['muted', r.injury_flag || '❔'];
+  const p = window.ttEl('span', 'pill ' + h[0]);
+  p.appendChild(window.ttMark(window.ttEl('span', null, h[1]), src, 'injury_flag', r.player));
+  return p;
+};
+window.ttSched = (src, r) => {
+  const s = window.ttEl('div', 'sched');
+  const a = window.ttEl('span', null, '📅 Next: ');
+  a.appendChild(window.ttMark(window.ttEl('b', null, r.next_game || 'none scheduled'), src, 'next_game', r.player));
+  s.appendChild(a);
+  const b = window.ttEl('span');
+  b.appendChild(window.ttMark(window.ttEl('b', null, String(r.games_left_week ?? '–')), src, 'games_left_week', r.player));
+  b.appendChild(document.createTextNode(' left this week (Thu–Sun)'));
+  s.appendChild(b);
+  const c = window.ttEl('span');
+  c.appendChild(window.ttMark(window.ttEl('b', null, String(r.games_next_week ?? '–')), src, 'games_next_week', r.player));
+  c.appendChild(document.createTextNode(' next week'));
+  s.appendChild(c);
+  return s;
+};
+window.ttState = { faSort: 'fit', faHealthy: false, trCheap: false };
+</script>
+<script>
+for (const el of document.querySelectorAll('#fa-sort')) el.addEventListener('change', () => { window.ttState.faSort = el.value; dash.draw('fa-cards'); });
+for (const el of document.querySelectorAll('#fa-healthy')) el.addEventListener('change', () => { window.ttState.faHealthy = el.checked; dash.draw('fa-cards'); });
+for (const el of document.querySelectorAll('#tr-cheap')) el.addEventListener('change', () => { window.ttState.trCheap = el.checked; dash.draw('trade-cards'); });
+
+const verdictClass = { 'Add now': 'add', 'Claim': 'add', 'Stash': 'risk', 'Watch': 'watch', 'Speculative': 'risk' };
+function failBox(el, msg) { el.replaceChildren(window.ttEl('p', 'empty', msg)); }
+function failRow(el, msg, cols) { const tr = window.ttEl('tr'); const td = window.ttEl('td', 'empty', msg); td.colSpan = cols; tr.appendChild(td); el.replaceChildren(tr); }
+function gchg(src, field, player, v) {
+  return window.ttMark(window.ttEl('span', 'num ' + (v > 0 ? 'up' : v < 0 ? 'down' : 'flat'), v == null ? '?' : (v > 0 ? '+' : '') + v), src, field, player);
+}
+
+dash.draw('topadd', (el) => {
+  const d = dash.data('waivers');
+  if (d.status !== 'ok') { el.textContent = '—'; return; }
+  const best = d.data.filter((r) => r.add_rank != null).sort((a, b) => a.add_rank - b.add_rank)[0];
+  el.textContent = best ? best.player : '—';
+  if (best) window.ttMark(el, 'waivers', 'player', best.player);
+});
+
+dash.draw('toptrade', (el) => {
+  const d = dash.data('trade_targets');
+  if (d.status !== 'ok' || !d.data.length) { el.textContent = '—'; return; }
+  const best = d.data.slice().sort((a, b) => b.trend - a.trend)[0];
+  el.textContent = best.player + ' (' + best.owner + ')';
+});
+
+dash.draw('fa-cards', (el) => {
+  const d = dash.data('waivers');
+  if (d.status !== 'loading') el.classList.remove('dash-skeleton');
+  if (d.status === 'error') return failBox(el, 'Could not load the waiver list.');
+  if (d.status !== 'ok') { el.replaceChildren(); return; }
+  const st = window.ttState;
+  let rows = d.data.slice();
+  if (st.faHealthy) rows = rows.filter((r) => !r.injury && r.injury_flag !== 'Out');
+  const usable = (r) => Math.max((r.usable_change_this_week || 0) + (r.usable_change_next_week || 0), (r.games_drop_this_week || 0) + (r.games_drop_next_week || 0));
+  if (st.faSort === 'trend') rows.sort((a, b) => b.trend - a.trend);
+  else if (st.faSort === 'games') rows.sort((a, b) => usable(b) - usable(a) || (a.add_rank ?? 99) - (b.add_rank ?? 99));
+  else rows.sort((a, b) => (a.add_rank ?? 99) - (b.add_rank ?? 99));
+  if (!rows.length) return failBox(el, 'No players match.');
+  const medal = { 1: '🥇', 2: '🥈', 3: '🥉' };
+  el.replaceChildren(...rows.map((r) => {
+    const c = window.ttEl('article', 'card');
+    const top = window.ttEl('div', 'top');
+    top.appendChild(window.ttHead(r.headshot, r.player));
+    const main = window.ttEl('div', 'topmain');
+    const nm = window.ttEl('div', 'namerow');
+    const rb = window.ttEl('span', 'rank' + (r.add_rank && r.add_rank <= 3 ? ' podium' : '') + (r.add_rank ? '' : ' none'));
+    if (r.add_rank && medal[r.add_rank]) rb.appendChild(window.ttEl('span', null, medal[r.add_rank] + ' '));
+    rb.appendChild(window.ttMark(window.ttEl('span', null, r.add_rank ? '#' + r.add_rank : 'Out'), 'waivers', 'add_rank', r.player));
+    nm.appendChild(rb);
+    nm.appendChild(window.ttMark(window.ttEl('span', 'name', r.player), 'waivers', 'player', r.player));
+    main.appendChild(nm);
+    main.appendChild(window.ttEl('div', 'meta', r.nba + ' · ' + r.pos + ' · ' + r.rostered + ' rostered'));
+    const bd = window.ttEl('div', 'badges');
+    const onW = /^Waivers/.test(r.availability || '');
+    const wb = window.ttEl('span', 'pill ' + (onW ? 'warn' : 'ok'));
+    wb.appendChild(window.ttMark(window.ttEl('span', null, onW ? '⏳ Waivers · clears ' + r.availability.replace('Waivers ', '') : '✅ Free agent'), 'waivers', 'availability', r.player));
+    bd.appendChild(wb);
+    bd.appendChild(window.ttHealthPill('waivers', r));
+    bd.appendChild(window.ttMark(window.ttEl('span', 'pill ' + (verdictClass[r.verdict] || 'watch'), r.verdict), 'waivers', 'verdict', r.player));
+    main.appendChild(bd);
+    top.appendChild(main);
+    c.appendChild(top);
+    c.appendChild(window.ttSched('waivers', r));
+    const cmp = window.ttEl('div', 'cmp');
+    cmp.appendChild(window.ttStat('Pts 2 wks', 'waivers', 'pts_l14', r.player, r.pts_l14, window.ttNum, r.pts_season, 'pts_season'));
+    cmp.appendChild(window.ttStat('Min 2 wks', 'waivers', 'min_l14', r.player, r.min_l14, window.ttNum, r.min_season, 'min_season'));
+    cmp.appendChild(window.ttStat('Trend', 'waivers', 'trend', r.player, r.trend, window.ttSigned));
+    cmp.appendChild(window.ttStat('3PM', 'waivers', 'tpm_l14', r.player, r.tpm_l14, window.ttNum));
+    cmp.appendChild(window.ttStat('AST', 'waivers', 'ast_l14', r.player, r.ast_l14, window.ttNum));
+    cmp.appendChild(window.ttStat('BLK', 'waivers', 'blk_l14', r.player, r.blk_l14, window.ttNum));
+    cmp.appendChild(window.ttStat('REB', 'waivers', 'reb_l14', r.player, r.reb_l14, window.ttNum));
+    cmp.appendChild(window.ttStat('FG%', 'waivers', 'fgp_l14', r.player, r.fgp_l14, window.ttPct));
+    cmp.appendChild(window.ttStat('Fit', 'waivers', 'fit_score', r.player, r.fit_score, window.ttSigned));
+    c.appendChild(cmp);
+    const tags = window.ttEl('div', 'tags');
+    if (r.helps) for (const h of r.helps.split(', ')) tags.appendChild(window.ttEl('span', 'chip good', '+ ' + h));
+    if (r.hurts) for (const h of r.hurts.split(', ')) tags.appendChild(window.ttEl('span', 'chip hole', '− ' + h));
+    c.appendChild(tags);
+    const sw = window.ttEl('div', 'swap');
+    const optA = window.ttEl('div', 'opt');
+    optA.appendChild(window.ttEl('span', 'k', '🔁 Best for value'));
+    const a1 = window.ttEl('span'); a1.appendChild(document.createTextNode('Drop ')); a1.appendChild(window.ttMark(window.ttEl('span', 'dropname', r.drop_player), 'waivers', 'drop_player', r.player)); optA.appendChild(a1);
+    optA.appendChild(window.ttEl('span', 'k', 'Usable games'));
+    const a2 = window.ttEl('span'); a2.appendChild(gchg('waivers', 'usable_change_this_week', r.player, r.usable_change_this_week)); a2.appendChild(document.createTextNode(' this week, ')); a2.appendChild(gchg('waivers', 'usable_change_next_week', r.player, r.usable_change_next_week)); a2.appendChild(document.createTextNode(' next week')); optA.appendChild(a2);
+    optA.appendChild(window.ttEl('span', 'k', 'Value'));
+    const a3 = window.ttEl('span'); a3.appendChild(window.ttMark(window.ttEl('span', 'num up', window.ttSigned(r.fit_gain)), 'waivers', 'fit_gain', r.player)); optA.appendChild(a3);
+    sw.appendChild(optA);
+    if (r.games_drop && r.games_drop !== r.drop_player) {
+      const optB = window.ttEl('div', 'opt');
+      optB.appendChild(window.ttEl('span', 'k', '📆 Best for games'));
+      const b1 = window.ttEl('span'); b1.appendChild(document.createTextNode('Drop ')); b1.appendChild(window.ttMark(window.ttEl('span', 'dropname', r.games_drop), 'waivers', 'games_drop', r.player)); optB.appendChild(b1);
+      optB.appendChild(window.ttEl('span', 'k', 'Usable games'));
+      const b2 = window.ttEl('span'); b2.appendChild(gchg('waivers', 'games_drop_this_week', r.player, r.games_drop_this_week)); b2.appendChild(document.createTextNode(' this week, ')); b2.appendChild(gchg('waivers', 'games_drop_next_week', r.player, r.games_drop_next_week)); b2.appendChild(document.createTextNode(' next week')); optB.appendChild(b2);
+      optB.appendChild(window.ttEl('span', 'k', 'Value'));
+      const b3 = window.ttEl('span'); b3.appendChild(window.ttMark(window.ttEl('span', 'num ' + (r.games_drop_fit_gain >= 0 ? 'up' : 'down'), window.ttSigned(r.games_drop_fit_gain)), 'waivers', 'games_drop_fit_gain', r.player)); optB.appendChild(b3);
+      sw.appendChild(optB);
+    }
+    c.appendChild(sw);
+    c.appendChild(window.ttMark(window.ttEl('p', 'health', '🩺 ' + (r.injury_summary || '')), 'waivers', 'injury_summary', r.player));
+    c.appendChild(window.ttMark(window.ttEl('p', 'note', r.note), 'waivers', 'note', r.player));
+    return c;
+  }));
+});
+
+dash.draw('cal-body', (el) => {
+  const d = dash.data('calendar');
+  if (d.status !== 'loading') el.classList.remove('dash-skeleton');
+  if (d.status === 'error') return failRow(el, 'Could not load the calendar.', 7);
+  if (d.status !== 'ok') { el.replaceChildren(); return; }
+  let prev = null;
+  el.replaceChildren(...d.data.map((r) => {
+    const tr = window.ttEl('tr', prev && prev !== r.week ? 'wkbreak' : null);
+    prev = r.week;
+    tr.setAttribute('data-key', window.ttEnc(r.date));
+    tr.appendChild(window.ttEl('td', null, r.day));
+    tr.appendChild(window.ttEl('td', 'r', String(r.nba_games)));
+    tr.appendChild(window.ttEl('td', 'r', String(r.players_with_games)));
+    const lt = window.ttEl('td');
+    const sl = window.ttEl('span', 'slots');
+    sl.setAttribute('role', 'img');
+    sl.setAttribute('aria-label', r.starters + ' of 10 spots filled, ' + r.benched_with_game + ' benched with a game');
+    for (let i = 0; i < 10; i++) sl.appendChild(window.ttEl('span', 'slot' + (i < r.starters ? ' on' : '')));
+    for (let i = 0; i < r.benched_with_game; i++) sl.appendChild(window.ttEl('span', 'slot over'));
+    lt.appendChild(sl);
+    lt.appendChild(document.createTextNode(' ' + r.starters + '/10'));
+    tr.appendChild(lt);
+    const os = window.ttEl('td', 'r num ' + (r.open_slots > 0 ? 'up' : 'flat'), String(r.open_slots));
+    tr.appendChild(os);
+    tr.appendChild(window.ttEl('td', 'r', String(r.benched_with_game)));
+    tr.appendChild(window.ttEl('td', null, r.playing || '—'));
+    return tr;
+  }));
+});
+
+function meter(p) {
+  const w = window.ttEl('span', 'pcell');
+  const m = window.ttEl('span', 'meter'); m.setAttribute('role', 'img'); m.setAttribute('aria-label', p + '% win chance');
+  const f = window.ttEl('span', p >= 55 ? 'ok' : p > 45 ? 'warn' : 'bad'); f.style.width = Math.max(2, p) + '%'; m.appendChild(f); m.appendChild(window.ttEl('span', 'mid'));
+  w.appendChild(m); w.appendChild(window.ttEl('span', 'num', p + '%'));
+  return w;
+}
+function catFmt(cat, v) { if (v == null) return '–'; if (/%$/.test(cat)) return (v * 100).toFixed(1) + '%'; return Math.abs(v) < 5 && !Number.isInteger(v) ? (+v).toFixed(1) : (+v).toFixed(0); }
+function tile(label, big, small, src, field) {
+  const t = window.ttEl('div', 'tile'); t.appendChild(window.ttEl('span', 'lab', label));
+  const b = window.ttEl('div', 'big', big); if (src) { b.setAttribute('data-source', src); b.setAttribute('data-field', field); } t.appendChild(b);
+  if (small) t.appendChild(window.ttEl('div', 'small', small)); return t;
+}
+const outlookPill = { 'Likely win': 'pill ok', 'Lean win': 'pill ok', 'Toss-up': 'pill warn', 'Lean loss': 'pill bad', 'Likely loss': 'pill bad' };
+
+dash.draw('alerts', (el) => {
+  const d = dash.data('alerts');
+  if (d.status !== 'loading') el.classList.remove('dash-skeleton');
+  if (d.status === 'error') return failBox(el, 'Could not load alerts.');
+  if (d.status !== 'ok') { el.replaceChildren(); return; }
+  const icon = { High: '⛔', Watch: '🩹', Gap: '🕳️', Plan: '📌', Info: 'ℹ️' };
+  el.replaceChildren(...d.data.map((r) => { const a = window.ttEl('div', 'alert ' + r.level); a.appendChild(window.ttEl('span', null, icon[r.level] || '•')); a.appendChild(window.ttEl('span', null, r.text)); return a; }));
+});
+
+dash.draw('wk-tiles', (el) => {
+  const d = dash.data('week_summary');
+  if (d.status !== 'ok' || !d.data.length) { el.replaceChildren(); return; }
+  const r = d.data[0];
+  el.replaceChildren(
+    tile('Expected categories won, no moves', ttNum(r.exp_now) + ' of 15', 'Projected games: you ' + ttNum(r.games_you, 0) + ', them ' + ttNum(r.games_opp, 0), 'week_summary', 'exp_now'),
+    tile('With Plan A (keeps trade pieces)', ttNum(r.exp_safe) + ' of 15', ttNum(r.games_safe, 0) + ' games', 'week_summary', 'exp_safe'),
+    tile('With Plan B (drops Kuminga)', ttNum(r.exp_any) + ' of 15', ttNum(r.games_any, 0) + ' games', 'week_summary', 'exp_any'),
+    tile('Adds used this week', r.moves_used + ' of ' + r.move_limit, (r.move_limit - r.moves_used) + ' left until Monday', 'week_summary', 'moves_used'));
+});
+
+dash.draw('mu-body', (el) => {
+  const d = dash.data('matchup');
+  if (d.status !== 'loading') el.classList.remove('dash-skeleton');
+  if (d.status === 'error') return failRow(el, 'Could not load the matchup.', 9);
+  if (d.status !== 'ok') { el.replaceChildren(); return; }
+  const adv = { Hold: ['pill ok', '🛡️ Hold'], Chase: ['pill warn', '🎯 Chase'], Punt: ['pill muted', 'Punt'] };
+  el.replaceChildren(...d.data.map((r) => {
+    const tr = window.ttEl('tr'); tr.setAttribute('data-key', window.ttEnc(r.category));
+    tr.appendChild(window.ttEl('td', null, r.category + (r.category === 'TO' ? ' (fewer wins)' : '')));
+    for (const f of ['now_you', 'now_opp', 'proj_you', 'proj_opp']) tr.appendChild(window.ttMark(window.ttEl('td', 'r', catFmt(r.category, r[f])), 'matchup', f, r.category, 'category'));
+    for (const f of ['win_pct', 'win_pct_plan', 'win_pct_plan_any']) { const td = window.ttEl('td'); td.appendChild(meter(r[f])); tr.appendChild(window.ttMark(td, 'matchup', f, r.category, 'category')); }
+    const a = adv[r.advice] || ['pill muted', r.advice]; const td = window.ttEl('td'); td.appendChild(window.ttEl('span', a[0], a[1])); tr.appendChild(td);
+    return tr;
+  }));
+});
+
+dash.draw('plans', (el) => {
+  const d = dash.data('moves');
+  if (d.status !== 'loading') el.classList.remove('dash-skeleton');
+  if (d.status === 'error') return failBox(el, 'Could not load move plans.');
+  if (d.status !== 'ok') { el.replaceChildren(); return; }
+  const groups = {}; for (const r of d.data) (groups[r.plan] = groups[r.plan] || []).push(r);
+  el.replaceChildren(...Object.entries(groups).map(([plan, steps]) => {
+    const c = window.ttEl('article', 'card'); c.appendChild(window.ttEl('div', 'name', plan));
+    for (const s of steps) {
+      const st = window.ttEl('div', 'step');
+      st.appendChild(window.ttEl('span', 'k meta', 'Move ' + s.step));
+      const l = window.ttEl('span'); l.appendChild(document.createTextNode('Add ')); l.appendChild(window.ttEl('b', null, s.add)); l.appendChild(document.createTextNode(' (' + s.team + ', ' + s.pos + '), drop ')); l.appendChild(window.ttEl('span', 'dropname', s.drop)); st.appendChild(l);
+      st.appendChild(window.ttEl('span', 'meta', 'When')); st.appendChild(window.ttEl('span', null, s.add_status));
+      st.appendChild(window.ttEl('span', 'meta', 'Gain')); const g = window.ttEl('span'); g.appendChild(window.ttEl('span', 'num up', ttSigned(s.exp_gain, 2) + ' cats')); g.appendChild(document.createTextNode(' · ' + ttSigned(s.games_gain, 0) + ' games total')); st.appendChild(g);
+      st.appendChild(window.ttEl('span', 'meta', 'Helps')); st.appendChild(window.ttEl('span', null, s.helps));
+      c.appendChild(st);
+    }
+    return c;
+  }));
+});
+
+dash.draw('st-body', (el) => {
+  const d = dash.data('streaming');
+  if (d.status !== 'loading') el.classList.remove('dash-skeleton');
+  if (d.status === 'error') return failRow(el, 'Could not load the planner.', 6);
+  if (d.status !== 'ok') { el.replaceChildren(); return; }
+  const day = (s) => new Date(s + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
+  const vp = { Stream: 'pill warn', Full: 'pill ok', 'Small gap': 'pill muted', 'No NBA games': 'pill muted' };
+  let prevWk = null;
+  el.replaceChildren(...d.data.map((r) => {
+    const wk = r.date >= '2026-12-21' ? 9 : 8;
+    const tr = window.ttEl('tr', prevWk && prevWk !== wk ? 'wkbreak' : null); prevWk = wk; tr.setAttribute('data-key', window.ttEnc(r.date));
+    tr.appendChild(window.ttEl('td', null, day(r.date)));
+    tr.appendChild(window.ttEl('td', 'r', String(r.nba_games)));
+    const lt = window.ttEl('td'); const sl = window.ttEl('span', 'slots'); sl.setAttribute('role', 'img'); sl.setAttribute('aria-label', r.your_starters + ' of 10 spots filled');
+    for (let i = 0; i < 10; i++) sl.appendChild(window.ttEl('span', 'slot' + (i < r.your_starters ? ' on' : ''))); lt.appendChild(sl); lt.appendChild(document.createTextNode(' ' + r.your_starters + '/10')); tr.appendChild(lt);
+    tr.appendChild(window.ttEl('td', 'r num ' + (r.open_slots > 0 && r.nba_games ? 'up' : 'flat'), String(r.open_slots)));
+    const v = window.ttEl('td'); v.appendChild(window.ttEl('span', vp[r.verdict] || 'pill muted', r.verdict)); tr.appendChild(v);
+    tr.appendChild(window.ttMark(window.ttEl('td', null, r.best_streamers || '—'), 'streaming', 'best_streamers', r.date, 'date'));
+    return tr;
+  }));
+});
+
+dash.draw('nx-tiles', (el) => {
+  const d = dash.data('week_summary');
+  if (d.status !== 'ok' || !d.data.length) { el.replaceChildren(); return; }
+  const r = d.data[0];
+  el.replaceChildren(
+    tile('Expected categories won', ttNum(r.next_exp) + ' of 15', 'Favored if above 7.5', 'week_summary', 'next_exp'),
+    tile('Projected games', ttNum(r.next_games_you, 0) + ' vs ' + ttNum(r.next_games_opp, 0), 'You have the volume edge', 'week_summary', 'next_games_you'));
+});
+
+dash.draw('nx-body', (el) => {
+  const d = dash.data('next_week');
+  if (d.status !== 'loading') el.classList.remove('dash-skeleton');
+  if (d.status === 'error') return failRow(el, 'Could not load the preview.', 5);
+  if (d.status !== 'ok') { el.replaceChildren(); return; }
+  el.replaceChildren(...d.data.map((r) => {
+    const tr = window.ttEl('tr'); tr.setAttribute('data-key', window.ttEnc(r.category));
+    tr.appendChild(window.ttEl('td', null, r.category));
+    tr.appendChild(window.ttMark(window.ttEl('td', 'r', catFmt(r.category, r.proj_you)), 'next_week', 'proj_you', r.category, 'category'));
+    tr.appendChild(window.ttMark(window.ttEl('td', 'r', catFmt(r.category, r.proj_opp)), 'next_week', 'proj_opp', r.category, 'category'));
+    const td = window.ttEl('td'); td.appendChild(meter(r.win_pct)); tr.appendChild(window.ttMark(td, 'next_week', 'win_pct', r.category, 'category'));
+    const o = window.ttEl('td'); o.appendChild(window.ttEl('span', outlookPill[r.projection] || 'pill muted', r.projection)); tr.appendChild(o);
+    return tr;
+  }));
+});
+
+dash.draw('po-body', (el) => {
+  const d = dash.data('playoffs');
+  if (d.status !== 'loading') el.classList.remove('dash-skeleton');
+  if (d.status === 'error') return failRow(el, 'Could not load standings.', 6);
+  if (d.status !== 'ok') { el.replaceChildren(); return; }
+  el.replaceChildren(...d.data.map((r) => {
+    const tr = window.ttEl('tr', r.you === 'Yes' ? 'me' : (r.rank === 7 ? 'wkbreak' : null)); tr.setAttribute('data-key', window.ttEnc(r.team));
+    if (r.rank === 7) tr.className = (r.you === 'Yes' ? 'me ' : '') + 'wkbreak';
+    tr.appendChild(window.ttEl('td', 'r', String(r.rank)));
+    tr.appendChild(window.ttEl('td', null, r.team + (r.you === 'Yes' ? ' (you)' : '')));
+    tr.appendChild(window.ttEl('td', 'r', r.record));
+    tr.appendChild(window.ttEl('td', 'r', r.pct.toFixed(3)));
+    const td = window.ttEl('td'); td.appendChild(meter(r.playoff_odds)); tr.appendChild(window.ttMark(td, 'playoffs', 'playoff_odds', r.team, 'team'));
+    tr.appendChild(window.ttEl('td', 'r', ttNum(r.avg_finish)));
+    return tr;
+  }));
+});
+
+dash.draw('trade-cards', (el) => {
+  const d = dash.data('trade_targets');
+  if (d.status !== 'loading') el.classList.remove('dash-skeleton');
+  if (d.status === 'error') return failBox(el, 'Could not load trade targets.');
+  if (d.status !== 'ok') { el.replaceChildren(); return; }
+  let rows = d.data.slice();
+  if (window.ttState.trCheap) rows = rows.filter((r) => r.tier === 'Buy low');
+  if (!rows.length) return failBox(el, 'No players match.');
+  el.replaceChildren(...rows.map((r) => {
+    const c = window.ttEl('article', 'card');
+    const top = window.ttEl('div', 'top');
+    top.appendChild(window.ttHead(r.headshot, r.player));
+    const main = window.ttEl('div', 'topmain');
+    main.appendChild(window.ttMark(window.ttEl('div', 'name', r.player), 'trade_targets', 'player', r.player));
+    main.appendChild(window.ttEl('div', 'meta', r.nba + ' · ' + r.pos + ' · owned by ' + r.owner));
+    const bd = window.ttEl('div', 'badges');
+    bd.appendChild(window.ttMark(window.ttEl('span', 'pill ' + (r.tier === 'Buy low' ? 'add' : 'watch'), r.tier), 'trade_targets', 'tier', r.player));
+    bd.appendChild(window.ttHealthPill('trade_targets', r));
+    main.appendChild(bd);
+    top.appendChild(main);
+    c.appendChild(top);
+    c.appendChild(window.ttSched('trade_targets', r));
+    const cmp = window.ttEl('div', 'cmp');
+    cmp.appendChild(window.ttStat('Pts 2 wks', 'trade_targets', 'pts_l14', r.player, r.pts_l14, window.ttNum, r.pts_season, 'pts_season'));
+    cmp.appendChild(window.ttStat('3PM 2 wks', 'trade_targets', 'tpm_l14', r.player, r.tpm_l14, window.ttNum, r.tpm_season, 'tpm_season'));
+    cmp.appendChild(window.ttStat('Min 2 wks', 'trade_targets', 'min_l14', r.player, r.min_l14, window.ttNum, r.min_season, 'min_season'));
+    cmp.appendChild(window.ttStat('Rank 2 wks', 'trade_targets', 'l14_rank', r.player, r.l14_rank, (v) => '#' + v));
+    cmp.appendChild(window.ttStat('Season rank', 'trade_targets', 'season_rank', r.player, r.season_rank, (v) => '#' + v));
+    cmp.appendChild(window.ttStat('Trend', 'trade_targets', 'trend', r.player, r.trend, window.ttSigned));
+    c.appendChild(cmp);
+    const tags = window.ttEl('div', 'tags');
+    if (r.helps) for (const h of r.helps.split(', ')) tags.appendChild(window.ttEl('span', 'chip good', '+ ' + h));
+    c.appendChild(tags);
+    const off = window.ttEl('div', 'swap');
+    const o = window.ttEl('div', 'opt');
+    o.appendChild(window.ttEl('span', 'k', '💱 Starting offer'));
+    o.appendChild(window.ttMark(window.ttEl('span', 'num', r.offer), 'trade_targets', 'offer', r.player));
+    off.appendChild(o);
+    c.appendChild(off);
+    c.appendChild(window.ttMark(window.ttEl('p', 'health', '🩺 ' + (r.injury_summary || '')), 'trade_targets', 'injury_summary', r.player));
+    c.appendChild(window.ttMark(window.ttEl('p', 'note', r.note), 'trade_targets', 'note', r.player));
+    return c;
+  }));
+});
+
+dash.draw('roster-body', (el) => {
+  const d = dash.data('my_roster');
+  if (d.status !== 'loading') el.classList.remove('dash-skeleton');
+  if (d.status === 'error') return failRow(el, 'Could not load your roster.', 8);
+  if (d.status !== 'ok') { el.replaceChildren(); return; }
+  const cls = { Hot: 'pill add', Cold: 'pill bad', Steady: 'pill watch', Out: 'pill risk', 'Too few games': 'pill risk' };
+  el.replaceChildren(...d.data.map((r) => {
+    const tr = window.ttEl('tr');
+    const pc = window.ttEl('td'); const pw = window.ttEl('span', 'pcell'); pw.appendChild(window.ttHead(r.headshot, r.player, true)); pw.appendChild(window.ttEl('span', null, r.player)); pc.appendChild(pw); tr.appendChild(pc);
+    const s = window.ttEl('td'); s.appendChild(window.ttEl('span', cls[r.status] || 'pill watch', r.status)); tr.appendChild(s);
+    const h = window.ttEl('td'); const hh = window.ttHealth[r.injury_flag] || ['muted', r.injury_flag || '❔']; const hp = window.ttEl('span', 'pill ' + hh[0], hh[1]); hp.title = r.injury_summary || ''; h.appendChild(hp); tr.appendChild(h);
+    tr.appendChild(window.ttEl('td', 'r', window.ttNum(r.pts_season)));
+    const p = window.ttEl('td', 'r', window.ttNum(r.pts_l14));
+    if (r.pts_l14 != null && r.pts_season != null) { if (r.pts_l14 > r.pts_season + 1) p.classList.add('up'); else if (r.pts_l14 < r.pts_season - 1) p.classList.add('down'); }
+    tr.appendChild(p);
+    tr.appendChild(window.ttEl('td', null, r.next_game || '—'));
+    tr.appendChild(window.ttEl('td', 'r', r.games_left_week == null ? '–' : String(r.games_left_week)));
+    tr.appendChild(window.ttEl('td', null, r.note + (r.injury_flag && r.injury_flag !== 'Healthy' ? ' 🩺 ' + (r.injury_summary || '') : '')));
+    return tr;
+  }));
+});
+</script>
+</body></html>
