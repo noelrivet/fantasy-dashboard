@@ -5,42 +5,22 @@
 },
 {
 "level": "Gap",
-"text": "Thu Dec 17: 7 of 10 lineup spots are empty.",
-"changes": "MIN:16|FTM:11|FT%:2|3PM:6|REB:10|AST:2|STL:4|BLK:13|TO:-4",
-"exp_gain": 0.6,
-"alt_changes": "MIN:7|FTM:-8|REB:13|BLK:17",
-"alt_exp_gain": 0.31,
-"add": "Kelly Oubre Jr. (IND)",
-"drop": "Jonathan Kuminga",
-"drop_alt": "Norman Powell",
-"others": ""
+"text": "Thu Dec 17: 6 of 10 lineup spots are empty, but only 3 NBA games are on and none of the free agents I track play that night."
 },
 {
 "level": "Gap",
 "text": "Sat Dec 19: 4 of 10 lineup spots are empty.",
-"changes": "MIN:5|FTM:3|FT%:3|3PM:3|REB:9|AST:2|BLK:8|TO:-3|DD:2",
-"exp_gain": 0.32,
-"alt_changes": "FTM:-16|3PM:-2|REB:12|STL:-2|BLK:12|TO:2|DD:2",
-"alt_exp_gain": 0.08,
+"changes": "MIN:-5|FTM:-14|FT%:2|3PM:-4|REB:10|STL:-4|BLK:16|DD:4",
+"exp_gain": 0.05,
+"alt_changes": "",
+"alt_exp_gain": 0,
 "add": "Jalen Smith (CHI, waiver)",
-"drop": "Jonathan Kuminga",
-"drop_alt": "Norman Powell",
+"drop": "Norman Powell",
+"drop_alt": "",
 "others": "Wendell Carter Jr. (ORL), Grayson Allen (CHA)"
 },
 {
-"level": "Gap",
-"text": "Sun Dec 20: 3 of 10 lineup spots are empty.",
-"changes": "MIN:7|FTM:5|FT%:3|3PM:3|REB:3|AST:2|BLK:4|TO:-5",
-"exp_gain": 0.25,
-"alt_changes": "FTM:-14|FT%:2|REB:7|STL:-3|BLK:8",
-"alt_exp_gain": 0.01,
-"add": "Dillon Brooks (PHX, waiver)",
-"drop": "Jonathan Kuminga",
-"drop_alt": "Norman Powell",
-"others": "Ace Bailey (UTA), De'Andre Hunter (SAC)"
-},
-{
 "level": "Info",
-"text": "Moves this week: 1 of 15 used (Scoot Henderson, Dec 14). Plan A or B uses 3 more."
+"text": "Moves this week: 2 of 15 used (Scoot Henderson Dec 14, Kelly Oubre Jr. Dec 16)."
 }
 ]
