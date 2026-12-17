@@ -699,16 +699,19 @@ def main():
             sd = (sum((v - mu) ** 2 for v in vals) / len(vals)) ** 0.5 or 1
             zc.append((k, lg if k in PCT else None, mu, sd))
 
-        def zval(n):
-            q, z = P[n]['s'], 0.0
+        def zcat(n):
+            q, out = P[n]['s'], []
             for k, lg, mu, sd in zc:
                 if k in PCT:
                     m, a = PCT[k]
                     v = q[m] - lg * q[a]
                 else:
                     v = q[k]
-                z += (-1 if k == 'to' else 1) * (v - mu) / sd
-            return round(z, 2)
+                out.append(round((-1 if k == 'to' else 1) * (v - mu) / sd, 2))
+            return out
+
+        def zval(n):
+            return round(sum(zcat(n)), 2)
         fills = [x for x in adds if not P[x]['owner'].startswith('W')][:6]
         dlist = sorted(set(rem) | set(nxt_days))
         trade = dict(
@@ -718,7 +721,7 @@ def main():
             weeks=[dict(key='this', opp=cur_wk['opp'], days=rem, cu=cu, ct=ct)] + ([dict(key='next', opp=nxt_wk['opp'], days=nxt_days, cu=ZERO, ct=ZERO)] if nxt_wk else []),
             sched={d: sorted(S.get(d, {})) for d in dlist},
             players={n: dict(o=P[n]['owner'] if n in R else 'FA', t=P[n]['team'], pos=P[n]['pos'], inj=P[n]['inj'], ret=P[n].get('ret'), start=P[n].get('start'),
-                             s=[round(P[n]['s'][f], 3) for f in F], z=zval(n), gp=(P[n].get('gl') or {}).get('gp'), hot=hot(n), ps=pstats(n))
+                             s=[round(P[n]['s'][f], 3) for f in F], z=zval(n), zc=zcat(n), gp=(P[n].get('gl') or {}).get('gp'), hot=hot(n), ps=pstats(n))
                      for n in R + fills})
 
     # --- patch player tables (schedule + injury fields)
@@ -811,7 +814,7 @@ def write_meta(now, st, stale=False, **kw):
     snap = dt.datetime.fromisoformat(st['snapshot_at']).astimezone(ZoneInfo('America/Vancouver'))
     meta = dict(updated=now.astimezone(ZoneInfo('America/Vancouver')).strftime('%a %b %-d, %-I:%M %p PT'),
                 updated_iso=now.isoformat(timespec='minutes'),
-                league_as_of=snap.strftime('%a %b %-d, %-I:%M %p PT'), stale=stale)
+                league_as_of=snap.strftime('%a %b %-d, %-I:%M %p PT'), league_as_of_iso=snap.isoformat(timespec='minutes'), stale=stale)
     meta.update({k: v for k, v in kw.items() if v is not None})
     save('meta', [meta])
 

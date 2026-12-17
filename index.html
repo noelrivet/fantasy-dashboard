@@ -255,6 +255,15 @@ body { padding: 20px 16px 60px; max-width: 1200px; margin: 0 auto; }
 .tr .h2h tr.tot td{font-weight:700;border-top:2px solid var(--color-border-line)}
 @media (max-width:760px){.tr .sides,.tr .tiles3{grid-template-columns:1fr}.tr .ranks{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:760px){.tr .teams{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.tr .teams button{flex:none}.tr .presets{flex-wrap:nowrap;overflow-x:auto}.tr .presets button{flex:none}}
+
+.tr .finder{margin:0 0 10px}
+.tr .findbtn{font:inherit;font-size:13.5px;font-weight:600;width:100%;text-align:left;border:1px solid #f0b43c;background:color-mix(in srgb,#f0b43c 10%,transparent);color:var(--color-fg);border-radius:9px;padding:6px 10px;cursor:pointer}
+.tr .frow{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--color-border-line);padding:7px 2px;font-size:13px}
+.tr .frow .ft{flex:1;min-width:0}.tr .frow .fteam{font-size:11px;color:var(--color-fg-muted);display:block}
+.tr .frow .fsc{display:flex;flex-direction:column;align-items:flex-end;font-size:12px;font-weight:600;white-space:nowrap}
+.tr .fload{font:inherit;font-size:12.5px;font-weight:600;border:1px solid #f0b43c;background:transparent;color:#f0b43c;border-radius:7px;padding:3px 10px;cursor:pointer}
+.tr .modebar{display:flex;align-items:center;gap:8px;margin:0 0 8px;font-size:12px}
+.stalebar{border:1px solid var(--color-warn);background:color-mix(in srgb,var(--color-warn) 14%,transparent);color:var(--color-fg);border-radius:9px;padding:7px 12px;font-size:13px;margin-top:10px}
 </style></head><body>
 <script>
 (() => {
@@ -1004,6 +1013,11 @@ dash.draw('meta', () => {
   const u = document.getElementById('upd'), s = document.getElementById('src');
   if (!m) { if (u) u.textContent = ''; return; }
   if (u) u.textContent = 'Updated ' + m.updated + ' ·';
+  { const ageH = m.league_as_of_iso ? (Date.now() - Date.parse(m.league_as_of_iso)) / 3.6e6 : 0; let sb = document.getElementById('stalebar');
+    if (m.stale || ageH > 26) { if (!sb) { sb = document.createElement('div'); sb.id = 'stalebar'; sb.className = 'stalebar'; const t = document.getElementById('tabs'); if (t) t.before(sb); }
+      const d = ageH >= 48 ? Math.floor(ageH / 24) + ' days' : Math.round(ageH) + ' hours';
+      sb.textContent = '⚠️ Yahoo rosters, free agents and matchup totals were last read ' + m.league_as_of + ' (' + d + ' ago). The morning Yahoo refresh was probably skipped, for example because your computer was off. Stats, injuries and schedules are still current from ESPN.' + (m.stale ? ' This week isn\'t in the saved league data yet, so projections are paused.' : ''); }
+    else if (sb) sb.remove(); }
   if (s) s.textContent = 'stats, injuries and schedule from ESPN · rosters, free agents and matchup totals from Yahoo as of ' + m.league_as_of + (m.est_days && m.est_days.length ? ' plus box scores through ' + m.through : '') + (m.stale ? ' · needs a Yahoo refresh for this week' : '');
 });
 </script>
@@ -1218,7 +1232,8 @@ dash.draw('wk', () => {
   const DISP = { min: 2, fgm: 1.5, ftm: 1.5, tpm: 1.3, pts: 3, reb: 2, ast: 1.5, st: 1.2, blk: 1.2, to: 1.3, dd: 1, td: 1 };
   const erf = (x) => { const s = Math.sign(x); x = Math.abs(x); const t = 1 / (1 + 0.3275911 * x); return s * (1 - (((((1.061405429 * t - 1.453152027) * t) + 1.421413741) * t - 0.284496736) * t + 0.254829592) * t * Math.exp(-x * x)); };
   const Phi = (z) => 0.5 * (1 + erf(z / Math.SQRT2));
-  const st = { team: null, send: [], get: [], drop: {}, fill: true, open: null, q: '', pos: 'All' };
+  const st = { team: null, send: [], get: [], drop: {}, fill: true, open: null, q: '', pos: 'All', mode: 'tuned', find: false };
+  let W8 = null, R0 = null, found = null;
   let T, P, F, SL, FI, cache = {};
 
   const eligOf = (pos) => { const ps = pos.split('/'); const e = new Set([...ps, 'Util']); if (ps.some((x) => x === 'PG' || x === 'SG')) e.add('G'); if (ps.some((x) => x === 'SF' || x === 'PF')) e.add('F'); return e; };
@@ -1244,7 +1259,15 @@ dash.draw('wk', () => {
     return sd > 1e-3 ? Phi(d / sd) : (d === 0 ? 0.5 : +(d > 0)); });
 
   const roster = (team) => Object.keys(P).filter((n) => P[n].o === team);
-  const lowest = (names, k, keep) => names.filter((n) => !keep.has(n)).sort((a, b) => P[a].z - P[b].z).slice(0, Math.max(0, k));
+  // your weights: categories where you rank 5th-8th (needs) count 1.3x, 3rd-4th 1x, 1st-2nd 0.7x (already strong)
+  const wOf = (r) => (r <= 2 ? 0.7 : r <= 4 ? 1 : 1.3);
+  const tv = (n, team) => { const w = W8 && W8[team], z = P[n].zc; return w && z ? z.reduce((a, x, i) => a + w[i] * x, 0) : P[n].z; };
+  // value over a replacement-level free agent: dropping someone below that level costs nothing
+  const repl = (team) => { const f = (T.fills || []).filter((n) => P[n]).slice(0, 3); return f.length ? f.reduce((a, n) => a + tv(n, team), 0) / f.length : 0; };
+  const vor = (n, team) => tv(n, team) - repl(team);
+  const V = (n) => (st.mode === 'tuned' ? tv(n, T.me) : P[n].z);
+  const fmtv = (v) => (v >= 0 ? '+' : '−') + Math.abs(v).toFixed(1);
+  const lowest = (names, k, keep, team) => names.filter((n) => !keep.has(n)).sort((a, b) => tv(a, team) - tv(b, team)).slice(0, Math.max(0, k));
   // rosters after the trade, for every team it touches
   const after = () => {
     const me = T.me, mine = roster(me), theirs = roster(st.team);
@@ -1253,13 +1276,13 @@ dash.draw('wk', () => {
     const extra = st.get.length - st.send.length;
     let myDrops = [], fills = [];
     if (extra > 0) {
-      const cand = myKeep.filter((n) => !st.get.includes(n)), auto = lowest(cand, cand.length, core).concat(cand.filter((n) => core.has(n)));
+      const cand = myKeep.filter((n) => !st.get.includes(n)), auto = lowest(cand, cand.length, core, T.me).concat(cand.filter((n) => core.has(n)));
       for (let i = 0; i < extra; i++) { const d = st.drop[i]; myDrops.push(d && cand.includes(d) && !myDrops.includes(d) ? d : null); }
       for (let i = 0; i < myDrops.length; i++) if (!myDrops[i]) myDrops[i] = auto.find((n) => !myDrops.includes(n)) || null;
       myDrops = myDrops.filter(Boolean);
     } else if (extra < 0 && st.fill) fills = T.fills.filter((n) => P[n]).slice(0, -extra);
     const theyKeep = theirs.filter((n) => !st.get.includes(n)).concat(st.send);
-    const theirDrops = st.send.length > st.get.length ? lowest(theirs.filter((n) => !st.get.includes(n)), st.send.length - st.get.length, new Set()) : [];
+    const theirDrops = st.send.length > st.get.length ? lowest(theirs.filter((n) => !st.get.includes(n)), st.send.length - st.get.length, new Set(), st.team) : [];
     const R = {}; R[me] = myKeep.filter((n) => !myDrops.includes(n)).concat(fills); R[st.team] = theyKeep.filter((n) => !theirDrops.includes(n));
     return { R, myDrops, fills, theirDrops, extra };
   };
@@ -1285,6 +1308,45 @@ dash.draw('wk', () => {
   const sgn = (x, d = 1) => (x >= 0.05 ? '+' : x <= -0.05 ? '−' : '±') + Math.abs(x).toFixed(d);
   const short = (n) => { const p = n.split(' '); return ['Jr.', 'Sr.', 'II', 'III', 'IV'].includes(p[p.length - 1]) ? p.slice(-2).join(' ') : p[p.length - 1]; };
 
+  const findTrades = (others, core) => {
+    const ok = (n) => (P[n].inj !== 'O' || !!P[n].ret) && !(P[n].gp != null && P[n].gp < 8);
+    const comb = (a, k) => (k === 1 ? a.map((x) => [x]) : a.flatMap((x, i) => a.slice(i + 1).map((y) => [x, y])));
+    const myAll = roster(T.me), mine = myAll.filter((n) => !core.has(n) && ok(n));
+    const myLow = myAll.filter((n) => !core.has(n)).sort((a, b) => tv(a, T.me) - tv(b, T.me));
+    const rm = repl(T.me), fillV = T.fills.filter((n) => P[n]).map((n) => Math.max(0, tv(n, T.me) - rm));
+    const out = [];
+    for (const team of others) {
+      const thAll = roster(team), theirs = thAll.filter(ok).sort((a, b) => tv(b, T.me) - tv(a, T.me)).slice(0, 12);
+      const thLow = thAll.slice().sort((a, b) => tv(a, team) - tv(b, team));
+      const rt = repl(team), vm = {}, vt = {}; for (const n of [...myAll, ...thAll]) { vm[n] = tv(n, T.me) - rm; vt[n] = tv(n, team) - rt; }
+      for (const ks of [1, 2]) for (const kg of [1, 2]) for (const S of comb(mine, ks)) for (const G of comb(theirs, kg)) {
+        let my = G.reduce((a, n) => a + vm[n], 0) - S.reduce((a, n) => a + vm[n], 0);
+        let th = S.reduce((a, n) => a + vt[n], 0) - G.reduce((a, n) => a + vt[n], 0);
+        if (kg > ks) { const d = myLow.filter((n) => !S.includes(n)).slice(0, kg - ks); my -= d.reduce((a, n) => a + Math.max(0, vm[n]), 0); }
+        else if (ks > kg) my += fillV.slice(0, ks - kg).reduce((a, b) => a + b, 0);
+        if (ks > kg) { const d = thLow.filter((n) => !G.includes(n)).slice(0, ks - kg); th -= d.reduce((a, n) => a + Math.max(0, vt[n]), 0); }
+        if (my > -2 && th > 0.25) out.push({ team, S, G, my, th });
+      }
+    }
+    // shortlist by value, then score each with the full model (weekly matchups + rest-of-season ranks)
+    const byTeam = {}; for (const r of out.sort((a, b) => b.my - a.my)) { (byTeam[r.team] = byTeam[r.team] || []).length < 30 && byTeam[r.team].push(r); }
+    const avgR = (a) => a.reduce((x, y) => x + y, 0) / a.length, base = avgR(R0[T.me]);
+    const keep = [st.team, st.send, st.get, st.drop, st.fill];
+    const scored = [];
+    for (const r of Object.values(byTeam).flat()) {
+      st.team = r.team; st.send = r.S; st.get = r.G; st.drop = {}; st.fill = true;
+      const A = after(); r.dw = T.weeks.map((w) => { const x = weekScore(w, A); return x.exp - x.base.exp; });
+      r.dr = base - avgR(ranks(A.R)[T.me]); r.sc = r.dw.reduce((a, b) => a + b, 0) + 3 * r.dr - 0.15 * (r.S.length + r.G.length - 2);
+      if (r.sc > 0.3 && r.dr > -0.05) scored.push(r);
+    }
+    [st.team, st.send, st.get, st.drop, st.fill] = keep;
+    out.length = 0; out.push(...scored);
+    out.sort((a, b) => b.sc - a.sc);
+    const per = {}, used = {}, pick = [];
+    for (const r of out) { if ((per[r.team] || 0) >= 2) continue; if ([...r.S, ...r.G].some((n) => (used[n] || 0) >= 2)) continue;
+      pick.push(r); per[r.team] = (per[r.team] || 0) + 1; for (const n of [...r.S, ...r.G]) used[n] = (used[n] || 0) + 1; if (pick.length >= 8) break; }
+    return pick;
+  };
   document.addEventListener('click', () => { if (st.open) { st.open = null; dash.draw('trade'); } });
   dash.draw('trade', (el) => {
     const D = dash.data('trade'); T = D.data; el.textContent = '';
@@ -1294,6 +1356,7 @@ dash.draw('wk', () => {
     const tt = (dash.data('trade_targets').data || []).filter((r) => P[r.player] && P[r.offer] && P[r.player].o === r.owner);
     if (!st.team) { const r = tt[0]; if (r) { st.team = r.owner; st.get = [r.player]; st.send = [r.offer]; } else st.team = others[0]; }
     st.send = st.send.filter((n) => P[n] && P[n].o === T.me); st.get = st.get.filter((n) => P[n] && P[n].o === st.team);
+    if (!R0 || R0._T !== T) { R0 = ranks({}); R0._T = T; W8 = { [T.me]: R0[T.me].map(wOf) }; found = null; }
 
         const tb = E('div', 'teams');
     for (const t of others) { const b = E('button', st.team === t ? 'on' : '', t); b.type = 'button'; b.appendChild(E('small', null, T.standings[t] || '')); b.onclick = () => { if (st.team !== t) { st.team = t; st.get = []; st.drop = {}; } dash.draw('trade'); }; tb.appendChild(b); }
@@ -1303,13 +1366,32 @@ dash.draw('wk', () => {
       el.appendChild(pr); }
 
     const core = new Set(T.core), shop = new Set(T.tradeable);
+    // trade finder
+    const fd = E('div', 'finder');
+    const fb = E('button', 'findbtn' + (st.find ? ' on' : ''), st.find ? '🔎 Trades that help both teams ▲' : '🔎 Find trades that help both teams ▼'); fb.type = 'button';
+    fb.onclick = () => { st.find = !st.find; dash.draw('trade'); }; fd.appendChild(fb);
+    if (st.find) {
+      if (!found) found = findTrades(others, core);
+      fd.appendChild(E('div', 'cap2', 'Searched 1-for-1, 2-for-1, 1-for-2 and 2-for-2 deals with every team (your core players left out). Your side is scored with the full projection (this week, next week and rest-of-season category ranks); theirs on overall 15-category value so the offer looks fair. Real managers often value big scorers more than these numbers do. Pick one to load it below.'));
+      if (!found.length) fd.appendChild(E('div', 'mut', 'No deal found where both teams clearly gain.'));
+      for (const r of found) { const row = E('div', 'frow');
+        const txt = E('div', 'ft'); txt.appendChild(E('span', 'fteam', r.team)); const d = E('div'); d.appendChild(E('span', 'rc', 'Send ' + r.S.join(' + '))); d.appendChild(document.createTextNode(' → ')); d.appendChild(E('span', 'gc', 'Get ' + r.G.join(' + '))); txt.appendChild(d); row.appendChild(txt);
+        const sc = E('div', 'fsc'); const wk = r.dw.map((d, i) => (i ? 'next ' : 'this wk ') + (d >= 0 ? '+' : '−') + Math.abs(d).toFixed(1)).join(' · ');
+        sc.appendChild(E('span', 'gc', wk + ' cats')); sc.appendChild(E('span', 'gc', 'ranks ' + (r.dr >= 0 ? '+' : '−') + Math.abs(r.dr).toFixed(1))); sc.appendChild(E('span', 'mut', 'them ' + fmtv(r.th) + ' value')); row.appendChild(sc);
+        const lb = E('button', 'fload', 'Load'); lb.type = 'button'; lb.onclick = () => { st.team = r.team; st.send = r.S.slice(); st.get = r.G.slice(); st.drop = {}; dash.draw('trade'); setTimeout(() => { const s2 = document.querySelector('.tr .sides'); if (s2) s2.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 50); };
+        row.appendChild(lb); fd.appendChild(row); }
+    }
+    el.appendChild(fd);
+    const mt = E('div', 'modebar'); mt.appendChild(E('span', 'mut', 'Player values:')); const tg = E('div', 'tog');
+    for (const [k, lab] of [['tuned', 'Tuned to your team'], ['std', 'All categories equal']]) { const b = E('button', st.mode === k ? 'on' : '', lab); b.type = 'button'; b.onclick = () => { st.mode = k; dash.draw('trade'); }; tg.appendChild(b); }
+    mt.appendChild(tg); el.appendChild(mt);
     const sides = E('div', 'sides');
     const side = (cls, title, list, pool, key) => {
       const sd = E('div', 'side ' + cls); sd.appendChild(E('div', 'k', title + (list.length ? ' (' + list.length + ')' : '')));
       for (const n of list) { const p = P[n], row = E('div', 'pl'); row.appendChild(E('span', 'pp2', p.pos)); const b = E('b', null, n); b.title = n + ', ' + p.t; row.appendChild(b);
         if (p.inj === 'O') row.appendChild(E('span', 'tg2', 'OUT')); else if (p.inj) row.appendChild(E('span', 'tg2', 'DTD'));
         if (key === 'send' && core.has(n)) row.appendChild(E('span', 'tg2 c', 'CORE'));
-        row.appendChild(E('span', 'z', (p.z >= 0 ? '+' : '−') + Math.abs(p.z).toFixed(1)));
+        row.appendChild(E('span', 'z', fmtv(V(n))));
         const x = E('button', 'x', '×'); x.type = 'button'; x.title = 'Remove'; x.onclick = () => { st[key] = st[key].filter((m) => m !== n); st.drop = {}; dash.draw('trade'); }; row.appendChild(x); sd.appendChild(row); }
       const left = pool.filter((n) => !list.includes(n));
       if (left.length) sd.appendChild(menu(key, left, (n) => { st[key] = st[key].concat([n]); st.drop = {}; }));
@@ -1327,11 +1409,11 @@ dash.draw('wk', () => {
       for (const k3 of ['All', 'PG', 'SG', 'G', 'SF', 'PF', 'F', 'C']) { const bb = E('button', st.pos === k3 ? 'on' : '', k3); bb.type = 'button'; bb.onclick = (ev) => { ev.stopPropagation(); st.pos = k3; filter(); for (const x of pf.children) x.classList.toggle('on', x.textContent === k3); }; pf.appendChild(bb); }
       sb.appendChild(pf); l.appendChild(sb);
       const rows = [];
-      for (const n of list.slice().sort((a, b) => P[b].z - P[a].z)) { const p = P[n]; const o = E('div', 'ddo');
+      for (const n of list.slice().sort((a, b) => V(b) - V(a))) { const p = P[n]; const o = E('div', 'ddo');
         const nm = E('span'); nm.appendChild(E('span', 'pp', p.pos)); nm.appendChild(E('b', null, n));
         if (p.inj === 'O') nm.appendChild(E('span', 'tg o', 'OUT')); else if (p.inj) nm.appendChild(E('span', 'tg q', 'DTD'));
         if (key === 'send' && core.has(n)) nm.appendChild(E('span', 'tg c', 'CORE')); if (key === 'send' && shop.has(n)) nm.appendChild(E('span', 'tg w', 'SHOPPING'));
-        o.appendChild(nm); const rt = E('span', 's', p.t); rt.appendChild(E('span', 'val ' + (p.z >= 0.5 ? 'up' : p.z <= -0.5 ? 'dn' : ''), (p.z >= 0 ? '+' : '−') + Math.abs(p.z).toFixed(1))); o.appendChild(rt);
+        o.appendChild(nm); const rt = E('span', 's', p.t); { const v = V(n); rt.appendChild(E('span', 'val ' + (v >= 0.5 ? 'up' : v <= -0.5 ? 'dn' : ''), fmtv(v))); } o.appendChild(rt);
         o.onclick = (ev) => { ev.stopPropagation(); pick(n); st.open = null; dash.draw('trade'); }; l.appendChild(o); rows.push([o, p, n]); }
       const none = E('div', 'ddn', 'No players match.'); none.style.display = 'none'; l.appendChild(none);
       const norm = (x) => String(x).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
@@ -1354,8 +1436,8 @@ dash.draw('wk', () => {
     const A = after();
     // roster balance
     if (A.extra > 0) { const fx = E('div', 'fix'); fx.appendChild(document.createTextNode('You get ' + st.get.length + ' and send ' + st.send.length + ', so you\'d drop ' + A.extra + ': '));
-      const pool = roster(T.me).filter((n) => !st.send.includes(n)).sort((a, b) => P[a].z - P[b].z);
-      A.myDrops.forEach((d, i) => { const sel = E('select'); for (const n of pool) { const o = E('option', null, n + (core.has(n) ? ' (core)' : '') + ' ' + (P[n].z >= 0 ? '+' : '−') + Math.abs(P[n].z).toFixed(1)); o.value = n; if (n === d) o.selected = true; sel.appendChild(o); }
+      const pool = roster(T.me).filter((n) => !st.send.includes(n)).sort((a, b) => tv(a, T.me) - tv(b, T.me));
+      A.myDrops.forEach((d, i) => { const sel = E('select'); for (const n of pool) { const o = E('option', null, n + (core.has(n) ? ' (core)' : '') + ' ' + fmtv(V(n))); o.value = n; if (n === d) o.selected = true; sel.appendChild(o); }
         sel.onclick = (ev) => ev.stopPropagation(); sel.onchange = () => { st.drop[i] = sel.value; dash.draw('trade'); }; fx.appendChild(sel); });
       fx.appendChild(document.createTextNode(' (lowest value non-core picked for you).')); el.appendChild(fx); }
     else if (A.extra < 0) { const fx = E('div', 'fix'); const cb = E('input'); cb.type = 'checkbox'; cb.checked = st.fill; cb.onchange = () => { st.fill = cb.checked; dash.draw('trade'); };
@@ -1368,13 +1450,26 @@ dash.draw('wk', () => {
     for (const [w, r] of W) { const d = r.exp - r.base.exp, t = E('div', 't3 ' + (d >= 0.05 ? 'up' : d <= -0.05 ? 'down' : ''));
       t.appendChild(E('span', 'l', (w.key === 'this' ? 'This week' : 'Next week') + ' vs ' + w.opp)); t.appendChild(E('b', null, sgn(d) + ' cats'));
       t.appendChild(E('span', 's', r.base.exp.toFixed(1) + ' → ' + r.exp.toFixed(1) + ' expected · ' + (Math.abs(r.g - r.base.g) < 0.05 ? 'same games' : sgn(r.g - r.base.g) + ' games'))); tiles.appendChild(t); }
-    const R0 = ranks({}), R1 = ranks(A.R), mine0 = R0[T.me], mine1 = R1[T.me];
+    const R1 = ranks(A.R), mine0 = R0[T.me], mine1 = R1[T.me];
     const avg = (a) => a.reduce((x, y) => x + y, 0) / a.length, dR = avg(mine0) - avg(mine1);
     const nb = mine1.filter((r, i) => r < mine0[i]).length, nw = mine1.filter((r, i) => r > mine0[i]).length;
     const t3 = E('div', 't3 ' + (dR >= 0.05 ? 'up' : dR <= -0.05 ? 'down' : '')); t3.appendChild(E('span', 'l', 'Rest of season (category ranks)'));
     t3.appendChild(E('b', null, nb + ' up · ' + nw + ' down')); t3.appendChild(E('span', 's', 'average rank ' + avg(mine0).toFixed(1) + ' → ' + avg(mine1).toFixed(1) + ' of 8')); tiles.appendChild(t3);
     el.appendChild(tiles);
     el.appendChild(E('div', 'cap2', 'Weekly numbers assume the trade goes through by ' + T.eff_label + ' (Yahoo\'s 2-day review) and no other moves.'));
+
+    // schedule fit: starts per night from the trade date on
+    { const startMe = {}; for (const n of [...st.get, ...A.fills]) startMe[n] = T.eff;
+      const cnt = (names, ds, sm) => lineup(names, (m) => avail(m, ds, sm) > 0).length;
+      const dl = T.weeks.flatMap((w) => w.days).filter((d) => d >= T.eff);
+      const rows = dl.map((d) => [d, cnt(roster(T.me), d, {}), cnt(A.R[T.me], d, startMe)]);
+      const light = rows.filter(([, b]) => b < 10), gainL = light.reduce((a, [, b, x]) => a + x - b, 0), gainAll = rows.reduce((a, [, b, x]) => a + x - b, 0);
+      el.appendChild(E('h4', null, 'Schedule fit'));
+      el.appendChild(E('div', 'cap2', light.length ? (gainL > 0 ? '+' + gainL + ' starts on your ' + light.length + ' light nights' : gainL < 0 ? gainL + ' starts on your light nights' : 'No change on your ' + light.length + ' light nights') + ' (fewer than 10 starters), ' + (gainAll >= 0 ? '+' : '') + gainAll + ' overall, ' + T.eff_label + ' to the end of next week.' : 'Your lineup is full every night from ' + T.eff_label + '.'));
+      const ch = E('div', 'chips');
+      for (const [d, b, x] of rows) { const dd = new Date(d + 'T12:00:00'); const lab = dd.toLocaleDateString('en-US', { weekday: 'short' }) + ' ' + dd.getDate();
+        ch.appendChild(E('span', 'chip ' + (x > b ? 'open' : x < b ? 'miss' : ''), lab + ' ' + (x === b ? b : b + '→' + x))); }
+      el.appendChild(ch); }
 
     // warnings
     const wt = [];
@@ -1394,16 +1489,23 @@ dash.draw('wk', () => {
     el.appendChild(rk);
 
     // fairness / will they take it
-    const zs = (l) => l.reduce((a, n) => a + P[n].z, 0);
-    const give = zs(st.send) - zs(A.myDrops) + zs(A.fills), take = zs(st.get);
-    const net = take - zs(st.send);
+    const zs = (l) => l.reduce((a, n) => a + P[n].z, 0), tvs = (l, team) => l.reduce((a, n) => a + tv(n, team), 0);
+    const pos0 = (l, team) => l.reduce((a, n) => a + Math.max(0, vor(n, team)), 0);
+    const vs = (l, team) => l.reduce((a, n) => a + vor(n, team), 0);
+    const myNet = vs(st.get, T.me) - vs(st.send, T.me) - pos0(A.myDrops, T.me) + pos0(A.fills, T.me);
+    const thNet = vs(st.send, st.team) - vs(st.get, st.team) - pos0(A.theirDrops, st.team);
+    const net = zs(st.get) - zs(st.send);
     const th0 = R0[st.team], th1 = R1[st.team], tb_ = th1.filter((r, i) => r < th0[i]).length, tw = th1.filter((r, i) => r > th0[i]).length;
     const fr = E('div', 'fair');
-    const verdict = net > 3 ? 'Lopsided in your favor: hard to get accepted.' : net > 1 ? 'Leans your way: they may want a little more.' : net >= -1 ? 'About even on value.' : net >= -3 ? 'Leans their way: likely to be accepted.' : 'You\'re overpaying on value.';
-    fr.appendChild(E('b', null, 'Value: you send ' + sgn(zs(st.send)) + ', get ' + sgn(take) + ' (' + sgn(net) + ' for you). ')); fr.appendChild(document.createTextNode(verdict));
+    const mySc = W.reduce((a, [, r]) => a + r.exp - r.base.exp, 0) + 3 * dR, myUp = mySc > 0.3;
+    const verdict = myUp && thNet > 0.25 ? 'Win-win: you gain where you need it and they get fair value, so there\'s a good chance they accept.'
+      : myUp ? (thNet > -1.5 ? 'Helps you more than them: they may want a small sweetener.' : 'Helps you but hurts them: likely a no as is.')
+      : thNet > 0.25 ? 'Helps them more than you: probably not worth it.' : 'Neither team gains much.';
+    fr.appendChild(E('b', null, 'For you: ' + (myUp ? 'better' : mySc < -0.3 ? 'worse' : 'about the same') + ' (weekly and season results above) · for ' + st.team + ': ' + fmtv(thNet) + ' overall value. ')); fr.appendChild(document.createTextNode(verdict));
+    fr.appendChild(E('div', 'cap2', 'Raw value with all categories equal: you send ' + fmtv(zs(st.send)) + ', get ' + fmtv(zs(st.get)) + ' (' + fmtv(net) + ' for you).'));
     const bar = E('div', 'fbar'), pin = E('i'); pin.style.left = Math.max(0, Math.min(100, 50 + net * 8)) + '%'; bar.appendChild(pin); fr.appendChild(bar);
     const ends = E('div', 'ends'); ends.appendChild(E('span', null, 'Favors ' + st.team)); ends.appendChild(E('span', null, 'Even')); ends.appendChild(E('span', null, 'Favors you')); fr.appendChild(ends);
-    fr.appendChild(E('div', 'cap2', st.team + ': ' + tb_ + ' categories up, ' + tw + ' down for them' + (A.theirDrops.length ? ' · they\'d have to drop ' + A.theirDrops.length + ' (likely ' + A.theirDrops.join(', ') + ')' : '') + (st.get.length > st.send.length ? ' · frees ' + (st.get.length - st.send.length) + ' roster spot' + (st.get.length - st.send.length > 1 ? 's' : '') + ' for them' : '') + '.'));
+    fr.appendChild(E('div', 'cap2', st.team + ': ' + tb_ + (tb_ === 1 ? ' category' : ' categories') + ' up, ' + tw + ' down for them' + (A.theirDrops.length ? ' · they\'d have to drop ' + A.theirDrops.length + ' (likely ' + A.theirDrops.join(', ') + ')' : '') + (st.get.length > st.send.length ? ' · frees ' + (st.get.length - st.send.length) + ' roster spot' + (st.get.length - st.send.length > 1 ? 's' : '') + ' for them' : '') + '.'));
     el.appendChild(fr);
 
     // per-game table
