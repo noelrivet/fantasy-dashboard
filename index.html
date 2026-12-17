@@ -182,6 +182,15 @@ body { padding: 20px 16px 60px; max-width: 1200px; margin: 0 auto; }
 .sw .ddo .s{font-size:12.5px;color:#b5b5b5;white-space:nowrap}.sw .ddo.on .s{color:#fff}
 .sw .tg{font-size:10.5px;font-weight:700;border-radius:999px;padding:0 6px;margin-left:6px;white-space:nowrap}
 .sw .tg.o{background:#5c2420;color:#ffb3ab}.sw .tg.w{background:#5a4416;color:#ffd894}.sw .tg.q{background:#4d3b1c;color:#ffcf8a}.sw .tg.c{background:#2f3a52;color:#b8cdf5}
+
+.sw .ddb .pp{font-size:11px;font-weight:700;color:#181818;background:#f0b43c;border-radius:5px;padding:1px 6px;margin-left:8px;vertical-align:2px}
+.sw .ddo .pp{display:inline-block;min-width:52px;text-align:center;font-size:11.5px;font-weight:700;color:#f0b43c;border:1px solid #6b5420;border-radius:5px;padding:1px 5px;margin-right:10px}
+.sw .ddo.on .pp{color:#fff;border-color:#f0b43c}
+.sw .ddo>span:first-child{display:flex;align-items:center;flex-wrap:wrap}
+.sw .dds{position:sticky;top:0;background:#181818;padding:8px;border-bottom:1px solid #3a3a3a;z-index:1}
+.sw .dds input{width:100%;box-sizing:border-box;font:inherit;font-size:15px;background:#262626;color:#fff;border:1px solid #f0b43c;border-radius:7px;padding:6px 10px;outline:none}
+.sw .dds input::placeholder{color:#8a8a8a}
+.sw .ddn{padding:10px 12px;color:#b5b5b5;font-size:13.5px}
 </style></head><body>
 <script>
 (() => {
@@ -970,20 +979,37 @@ dash.draw('wk', () => {
     const mk = (key, k, list, cur, on) => {
       const dd = E('div', 'dd');
       const b = E('button', 'ddb'); b.type = 'button';
-      const lab = E('span'); lab.appendChild(E('span', 'k', k)); lab.appendChild(E('b', null, list[cur].n)); b.appendChild(lab); b.appendChild(E('span', 'car', st.open === key ? '▲' : '▼'));
-      b.onclick = (ev) => { ev.stopPropagation(); st.open = st.open === key ? null : key; dash.draw('swap'); };
+      const lab = E('span'); lab.appendChild(E('span', 'k', k)); lab.appendChild(E('b', null, list[cur].n)); lab.appendChild(E('span', 'pp', list[cur].pos)); b.appendChild(lab); b.appendChild(E('span', 'car', st.open === key ? '▲' : '▼'));
+      b.onclick = (ev) => { ev.stopPropagation(); st.open = st.open === key ? null : key; st.q = ''; dash.draw('swap'); };
       dd.appendChild(b);
       if (st.open === key) {
-        const l = E('div', 'ddl');
+        const l = E('div', 'ddl'); l.onclick = (ev) => ev.stopPropagation();
+        const sb = E('div', 'dds'); const inp = E('input'); inp.type = 'search'; inp.placeholder = 'Search name, team or position'; inp.value = st.q || '';
+        sb.appendChild(inp); l.appendChild(sb);
+        const rows = [];
         list.forEach((p, i) => {
           const o = E('div', 'ddo' + (i === cur ? ' on' : ''));
-          const nm = E('span'); nm.appendChild(E('b', null, p.n)); for (const [c, t] of tags(p)) nm.appendChild(E('span', 'tg ' + c, t));
-          o.appendChild(nm); o.appendChild(E('span', 's', p.t + ' · ' + p.pos));
+          const nm = E('span'); nm.appendChild(E('span', 'pp', p.pos)); nm.appendChild(E('b', null, p.n)); for (const [c, t] of tags(p)) nm.appendChild(E('span', 'tg ' + c, t));
+          o.appendChild(nm); o.appendChild(E('span', 's', p.t));
           o.onclick = (ev) => { ev.stopPropagation(); on(i); st.open = null; dash.draw('swap'); };
-          l.appendChild(o);
+          l.appendChild(o); rows.push([o, p]);
         });
-        dd.appendChild(l);
-        setTimeout(() => { const on2 = l.querySelector('.on'); if (on2) l.scrollTop = on2.offsetTop - 40; }, 0);
+        const none = E('div', 'ddn', 'No players match.'); none.style.display = 'none'; l.appendChild(none);
+        const norm = (x) => String(x).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+        const POS = new Set(['pg', 'sg', 'sf', 'pf', 'c', 'g', 'f']);
+        const filter = () => {
+          st.q = inp.value; const terms = norm(inp.value).split(/\s+/).filter(Boolean); let n = 0;
+          for (const [o, p] of rows) {
+            const pos = p.pos.toLowerCase().split('/'), hay = norm(p.n + ' ' + p.t);
+            const ok = terms.every((t) => POS.has(t) ? (pos.includes(t) || (t === 'g' && pos.some((x) => x === 'pg' || x === 'sg')) || (t === 'f' && pos.some((x) => x === 'sf' || x === 'pf'))) : hay.includes(t));
+            o.style.display = ok ? '' : 'none'; if (ok) n++;
+          }
+          none.style.display = n ? 'none' : '';
+        };
+        inp.oninput = filter;
+        inp.onkeydown = (ev) => { if (ev.key === 'Enter') { const f = rows.find(([o]) => o.style.display !== 'none'); if (f) f[0].click(); } if (ev.key === 'Escape') { st.open = null; dash.draw('swap'); } };
+        dd.appendChild(l); filter();
+        setTimeout(() => { const on2 = l.querySelector('.ddo.on'); if (on2 && !st.q) l.scrollTop = on2.offsetTop - 90; if (window.matchMedia('(hover: hover)').matches) inp.focus(); }, 0);
       }
       return dd;
     };
