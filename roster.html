@@ -1,0 +1,59 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roster tags · Fantasy dashboard</title><meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏀</text></svg>">
+<style>
+:root{--bg:#f7f6f2;--panel:#fff;--fg:#1f1e1b;--mut:#6b6862;--line:#e2dfd8;--ok:#2f8f4e;--warn:#c27a12;--bad:#c2453b;--blue:#3a6fc4;--grp:#f0eee8}
+@media(prefers-color-scheme:dark){:root{--bg:#141413;--panel:#1f1e1c;--fg:#ecebe6;--mut:#9d9a92;--line:#34332f;--ok:#5cc27a;--warn:#e3a33b;--bad:#ec6a5e;--blue:#7aa7e8;--grp:#191917}}
+body{margin:0 auto;max-width:1100px;padding:16px 12px 40px;background:var(--bg);color:var(--fg);font:14px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}.tabs a{font-size:12.5px;padding:3px 10px;border-radius:999px;border:1px solid var(--line);color:var(--fg);text-decoration:none}.tabs a.on{background:var(--fg);color:var(--bg)}
+h2{font-size:18px;margin:0}.sub{color:var(--mut);font-size:12.5px;margin:3px 0 8px}
+.bar{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:8px}.pill{font-size:12px;padding:2px 9px;border-radius:999px;border:1px solid var(--line);border-left:4px solid}
+.sync{margin-left:auto;font-size:12px;color:var(--mut);display:flex;gap:6px;align-items:center}
+button,a.btn{font:inherit;font-size:12px;padding:2px 8px;border-radius:6px;background:var(--panel);color:var(--fg);border:1px solid var(--line);cursor:pointer;text-decoration:none}
+a.tt{border-color:var(--blue);color:var(--blue)}
+table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line)}
+td,th{padding:4px 7px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}th{font-size:11.5px;color:var(--mut);font-weight:500}
+img{width:26px;height:26px;border-radius:50%;vertical-align:middle;margin-right:6px;background:var(--line);float:left}
+.n{font-weight:600}.t{color:var(--mut);font-size:12px}
+.dots{display:flex;gap:2px;margin-top:2px;flex-wrap:wrap}.d{min-width:15px;padding:0 1px;height:13px;border-radius:3px;font-size:7.5px;line-height:13px;text-align:center;color:#141413;font-weight:700}
+.dg{background:var(--ok)}.dy{background:var(--warn)}.dr{background:var(--bad)}
+.pos{color:var(--ok)}.neg{color:var(--bad)}.neu{color:var(--warn)}
+select{font:inherit;font-size:12.5px;padding:2px 3px;border-radius:6px;background:var(--panel);color:var(--fg);border:1px solid var(--line);border-left:4px solid}
+.core{border-left-color:var(--ok)!important}.trade{border-left-color:var(--blue)!important}.hold{border-left-color:var(--warn)!important}.drop{border-left-color:var(--bad)!important}.inj{border-left-color:var(--mut)!important}
+.grp td{background:var(--grp);font-size:12px;color:var(--mut);font-weight:600}
+.legend{font-size:11.5px;color:var(--mut);margin-top:6px;line-height:1.45}
+@media(max-width:640px){.hide{display:none}td,th{padding:4px 4px}.sync{margin-left:0}select{max-width:84px}img{display:none}}
+</style></head><body>
+<nav class="tabs"><a href="index.html#home">🏠 This week</a><a href="index.html#pickups-page">➕ Pickups</a><a href="index.html#matchup-page">📊 Matchup</a><a href="index.html#league">💱 Trades &amp; league</a><a href="index.html#team">👥 My team</a><a class="on" href="roster.html">🏷️ Roster tags</a></nav>
+<h2>Your roster</h2><p class="sub">Tag each player. The trade finder never offers Core players and offers Trade players first. Drop candidates are first to go for waiver pickups.</p>
+<div class="bar" id="sum"></div>
+<table><thead><tr><th>Player · category strengths</th><th>Tag</th><th>Value</th><th>Trend</th><th>Games</th><th class="hide">Fit</th><th></th></tr></thead><tbody id="tb"><tr><td colspan=7 class=t>Loading…</td></tr></tbody></table>
+<div class="legend">Dots: green = helps that category, yellow = about average, red = hurts. Value = trade-tester value (0 = average rostered player). Trend = last 14 days vs season. Games = left this week · next week; ⚠ = 4+ games on nights you already have more players than spots.<br>Tags save on this device right away. "Save to site" copies your tags and opens the site's tags file on GitHub: paste over it and click Commit, and every device picks them up a minute or two later.</div>
+<script>
+const TAGS={core:'Core',trade:'Trade',hold:'Hold',drop:'Drop candidate',inj:'Injured stash'};
+const J=u=>fetch(u,{cache:'no-store'}).then(r=>r.json());
+Promise.all([J('data/trade.json'),J('data/my_roster.json'),J('data/calendar.json'),J('data/tags.json').catch(()=>({}))]).then(([T,R,cal,FILE])=>{
+ const crowd=cal.filter(d=>d.benched_with_game>0);
+ const last=n=>{const w=n.split(' ');return /^(Jr\.|Sr\.|II|III|IV)$/.test(w[w.length-1])?w[w.length-2]:w[w.length-1]};
+ const LOCAL=()=>JSON.parse(localStorage.rosterTags||'{}');
+ const tag=n=>LOCAL()[n]||FILE[n]||(T.core.includes(n)?'core':T.tradeable.includes(n)?'trade':'hold');
+ const rows=R.map(r=>{const p=T.players[r.player]||{};return {...r,z:p.z,zc:p.zc,crowd:crowd.filter(d=>d.playing.includes(last(r.player))).length}});
+ const c=v=>v==null?'':v>1?'pos':v<-1?'neg':'neu',f=v=>v==null?'–':(v>0?'+':'')+v.toFixed(1);
+ const dot=(k,v)=>`<span class="d ${v>0.4?'dg':v<-0.4?'dr':'dy'}" title="${k} ${f(v)}">${k.replace('%','')}</span>`;
+ function draw(){const tb=document.getElementById('tb');tb.innerHTML='';const L=LOCAL();
+  Object.keys(TAGS).forEach(k=>{const ps=rows.filter(p=>tag(p.player)==k).sort((a,b)=>(b.z??-99)-(a.z??-99));if(!ps.length)return;
+   tb.insertAdjacentHTML('beforeend',`<tr class=grp><td colspan=7>${TAGS[k]} · ${ps.length}</td></tr>`);
+   ps.forEach(p=>{tb.insertAdjacentHTML('beforeend',`<tr><td><img src="${p.headshot}" alt=""><span class=n>${p.player}</span> <span class=t>${p.nba}${p.injury_flag=='Out'?' · <span class=neg>Out</span>':''}</span><div class=dots>${(p.zc||[]).map((v,i)=>dot(T.cats[i],v)).join('')}</div></td>
+   <td><select class=${k} data-p="${p.player}">${Object.entries(TAGS).map(([v,l])=>`<option value=${v} ${v==k?'selected':''}>${l}</option>`).join('')}</select></td>
+   <td class=${c(p.z)}>${f(p.z)}</td><td class=${p.trend>2?'pos':p.trend<-2?'neg':'neu'}>${p.trend>2?'▲':p.trend<-2?'▼':'▬'}</td>
+   <td>${p.games_left_week} · ${p.games_next_week}${p.crowd>=4?' <span class=neu title="Games on crowded nights">⚠</span>':''}</td><td class="hide ${c(p.fit_season)}">${f(p.fit_season)}</td>
+   <td>${k=='trade'?`<a class="btn tt" href="index.html?send=${encodeURIComponent(p.player)}#league">Test trade</a>`:''}</td></tr>`)})});
+  const diff=Object.keys(L).filter(n=>L[n]!==(FILE[n]||'')).length;
+  document.getElementById('sum').innerHTML=Object.entries(TAGS).map(([k,l])=>`<span class="pill ${k}">${l} ${rows.filter(p=>tag(p.player)==k).length}</span>`).join('')+
+   `<span class=sync>${diff?diff+' change'+(diff>1?'s':'')+' only on this device':'Synced with site'} <button id=save>Save to site</button></span>`;
+  tb.querySelectorAll('select').forEach(s=>s.onchange=()=>{const L=LOCAL();L[s.dataset.p]=s.value;localStorage.rosterTags=JSON.stringify(L);draw()});
+  document.getElementById('save').onclick=async()=>{const all=Object.fromEntries(rows.map(p=>[p.player,tag(p.player)]));
+   try{await navigator.clipboard.writeText(JSON.stringify(all,null,1))}catch(e){prompt('Copy these tags:',JSON.stringify(all))}
+   window.open('https://github.com/noelrivet/fantasy-dashboard/edit/main/data/tags.json','_blank')};}
+ draw();});
+</script></body></html>

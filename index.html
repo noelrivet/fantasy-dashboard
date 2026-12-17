@@ -306,7 +306,7 @@ body { padding: 20px 16px 60px; max-width: 1200px; margin: 0 auto; }
 
   </header>
   <nav class="tabs" id="tabs" aria-label="Pages">
-    <a href="#home" data-p="home">🏠 This week</a><a href="#pickups-page" data-p="pickups">➕ Pickups</a><a href="#matchup-page" data-p="matchup">📊 Matchup</a><a href="#league" data-p="league">💱 Trades &amp; league</a><a href="#team" data-p="team">👥 My team</a>
+    <a href="#home" data-p="home">🏠 This week</a><a href="#pickups-page" data-p="pickups">➕ Pickups</a><a href="#matchup-page" data-p="matchup">📊 Matchup</a><a href="#league" data-p="league">💱 Trades &amp; league</a><a href="#team" data-p="team">👥 My team</a><a href="roster.html">🏷️ Roster tags</a>
   </nav>
 
 <div class="tB" data-draw="today" aria-label="Today"></div>
@@ -1072,6 +1072,7 @@ dash.draw('wk', () => {
     " I can't make moves for you; these are suggestions to make in Yahoo.");
 });
 </script>
+<script>fetch('data/tags.json').then((r) => r.json()).then((j) => { window.__tagsFile = j; }).catch(() => {});</script>
 <script>
 (() => {
   const E = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
@@ -1408,6 +1409,10 @@ dash.draw('wk', () => {
     P = T.players; F = T.fields; SL = T.slots; FI = Object.fromEntries(F.map((f, i) => [f, i]));
     const others = T.teams.filter((t) => t !== T.me);
     const tt = (dash.data('trade_targets').data || []).filter((r) => P[r.player] && P[r.offer] && P[r.player].o === r.owner);
+    { let TG = {}; try { TG = Object.assign({}, window.__tagsFile || {}, JSON.parse(localStorage.rosterTags || '{}')); } catch (e) {}
+      if (Object.keys(TG).length) { const my = Object.keys(P).filter((n) => P[n].o === T.me); const c0 = new Set(T.core), t0 = new Set(T.tradeable);
+        T.core = my.filter((n) => TG[n] ? TG[n] === 'core' : c0.has(n)); T.tradeable = my.filter((n) => TG[n] ? TG[n] === 'trade' : t0.has(n)); } }
+    { const q = new URLSearchParams(location.search).get('send'); if (q && !st._q && P[q] && P[q].o === T.me) { st._q = 1; st.send = [q]; const r = tt.find((x) => x.offer === q); if (r) { st.team = r.owner; st.get = [r.player]; } else { st.team = others[0]; st.get = []; } } }
     if (!st.team) { const r = tt[0]; if (r) { st.team = r.owner; st.get = [r.player]; st.send = [r.offer]; } else st.team = others[0]; }
     st.send = st.send.filter((n) => P[n] && P[n].o === T.me); st.get = st.get.filter((n) => P[n] && P[n].o === st.team);
     if (!R0 || R0._T !== T) { R0 = ranks({}); R0._T = T; W8 = { [T.me]: R0[T.me].map(wOf) }; found = null; }
