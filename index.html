@@ -301,8 +301,31 @@ body { padding: 20px 16px 60px; max-width: 1200px; margin: 0 auto; }
 })();
 </script>
 
+<style>
+header#top{position:relative}header#top .teamname{padding-right:58px}@media(max-width:600px){header#top .teamname{padding-right:42px}}
+.dcat{position:absolute;top:0;right:0;width:52px;height:52px;pointer-events:none}
+.dcat svg{width:100%;height:100%;overflow:visible}
+.dcat .b{transform-origin:30px 56px;animation:cb .6s ease-in-out infinite alternate}
+.dcat .t{transform-origin:44px 44px;animation:ct .3s ease-in-out infinite alternate}
+.dcat .al{transform-origin:20px 34px;animation:ca .6s ease-in-out infinite alternate}
+.dcat .ar{transform-origin:40px 34px;animation:ca .6s ease-in-out infinite alternate-reverse}
+@keyframes cb{from{transform:rotate(-10deg) translateY(0)}to{transform:rotate(10deg) translateY(-3px)}}
+@keyframes ct{from{transform:rotate(-25deg)}to{transform:rotate(20deg)}}
+@keyframes ca{from{transform:rotate(-40deg)}to{transform:rotate(30deg)}}
+@media(max-width:600px){.dcat{width:38px;height:38px}}
+@media(prefers-reduced-motion:reduce){.dcat *{animation:none!important}}
+</style>
 <div class="tt">
   <header id="top">
+<div class="dcat" aria-hidden="true"><svg viewBox="0 0 60 60"><g class="b" fill="#f2a65a" stroke="#1a1a1a" stroke-width="1.5">
+<path class="t" d="M42 46 q12 -4 10 -18" fill="none" stroke="#f2a65a" stroke-width="4" stroke-linecap="round"/>
+<ellipse cx="30" cy="44" rx="11" ry="12"/>
+<path class="al" d="M21 36 l-9 -8" stroke="#f2a65a" stroke-width="4" stroke-linecap="round"/>
+<path class="ar" d="M39 36 l9 -8" stroke="#f2a65a" stroke-width="4" stroke-linecap="round"/>
+<path d="M19 18 l2 -10 l6 7 h6 l6 -7 l2 10 a11 10 0 1 1 -22 0z"/>
+<circle cx="26" cy="20" r="1.6" fill="#1a1a1a" stroke="none"/><circle cx="34" cy="20" r="1.6" fill="#1a1a1a" stroke="none"/>
+<path d="M28 24 q2 2 4 0" fill="none" stroke-width="1.2"/>
+<ellipse cx="25" cy="56" rx="4" ry="2"/><ellipse cx="35" cy="56" rx="4" ry="2"/></g></svg></div>
     <h1 class="teamname"><img class="teamlogo" src="img/team-logo.jpg" alt="The Truth team logo" width="44" height="44">The Truth. · Waiver &amp; trade radar</h1>
     <p class="sub"><span class="updated" id="upd" data-draw="meta"></span><span data-draw="wk" hidden></span> Eurobums League · <span id="src">stats from ESPN, rosters and matchup totals from Yahoo</span> · "2 wks" = last 14 days</p>
     <p class="lede" data-only="home">Best add right now: <b data-draw="topadd">—</b>. Most improved player on a rival roster: <b data-draw="toptrade">—</b>.</p>
