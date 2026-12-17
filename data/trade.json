@@ -2273,7 +2273,7 @@
 "o": "Luka & Bums Co.",
 "t": "LAL",
 "pos": "PG/SG",
-"inj": "",
+"inj": "DTD",
 "ret": null,
 "start": null,
 "s": [
@@ -5204,8 +5204,8 @@
 "o": "Extra chromosome strength",
 "t": "PHI",
 "pos": "SG/SF/PF",
-"inj": "O",
-"ret": "2026-12-17",
+"inj": "",
+"ret": null,
 "start": null,
 "s": [
 33.25,
@@ -6521,8 +6521,8 @@
 "o": "Growling Carpetbaggers",
 "t": "MIL",
 "pos": "SG/SF/PF",
-"inj": "DTD",
-"ret": null,
+"inj": "O",
+"ret": "2026-12-20",
 "start": null,
 "s": [
 28.521,
