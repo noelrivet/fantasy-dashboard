@@ -680,6 +680,47 @@ def main():
     swaps['stat_cols'] = ['PTS', 'REB', 'AST', 'STL', 'BLK', '3PM', 'FG%', 'FT%', 'TO', 'MIN']
     swaps['pairs'] = pairs
 
+
+    # --- trade tester: everything the page needs to score any N-for-M trade in the browser
+    trade = None
+    if st.get('teams'):
+        eff = max(fa_start, (dt.date.fromisoformat(fa_start) + dt.timedelta(2)).isoformat())  # Yahoo's default 2-day review
+        R = [n for n, p in P.items() if p['owner'] in st['teams']]
+        # per-game value in z-scores across rostered players (percentages weighted by attempts)
+        zc = []
+        for _, k in CATS:
+            if k in PCT:
+                m, a = PCT[k]
+                lg = sum(P[n]['s'][m] for n in R) / max(1e-9, sum(P[n]['s'][a] for n in R))
+                vals = [P[n]['s'][m] - lg * P[n]['s'][a] for n in R]
+            else:
+                vals = [P[n]['s'][k] for n in R]
+            mu = sum(vals) / len(vals)
+            sd = (sum((v - mu) ** 2 for v in vals) / len(vals)) ** 0.5 or 1
+            zc.append((k, lg if k in PCT else None, mu, sd))
+
+        def zval(n):
+            q, z = P[n]['s'], 0.0
+            for k, lg, mu, sd in zc:
+                if k in PCT:
+                    m, a = PCT[k]
+                    v = q[m] - lg * q[a]
+                else:
+                    v = q[k]
+                z += (-1 if k == 'to' else 1) * (v - mu) / sd
+            return round(z, 2)
+        fills = [x for x in adds if not P[x]['owner'].startswith('W')][:6]
+        dlist = sorted(set(rem) | set(nxt_days))
+        trade = dict(
+            eff=eff, eff_label=label(eff), fa_start=fa_start, me=me, teams=st['teams'], core=sorted(CORE), tradeable=sorted(TRADE),
+            fields=F, cats=[c for c, _ in CATS], slots=SLOTS, adds_left=left, fills=fills,
+            standings={t: '%d-%d-%d' % (w, l, tt) for t, w, l, tt in st['standings']},
+            weeks=[dict(key='this', opp=cur_wk['opp'], days=rem, cu=cu, ct=ct)] + ([dict(key='next', opp=nxt_wk['opp'], days=nxt_days, cu=ZERO, ct=ZERO)] if nxt_wk else []),
+            sched={d: sorted(S.get(d, {})) for d in dlist},
+            players={n: dict(o=P[n]['owner'] if n in R else 'FA', t=P[n]['team'], pos=P[n]['pos'], inj=P[n]['inj'], ret=P[n].get('ret'), start=P[n].get('start'),
+                             s=[round(P[n]['s'][f], 3) for f in F], z=zval(n), gp=(P[n].get('gl') or {}).get('gp'), hot=hot(n), ps=pstats(n))
+                     for n in R + fills})
+
     # --- patch player tables (schedule + injury fields)
     LU = {d: M.lineup(ME, d) for d in days(max(today, cur_wk['start']), horizon_end)}
     upcoming = [d for d in LU if not done(d) and d >= fa_start]
@@ -750,6 +791,8 @@ def main():
     save('week_summary', [summary])
     save('calendar', cal)
     save('swaps', swaps)
+    if trade:
+        save('trade', trade)
     write_meta(now, st, through=through, est_days=est_days, logs_ok=logs_ok, nplayers=len(P), inj_ok=inj_ok, box_ok=box_ok)
     print('week %d vs %s: now %s, expected %.1f cats (%.1f with moves), playoff odds %d%%' %
           (cur_wk['num'], cur_wk['opp'], summary['now'], E, plans['any']['exp'], summary['playoff_odds']))

@@ -8,7 +8,7 @@
  --font-anthropic-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; --font-anthropic-serif: Georgia, "Times New Roman", serif;
  --cds-font-size-title:28px; --cds-font-size-heading:19px; --cds-font-size-body:15px; --cds-font-size-caption:12.5px; --cds-font-weight-medium:600;
  --cds-gap-sm:8px; --cds-gap-md:12px; --cds-gap-lg:20px; --cds-gap-xl:36px; --cds-pad-md:10px; --cds-pad-lg:14px; --cds-radius:10px; }
-@media (prefers-color-scheme: dark) { :root { --color-bg:#141413; --color-panel:#1f1e1c; --color-fg:#ecebe6; --color-fg-muted:#9d9a92; --color-border-line:#34332f; --color-ok:#5cc27a; --color-warn:#e3a33b; --color-bad:#ec6a5e; } }
+/* always dark */ :root { color-scheme: dark; } @media all { :root { --color-bg:#141413; --color-panel:#1f1e1c; --color-fg:#ecebe6; --color-fg-muted:#9d9a92; --color-border-line:#34332f; --color-ok:#5cc27a; --color-warn:#e3a33b; --color-bad:#ec6a5e; } }
 html,body { margin:0; background:var(--color-bg); }
 body { padding: 20px 16px 60px; max-width: 1200px; margin: 0 auto; }
 .dash-skeleton { min-height: 60px; background: linear-gradient(90deg, transparent, var(--color-border-line), transparent); background-size: 200% 100%; animation: sk 1.4s infinite; border-radius: var(--cds-radius); }
@@ -212,10 +212,53 @@ body { padding: 20px 16px 60px; max-width: 1200px; margin: 0 auto; }
 .sw .bestdrop.on{border-style:solid;cursor:default;font-weight:500}
 .sw .warns{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 8px}.sw .warn{font-size:12px;font-weight:600;border-radius:999px;padding:2px 9px;background:color-mix(in srgb,var(--color-bad) 12%,transparent);color:var(--color-bad);border:1px solid color-mix(in srgb,var(--color-bad) 40%,transparent);cursor:help}
 .sw .ddpos{flex-wrap:wrap;margin-top:6px}.sw .ddpos button{min-width:34px}
+
+.tabs{position:sticky;top:0;z-index:50;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;background:var(--color-bg);padding:8px 0;margin:-8px 0 0;border-bottom:1px solid var(--color-border-line)}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{flex:none;text-decoration:none;color:var(--color-fg);font-size:14.5px;font-weight:600;padding:7px 14px;border-radius:999px;border:1px solid var(--color-border-line);background:var(--color-panel);white-space:nowrap}
+.tabs a.on{background:#181818;color:#fff;border-color:#f0b43c;box-shadow:inset 0 -3px 0 #f0b43c}
+.tabs a.on{background:#000}
+.tt [hidden-page]{display:none !important}
+.tr .teams{display:flex;flex-wrap:wrap;gap:5px;margin:2px 0 10px}
+.tr .teams button{font:inherit;font-size:12.5px;padding:3px 10px;border-radius:999px;border:1px solid var(--color-border-line);background:transparent;color:var(--color-fg);cursor:pointer}
+.tr .teams button.on{background:#181818;color:#fff;border-color:#f0b43c;font-weight:600}
+.tr .teams button small{color:var(--color-fg-muted);margin-left:4px}.tr .teams button.on small{color:#f0b43c}
+.tr .sides{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tr .side{border:2px solid var(--color-border-line);border-radius:10px;padding:8px 10px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.tr .side.send{border-color:var(--color-bad)}.tr .side.get{border-color:var(--color-ok)}
+.tr .side .k{font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;font-weight:700}
+.tr .side.send .k{color:var(--color-bad)}.tr .side.get .k{color:var(--color-ok)}
+.tr .pl{display:flex;align-items:center;gap:6px;font-size:14px;background:var(--color-bg);border-radius:7px;padding:4px 6px 4px 8px;min-width:0}
+.tr .pl b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0;flex:1}
+.tr .pl .pp2{font-size:10.5px;font-weight:700;color:#181818;background:#f0b43c;border-radius:4px;padding:0 5px;flex:none}
+.tr .pl .z{font-size:12px;font-variant-numeric:tabular-nums;color:var(--color-fg-muted);flex:none}
+.tr .pl .x{font:inherit;border:0;background:transparent;color:var(--color-fg-muted);cursor:pointer;font-size:15px;padding:0 4px;flex:none}
+.tr .pl .tg2{font-size:10px;font-weight:700;border-radius:4px;padding:0 4px;flex:none;color:#fff;background:var(--color-bad)}.tr .pl .tg2.c{background:#7a6a3a}
+.tr .addbtn .ddb{border-style:dashed;padding:3px 10px;min-height:0}.tr .addbtn .ddb b{font-size:13.5px}
+.tr .fix{font-size:12.5px;border-radius:8px;padding:6px 9px;margin-top:8px;background:color-mix(in srgb,var(--color-warn) 12%,transparent);line-height:1.45}
+.tr .fix select{font:inherit;font-size:12.5px;background:#181818;color:#fff;border:1px solid #f0b43c;border-radius:6px;padding:1px 4px;margin:0 2px}
+.tr .tiles3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.tr .t3{border-radius:9px;padding:7px 10px;background:color-mix(in srgb,var(--color-fg-muted) 9%,transparent)}
+.tr .t3.up{background:color-mix(in srgb,var(--color-ok) 12%,transparent)}.tr .t3.down{background:color-mix(in srgb,var(--color-bad) 10%,transparent)}
+.tr .t3 .l{font-size:11px;color:var(--color-fg-muted);display:block}.tr .t3 b{font-size:19px}.tr .t3.up b{color:var(--color-ok)}.tr .t3.down b{color:var(--color-bad)}
+.tr .t3 .s{font-size:11.5px;color:var(--color-fg-muted);display:block}
+.tr .ranks{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin-top:6px}
+.tr .rk{font-size:12px;border:1px solid var(--color-border-line);border-radius:7px;padding:3px 6px;display:flex;justify-content:space-between;gap:4px;white-space:nowrap}
+.tr .rk b{font-weight:600}.tr .rk.up{border-color:var(--color-ok);color:var(--color-ok)}.tr .rk.dn{border-color:var(--color-bad);color:var(--color-bad)}
+.tr h4{margin:12px 0 2px;font-size:13px}.tr .cap2{font-size:12px;color:var(--color-fg-muted)}
+.tr .presets{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 8px;font-size:12px;color:var(--color-fg-muted);align-items:center}
+.tr .presets button{font:inherit;font-size:12px;border:1px dashed var(--color-border-line);background:transparent;color:var(--color-fg);border-radius:999px;padding:1px 9px;cursor:pointer}
+.tr .fair{margin-top:10px;font-size:13px;line-height:1.45}
+.tr .fbar{position:relative;height:10px;border-radius:5px;background:linear-gradient(90deg,var(--color-bad),var(--color-border-line) 45%,var(--color-border-line) 55%,var(--color-ok));margin:5px 0 2px}
+.tr .fbar i{position:absolute;top:-3px;width:4px;height:16px;border-radius:2px;background:var(--color-fg);transform:translateX(-2px)}
+.tr .fbar+.ends{display:flex;justify-content:space-between;font-size:11px;color:var(--color-fg-muted)}
+.tr .h2h tr.tot td{font-weight:700;border-top:2px solid var(--color-border-line)}
+@media (max-width:760px){.tr .sides,.tr .tiles3{grid-template-columns:1fr}.tr .ranks{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:760px){.tr .teams{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.tr .teams button{flex:none}.tr .presets{flex-wrap:nowrap;overflow-x:auto}.tr .presets button{flex:none}}
 </style></head><body>
 <script>
 (() => {
-  const sets = ['waivers','trade_targets','my_roster','calendar','matchup','moves','streaming','next_week','playoffs','alerts','week_summary','meta','swaps'];
+  const sets = ['waivers','trade_targets','my_roster','calendar','matchup','moves','streaming','next_week','playoffs','alerts','week_summary','meta','swaps','trade'];
   const store = {}; const fns = {};
   for (const s of sets) store[s] = { status: 'loading', data: null };
   const run = (name) => { const f = fns[name]; if (!f) return; for (const el of document.querySelectorAll('[data-draw="' + name + '"]')) { try { f(el); } catch (e) { console.error(name, e); } } };
@@ -233,15 +276,16 @@ body { padding: 20px 16px 60px; max-width: 1200px; margin: 0 auto; }
   <header id="top">
     <h1>The Truth. · Waiver &amp; trade radar</h1>
     <p class="sub"><span class="updated" id="upd" data-draw="meta"></span><span data-draw="wk" hidden></span> Eurobums League · <span id="src">stats from ESPN, rosters and matchup totals from Yahoo</span> · "2 wks" = last 14 days</p>
-    <p class="lede">Best add right now: <b data-draw="topadd">—</b>. Most improved player on a rival roster: <b data-draw="toptrade">—</b>.</p>
-    <div class="holes"><span>Your holes:</span>
+    <p class="lede" data-only="home">Best add right now: <b data-draw="topadd">—</b>. Most improved player on a rival roster: <b data-draw="toptrade">—</b>.</p>
+    <div class="holes" data-only="home"><span>Your holes:</span>
       <span class="chip hole">FG%</span><span class="chip hole">3PM</span><span class="chip hole">3P%</span><span class="chip hole">AST</span><span class="chip hole">BLK</span><span class="chip hole">PTS</span>
       <span>Already strong:</span><span class="chip good">REB</span><span class="chip good">DD</span><span class="chip good">STL</span>
     </div>
-    <nav class="nav" aria-label="Sections">
-      <a href="#glance">This week</a><a href="#alerts">Alerts</a><a href="#pickups">Pickups</a><a href="#calendar">Open-slot calendar</a><a href="#matchup">This week's matchup</a><a href="#streaming">Streaming planner</a><a href="#nextweek">Next week</a><a href="#playoffs">Playoff odds</a><a href="#trades">Trade targets</a><a href="#roster">Your roster</a>
-    </nav>
+
   </header>
+  <nav class="tabs" id="tabs" aria-label="Pages">
+    <a href="#home" data-p="home">🏠 This week</a><a href="#pickups-page" data-p="pickups">➕ Pickups</a><a href="#matchup-page" data-p="matchup">📊 Matchup</a><a href="#league" data-p="league">💱 Trades &amp; league</a><a href="#team" data-p="team">👥 My team</a>
+  </nav>
 
   <div class="topgrid">
   <section id="glance" data-embeddable>
@@ -363,6 +407,12 @@ body { padding: 20px 16px 60px; max-width: 1200px; margin: 0 auto; }
         <tbody data-draw="nx-body" class="dash-skeleton"></tbody>
       </table>
     </div>
+  </section>
+
+  <section id="tradetest" data-embeddable>
+    <h2>Trade tester</h2>
+    <p class="sub">Pick a team, then add players to each side: 1-for-1, 2-for-1, 3-for-2, any mix. See how it changes this week, next week and your category ranks for the rest of the season.</p>
+    <div class="sw tr" id="trade" data-draw="trade" data-source="trade"></div>
   </section>
 
   <section id="playoffs" data-embeddable>
@@ -1138,6 +1188,240 @@ dash.draw('wk', () => {
     el.appendChild(E('div', 'sm', 'Now ' + me.rank + ' of ' + po.length + ' · top 6 make it'));
     const b = E('div', 'big', ws.playoff_odds + '%'); b.style.color = ws.playoff_odds >= 70 ? 'var(--color-ok)' : ws.playoff_odds >= 40 ? 'var(--color-warn)' : 'var(--color-bad)'; el.appendChild(b);
     el.appendChild(E('div', 'sm', ws.sixth === me.team ? 'Holding the last playoff spot' : (ws.sixth_gap > 0 ? ws.sixth_gap + ' wins behind ' : ws.sixth_gap < 0 ? Math.abs(ws.sixth_gap) + ' wins ahead of ' : 'tied with ') + ws.sixth + ' (6th)'));
+  });
+})();
+</script>
+<script>
+(() => {
+  const PAGES = { home: ['topgrid'], pickups: ['pickups', 'streaming', 'calendar'], matchup: ['matchup', 'nextweek'], league: ['tradetest', 'playoffs', 'trades'], team: ['roster'] };
+  const HASH = { home: 'home', 'pickups-page': 'pickups', 'matchup-page': 'matchup', league: 'league', team: 'team' };
+  const secPage = {}; for (const [p, ids] of Object.entries(PAGES)) for (const id of ids) secPage[id] = p;
+  secPage.glance = secPage.alerts = 'home';
+  const blocks = () => [document.querySelector('.topgrid'), ...[...document.querySelectorAll('.tt > section')]];
+  const show = () => {
+    const h = location.hash.slice(1) || 'home';
+    const page = HASH[h] || secPage[h] || 'home';
+    for (const el of blocks()) { if (!el) continue; const key = el.classList.contains('topgrid') ? 'topgrid' : el.id; if ((PAGES[page] || []).includes(key)) el.removeAttribute('hidden-page'); else el.setAttribute('hidden-page', ''); }
+    for (const el of document.querySelectorAll('[data-only]')) { if (el.dataset.only === page) el.removeAttribute('hidden-page'); else el.setAttribute('hidden-page', ''); }
+    for (const a of document.querySelectorAll('#tabs a')) a.classList.toggle('on', a.dataset.p === page);
+    const target = !HASH[h] && document.getElementById(h);
+    if (target) setTimeout(() => target.scrollIntoView({ block: 'start' }), 0); else window.scrollTo(0, 0);
+  };
+  window.addEventListener('hashchange', show); show();
+})();
+</script>
+<script>
+(() => {
+  const E = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
+  const KEY = { MIN: 'min', FGM: 'fgm', 'FG%': 'fg', FTM: 'ftm', 'FT%': 'ft', '3PM': 'tpm', '3P%': 'tp', PTS: 'pts', REB: 'reb', AST: 'ast', STL: 'st', BLK: 'blk', TO: 'to', DD: 'dd', TD: 'td' };
+  const PCT = { fg: ['fgm', 'fga'], ft: ['ftm', 'fta'], tp: ['tpm', 'tpa'] };
+  const DISP = { min: 2, fgm: 1.5, ftm: 1.5, tpm: 1.3, pts: 3, reb: 2, ast: 1.5, st: 1.2, blk: 1.2, to: 1.3, dd: 1, td: 1 };
+  const erf = (x) => { const s = Math.sign(x); x = Math.abs(x); const t = 1 / (1 + 0.3275911 * x); return s * (1 - (((((1.061405429 * t - 1.453152027) * t) + 1.421413741) * t - 0.284496736) * t + 0.254829592) * t * Math.exp(-x * x)); };
+  const Phi = (z) => 0.5 * (1 + erf(z / Math.SQRT2));
+  const st = { team: null, send: [], get: [], drop: {}, fill: true, open: null, q: '', pos: 'All' };
+  let T, P, F, SL, FI, cache = {};
+
+  const eligOf = (pos) => { const ps = pos.split('/'); const e = new Set([...ps, 'Util']); if (ps.some((x) => x === 'PG' || x === 'SG')) e.add('G'); if (ps.some((x) => x === 'SF' || x === 'PF')) e.add('F'); return e; };
+  const matchN = (pl) => { const owner = new Array(SL.length).fill(-1);
+    const aug = (i, seen) => { for (let j = 0; j < SL.length; j++) { if (pl[i].has(SL[j]) && !seen[j]) { seen[j] = true; if (owner[j] < 0 || aug(owner[j], seen)) { owner[j] = i; return true; } } } return false; };
+    let c = 0; for (let i = 0; i < pl.length; i++) if (aug(i, new Array(SL.length).fill(false))) c++; return c; };
+  const s = (n, f) => P[n].s[FI[f]];
+  const val = (n) => s(n, 'pts') + 1.2 * s(n, 'reb') + 1.5 * s(n, 'ast') + 3 * s(n, 'st') + 3 * s(n, 'blk') + s(n, 'tpm') - s(n, 'to');
+  const avail = (n, ds, start) => { const p = P[n]; if (!(T.sched[ds] || []).includes(p.t)) return 0;
+    const st0 = (start && start[n]) || p.start || '0000'; if (ds < st0) return 0;
+    if (p.inj === 'O') return p.ret && ds >= p.ret ? 1 : 0; return ['Q', 'GTD', 'DTD'].includes(p.inj) ? 0.75 : 1; };
+  const lineup = (names, ok) => { const c = names.filter(ok).sort((a, b) => val(b) - val(a)); const ch = [], el = [];
+    for (const n of c) { el.push(eligOf(P[n].pos)); if (matchN(el) === ch.length + 1) ch.push(n); else el.pop(); if (ch.length === 10) break; } return ch; };
+  const proj = (rosterOn, days, start) => { const tot = Object.fromEntries(F.map((f) => [f, 0])); let g = 0;
+    for (const ds of days) { const names = rosterOn(ds); for (const n of lineup(names, (m) => avail(m, ds, start) > 0)) { const w = avail(n, ds, start); g += w; for (const f of F) tot[f] += w * s(n, f); } }
+    return [tot, g]; };
+  const ev = (us, th, cu, ct) => T.cats.map((lab) => { const k = KEY[lab];
+    if (PCT[k]) { const [m, a] = PCT[k]; const Mu = cu[m] + us[m], Au = cu[a] + us[a], Mt = ct[m] + th[m], At = ct[a] + th[a];
+      const pu = Au ? Mu / Au : 0, pt = At ? Mt / At : 0;
+      const sd = Math.sqrt((Au ? pu * (1 - pu) * us[a] / Au ** 2 : 0) + (At ? pt * (1 - pt) * th[a] / At ** 2 : 0)) * 1.6 + 1e-6;
+      return sd > 1e-3 ? Phi((pu - pt) / sd) : (pu === pt ? 0.5 : +(pu > pt)); }
+    const fu = cu[k] + us[k], ft = ct[k] + th[k], sd = Math.sqrt(DISP[k] * (us[k] + th[k])) + 1e-6, d = k === 'to' ? ft - fu : fu - ft;
+    return sd > 1e-3 ? Phi(d / sd) : (d === 0 ? 0.5 : +(d > 0)); });
+
+  const roster = (team) => Object.keys(P).filter((n) => P[n].o === team);
+  const lowest = (names, k, keep) => names.filter((n) => !keep.has(n)).sort((a, b) => P[a].z - P[b].z).slice(0, Math.max(0, k));
+  // rosters after the trade, for every team it touches
+  const after = () => {
+    const me = T.me, mine = roster(me), theirs = roster(st.team);
+    const core = new Set(T.core);
+    const myKeep = mine.filter((n) => !st.send.includes(n)).concat(st.get);
+    const extra = st.get.length - st.send.length;
+    let myDrops = [], fills = [];
+    if (extra > 0) {
+      const cand = myKeep.filter((n) => !st.get.includes(n)), auto = lowest(cand, cand.length, core).concat(cand.filter((n) => core.has(n)));
+      for (let i = 0; i < extra; i++) { const d = st.drop[i]; myDrops.push(d && cand.includes(d) && !myDrops.includes(d) ? d : null); }
+      for (let i = 0; i < myDrops.length; i++) if (!myDrops[i]) myDrops[i] = auto.find((n) => !myDrops.includes(n)) || null;
+      myDrops = myDrops.filter(Boolean);
+    } else if (extra < 0 && st.fill) fills = T.fills.filter((n) => P[n]).slice(0, -extra);
+    const theyKeep = theirs.filter((n) => !st.get.includes(n)).concat(st.send);
+    const theirDrops = st.send.length > st.get.length ? lowest(theirs.filter((n) => !st.get.includes(n)), st.send.length - st.get.length, new Set()) : [];
+    const R = {}; R[me] = myKeep.filter((n) => !myDrops.includes(n)).concat(fills); R[st.team] = theyKeep.filter((n) => !theirDrops.includes(n));
+    return { R, myDrops, fills, theirDrops, extra };
+  };
+  const weekScore = (w, A) => {
+    const eff = T.eff, start = {};
+    for (const n of [...st.get, ...st.send, ...A.fills]) start[n] = eff;
+    const on = (team) => { const before = roster(team), aft = A.R[team] || before; return (ds) => (ds < eff ? before : aft); };
+    const k = w.key + '|' + w.opp;
+    if (!cache[k]) { const [us] = proj(() => roster(T.me), w.days, {}), [th] = proj(() => roster(w.opp), w.days, {}), [, g] = proj(() => roster(T.me), w.days, {}); const p = ev(us, th, w.cu, w.ct); cache[k] = { p, exp: p.reduce((a, b) => a + b, 0), g }; }
+    const startMe = Object.fromEntries(Object.entries(start).filter(([n]) => !st.send.includes(n)));
+    const [us, g] = proj(on(T.me), w.days, startMe);
+    const startOpp = Object.fromEntries(Object.entries(start).filter(([n]) => st.send.includes(n)));
+    const [th] = proj(w.opp === st.team ? on(w.opp) : () => roster(w.opp), w.days, startOpp);
+    const p = ev(us, th, w.cu, w.ct);
+    return { base: cache[k], p, exp: p.reduce((a, b) => a + b, 0), g };
+  };
+  // rest of season: per-game totals of each team's best 10 healthy players, ranked 1-8 by category
+  const strength = (names) => { const ch = lineup(names, (n) => P[n].inj !== 'O' || !!P[n].ret); const t = Object.fromEntries(F.map((f) => [f, 0])); for (const n of ch) for (const f of F) t[f] += s(n, f); return t; };
+  const catv = (t, k) => PCT[k] ? (t[PCT[k][1]] ? t[PCT[k][0]] / t[PCT[k][1]] : 0) : t[k];
+  const ranks = (over) => { const S = {}; for (const tm of T.teams) S[tm] = strength(over[tm] || roster(tm));
+    const out = {}; for (const tm of T.teams) out[tm] = T.cats.map((lab) => { const k = KEY[lab], v = catv(S[tm], k); return 1 + T.teams.filter((o) => o !== tm && (k === 'to' ? catv(S[o], k) < v - 1e-9 : catv(S[o], k) > v + 1e-9)).length; }); return out; };
+  const ord = (n) => n + (n === 1 ? 'st' : n === 2 ? 'nd' : n === 3 ? 'rd' : 'th');
+  const sgn = (x, d = 1) => (x >= 0.05 ? '+' : x <= -0.05 ? '−' : '±') + Math.abs(x).toFixed(d);
+  const short = (n) => { const p = n.split(' '); return ['Jr.', 'Sr.', 'II', 'III', 'IV'].includes(p[p.length - 1]) ? p.slice(-2).join(' ') : p[p.length - 1]; };
+
+  document.addEventListener('click', () => { if (st.open) { st.open = null; dash.draw('trade'); } });
+  dash.draw('trade', (el) => {
+    const D = dash.data('trade'); T = D.data; el.textContent = '';
+    if (!T || !T.players) { el.appendChild(E('div', 'mut', D.status === 'loading' ? 'Loading…' : 'Trade tester data is not available yet.')); return; }
+    P = T.players; F = T.fields; SL = T.slots; FI = Object.fromEntries(F.map((f, i) => [f, i]));
+    const others = T.teams.filter((t) => t !== T.me);
+    const tt = (dash.data('trade_targets').data || []).filter((r) => P[r.player] && P[r.offer] && P[r.player].o === r.owner);
+    if (!st.team) { const r = tt[0]; if (r) { st.team = r.owner; st.get = [r.player]; st.send = [r.offer]; } else st.team = others[0]; }
+    st.send = st.send.filter((n) => P[n] && P[n].o === T.me); st.get = st.get.filter((n) => P[n] && P[n].o === st.team);
+
+        const tb = E('div', 'teams');
+    for (const t of others) { const b = E('button', st.team === t ? 'on' : '', t); b.type = 'button'; b.appendChild(E('small', null, T.standings[t] || '')); b.onclick = () => { if (st.team !== t) { st.team = t; st.get = []; st.drop = {}; } dash.draw('trade'); }; tb.appendChild(b); }
+    el.appendChild(tb); setTimeout(() => { const on = tb.querySelector('.on'); if (on && tb.scrollWidth > tb.clientWidth) tb.scrollLeft = on.offsetLeft - tb.offsetLeft - 8; }, 0);
+    if (tt.length) { const pr = E('div', 'presets'); pr.appendChild(E('span', null, 'Try:'));
+      for (const r of tt.slice(0, 4)) { const b = E('button', null, short(r.offer) + ' for ' + short(r.player)); b.type = 'button'; b.title = r.offer + ' for ' + r.player + ' (' + r.owner + ')'; b.onclick = () => { st.team = r.owner; st.send = [r.offer]; st.get = [r.player]; st.drop = {}; dash.draw('trade'); }; pr.appendChild(b); }
+      el.appendChild(pr); }
+
+    const core = new Set(T.core), shop = new Set(T.tradeable);
+    const sides = E('div', 'sides');
+    const side = (cls, title, list, pool, key) => {
+      const sd = E('div', 'side ' + cls); sd.appendChild(E('div', 'k', title + (list.length ? ' (' + list.length + ')' : '')));
+      for (const n of list) { const p = P[n], row = E('div', 'pl'); row.appendChild(E('span', 'pp2', p.pos)); const b = E('b', null, n); b.title = n + ', ' + p.t; row.appendChild(b);
+        if (p.inj === 'O') row.appendChild(E('span', 'tg2', 'OUT')); else if (p.inj) row.appendChild(E('span', 'tg2', 'DTD'));
+        if (key === 'send' && core.has(n)) row.appendChild(E('span', 'tg2 c', 'CORE'));
+        row.appendChild(E('span', 'z', (p.z >= 0 ? '+' : '−') + Math.abs(p.z).toFixed(1)));
+        const x = E('button', 'x', '×'); x.type = 'button'; x.title = 'Remove'; x.onclick = () => { st[key] = st[key].filter((m) => m !== n); st.drop = {}; dash.draw('trade'); }; row.appendChild(x); sd.appendChild(row); }
+      const left = pool.filter((n) => !list.includes(n));
+      if (left.length) sd.appendChild(menu(key, left, (n) => { st[key] = st[key].concat([n]); st.drop = {}; }));
+      return sd;
+    };
+    const menu = (key, list, pick) => {
+      const dd = E('div', 'dd addbtn'); const b = E('button', 'ddb'); b.type = 'button';
+      const lab = E('span'); lab.appendChild(E('b', null, '+ Add a player')); b.appendChild(lab); b.appendChild(E('span', 'car', st.open === key ? '▲' : '▼'));
+      b.onclick = (ev) => { ev.stopPropagation(); st.open = st.open === key ? null : key; st.q = ''; st.pos = 'All'; dash.draw('trade'); };
+      dd.appendChild(b);
+      if (st.open !== key) return dd;
+      const l = E('div', 'ddl'); l.onclick = (ev) => ev.stopPropagation();
+      const sb = E('div', 'dds'); const inp = E('input'); inp.type = 'search'; inp.placeholder = 'Search name, team or position'; inp.value = st.q; sb.appendChild(inp);
+      const pf = E('div', 'ddsort ddpos');
+      for (const k3 of ['All', 'PG', 'SG', 'G', 'SF', 'PF', 'F', 'C']) { const bb = E('button', st.pos === k3 ? 'on' : '', k3); bb.type = 'button'; bb.onclick = (ev) => { ev.stopPropagation(); st.pos = k3; filter(); for (const x of pf.children) x.classList.toggle('on', x.textContent === k3); }; pf.appendChild(bb); }
+      sb.appendChild(pf); l.appendChild(sb);
+      const rows = [];
+      for (const n of list.slice().sort((a, b) => P[b].z - P[a].z)) { const p = P[n]; const o = E('div', 'ddo');
+        const nm = E('span'); nm.appendChild(E('span', 'pp', p.pos)); nm.appendChild(E('b', null, n));
+        if (p.inj === 'O') nm.appendChild(E('span', 'tg o', 'OUT')); else if (p.inj) nm.appendChild(E('span', 'tg q', 'DTD'));
+        if (key === 'send' && core.has(n)) nm.appendChild(E('span', 'tg c', 'CORE')); if (key === 'send' && shop.has(n)) nm.appendChild(E('span', 'tg w', 'SHOPPING'));
+        o.appendChild(nm); const rt = E('span', 's', p.t); rt.appendChild(E('span', 'val ' + (p.z >= 0.5 ? 'up' : p.z <= -0.5 ? 'dn' : ''), (p.z >= 0 ? '+' : '−') + Math.abs(p.z).toFixed(1))); o.appendChild(rt);
+        o.onclick = (ev) => { ev.stopPropagation(); pick(n); st.open = null; dash.draw('trade'); }; l.appendChild(o); rows.push([o, p, n]); }
+      const none = E('div', 'ddn', 'No players match.'); none.style.display = 'none'; l.appendChild(none);
+      const norm = (x) => String(x).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+      const POS = new Set(['pg', 'sg', 'sf', 'pf', 'c', 'g', 'f']);
+      const has = (pos, t) => pos.includes(t) || (t === 'g' && pos.some((x) => x === 'pg' || x === 'sg')) || (t === 'f' && pos.some((x) => x === 'sf' || x === 'pf'));
+      const filter = () => { st.q = inp.value; const terms = norm(inp.value).split(/\s+/).filter(Boolean); let c = 0;
+        for (const [o, p, n] of rows) { const pos = p.pos.toLowerCase().split('/'), hay = norm(n + ' ' + p.t), pz = st.pos.toLowerCase();
+          const ok = (pz === 'all' || has(pos, pz)) && terms.every((t) => POS.has(t) ? has(pos, t) : hay.includes(t)); o.style.display = ok ? '' : 'none'; if (ok) c++; }
+        none.style.display = c ? 'none' : ''; };
+      inp.oninput = filter;
+      inp.onkeydown = (ev) => { if (ev.key === 'Enter') { const f = rows.find(([o]) => o.style.display !== 'none'); if (f) f[0].click(); } if (ev.key === 'Escape') { st.open = null; dash.draw('trade'); } };
+      dd.appendChild(l); filter(); setTimeout(() => { if (window.matchMedia('(hover: hover)').matches) inp.focus(); }, 0);
+      return dd;
+    };
+    sides.appendChild(side('send', 'You send', st.send, roster(T.me), 'send'));
+    sides.appendChild(side('get', 'You get from ' + st.team, st.get, roster(st.team), 'get'));
+    el.appendChild(sides);
+    if (!st.send.length || !st.get.length) { el.appendChild(E('div', 'foot', 'Add at least one player on each side to see the effect. Value numbers are season-long category value per game (0 = an average rostered player).')); return; }
+
+    const A = after();
+    // roster balance
+    if (A.extra > 0) { const fx = E('div', 'fix'); fx.appendChild(document.createTextNode('You get ' + st.get.length + ' and send ' + st.send.length + ', so you\'d drop ' + A.extra + ': '));
+      const pool = roster(T.me).filter((n) => !st.send.includes(n)).sort((a, b) => P[a].z - P[b].z);
+      A.myDrops.forEach((d, i) => { const sel = E('select'); for (const n of pool) { const o = E('option', null, n + (core.has(n) ? ' (core)' : '') + ' ' + (P[n].z >= 0 ? '+' : '−') + Math.abs(P[n].z).toFixed(1)); o.value = n; if (n === d) o.selected = true; sel.appendChild(o); }
+        sel.onclick = (ev) => ev.stopPropagation(); sel.onchange = () => { st.drop[i] = sel.value; dash.draw('trade'); }; fx.appendChild(sel); });
+      fx.appendChild(document.createTextNode(' (lowest value non-core picked for you).')); el.appendChild(fx); }
+    else if (A.extra < 0) { const fx = E('div', 'fix'); const cb = E('input'); cb.type = 'checkbox'; cb.checked = st.fill; cb.onchange = () => { st.fill = cb.checked; dash.draw('trade'); };
+      const lb = E('label'); lb.appendChild(cb); lb.appendChild(document.createTextNode(' You send ' + st.send.length + ' and get ' + st.get.length + ', which opens ' + (-A.extra) + ' roster spot' + (A.extra < -1 ? 's' : '') + '. Fill with the best free agent' + (A.extra < -1 ? 's' : '') + (A.fills.length ? ': ' + A.fills.join(', ') : '') + ' (uses ' + (-A.extra) + ' of ' + T.adds_left + ' adds left).'));
+      fx.appendChild(lb); el.appendChild(fx); }
+
+    // weekly + season tiles
+    const tiles = E('div', 'tiles3');
+    const W = T.weeks.map((w) => [w, weekScore(w, A)]);
+    for (const [w, r] of W) { const d = r.exp - r.base.exp, t = E('div', 't3 ' + (d >= 0.05 ? 'up' : d <= -0.05 ? 'down' : ''));
+      t.appendChild(E('span', 'l', (w.key === 'this' ? 'This week' : 'Next week') + ' vs ' + w.opp)); t.appendChild(E('b', null, sgn(d) + ' cats'));
+      t.appendChild(E('span', 's', r.base.exp.toFixed(1) + ' → ' + r.exp.toFixed(1) + ' expected · ' + (Math.abs(r.g - r.base.g) < 0.05 ? 'same games' : sgn(r.g - r.base.g) + ' games'))); tiles.appendChild(t); }
+    const R0 = ranks({}), R1 = ranks(A.R), mine0 = R0[T.me], mine1 = R1[T.me];
+    const avg = (a) => a.reduce((x, y) => x + y, 0) / a.length, dR = avg(mine0) - avg(mine1);
+    const nb = mine1.filter((r, i) => r < mine0[i]).length, nw = mine1.filter((r, i) => r > mine0[i]).length;
+    const t3 = E('div', 't3 ' + (dR >= 0.05 ? 'up' : dR <= -0.05 ? 'down' : '')); t3.appendChild(E('span', 'l', 'Rest of season (category ranks)'));
+    t3.appendChild(E('b', null, nb + ' up · ' + nw + ' down')); t3.appendChild(E('span', 's', 'average rank ' + avg(mine0).toFixed(1) + ' → ' + avg(mine1).toFixed(1) + ' of 8')); tiles.appendChild(t3);
+    el.appendChild(tiles);
+    el.appendChild(E('div', 'cap2', 'Weekly numbers assume the trade goes through by ' + T.eff_label + ' (Yahoo\'s 2-day review) and no other moves.'));
+
+    // warnings
+    const wt = [];
+    for (const n of st.send) if (core.has(n)) wt.push(['🔒', 'Core player', n + ' is one of your keepers']);
+    for (const n of st.send) if (P[n].hot) wt.push(['🔥', 'Selling high?', n + ' is scoring ' + P[n].hot[0] + ' over 2 weeks (' + P[n].hot[1] + ' season)']);
+    for (const n of st.get) if (P[n].inj === 'O') wt.push(['⚠️', 'Injured', n + ' is listed Out' + (P[n].ret ? ', back around ' + P[n].ret.slice(5) : '')]); else if (P[n].inj) wt.push(['⚠️', 'Injured', n + ' is day-to-day']);
+    for (const n of st.get) if (P[n].gp != null && P[n].gp < 10) wt.push(['🩹', 'Few games', n + ' has played ' + P[n].gp + ' games this season']);
+    if (A.myDrops.some((n) => core.has(n))) wt.push(['🔒', 'Drops a core player', 'pick a different drop']);
+    if (A.fills.length && A.fills.length >= T.adds_left - 1) wt.push(['🧮', 'Low on adds', 'only ' + T.adds_left + ' adds left this week']);
+    if (wt.length) { const wr = E('div', 'warns'); wr.style.marginTop = '8px'; for (const [ic, t, tip] of wt) { const c = E('span', 'warn', ic + ' ' + t); c.title = tip; wr.appendChild(c); } el.appendChild(wr); }
+
+    // category ranks
+    el.appendChild(E('h4', null, 'Your category ranks, rest of season'));
+    el.appendChild(E('div', 'cap2', 'Per game, best 10 healthy players on each team, ranked out of 8. Green = moves up.'));
+    const rk = E('div', 'ranks');
+    T.cats.forEach((c, i) => { const a = mine0[i], b = mine1[i]; const x = E('div', 'rk ' + (b < a ? 'up' : b > a ? 'dn' : '')); x.appendChild(E('b', null, c)); x.appendChild(E('span', null, a === b ? ord(a) : ord(a) + '→' + ord(b))); rk.appendChild(x); });
+    el.appendChild(rk);
+
+    // fairness / will they take it
+    const zs = (l) => l.reduce((a, n) => a + P[n].z, 0);
+    const give = zs(st.send) - zs(A.myDrops) + zs(A.fills), take = zs(st.get);
+    const net = take - zs(st.send);
+    const th0 = R0[st.team], th1 = R1[st.team], tb_ = th1.filter((r, i) => r < th0[i]).length, tw = th1.filter((r, i) => r > th0[i]).length;
+    const fr = E('div', 'fair');
+    const verdict = net > 3 ? 'Lopsided in your favor: hard to get accepted.' : net > 1 ? 'Leans your way: they may want a little more.' : net >= -1 ? 'About even on value.' : net >= -3 ? 'Leans their way: likely to be accepted.' : 'You\'re overpaying on value.';
+    fr.appendChild(E('b', null, 'Value: you send ' + sgn(zs(st.send)) + ', get ' + sgn(take) + ' (' + sgn(net) + ' for you). ')); fr.appendChild(document.createTextNode(verdict));
+    const bar = E('div', 'fbar'), pin = E('i'); pin.style.left = Math.max(0, Math.min(100, 50 + net * 8)) + '%'; bar.appendChild(pin); fr.appendChild(bar);
+    const ends = E('div', 'ends'); ends.appendChild(E('span', null, 'Favors ' + st.team)); ends.appendChild(E('span', null, 'Even')); ends.appendChild(E('span', null, 'Favors you')); fr.appendChild(ends);
+    fr.appendChild(E('div', 'cap2', st.team + ': ' + tb_ + ' categories up, ' + tw + ' down for them' + (A.theirDrops.length ? ' · they\'d have to drop ' + A.theirDrops.length + ' (likely ' + A.theirDrops.join(', ') + ')' : '') + (st.get.length > st.send.length ? ' · frees ' + (st.get.length - st.send.length) + ' roster spot' + (st.get.length - st.send.length > 1 ? 's' : '') + ' for them' : '') + '.'));
+    el.appendChild(fr);
+
+    // per-game table
+    const cols = ['PTS', 'REB', 'AST', 'STL', 'BLK', '3PM', 'FG%', 'FT%', 'TO', 'MIN'];
+    const h = E('div', 'h2h'); h.appendChild(E('div', 'cap', 'Per game (season and last 2 weeks blended) · totals: green = better side'));
+    const tbl = E('table'), hr = E('tr'); hr.appendChild(E('th')); for (const c of cols) hr.appendChild(E('th', null, c)); tbl.appendChild(hr);
+    const fmt = (c, v) => v == null ? '–' : c.endsWith('%') ? (v * 100).toFixed(0) + '%' : v.toFixed(1);
+    const tot = (l) => { const t = cols.map((c, i) => c.endsWith('%') ? null : l.reduce((a, n) => a + (P[n].ps[i] || 0), 0));
+      t[6] = l.reduce((a, n) => a + s(n, 'fga'), 0) ? l.reduce((a, n) => a + s(n, 'fgm'), 0) / l.reduce((a, n) => a + s(n, 'fga'), 0) : null;
+      t[7] = l.reduce((a, n) => a + s(n, 'fta'), 0) ? l.reduce((a, n) => a + s(n, 'ftm'), 0) / l.reduce((a, n) => a + s(n, 'fta'), 0) : null; return t; };
+    const row = (label, vals, color, cls, other) => { const tr = E('tr', cls); const nm = E('td', 'nm'); const dot = E('span', 'ad'); dot.style.background = color; nm.appendChild(dot); nm.appendChild(document.createTextNode(label)); tr.appendChild(nm);
+      cols.forEach((c, i) => { const v = vals[i], o = other ? other[i] : null; const better = other && v != null && o != null && (c === 'TO' ? v < o - 0.05 : v > o + (c.endsWith('%') ? 0.005 : 0.05)); tr.appendChild(E('td', better ? 'win' : '', fmt(c, v))); }); tbl.appendChild(tr); };
+    for (const n of st.get) row(short(n), P[n].ps, 'var(--color-ok)', '');
+    for (const n of st.send) row(short(n), P[n].ps, 'var(--color-bad)', '');
+    if (st.get.length + st.send.length > 2) { const tg = tot(st.get), ts = tot(st.send); row('Get', tg, 'var(--color-ok)', 'tot', ts); row('Send', ts, 'var(--color-bad)', 'tot', tg); }
+    else { const tg = tot(st.get), ts = tot(st.send); tbl.lastChild.remove(); tbl.lastChild.remove(); row(short(st.get[0]), tg, 'var(--color-ok)', '', ts); row(short(st.send[0]), ts, 'var(--color-bad)', '', tg); }
+    h.appendChild(tbl); el.appendChild(h);
+    el.appendChild(E('div', 'foot', 'Suggestions only: I can\'t propose or accept trades. Make offers in Yahoo.'));
   });
 })();
 </script>
