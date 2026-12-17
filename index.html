@@ -19,6 +19,9 @@ body { padding: 20px 16px 60px; max-width: 1200px; margin: 0 auto; }
 
 
 .tt { display: flex; flex-direction: column; gap: var(--cds-gap-xl); font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+.tt h1.teamname { display: flex; align-items: center; gap: 10px; }
+.tt .teamlogo { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; flex: none; }
+@media (max-width: 600px) { .tt .teamlogo { width: 34px; height: 34px; } }
 .tt h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; }
 .tt h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; }
 .tt .sub { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin: 4px 0 0; line-height: 1.45; }
@@ -283,7 +286,7 @@ body { padding: 20px 16px 60px; max-width: 1200px; margin: 0 auto; }
 
 <div class="tt">
   <header id="top">
-    <h1>The Truth. · Waiver &amp; trade radar</h1>
+    <h1 class="teamname"><img class="teamlogo" src="img/team-logo.jpg" alt="The Truth team logo" width="44" height="44">The Truth. · Waiver &amp; trade radar</h1>
     <p class="sub"><span class="updated" id="upd" data-draw="meta"></span><span data-draw="wk" hidden></span> Eurobums League · <span id="src">stats from ESPN, rosters and matchup totals from Yahoo</span> · "2 wks" = last 14 days</p>
     <p class="lede" data-only="home">Best add right now: <b data-draw="topadd">—</b>. Most improved player on a rival roster: <b data-draw="toptrade">—</b>.</p>
     <div class="holes" data-only="home"><span>Your holes:</span>
