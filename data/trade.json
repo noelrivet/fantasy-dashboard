@@ -184,6 +184,7 @@
 }
 }
 ],
+"matchups": {},
 "sched": {
 "2026-12-17": [
 "ATL",
@@ -4564,8 +4565,8 @@
 "o": "Extra chromosome strength",
 "t": "TOR",
 "pos": "SF/PF/C",
-"inj": "DTD",
-"ret": null,
+"inj": "O",
+"ret": "2026-12-20",
 "start": null,
 "s": [
 34.975,
@@ -6346,7 +6347,7 @@
 "o": "Growling Carpetbaggers",
 "t": "GSW",
 "pos": "PF/C",
-"inj": "",
+"inj": "DTD",
 "ret": null,
 "start": null,
 "s": [
