@@ -1,6 +1,6 @@
 {
- "snapshot_at": "2026-12-16T16:45:00-07:00",
- "totals_through": "2026-12-15",
+ "snapshot_at": "2026-12-17T09:26:00-07:00",
+ "totals_through": "2026-12-16",
  "me": "The Truth.",
  "weeks": [
   {
@@ -17,37 +17,37 @@
   }
  ],
  "cur_us": {
-  "min": 343,
-  "fgm": 75,
-  "fga": 158,
-  "ftm": 49,
-  "fta": 54,
-  "tpm": 16,
-  "tpa": 61,
-  "pts": 215,
-  "reb": 63,
-  "ast": 39,
-  "st": 9,
-  "blk": 7,
-  "to": 26,
-  "dd": 1,
+  "min": 632,
+  "fgm": 135,
+  "fga": 285,
+  "ftm": 92,
+  "fta": 102,
+  "tpm": 37,
+  "tpa": 109,
+  "pts": 399,
+  "reb": 115,
+  "ast": 79,
+  "st": 21,
+  "blk": 15,
+  "to": 46,
+  "dd": 4,
   "td": 0
  },
  "cur_th": {
-  "min": 419,
-  "fgm": 97,
-  "fga": 196,
-  "ftm": 53,
-  "fta": 67,
-  "tpm": 27,
-  "tpa": 67,
-  "pts": 274,
-  "reb": 73,
-  "ast": 44,
-  "st": 17,
-  "blk": 11,
-  "to": 30,
-  "dd": 3,
+  "min": 745,
+  "fgm": 163,
+  "fga": 347,
+  "ftm": 91,
+  "fta": 117,
+  "tpm": 43,
+  "tpa": 119,
+  "pts": 460,
+  "reb": 132,
+  "ast": 98,
+  "st": 29,
+  "blk": 18,
+  "to": 51,
+  "dd": 5,
   "td": 0
  },
  "moves_used": 2,
@@ -1065,7 +1065,7 @@
    "team": "PHX",
    "pos": "SF/PF",
    "inj": "",
-   "owner": "W (Dec 17)",
+   "owner": "FA",
    "espn": "3155526",
    "stats": {
     "min": 31.02,
@@ -1115,7 +1115,7 @@
    "team": "CHI",
    "pos": "PF/C",
    "inj": "",
-   "owner": "W (Dec 17)",
+   "owner": "FA",
    "espn": "4397189",
    "stats": {
     "min": 25.5,
@@ -1340,7 +1340,7 @@
    "team": "UTA",
    "pos": "C",
    "inj": "",
-   "owner": "W (Dec 17)",
+   "owner": "FA",
    "espn": "4397077",
    "stats": {
     "min": 23.49,
@@ -1365,7 +1365,7 @@
    "team": "SAC",
    "pos": "SF/PF",
    "inj": "",
-   "owner": "W (Dec 17)",
+   "owner": "FA",
    "espn": "4594327",
    "stats": {
     "min": 33.24,
@@ -1515,7 +1515,7 @@
    "team": "OKC",
    "pos": "SG/SF",
    "inj": "",
-   "owner": "W (Dec 17)",
+   "owner": "FA",
    "espn": "2991350",
    "stats": {
     "min": 25.51,
@@ -1565,7 +1565,7 @@
    "team": "MEM",
    "pos": "SG/SF",
    "inj": "",
-   "owner": "W (Dec 17)",
+   "owner": "FA",
    "espn": "5112087",
    "stats": {
     "min": 25.81,
@@ -1765,7 +1765,7 @@
    "team": "UTA",
    "pos": "SG/SF/PF",
    "inj": "",
-   "owner": "W (Dec 17)",
+   "owner": "FA",
    "espn": "5105839",
    "stats": {
     "min": 24.21,
@@ -2236,6 +2236,31 @@
    }
   },
   {
+   "name": "Aaron Gordon",
+   "team": "LAC",
+   "pos": "PF/C",
+   "inj": "",
+   "owner": "W (Dec 18)",
+   "espn": "3064290",
+   "stats": {
+    "min": 28.2,
+    "fgm": 3.5,
+    "fga": 8.1,
+    "ftm": 2.2,
+    "fta": 2.8,
+    "tpm": 0.9,
+    "tpa": 3.3,
+    "pts": 10.0,
+    "reb": 4.9,
+    "ast": 2.4,
+    "st": 0.8,
+    "blk": 0.5,
+    "to": 1.0,
+    "dd": 0.0,
+    "td": 0.0
+   }
+  },
+  {
    "name": "Luka Dončić",
    "team": "LAL",
    "pos": "PG/SG",
@@ -2490,7 +2515,7 @@
    "team": "DET",
    "pos": "SG/SF",
    "inj": "Q",
-   "owner": "FA",
+   "owner": "W (Dec 18)",
    "espn": "4395702",
    "stats": {
     "min": 29.57,
@@ -2540,7 +2565,7 @@
    "team": "LAL",
    "pos": "SG/SF",
    "inj": "",
-   "owner": "Luka & Bums Co.",
+   "owner": "W (Dec 19)",
    "espn": "4397014",
    "stats": {
     "min": 31.06,
@@ -2590,7 +2615,7 @@
    "team": "ORL",
    "pos": "PG/SG",
    "inj": "",
-   "owner": "Luka & Bums Co.",
+   "owner": "W (Dec 19)",
    "espn": "4432165",
    "stats": {
     "min": 27.02,
@@ -3011,35 +3036,10 @@
    }
   },
   {
-   "name": "Aaron Gordon",
-   "team": "DEN",
-   "pos": "PF/C",
-   "inj": "",
-   "owner": "Panathinaikos B.C.",
-   "espn": "3064290",
-   "stats": {
-    "min": 28.2,
-    "fgm": 3.5,
-    "fga": 8.1,
-    "ftm": 2.2,
-    "fta": 2.8,
-    "tpm": 0.9,
-    "tpa": 3.3,
-    "pts": 10.0,
-    "reb": 4.9,
-    "ast": 2.4,
-    "st": 0.8,
-    "blk": 0.5,
-    "to": 1.0,
-    "dd": 0.0,
-    "td": 0.0
-   }
-  },
-  {
    "name": "Kyrie Irving",
    "team": "DAL",
    "pos": "PG/SG",
-   "inj": "",
+   "inj": "DTD",
    "owner": "Panathinaikos B.C.",
    "espn": "6442",
    "stats": {
@@ -3089,7 +3089,7 @@
    "name": "Paul George",
    "team": "BOS",
    "pos": "SF/PF",
-   "inj": "O",
+   "inj": "Q",
    "owner": "Panathinaikos B.C.",
    "espn": "4251",
    "stats": {
@@ -3211,6 +3211,31 @@
    }
   },
   {
+   "name": "Naji Marshall",
+   "team": "DAL",
+   "pos": "SG/SF/PF",
+   "inj": "",
+   "owner": "Panathinaikos B.C.",
+   "espn": "4278594",
+   "stats": {
+    "min": 22.91,
+    "fgm": 3.77,
+    "fga": 8.41,
+    "ftm": 1.77,
+    "fta": 2.36,
+    "tpm": 0.95,
+    "tpa": 3.18,
+    "pts": 10.27,
+    "reb": 2.36,
+    "ast": 3.05,
+    "st": 1.59,
+    "blk": 0.09,
+    "to": 1.55,
+    "dd": 0.0,
+    "td": 0.0
+   }
+  },
+  {
    "name": "Davion Mitchell",
    "team": "MIA",
    "pos": "PG",
@@ -3314,7 +3339,7 @@
    "name": "Scottie Barnes",
    "team": "TOR",
    "pos": "SF/PF/C",
-   "inj": "",
+   "inj": "Q",
    "owner": "Extra chromosome strength",
    "espn": "4433134",
    "stats": {
@@ -3439,7 +3464,7 @@
    "name": "Tyrese Haliburton",
    "team": "IND",
    "pos": "PG/SG",
-   "inj": "Q",
+   "inj": "DTD",
    "owner": "Extra chromosome strength",
    "espn": "4396993",
    "stats": {
@@ -3657,6 +3682,56 @@
     "blk": 0.2,
     "to": 1.6,
     "dd": 0.1,
+    "td": 0.0
+   }
+  },
+  {
+   "name": "Luguentz Dort",
+   "team": "ATL",
+   "pos": "SG/SF",
+   "inj": "",
+   "owner": "Luka & Bums Co.",
+   "espn": "4397020",
+   "stats": {
+    "min": 24.65,
+    "fgm": 3.17,
+    "fga": 8.26,
+    "ftm": 1.65,
+    "fta": 2.09,
+    "tpm": 1.61,
+    "tpa": 4.7,
+    "pts": 9.61,
+    "reb": 3.04,
+    "ast": 1.26,
+    "st": 1.22,
+    "blk": 0.22,
+    "to": 0.96,
+    "dd": 0.0,
+    "td": 0.0
+   }
+  },
+  {
+   "name": "Obi Toppin",
+   "team": "IND",
+   "pos": "SF/PF",
+   "inj": "",
+   "owner": "Luka & Bums Co.",
+   "espn": "4278355",
+   "stats": {
+    "min": 20.3,
+    "fgm": 4.22,
+    "fga": 8.26,
+    "ftm": 1.3,
+    "fta": 1.65,
+    "tpm": 1.43,
+    "tpa": 4.26,
+    "pts": 11.17,
+    "reb": 4.0,
+    "ast": 1.48,
+    "st": 0.39,
+    "blk": 0.22,
+    "to": 0.96,
+    "dd": 0.0,
     "td": 0.0
    }
   },
@@ -3964,7 +4039,7 @@
    "name": "Isaiah Hartenstein",
    "team": "OKC",
    "pos": "C",
-   "inj": "O",
+   "inj": "Q",
    "owner": "Growling Carpetbaggers",
    "espn": "4222252",
    "stats": {
@@ -4064,7 +4139,7 @@
    "name": "Derrick White",
    "team": "BOS",
    "pos": "PG/SG",
-   "inj": "O",
+   "inj": "Q",
    "owner": "Growling Carpetbaggers",
    "espn": "3078576",
    "stats": {
@@ -4114,7 +4189,7 @@
    "name": "Jaime Jaquez Jr.",
    "team": "MIL",
    "pos": "SG/SF/PF",
-   "inj": "O",
+   "inj": "Q",
    "owner": "Growling Carpetbaggers",
    "espn": "4432848",
    "stats": {
@@ -4939,7 +5014,7 @@
    "name": "Stephen Curry",
    "team": "GSW",
    "pos": "PG",
-   "inj": "O",
+   "inj": "Q",
    "owner": "Retirement Home",
    "espn": "3975",
    "stats": {
