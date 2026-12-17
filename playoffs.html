@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Playoff planner · Fantasy dashboard</title><meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏀</text></svg>">
+<style>
+:root{color-scheme:dark;--color-bg:#141413;--color-panel:#1f1e1c;--color-fg:#ecebe6;--color-fg-muted:#9d9a92;--color-border-line:#34332f;--color-ok:#5cc27a;--color-warn:#e3a33b;--color-bad:#ec6a5e}
+html,body{margin:0;background:var(--color-bg)}
+body{padding:16px 16px 50px;max-width:1200px;margin:0 auto;color:var(--color-fg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+.tabs{position:sticky;top:0;z-index:50;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;background:var(--color-bg);padding:8px 0;border-bottom:1px solid var(--color-border-line)}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{flex:none;text-decoration:none;color:var(--color-fg);font-size:14.5px;font-weight:600;padding:7px 14px;border-radius:999px;border:1px solid var(--color-border-line);background:var(--color-panel);white-space:nowrap}
+.tabs a.on{background:#000;color:#fff;border-color:#f0b43c;box-shadow:inset 0 -3px 0 #f0b43c}
+h1{font-size:21px;font-weight:600;margin:14px 0 0}.sub{color:var(--color-fg-muted);font-size:12.5px;margin:4px 0 0;line-height:1.45}
+@media(max-width:640px){body{padding:10px 10px 40px}.tabs a{font-size:13.5px;padding:6px 11px}h1{font-size:19px}}
+</style>
+<style>
+.pp{display:flex;flex-direction:column;gap:12px;margin-top:10px;font-size:13px}
+.pp .box{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:10px;padding:10px 12px}
+.pp .bh{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.pp .bh b{font-size:14px}.pp .bh span{font-size:11.5px;color:var(--color-fg-muted)}
+.pp .top{display:grid;grid-template-columns:repeat(3,1fr) 1.25fr;gap:10px}
+.pp .wk .lab{font-size:11.5px;color:var(--color-fg-muted);text-transform:uppercase;letter-spacing:.04em}
+.pp .wk .big{font-size:24px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.1;margin-top:2px}.pp .wk .big small{font-size:12.5px;font-weight:500;color:var(--color-fg-muted)}
+.pp .bar{display:flex;height:9px;border-radius:5px;overflow:hidden;margin:7px 0 6px;background:var(--color-bg)}
+.pp .bar i{display:block}.pp .g{background:var(--color-ok)}.pp .y{background:var(--color-warn)}.pp .r{background:var(--color-bad)}
+.pp .mn{display:flex;gap:4px;align-items:flex-end;height:66px;margin:2px 0 6px;border-bottom:1px dashed var(--color-border-line);position:relative}.pp .mn div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;position:relative;height:100%}.pp .mn i{display:block;width:100%;max-width:26px;border-radius:3px 3px 0 0}.pp .mn em{position:absolute;top:0;font-style:normal;font-size:10px;color:var(--color-warn);font-weight:700}.pp .mn span{font-size:10px;color:var(--color-fg-muted);position:absolute;bottom:-14px}.pp .mn{margin-bottom:18px}
+.pp .wk .ln{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:12px;color:var(--color-fg-muted)}.pp .wk .ln b{color:var(--color-fg)}
+.pp .tc{color:var(--color-ok)}.pp .tw{color:var(--color-warn)}.pp .tb{color:var(--color-bad)}
+.pp table.lg{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:12.5px}
+.pp table.lg td,.pp table.lg th{padding:2.5px 4px;text-align:right;border-bottom:1px solid var(--color-border-line)}.pp table.lg th{font-weight:600;color:var(--color-fg-muted);font-size:11px}
+.pp table.lg td:first-child,.pp table.lg th:first-child{text-align:left;max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pp table.lg tr.me td{color:#f0b43c;font-weight:700}.pp table.lg tr:last-child td{border-bottom:0}
+.pp .gridwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.pp table.ng{border-collapse:separate;border-spacing:0;font-variant-numeric:tabular-nums;width:100%}
+.pp table.ng th,.pp table.ng td{padding:0;text-align:center;height:24px;min-width:22px}
+.pp table.ng .nm{position:sticky;left:0;background:var(--color-panel);text-align:left;white-space:nowrap;padding-right:8px;z-index:2;min-width:150px;max-width:170px}
+.pp table.ng .nm img,.pp .av{width:20px;height:20px;border-radius:50%;vertical-align:middle;margin-right:5px;object-fit:cover;background:var(--color-bg)}
+.pp .av{display:inline-flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;color:var(--color-fg-muted);border:1px solid var(--color-border-line)}
+.pp .tg{font-size:9.5px;font-weight:700;text-transform:uppercase;padding:0 5px;border-radius:999px;border:1px solid currentColor;margin-left:4px;vertical-align:1px}
+.pp .tg.core{color:var(--color-ok)}.pp .tg.trade{color:var(--color-warn)}.pp .tg.hold{color:var(--color-fg-muted)}.pp .tg.drop{color:var(--color-bad)}
+.pp table.ng th{font-size:10.5px;color:var(--color-fg-muted);font-weight:600;line-height:1.1}
+.pp table.ng th.wkh{font-size:11px;color:var(--color-fg);text-align:left;padding-left:6px;border-bottom:1px solid var(--color-border-line)}
+.pp table.ng .ws{border-left:6px solid var(--color-panel)}
+.pp table.ng tr.pl td.c{border-bottom:1px solid #2a2926}
+.pp .c i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:middle}
+.pp .c i.S{background:var(--color-ok)}.pp .c i.B{background:transparent;border:2px solid var(--color-warn);width:10px;height:10px}
+.pp table.ng th.light{color:#7fb0ff}
+.pp table.ng td.sum{font-size:12px;font-weight:600;padding:0 4px;min-width:26px}
+.pp table.ng td.sum.dim{color:var(--color-fg-muted);font-weight:500}
+.pp table.ng tr.tot td{font-size:12px;font-weight:700;height:22px}
+.pp table.ng tr.tot td.nm{font-weight:600;font-size:12px}
+.pp table.ng tr.tot.first td{border-top:2px solid var(--color-border-line)}
+.pp .n-r{color:var(--color-bad)}.pp .n-y{color:var(--color-warn)}.pp .n-g{color:var(--color-ok)}
+.pp .n-bgr{background:rgba(194,69,59,.22)}.pp .n-bgy{background:rgba(240,180,60,.16)}.pp .n-bgg{background:rgba(92,194,122,.13)}
+.pp .legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:11.5px;color:var(--color-fg-muted);margin-top:7px;align-items:center}
+.pp .legend .c i{margin-right:4px}
+.pp .bot{display:grid;grid-template-columns:1.35fr 1fr;gap:10px}
+.pp .fx{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pp .fc{border:1px solid var(--color-border-line);border-radius:8px;padding:8px 9px;display:flex;flex-direction:column;gap:5px;background:rgba(255,255,255,.02)}
+.pp .fc .k{font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--color-fg-muted);display:flex;justify-content:space-between}
+.pp .fc .swp{display:grid;grid-template-columns:1fr 16px 1fr;gap:4px;align-items:center;font-size:12.5px}
+.pp .fc .swp .ar{color:var(--color-fg-muted);text-align:center}
+.pp .fc .who{line-height:1.25}.pp .fc .who b{font-weight:600}.pp .fc .who small{display:block;font-size:11px;color:var(--color-fg-muted)}
+.pp .fc .gain{font-size:18px;font-weight:700;color:var(--color-ok);font-variant-numeric:tabular-nums}.pp .fc .gain small{font-size:11.5px;font-weight:500;color:var(--color-fg-muted)}
+.pp .chips{display:flex;flex-wrap:wrap;gap:4px}.pp .ch{font-size:11px;padding:0 6px;border-radius:999px;border:1px solid var(--color-border-line);white-space:nowrap}
+.pp .ch.up{color:var(--color-ok);border-color:rgba(92,194,122,.5)}.pp .ch.dn{color:var(--color-bad);border-color:rgba(194,69,59,.5)}.pp .ch.nu{color:var(--color-warn);border-color:rgba(240,180,60,.5)}
+.pp .rl{display:grid;grid-template-columns:auto 1fr auto;gap:6px;align-items:center;padding:3px 0;border-bottom:1px solid var(--color-border-line);font-size:12.5px}.pp .rl:last-child{border-bottom:0}
+.pp .rl small{color:var(--color-fg-muted);font-size:11.5px}
+.pp .sh{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--color-fg-muted);margin:8px 0 3px}.pp .sh:first-of-type{margin-top:0}
+.pp .rl img,.pp .rl .av{width:24px!important;height:24px!important;margin:0!important;max-width:none}.pp .fc .who img,.pp .fc .who .av{width:30px!important;height:30px!important;margin:0 3px 3px 0!important;max-width:none}.pp table.ng .nm img{width:20px!important;height:20px!important;max-width:none}.pp .hl{display:grid;grid-template-columns:1fr 1fr;column-gap:12px}
+.pp .note{font-size:11.5px;color:var(--color-fg-muted);line-height:1.45;margin-top:6px}
+@media (max-width:900px){.pp .top{grid-template-columns:repeat(3,1fr)}.pp .top .lgbox{grid-column:1/-1}.pp .bot{grid-template-columns:1fr}}
+@media (max-width:600px){.pp .wk .lbl{display:none}.pp .mn{gap:2px}.pp .wk .lab{font-size:10.5px}.pp .top{grid-template-columns:1fr 1fr 1fr;gap:6px}.pp .wk{padding:8px}.pp .wk .big{font-size:19px}.pp .wk .ln{font-size:11px;gap:2px 6px}
+ .pp .fx{grid-template-columns:1fr}.pp .hl{grid-template-columns:1fr}.pp table.ng .nm{min-width:112px;max-width:112px;overflow:hidden;text-overflow:ellipsis}.pp table.ng .nm .tg{display:none}
+ .pp table.ng th,.pp table.ng td{min-width:19px}.pp .c i{width:12px;height:12px}}
+</style>
+</head><body>
+<nav class="tabs" id="tabs" aria-label="Pages"><a href="index.html#home">🏠 This week</a><a href="index.html#pickups-page">➕ Pickups</a><a href="index.html#matchup-page">📊 Matchup</a><a href="index.html#league">💱 Trades &amp; league</a><a href="index.html#team">👥 My team</a><a href="roster.html">🏷️ Roster tags</a><a class="on" href="playoffs.html">🏆 Playoffs</a></nav>
+<h1>Playoff planner</h1>
+<p class="sub" data-draw="pp-sub">Weeks 20–22 · real NBA schedule</p>
+<div class="pp" data-draw="planner"><div style="height:240px"></div></div>
+<p class="sub" style="margin-top:12px" data-draw="pp-upd"></p>
+<script>
+(() => {
+  const store = {}, fns = {};
+  const run = (n) => { for (const el of document.querySelectorAll('[data-draw="' + n + '"]')) { try { fns[n](el); } catch (e) { console.error(n, e); } } };
+  window.dash = { data: (id) => store[id] || { status: 'loading', data: null }, draw: (n, f) => { fns[n] = f; run(n); } };
+  fetch('data/playoff_plan.json?v=' + Date.now()).then((r) => r.ok ? r.json() : Promise.reject(r.status))
+    .then((d) => { store.playoff_plan = { status: 'ok', data: d }; }).catch(() => { store.playoff_plan = { status: 'error', data: null }; })
+    .then(() => { for (const n of Object.keys(fns)) run(n); });
+})();
+</script>
+<script>
+(() => {
+const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const short = (n) => { const p = n.split(' '); return p.length > 1 ? p[0][0] + '. ' + p.slice(1).join(' ') : n; };
+const ini = (n) => n.split(' ').map((x) => x[0]).slice(0, 2).join('');
+const av = (n, hs) => hs ? '<img src="' + esc(hs) + '" alt="" loading="lazy">' : '<span class="av">' + esc(ini(n)) + '</span>';
+const md = (d) => { const x = new Date(d + 'T12:00:00'); return x.toLocaleDateString('en-US', { month: 'short', day: 'numeric' }); };
+const ord = (n) => n + (['th', 'st', 'nd', 'rd'][(n % 100 > 10 && n % 100 < 14) ? 0 : n % 10] || 'th');
+const sgn = (v) => (v > 0 ? '+' : '') + v;
+dash.draw('pp-sub', (el) => {
+  const d = dash.data('playoff_plan').data; if (!d) return;
+  const left = Math.round((new Date(d.deadline + 'T12:00:00') - new Date()) / 864e5);
+  el.innerHTML = 'Weeks 20–22, ' + md(d.weeks[0].start) + ' – ' + md(d.weeks[2].end) + ', from the real NBA schedule. Assumes everyone is healthy by March and ' + esc((d.dropped || []).join(', ')) + ' is dropped when Edwards comes off IL. <b>Trade deadline ' + md(d.deadline) + ' (' + left + ' days).</b>';
+});
+dash.draw('planner', (el) => {
+  const d = dash.data('playoff_plan').data;
+  if (!d) { el.innerHTML = '<p class="meta">Playoff plan not available.</p>'; return; }
+  const W = d.weeks, wi = (day) => W.findIndex((w) => w.days.includes(day));
+  const lgMe = d.league.find((x) => x.me); const N0 = d.nights;
+  // --- week tiles
+  let h = '<div class="top">';
+  W.forEach((w, i) => {
+    const st = d.totals.starts[i], em = d.totals.empty[i], sit = d.totals.sit[i], cap = w.days.length * 10;
+    const rk = lgMe.rank[i], rc = rk <= 2 ? 'tc' : rk >= 6 ? 'tb' : 'tw';
+    h += '<div class="box wk"><div class="lab">Wk ' + w.num + '<span class="lbl"> · ' + esc(w.label) + '</span> · ' + md(w.start) + '–' + (w.start.slice(5,7) === w.end.slice(5,7) ? new Date(w.end + 'T12:00:00').getDate() : md(w.end)) + '</div>' +
+      '<div class="big">' + st + ' <small>of ' + cap + ' starts</small></div>' +
+      '<div class="bar"><i class="g" style="width:' + (100 * st / cap) + '%"></i><i class="r" style="width:' + (100 * em / cap) + '%"></i></div>' +
+      '<div class="mn">' + N0.filter((n) => w.days.includes(n.d)).map((n) => '<div><i style="height:' + (n.start * 4) + 'px" class="' + (n.start >= 10 ? 'g' : n.start >= 8 ? 'y' : 'r') + '"></i>' + (n.sit.length ? '<em>+' + n.sit.length + '</em>' : '') + '<span>' + n.dow + '</span></div>').join('') + '</div>' + '<div class="ln"><span><b class="tb">' + em + '</b> empty</span><span><b class="tw">' + sit + '</b> benched</span><span><b class="' + rc + '">' + ord(rk) + '</b> of 8</span></div>' + (() => { const wn = N0.filter((n) => w.days.includes(n.d)).sort((a, b) => a.start - b.start)[0]; return '<div class="ln" style="margin-top:3px"><span>Thinnest night: <b>' + new Date(wn.d + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'short' }) + ' ' + wn.dn + '</b>, <b class="tb">' + wn.start + '</b>/10</span></div>'; })() + '</div>';
+  });
+  h += '<div class="box lgbox"><div class="bh"><b>Starts vs the league</b><span>best 15 per roster</span></div><table class="lg"><tr><th>Team</th>' + W.map((w) => '<th>W' + w.num + '</th>').join('') + '<th>Total</th></tr>' +
+    d.league.map((x) => '<tr class="' + (x.me ? 'me' : '') + '"><td>' + esc(x.team) + '</td>' + x.weeks.map((v) => '<td>' + v + '</td>').join('') + '<td>' + x.weeks.reduce((a, b) => a + b, 0) + '</td></tr>').join('') + '</table></div></div>';
+  // --- night grid
+  const N = d.nights;
+  h += '<div class="box"><div class="bh"><b>Night by night</b><span>Green = starts · yellow ring = benched (too many games that night) · red row = empty slots you can stream</span></div><div class="gridwrap"><table class="ng"><thead><tr><th class="nm"></th>';
+  W.forEach((w) => { h += '<th class="wkh ws" colspan="' + w.days.length + '">Wk ' + w.num + ' · ' + esc(w.label) + '</th>'; });
+  h += '<th colspan="3" class="wkh ws">Games</th></tr><tr><th class="nm"></th>';
+  N.forEach((n, i) => { const first = i === 0 || wi(n.d) !== wi(N[i - 1].d); h += '<th class="' + (first ? 'ws ' : '') + (n.nba <= 7 ? 'light' : '') + '" title="' + n.nba + ' NBA games">' + n.dow + '<br>' + n.dn + '</th>'; });
+  h += W.map((w, i) => '<th class="' + (i ? '' : 'ws') + '">W' + w.num + '</th>').join('') + '</tr></thead><tbody>';
+  for (const p of d.players) {
+    h += '<tr class="pl"><td class="nm" title="' + esc(p.name + ' · ' + p.team + ' · ' + p.pos) + '">' + av(p.name, p.hs) + esc(short(p.name)) + (p.tag ? '<span class="tg ' + esc(p.tag) + '">' + esc(p.tag) + '</span>' : '') + '</td>';
+    p.cells.forEach((c, i) => { const first = i === 0 || wi(N[i].d) !== wi(N[i - 1].d); h += '<td class="c' + (first ? ' ws' : '') + '" title="' + esc(p.opp[i]) + '">' + (c ? '<i class="' + c + '"></i>' : '') + '</td>'; });
+    p.wk.forEach((g, i) => { const lost = g - p.starts[i]; h += '<td class="sum' + (i ? '' : ' ws') + (g <= 2 ? ' n-r' : g >= 4 ? '' : ' dim') + '" title="' + p.starts[i] + ' starts">' + g + (lost ? '<sup class="n-y">−' + lost + '</sup>' : '') + '</td>'; });
+    h += '</tr>';
+  }
+  const rowTot = (label, fn, cls) => { let r = '<tr class="tot ' + cls + '"><td class="nm">' + label + '</td>'; N.forEach((n, i) => { const first = i === 0 || wi(n.d) !== wi(N[i - 1].d); const [v, c] = fn(n); r += '<td class="' + c + (first ? ' ws' : '') + '">' + v + '</td>'; }); return r; };
+  h += rowTot('Starting /10', (n) => [n.start, n.start >= 10 ? 'n-g n-bgg' : n.start >= 8 ? 'n-y n-bgy' : 'n-r n-bgr'], 'first') +
+    W.map((w, i) => '<td class="sum' + (i ? '' : ' ws') + '">' + d.totals.starts[i] + '</td>').join('') + '</tr>';
+  h += rowTot('Benched', (n) => [n.sit.length || '', n.sit.length ? 'n-y' : ''], '') + W.map((w, i) => '<td class="sum n-y' + (i ? '' : ' ws') + '">' + (d.totals.sit[i] || '') + '</td>').join('') + '</tr>';
+  h += rowTot('NBA games', (n) => [n.nba, 'dim" style="font-weight:500;color:var(--color-fg-muted)'], '') + '<td colspan="3" class="ws"></td></tr>';
+  h += '</tbody></table></div><div class="legend"><span class="c"><i class="S"></i>starts</span><span class="c"><i class="B"></i>benched</span><span><b style="color:#7fb0ff">Blue date</b> = light NBA night (7 or fewer games)</span><span>Small −n next to a week total = games lost to the bench</span></div></div>';
+  // --- fixes
+  const tr = d.trades.filter((t) => t.kind === '1for1'), tw = d.trades.filter((t) => t.kind === '2for1');
+  const card = (t) => {
+    const giveTxt = t.give.map((g, i) => '<b>' + esc(short(g)) + '</b> <small style="display:inline">' + esc(t.tg[i]) + '</small>').join(' + ');
+    const wkChips = t.dw.map((v, i) => '<span class="ch ' + (v > 0 ? 'up' : v < 0 ? 'dn' : 'nu') + '">W' + W[i].num + ' ' + sgn(v) + '</span>').join('');
+    const zg = t.zg.reduce((a, b) => a + b, 0) / (t.kind === '1for1' ? 1 : 1);
+    return '<div class="fc"><div class="k"><span>' + (t.kind === '1for1' ? 'Schedule swap' : '2-for-1, stream the open spot') + '</span><span>from ' + esc(t.owner) + '</span></div>' +
+      '<div class="swp"><div class="who">' + t.hsg.map((x, i) => av(t.give[i], x)).join('') + '<br>' + giveTxt + '<small>' + t.tags.map((x) => x || '').join(' + ') + ' · ' + t.zg.map((z) => sgn(z)).join(' / ') + ' value</small></div><div class="ar">→</div>' +
+      '<div class="who">' + av(t.get, t.hs) + '<br><b>' + esc(short(t.get)) + '</b> <small style="display:inline">' + esc(t.tq) + ' ' + esc(t.posq) + '</small><small>' + t.wq.join('-') + ' games · ' + sgn(t.zq) + ' value</small></div></div>' +
+      '<div class="gain">+' + t.starts + ' <small>starts across the playoffs' + (t.streams ? ' (' + t.streams.reduce((a, b) => a + b, 0) + ' from streaming)' : '') + '</small></div>' +
+      '<div class="chips">' + wkChips + t.plus.map((c) => '<span class="ch up">' + esc(c) + '</span>').join('') + t.minus.map((c) => '<span class="ch dn">' + esc(c) + '</span>').join('') + '</div></div>';
+  };
+  const thin = N.filter((n) => n.start <= 6);
+  let sx = '<div class="sh" style="margin-top:12px">Thinnest nights (stream here)</div>' + thin.map((n) => '<div class="rl"><span class="ch dn">' + (10 - n.start) + ' open</span><div>' + new Date(n.d + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' }) + ' <small>· ' + n.nba + ' NBA games</small><br><small>' + n.teams.join(' ') + '</small></div><span></span></div>').join('');
+  let sx2 = '<div class="sh" style="margin-top:12px">Best NBA schedules for weeks 20–22</div><div class="chips">' + d.nba.slice(0, 10).map((x) => '<span class="ch up" title="' + x.wk.join('-') + ' · ' + x.light + ' on light nights">' + esc(x.t) + ' ' + x.wk.reduce((a, b) => a + b, 0) + ' <span style="color:var(--color-fg-muted)">(' + x.light + ' light)</span></span>').join('') + '</div>' +
+    '<p class="note">Use these teams when picking trade targets: more games, and more of them on light nights when your lineup has room.</p>';
+  h += '<div class="bot"><div class="box"><div class="bh"><b>Trades that fix it</b><span>do these before ' + md(d.deadline) + '</span></div><div class="fx">' + tr.map(card).join('') + tw.map(card).join('') + '</div>' +
+    '<p class="note">Swaps keep value close (within 1 point), so they are asks a rival can say yes to. 2-for-1 deals assume you stream the freed spot on nights with an empty slot, about 5–7 adds a week, inside your 15. Green and red chips are the categories that get better or worse.</p>' + sx + '</div>';
+  // holds / sells / stream nights
+  const holds = d.players.filter((p) => p.tag === 'core' || (p.tag !== 'trade' && p.wk.reduce((a, b) => a + b, 0) >= 11 && p.starts.reduce((a, b) => a + b, 0) >= 11));
+  const sells = d.players.filter((p) => p.tag !== 'core' && (p.starts.reduce((a, b) => a + b, 0) <= 8 || p.wk.some((g) => g <= 2) || p.tag === 'trade'));
+  const row = (p, note) => '<div class="rl">' + av(p.name, p.hs) + '<div>' + esc(p.name) + ' <small>' + esc(p.team) + '</small><br><small>' + note + '</small></div><div class="chips">' + p.starts.map((s, i) => '<span class="ch ' + (s >= 4 ? 'up' : s <= 2 ? 'dn' : 'nu') + '">' + s + '</span>').join('') + '</div></div>';
+  h += '<div class="box"><div class="bh"><b>Holds and sells</b><span>chips = starts in W20 · W21 · W22</span></div>';
+  h += '<div class="sh">Hold through the playoffs</div><div class="hl">' + holds.map((p) => row(p, p.wk.reduce((a, b) => a + b, 0) + ' games' + (p.tag === 'core' ? ' · core' : ''))).join('') + '</div>';
+  h += '<div class="sh">Shop before the deadline</div>' + sells.map((p) => { const st = p.starts.reduce((a, b) => a + b, 0), lost = p.wk.reduce((a, b) => a + b, 0) - st; return row(p, st + ' starts' + (lost ? ', ' + lost + ' on the bench' : '') + (p.wk.some((g) => g <= 2) ? ' · a 2-game week' : '') + (p.tag === 'trade' ? ' · tagged trade' : '')); }).join('') + sx2 + '</div></div>';
+  el.innerHTML = h;
+});
+})();
+</script>
+<script>
+dash.draw('pp-upd', (el) => { const d = dash.data('playoff_plan').data; if (!d) return;
+  el.textContent = 'Plan rebuilt ' + new Date(d.generated).toLocaleString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }) + ' with the hourly stats refresh. Player value = per-game z-score across 15 categories. Lineups are filled best-value first, respecting positions (PG, SG, G, SF, PF, F, C, C, Util, Util).'; });
+</script>
+<script>{const a=document.querySelector('.tabs a.on');if(a)a.parentNode.scrollLeft=a.offsetLeft-a.parentNode.offsetWidth/2+a.offsetWidth/2;}</script>
+</body></html>
