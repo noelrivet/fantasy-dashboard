@@ -146,10 +146,35 @@ body { padding: 20px 16px 60px; max-width: 1200px; margin: 0 auto; }
 .tt .bucket { font-size: var(--cds-font-size-body); line-height: 1.4; }
 .tt .bucket b { font-weight: var(--cds-font-weight-medium); }
 .tt .bucket.w b { color: var(--color-ok); } .tt .bucket.s b { color: var(--color-warn); } .tt .bucket.x b { color: var(--color-bad); }
+
+.sw{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:12px;padding:12px 14px;margin-top:var(--cds-gap-lg)}
+.sw .hd{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}.sw .hd h3{margin:0;font-size:16px}
+.sw .tog{display:inline-flex;border:1px solid var(--color-border-line);border-radius:8px;overflow:hidden;font-size:12px}
+.sw .tog button{font:inherit;padding:3px 9px;border:0;background:transparent;color:var(--color-fg);cursor:pointer}.sw .tog button.on{background:var(--color-fg);color:var(--color-bg)}
+.sw .swpick{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.sw label.sel{border:1px solid var(--color-border-line);border-radius:9px;padding:4px 10px;display:block;cursor:pointer}
+.sw label.sel .k{font-size:10px;color:var(--color-fg-muted);text-transform:uppercase;letter-spacing:.05em;display:block}
+.sw label.sel select{font:inherit;font-size:14px;font-weight:600;width:100%;border:0;background:transparent;color:var(--color-fg);padding:1px 0;cursor:pointer}
+.sw label.add{border-color:var(--color-ok)}.sw label.drop{border-color:var(--color-bad)}
+.sw .chips{margin:8px 0 6px;display:flex;flex-wrap:wrap;gap:4px}
+.sw .chip{font-size:11.5px;border:1px solid var(--color-border-line);border-radius:999px;padding:0 7px;color:var(--color-fg-muted);white-space:nowrap}
+.sw .chip.open{border-color:var(--color-ok);color:var(--color-ok);font-weight:600}.sw .chip.full{text-decoration:line-through;opacity:.7}.sw .chip.miss{border-color:var(--color-bad);color:var(--color-bad)}
+.sw .sum{display:flex;align-items:baseline;gap:8px;margin:6px 0 8px;padding:6px 10px;border-radius:8px;font-size:13px}
+.sw .sum b{font-size:19px}.sw .sum.up{background:color-mix(in srgb,var(--color-ok) 12%,transparent)}.sw .sum.up b{color:var(--color-ok)}
+.sw .sum.down{background:color-mix(in srgb,var(--color-bad) 10%,transparent)}.sw .sum.down b{color:var(--color-bad)}.sw .sum.flat{background:color-mix(in srgb,var(--color-fg-muted) 10%,transparent)}
+.sw .swcols{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+.sw h4{margin:6px 0 0;font-size:12px}
+.sw .row{display:grid;grid-template-columns:38px 1fr 70px;align-items:center;gap:8px;font-size:13px;padding:2px 0;cursor:pointer}
+.sw .bar{position:relative;height:8px;background:color-mix(in srgb,var(--color-fg-muted) 15%,transparent);border-radius:5px}
+.sw .bar i{position:absolute;top:0;bottom:0;border-radius:5px}.sw .bar .mid{position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--color-fg-muted)}
+.sw .gc{color:var(--color-ok)}.sw .rc{color:var(--color-bad)}.sw .mut{color:var(--color-fg-muted);font-size:12.5px}
+.sw .foot{font-size:11.5px;color:var(--color-fg-muted);margin-top:6px}
+.mini .big{font-size:26px;font-weight:600;margin:4px 0}.mini .sm{font-size:12.5px;color:var(--color-fg-muted)}
+@media (max-width:760px){.sw .swcols,.sw .swpick{grid-template-columns:1fr}}
 </style></head><body>
 <script>
 (() => {
-  const sets = ['waivers','trade_targets','my_roster','calendar','matchup','moves','streaming','next_week','playoffs','alerts','week_summary','meta'];
+  const sets = ['waivers','trade_targets','my_roster','calendar','matchup','moves','streaming','next_week','playoffs','alerts','week_summary','meta','swaps'];
   const store = {}; const fns = {};
   for (const s of sets) store[s] = { status: 'loading', data: null };
   const run = (name) => { const f = fns[name]; if (!f) return; for (const el of document.querySelectorAll('[data-draw="' + name + '"]')) { try { f(el); } catch (e) { console.error(name, e); } } };
@@ -184,6 +209,7 @@ body { padding: 20px 16px 60px; max-width: 1200px; margin: 0 auto; }
     <div class="sb dash-skeleton" data-draw="glance" data-source="matchup"></div>
     <p class="meta" style="margin:8px 0 0"><a href="#matchup">Full matchup and move plans ↓</a></p>
     <div class="ahead"><div class="pcard" data-draw="lineupbars" data-source="streaming"></div><div class="pcard" data-draw="addsdots" data-source="week_summary"></div></div>
+    <div class="ahead" style="margin-top:var(--cds-gap-lg)"><div class="pcard mini" data-draw="nextmini" data-source="week_summary"></div><div class="pcard mini" data-draw="playmini" data-source="playoffs"></div></div>
   </section>
 
   <section id="alerts" data-embeddable>
@@ -194,6 +220,7 @@ body { padding: 20px 16px 60px; max-width: 1200px; margin: 0 auto; }
       <div class="pcard"><div class="ph">🔥 Hot &amp; 🧊 cold on your roster <span class="meta">pts/game, last 2 wks (season)</span></div><div data-draw="hotcold" data-source="my_roster"></div></div>
       <div class="pcard"><div class="ph">⭐ Top pickups right now <span class="meta">✓ = game on a night you have an open spot</span></div><div data-draw="top3" data-source="waivers"></div><a class="meta" href="#pickups">All pickups ↓</a></div>
     </div>
+      <div class="sw" id="swap" data-draw="swap" data-source="swaps"></div>
   </section>
   </div>
 
@@ -907,5 +934,85 @@ dash.draw('wk', () => {
     swing.length ? 'Your swing categories are ' + list(swing) + '.' : '', hold.length ? 'Hold ' + list(hold) + '.' : ''].filter(Boolean).join(' ') +
     " I can't make moves for you; these are suggestions to make in Yahoo.");
 });
+</script>
+<script>
+(() => {
+  const E = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
+  const st = { week: 'this', a: null, d: null };
+  dash.draw('swap', (el) => {
+    const D = dash.data('swaps'); const sw = D.data;
+    el.textContent = '';
+    if (!sw || !sw.adds || !sw.adds.length) { el.appendChild(E('div', 'mut', D.status === 'loading' ? 'Loading…' : 'Swap tester data is not available yet.')); return; }
+    if (st.a == null) { st.a = sw.default[0]; st.d = sw.default[1]; }
+    if (!sw.weeks[st.week]) st.week = 'this';
+    const hd = E('div', 'hd'); hd.appendChild(E('h3', null, '🔄 Swap tester'));
+    const tog = E('div', 'tog');
+    for (const [k, lab] of [['this', 'This week'], ['next', 'Next week']]) {
+      if (!sw.weeks[k]) continue;
+      const b = E('button', st.week === k ? 'on' : '', lab); b.type = 'button';
+      b.onclick = () => { st.week = k; dash.draw('swap'); }; tog.appendChild(b);
+    }
+    hd.appendChild(tog); el.appendChild(hd);
+    const pick = E('div', 'swpick');
+    const mk = (cls, k, list, cur, fmt, on) => {
+      const l = E('label', 'sel ' + cls); l.appendChild(E('span', 'k', k));
+      const s = E('select'); list.forEach((p, i) => { const o = E('option', null, fmt(p)); o.value = i; if (i === cur) o.selected = true; s.appendChild(o); });
+      s.onchange = () => { on(+s.value); dash.draw('swap'); }; l.appendChild(s); return l;
+    };
+    pick.appendChild(mk('add', 'Pick up', sw.adds, st.a, (p) => p.n + ' · ' + p.t + ' ' + p.pos + (p.w ? ' · waivers' : '') + (p.inj === 'O' ? ' · out' : p.inj ? ' · DTD' : ''), (v) => { st.a = v; }));
+    pick.appendChild(mk('drop', 'Drop', sw.drops, st.d, (p) => p.n + ' · ' + p.t + ' ' + p.pos + (p.core ? ' · core' : ''), (v) => { st.d = v; }));
+    el.appendChild(pick);
+    const W = sw.weeks[st.week], pr = (sw.pairs[st.a + '-' + st.d] || {})[st.week];
+    if (!pr) { el.appendChild(E('div', 'mut', 'No projection for this pair.')); return; }
+    const chips = E('div', 'chips');
+    for (const part of String(pr.days || '').split('|').filter(Boolean)) {
+      const i = part.lastIndexOf(':'), lab = part.slice(0, i), s = part.slice(i + 1);
+      chips.appendChild(E('span', 'chip ' + s, s === 'open' ? '✓ ' + lab + ' fills open spot' : s === 'miss' ? '✗ ' + lab + ' (not eligible yet)' : lab));
+    }
+    if (!pr.days) chips.appendChild(E('span', 'chip', 'No games ' + (st.week === 'this' ? 'left this week' : 'next week')));
+    if (st.week === 'this') chips.appendChild(E('span', 'chip', 'Uses 1 of ' + sw.adds_left + ' adds left'));
+    el.appendChild(chips);
+    const dx = pr.exp - W.exp, dg = pr.g - W.g;
+    const sum = E('div', 'sum ' + (dx >= 0.05 ? 'up' : dx <= -0.05 ? 'down' : 'flat'));
+    sum.appendChild(E('b', null, (dx >= 0 ? '+' : '−') + Math.abs(dx).toFixed(1)));
+    sum.appendChild(E('span', null, 'categories ' + (st.week === 'this' ? 'this week' : 'next week') + ' vs ' + W.opp + ' (' + W.exp.toFixed(1) + ' → ' + pr.exp.toFixed(1) + ') · ' + (Math.abs(dg) < 0.05 ? 'same ' + Math.round(W.g) + ' games' : (dg > 0 ? '+' : '−') + Math.abs(dg).toFixed(dg % 1 ? 1 : 0) + ' games')));
+    el.appendChild(sum);
+    const ch = sw.cats.map((c, i) => ({ c, a: W.base[i], b: pr.p[i], d: pr.p[i] - W.base[i] }));
+    const up = ch.filter((x) => x.d >= 2).sort((x, y) => y.d - x.d).slice(0, 3), dn = ch.filter((x) => x.d <= -2).sort((x, y) => x.d - y.d).slice(0, 3);
+    const cols = E('div', 'swcols');
+    const col = (title, cls, rows, good) => {
+      const c = E('div'); c.appendChild(E('h4', cls, title));
+      if (!rows.length) c.appendChild(E('div', 'mut', 'Nothing moves much'));
+      for (const r of rows) {
+        const row = E('div', 'row'); row.appendChild(E('b', null, r.c));
+        const bar = E('div', 'bar'); const lo = Math.min(r.a, r.b), hi = Math.max(r.a, r.b);
+        const i1 = E('i'); i1.style.left = '0'; i1.style.width = lo + '%'; i1.style.background = 'color-mix(in srgb,var(--color-fg-muted) 30%,transparent)';
+        const i2 = E('i'); i2.style.left = lo + '%'; i2.style.width = Math.max(1, hi - lo) + '%'; i2.style.background = good ? 'var(--color-ok)' : 'var(--color-bad)';
+        bar.appendChild(i1); bar.appendChild(i2); bar.appendChild(E('span', 'mid')); row.appendChild(bar);
+        row.appendChild(E('span', good ? 'gc' : 'rc', r.a + ' → ' + r.b + '%')); c.appendChild(row);
+      }
+      return c;
+    };
+    cols.appendChild(col('▲ Helps', 'gc', up, true)); cols.appendChild(col('▼ Hurts', 'rc', dn, false));
+    el.appendChild(cols);
+    el.appendChild(E('div', 'foot', 'Win chance before → after the swap · line = 50% · top 3 each way · suggestions only, make moves in Yahoo'));
+  });
+  dash.draw('nextmini', (el) => {
+    const ws = (dash.data('week_summary').data || [])[0]; el.textContent = '';
+    el.appendChild(E('div', 'ph', '📅 Next week'));
+    if (!ws || ws.next_exp == null) { el.appendChild(E('div', 'sm', 'Waiting for next week\'s matchup.')); return; }
+    el.appendChild(E('div', 'sm', 'vs ' + ws.next_opp + ' · ' + ws.next_dates));
+    const w = Math.round(ws.next_exp), b = E('div', 'big', w + ' – ' + (15 - w)); b.style.color = w >= 8 ? 'var(--color-ok)' : w >= 6 ? 'var(--color-warn)' : 'var(--color-bad)'; el.appendChild(b);
+    el.appendChild(E('div', 'sm', 'projected · ' + Math.round(ws.next_games_you) + ' games vs ' + Math.round(ws.next_games_opp)));
+  });
+  dash.draw('playmini', (el) => {
+    const ws = (dash.data('week_summary').data || [])[0], po = dash.data('playoffs').data || []; el.textContent = '';
+    el.appendChild(E('div', 'ph', '🏆 Playoff odds'));
+    const me = po.find((t) => t.you === 'Yes'); if (!ws || !me) { el.appendChild(E('div', 'sm', 'Not available.')); return; }
+    el.appendChild(E('div', 'sm', 'Now ' + me.rank + ' of ' + po.length + ' · top 6 make it'));
+    const b = E('div', 'big', ws.playoff_odds + '%'); b.style.color = ws.playoff_odds >= 70 ? 'var(--color-ok)' : ws.playoff_odds >= 40 ? 'var(--color-warn)' : 'var(--color-bad)'; el.appendChild(b);
+    el.appendChild(E('div', 'sm', ws.sixth === me.team ? 'Holding the last playoff spot' : (ws.sixth_gap > 0 ? ws.sixth_gap + ' wins behind ' : ws.sixth_gap < 0 ? Math.abs(ws.sixth_gap) + ' wins ahead of ' : 'tied with ') + ws.sixth + ' (6th)'));
+  });
+})();
 </script>
 </body></html>

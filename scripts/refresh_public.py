@@ -636,6 +636,38 @@ def main():
                        next_games_you=round(M.proj(ME, nxt_days)[1], 1), next_games_opp=round(M.proj(NX, nxt_days)[1], 1),
                        next_exp=round(sum(r['p'] for r in B9), 1))
 
+
+    # --- swap tester: every tracked pickup x every player on your roster, this week and next
+    def swap_eval(x, y, dl, opp, c1, c2):
+        r = [m for m in ME if m != y] + [x]
+        stt = {x: add_start(x)}
+        t, g, per = M.proj(r, dl, stt)
+        e2 = ev(t, opp, c1, c2)
+        dd = []
+        for d in dl:
+            if P[x]['team'] not in S.get(d, {}) or d < fa_start:
+                continue
+            lab = label(d, '%a {d}')
+            dd.append('%s:%s' % (lab, 'miss' if d < stt[x] or M.avail(x, d, stt) == 0 else ('open' if x in per[d] else 'full')))
+        return dict(p=[round(100 * q['p']) for q in e2], exp=round(sum(q['p'] for q in e2), 2), g=round(g, 1), days='|'.join(dd))
+    adds = sorted([x for x in FA if P[x]['inj'] != 'O' or (P[x].get('ret') and P[x]['ret'] <= horizon_end)], key=lambda n: -M.val(n))
+    weeks_out = {'this': dict(opp=cur_wk['opp'], base=[round(100 * q['p']) for q in B], exp=round(E, 2), g=round(gu, 1))}
+    if B9:
+        weeks_out['next'] = dict(opp=nxt_wk['opp'], base=[round(100 * q['p']) for q in B9], exp=round(sum(q['p'] for q in B9), 2), g=round(M.proj(ME, nxt_days)[1], 1))
+    pairs = {}
+    for i, x in enumerate(adds):
+        for j, y in enumerate(ME):
+            e = {'this': swap_eval(x, y, rem, th, cu, ct)}
+            if B9:
+                e['next'] = swap_eval(x, y, nxt_days, n9, ZERO, ZERO)
+            pairs['%d-%d' % (i, j)] = e
+    best = moves[0] if moves else None
+    swaps = dict(cats=[c for c, _ in CATS], weeks=weeks_out, adds_left=left,
+                 adds=[dict(n=x, t=P[x]['team'], pos=P[x]['pos'], w=P[x]['owner'].startswith('W'), start=label(add_start(x), '%a {d}'), inj=P[x]['inj']) for x in adds],
+                 drops=[dict(n=y, t=P[y]['team'], pos=P[y]['pos'], core=y in CORE) for y in ME],
+                 default=[adds.index(best['add']) if best and best['add'] in adds else 0, ME.index(best['drop']) if best and best['drop'] in ME else 0])
+    swaps['pairs'] = pairs
+
     # --- patch player tables (schedule + injury fields)
     LU = {d: M.lineup(ME, d) for d in days(max(today, cur_wk['start']), horizon_end)}
     upcoming = [d for d in LU if not done(d) and d >= fa_start]
@@ -705,6 +737,7 @@ def main():
     save('alerts', alerts)
     save('week_summary', [summary])
     save('calendar', cal)
+    save('swaps', swaps)
     write_meta(now, st, through=through, est_days=est_days, logs_ok=logs_ok, nplayers=len(P), inj_ok=inj_ok, box_ok=box_ok)
     print('week %d vs %s: now %s, expected %.1f cats (%.1f with moves), playoff odds %d%%' %
           (cur_wk['num'], cur_wk['opp'], summary['now'], E, plans['any']['exp'], summary['playoff_odds']))
