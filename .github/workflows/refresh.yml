@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deploy1.outputs.page_url || steps.deploy2.outputs.page_url || steps.deploy3.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -37,8 +37,13 @@ jobs:
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
             git commit -m "Hourly stats refresh $(date -u +%Y-%m-%dT%H:%MZ)"
-            git pull --rebase -X theirs origin main || true
-            git push
+            # Retry the push with backoff, rebasing onto any new commits first.
+            for i in 1 2 3 4; do
+              git pull --rebase -X theirs origin main || git rebase --abort || true
+              if git push; then break; fi
+              if [ "$i" = 4 ]; then echo "::error::Push failed after 4 tries"; exit 1; fi
+              sleep $((i * 20))
+            done
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
       - if: steps.commit.outputs.changed == 'true'
@@ -48,5 +53,19 @@ jobs:
         with:
           path: .
       - if: steps.commit.outputs.changed == 'true'
-        id: deployment
+        id: deploy1
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.commit.outputs.changed == 'true' && steps.deploy1.outcome == 'failure'
+        name: Wait before deploy retry 1
+        run: sleep 60
+      - if: steps.commit.outputs.changed == 'true' && steps.deploy1.outcome == 'failure'
+        id: deploy2
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.commit.outputs.changed == 'true' && steps.deploy2.outcome == 'failure'
+        name: Wait before deploy retry 2
+        run: sleep 180
+      - if: steps.commit.outputs.changed == 'true' && steps.deploy2.outcome == 'failure'
+        id: deploy3
         uses: actions/deploy-pages@v4

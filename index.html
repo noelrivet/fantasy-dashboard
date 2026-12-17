@@ -1053,9 +1053,13 @@ dash.draw('meta', () => {
   if (!m) { if (u) u.textContent = ''; return; }
   if (u) u.textContent = 'Updated ' + m.updated + ' ·';
   { const ageH = m.league_as_of_iso ? (Date.now() - Date.parse(m.league_as_of_iso)) / 3.6e6 : 0; let sb = document.getElementById('stalebar');
-    if (m.stale || ageH > 26) { if (!sb) { sb = document.createElement('div'); sb.id = 'stalebar'; sb.className = 'stalebar'; const t = document.getElementById('tabs'); if (t) t.before(sb); }
-      const d = ageH >= 48 ? Math.floor(ageH / 24) + ' days' : Math.round(ageH) + ' hours';
-      sb.textContent = '⚠️ Yahoo rosters, free agents and matchup totals were last read ' + m.league_as_of + ' (' + d + ' ago). The morning Yahoo refresh was probably skipped, for example because your computer was off. Stats, injuries and schedules are still current from ESPN.' + (m.stale ? ' This week isn\'t in the saved league data yet, so projections are paused.' : ''); }
+    const statH = m.updated_iso ? (Date.now() - Date.parse(m.updated_iso)) / 3.6e6 : 0;
+    const ago = h => h >= 48 ? Math.floor(h / 24) + ' days' : Math.round(h) + ' hours';
+    const msgs = [];
+    if (statH > 3) msgs.push('⚠️ Stats were last published ' + m.updated + ' (' + ago(statH) + ' ago). The hourly auto-update or the site publish is failing; check the Actions tab on GitHub.');
+    if (m.stale || ageH > 26) msgs.push('⚠️ Yahoo rosters, free agents and matchup totals were last read ' + m.league_as_of + ' (' + ago(ageH) + ' ago). The morning Yahoo refresh was probably skipped, for example because your computer was off.' + (statH > 3 ? '' : ' Stats, injuries and schedules are still current from ESPN.') + (m.stale ? ' This week isn\'t in the saved league data yet, so projections are paused.' : ''));
+    if (msgs.length) { if (!sb) { sb = document.createElement('div'); sb.id = 'stalebar'; sb.className = 'stalebar'; const t = document.getElementById('tabs'); if (t) t.before(sb); }
+      sb.textContent = msgs.join(' '); }
     else if (sb) sb.remove(); }
   if (s) s.textContent = 'stats, injuries and schedule from ESPN · rosters, free agents and matchup totals from Yahoo as of ' + m.league_as_of + (m.est_days && m.est_days.length ? ' plus box scores through ' + m.through : '') + (m.stale ? ' · needs a Yahoo refresh for this week' : '');
 });
