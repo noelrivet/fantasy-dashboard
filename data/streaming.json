@@ -1,15 +1,5 @@
 [
 {
-"date": "2026-12-16",
-"nba_games": 13,
-"your_starters": 10,
-"open_slots": 0,
-"best_streamers": "",
-"verdict": "Full",
-"best_drop": "",
-"drop_note": ""
-},
-{
 "date": "2026-12-17",
 "nba_games": 3,
 "your_starters": 4,
@@ -45,7 +35,7 @@
 "nba_games": 10,
 "your_starters": 8,
 "open_slots": 2,
-"best_streamers": "Dillon Brooks (PHX, waiver), Ace Bailey (UTA), Brayden Burries (MIL)",
+"best_streamers": "Dillon Brooks (PHX, waiver), Brayden Burries (MIL), Ace Bailey (UTA)",
 "verdict": "Small gap",
 "best_drop": "Norman Powell",
 "drop_note": "",
@@ -68,7 +58,7 @@
 "open_slots": 6,
 "best_streamers": "Jared McCain (OKC), Duncan Robinson (DET), Ja'Kobe Walter (TOR)",
 "verdict": "Stream",
-"best_drop": "Scoot Henderson",
+"best_drop": "Domantas Sabonis",
 "drop_note": "",
 "add": "Jared McCain"
 },

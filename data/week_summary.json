@@ -6,14 +6,14 @@
 "now": "2–12–1",
 "games_you": 38.0,
 "games_opp": 39.0,
-"exp_now": 4.2,
-"exp_safe": 4.5,
-"exp_any": 4.5,
+"exp_now": 4.3,
+"exp_safe": 4.6,
+"exp_any": 4.6,
 "games_safe": 38.0,
 "games_any": 38.0,
 "moves_used": 2,
 "move_limit": 15,
-"playoff_odds": 59,
+"playoff_odds": 63,
 "sixth": "Retirement Home",
 "sixth_gap": 0.5,
 "weeks_left": 12,
@@ -21,6 +21,6 @@
 "next_dates": "Dec 21–27",
 "next_games_you": 47.0,
 "next_games_opp": 44.0,
-"next_exp": 9.3
+"next_exp": 9.8
 }
 ]
