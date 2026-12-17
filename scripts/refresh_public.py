@@ -662,10 +662,15 @@ def main():
                 e['next'] = swap_eval(x, y, nxt_days, n9, ZERO, ZERO)
             pairs['%d-%d' % (i, j)] = e
     best = moves[0] if moves else None
+    def pstats(n):
+        q = P[n]['s']
+        return [round(q['pts'], 1), round(q['reb'], 1), round(q['ast'], 1), round(q['st'], 1), round(q['blk'], 1), round(q['tpm'], 1),
+                round(q['fgm'] / q['fga'], 3) if q['fga'] else None, round(q['ftm'] / q['fta'], 3) if q['fta'] else None, round(q['to'], 1), round(q['min'], 1)]
     swaps = dict(cats=[c for c, _ in CATS], weeks=weeks_out, adds_left=left,
-                 adds=[dict(n=x, t=P[x]['team'], pos=P[x]['pos'], w=P[x]['owner'].startswith('W'), start=label(add_start(x), '%a {d}'), inj=P[x]['inj']) for x in adds],
-                 drops=[dict(n=y, t=P[y]['team'], pos=P[y]['pos'], core=y in CORE) for y in ME],
+                 adds=[dict(n=x, t=P[x]['team'], pos=P[x]['pos'], w=P[x]['owner'].startswith('W'), start=label(add_start(x), '%a {d}'), inj=P[x]['inj'], s=pstats(x)) for x in adds],
+                 drops=[dict(n=y, t=P[y]['team'], pos=P[y]['pos'], core=y in CORE, inj=P[y]['inj'], s=pstats(y)) for y in ME],
                  default=[adds.index(best['add']) if best and best['add'] in adds else 0, ME.index(best['drop']) if best and best['drop'] in ME else 0])
+    swaps['stat_cols'] = ['PTS', 'REB', 'AST', 'STL', 'BLK', '3PM', 'FG%', 'FT%', 'TO', 'MIN']
     swaps['pairs'] = pairs
 
     # --- patch player tables (schedule + injury fields)
