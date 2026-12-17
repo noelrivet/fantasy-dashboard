@@ -211,6 +211,7 @@ body { padding: 20px 16px 60px; max-width: 1200px; margin: 0 auto; }
 .sw .bestdrop{display:block;width:100%;box-sizing:border-box;text-align:left;font:inherit;font-size:13px;font-weight:600;margin:0 0 8px;padding:6px 10px;border-radius:8px;border:1px dashed #f0b43c;background:color-mix(in srgb,#f0b43c 12%,transparent);color:var(--color-fg);cursor:pointer}
 .sw .bestdrop.on{border-style:solid;cursor:default;font-weight:500}
 .sw .warns{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 8px}.sw .warn{font-size:12px;font-weight:600;border-radius:999px;padding:2px 9px;background:color-mix(in srgb,var(--color-bad) 12%,transparent);color:var(--color-bad);border:1px solid color-mix(in srgb,var(--color-bad) 40%,transparent);cursor:help}
+.sw .ddpos{flex-wrap:wrap;margin-top:6px}.sw .ddpos button{min-width:34px}
 </style></head><body>
 <script>
 (() => {
@@ -1003,7 +1004,7 @@ dash.draw('wk', () => {
       const dd = E('div', 'dd');
       const b = E('button', 'ddb'); b.type = 'button';
       const lab = E('span'); lab.appendChild(E('span', 'k', k)); lab.appendChild(E('b', null, list[cur].n)); lab.appendChild(E('span', 'pp', list[cur].pos)); b.appendChild(lab); b.appendChild(E('span', 'car', st.open === key ? '▲' : '▼'));
-      b.onclick = (ev) => { ev.stopPropagation(); st.open = st.open === key ? null : key; st.q = ''; dash.draw('swap'); };
+      b.onclick = (ev) => { ev.stopPropagation(); st.open = st.open === key ? null : key; st.q = ''; st.pos = 'All'; dash.draw('swap'); };
       dd.appendChild(b);
       if (st.open === key) {
         const l = E('div', 'ddl'); l.onclick = (ev) => ev.stopPropagation();
@@ -1017,6 +1018,9 @@ dash.draw('wk', () => {
         const so = E('div', 'ddsort'); so.appendChild(E('span', null, 'Sort'));
         for (const [k2, t2] of [['value', isAdd ? 'Best gain' : 'Best to drop'], ['name', 'Name']]) { const bb = E('button', (st.sort || 'value') === k2 ? 'on' : '', t2); bb.type = 'button'; bb.onclick = (ev) => { ev.stopPropagation(); st.sort = k2; dash.draw('swap'); }; so.appendChild(bb); }
         sb.appendChild(so);
+        const pf = E('div', 'ddsort ddpos');
+        for (const k3 of ['All', 'PG', 'SG', 'G', 'SF', 'PF', 'F', 'C']) { const bb = E('button', (st.pos || 'All') === k3 ? 'on' : '', k3); bb.type = 'button'; bb.onclick = (ev) => { ev.stopPropagation(); st.pos = k3; filter(); for (const x of pf.children) x.classList.toggle('on', x.textContent === k3); }; pf.appendChild(bb); }
+        sb.appendChild(pf);
         order.forEach((i) => { const p = list[i];
           const o = E('div', 'ddo' + (i === cur ? ' on' : ''));
           const nm = E('span'); nm.appendChild(E('span', 'pp', p.pos)); nm.appendChild(E('b', null, p.n)); for (const [c, t] of tags(p)) nm.appendChild(E('span', 'tg ' + c, t));
@@ -1034,7 +1038,8 @@ dash.draw('wk', () => {
           st.q = inp.value; const terms = norm(inp.value).split(/\s+/).filter(Boolean); let n = 0;
           for (const [o, p] of rows) {
             const pos = p.pos.toLowerCase().split('/'), hay = norm(p.n + ' ' + p.t);
-            const ok = terms.every((t) => POS.has(t) ? (pos.includes(t) || (t === 'g' && pos.some((x) => x === 'pg' || x === 'sg')) || (t === 'f' && pos.some((x) => x === 'sf' || x === 'pf'))) : hay.includes(t));
+            const pz = (st.pos || 'All').toLowerCase(), posOk = pz === 'all' || pos.includes(pz) || (pz === 'g' && pos.some((x) => x === 'pg' || x === 'sg')) || (pz === 'f' && pos.some((x) => x === 'sf' || x === 'pf'));
+            const ok = posOk && terms.every((t) => POS.has(t) ? (pos.includes(t) || (t === 'g' && pos.some((x) => x === 'pg' || x === 'sg')) || (t === 'f' && pos.some((x) => x === 'sf' || x === 'pf'))) : hay.includes(t));
             o.style.display = ok ? '' : 'none'; if (ok) n++;
           }
           none.style.display = n ? 'none' : '';
