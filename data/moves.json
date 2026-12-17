@@ -1,18 +1,18 @@
 [
 {
-"plan": "Suggested next moves",
+"plan": "Plan A: keeps your trade pieces",
 "step": 1,
 "add": "Jaxson Hayes",
 "drop": "Norman Powell",
 "add_status": "Waiver claim, plays from Fri Dec 18",
 "exp_gain": 0.24,
 "games_gain": 0.0,
-"helps": "REB +13%, BLK +19%, TO +3%",
+"helps": "REB +13%, BLK +19%, TO +4%",
 "team": "UTA",
 "pos": "C"
 },
 {
-"plan": "Suggested next moves",
+"plan": "Plan A: keeps your trade pieces",
 "step": 2,
 "add": "Wendell Carter Jr.",
 "drop": "Jaren Jackson Jr.",
@@ -20,6 +20,30 @@
 "exp_gain": 0.04,
 "games_gain": 0.0,
 "helps": "REB +4%",
+"team": "ORL",
+"pos": "C"
+},
+{
+"plan": "Plan B: best overall",
+"step": 1,
+"add": "Jaxson Hayes",
+"drop": "Norman Powell",
+"add_status": "Waiver claim, plays from Fri Dec 18",
+"exp_gain": 0.24,
+"games_gain": 0.0,
+"helps": "REB +13%, BLK +19%, TO +4%",
+"team": "UTA",
+"pos": "C"
+},
+{
+"plan": "Plan B: best overall",
+"step": 2,
+"add": "Wendell Carter Jr.",
+"drop": "Naz Reid",
+"add_status": "Free agent, plays from Thu Dec 17",
+"exp_gain": 0.04,
+"games_gain": 0.0,
+"helps": "FG% +9%, BLK +5%, TO +5%",
 "team": "ORL",
 "pos": "C"
 }
