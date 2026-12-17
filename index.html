@@ -303,13 +303,13 @@ body { padding: 20px 16px 60px; max-width: 1200px; margin: 0 auto; }
 
 <style>
 header#top{position:relative}header#top .teamname{padding-right:58px}@media(max-width:600px){header#top .teamname{padding-right:42px}}
-.dcat{position:absolute;top:0;right:0;width:52px;height:52px;pointer-events:none}
+.dcat{position:absolute;top:0;right:0;width:64px;height:64px;pointer-events:none}
 .dcat svg{width:100%;height:100%;overflow:visible}
 .dcat .b{transform-origin:30px 60px;animation:cb .6s ease-in-out infinite alternate}
 .dcat .t{transform-origin:44px 44px;animation:ct .3s ease-in-out infinite alternate}
 .dcat .al{transform-origin:20px 34px;animation:ca .6s ease-in-out infinite alternate}
 .dcat .ar{transform-origin:40px 34px;animation:ca .6s ease-in-out infinite alternate-reverse}
-.dcat .sm{animation:cs 1.4s ease-out infinite}@keyframes cs{0%{opacity:0;transform:translateY(2px)}30%{opacity:.9}100%{opacity:0;transform:translateY(-6px)}}
+.dcat .sm{animation:cs 1.6s ease-out infinite}.dcat .s2{animation-delay:.8s}@keyframes cs{0%{opacity:0;transform:translateY(2px)}30%{opacity:.9}100%{opacity:0;transform:translateY(-10px) scale(1.4)}}
 @keyframes cb{from{transform:rotate(-10deg) translateY(0)}to{transform:rotate(10deg) translateY(-3px)}}
 @keyframes ct{from{transform:rotate(-25deg)}to{transform:rotate(20deg)}}
 @keyframes ca{from{transform:rotate(-40deg)}to{transform:rotate(30deg)}}
@@ -318,7 +318,7 @@ header#top{position:relative}header#top .teamname{padding-right:58px}@media(max-
 </style>
 <div class="tt">
   <header id="top">
-<div class="dcat" aria-hidden="true"><svg viewBox="0 0 60 64"><g class="b" stroke="#3a2a22" stroke-width="1.2">
+<div class="dcat" aria-hidden="true"><svg viewBox="0 0 64 64"><g class="b" stroke="#3a2a22" stroke-width="1.2">
 <path class="t" d="M40 50 q14 -2 12 -18" fill="none" stroke="#5a4033" stroke-width="4" stroke-linecap="round"/>
 <ellipse cx="30" cy="46" rx="11" ry="12" fill="#efe3cf"/>
 <ellipse cx="30" cy="49" rx="6" ry="7" fill="#fbf6ec" stroke="none"/>
@@ -332,8 +332,10 @@ header#top{position:relative}header#top .teamname{padding-right:58px}@media(max-
 <circle cx="25.5" cy="22.5" r="2" fill="#5bb4f0" stroke="#2a1d17" stroke-width=".8"/><circle cx="34.5" cy="22.5" r="2" fill="#5bb4f0" stroke="#2a1d17" stroke-width=".8"/>
 <path d="M29 25 h2 l-1 1.2z" fill="#e48a9a" stroke="none"/>
 <path d="M26.5 29.5 q3.5 -2.5 7 0" fill="none" stroke-width="1.3"/>
-<g class="cig"><path d="M33 29 l9 -1.5" stroke="#f4f0e8" stroke-width="1.8" stroke-linecap="round"/><path d="M41 27.7 l1.6 -.3" stroke="#ff7a2e" stroke-width="2" stroke-linecap="round"/>
-<path class="sm" d="M43 26 q-2 -3 0 -5 q2 -2 0 -5" fill="none" stroke="#bbb" stroke-width="1" stroke-linecap="round"/></g>
+<g class="cig"><path d="M47 14 h6 v24 l5 8 a7 7 0 0 1 -6 10 h-6 a7 7 0 0 1 -6 -10 l5 -8z" fill="#6fd3a8" fill-opacity=".55" stroke="#2f9c74" stroke-width="1.3"/>
+<path d="M42 50 h14" stroke="#2f9c74" stroke-width="1"/><path d="M41.5 48 a7 7 0 0 0 6 7 h4 a7 7 0 0 0 6 -7z" fill="#4aa37f" fill-opacity=".6" stroke="none"/>
+<path d="M44 42 l-5 -4" stroke="#2f9c74" stroke-width="2"/><ellipse cx="38.5" cy="37.5" rx="2.2" ry="1.2" fill="#ff7a2e" stroke="none"/>
+<circle class="sm" cx="50" cy="9" r="3.5" fill="#ddd" stroke="none"/><circle class="sm s2" cx="54" cy="4" r="4.5" fill="#ccc" stroke="none"/></g>
 <ellipse cx="24" cy="59" rx="4.5" ry="2.2" fill="#6b4c3b"/><ellipse cx="36" cy="59" rx="4.5" ry="2.2" fill="#6b4c3b"/></g></svg></div>
     <h1 class="teamname"><img class="teamlogo" src="img/team-logo.jpg" alt="The Truth team logo" width="44" height="44">The Truth. · Waiver &amp; trade radar</h1>
     <p class="sub"><span class="updated" id="upd" data-draw="meta"></span><span data-draw="wk" hidden></span> Eurobums League · <span id="src">stats from ESPN, rosters and matchup totals from Yahoo</span> · "2 wks" = last 14 days</p>
