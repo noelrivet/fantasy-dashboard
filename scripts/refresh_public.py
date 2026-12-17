@@ -392,6 +392,24 @@ def last_name(n):
 
 
 # ---------------------------------------------------------------- main
+def league_matchups(st, cur_wk, nxt_wk):
+    """Every team's opponent (and current totals, when read) this week and next, from the league scoreboard in state.
+
+    state/league.json may hold league_matchups = {"<week num>": {"pairs": [[team, team], ...], "totals": {team: {stat: n}}}}.
+    The trade tester uses it to score trades between any two teams; without it only matchups involving you are known.
+    """
+    lm, out = st.get('league_matchups') or {}, {}
+    for key, wk in (('this', cur_wk), ('next', nxt_wk)):
+        m = wk and lm.get(str(wk['num']))
+        if not m:
+            continue
+        opp = {}
+        for a, b in m.get('pairs', []):
+            opp[a], opp[b] = b, a
+        out[key] = dict(opp=opp, totals=m.get('totals', {}) if key == 'this' else {})
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--fixtures')
@@ -812,6 +830,7 @@ def main():
             fields=F, cats=[c for c, _ in CATS], slots=SLOTS, adds_left=left, fills=fills,
             standings={t: '%d-%d-%d' % (w, l, tt) for t, w, l, tt in st['standings']},
             weeks=[dict(key='this', opp=cur_wk['opp'], days=rem, cu=cu, ct=ct)] + ([dict(key='next', opp=nxt_wk['opp'], days=nxt_days, cu=ZERO, ct=ZERO)] if nxt_wk else []),
+            matchups=league_matchups(st, cur_wk, nxt_wk),
             sched={d: sorted(S.get(d, {})) for d in dlist},
             players={n: dict(o=P[n]['owner'] if n in R else 'FA', t=P[n]['team'], pos=P[n]['pos'], inj=P[n]['inj'], ret=P[n].get('ret'), start=P[n].get('start'),
                              s=[round(P[n]['s'][f], 3) for f in F], z=zval(n), zc=zcat(n), gp=(P[n].get('gl') or {}).get('gp'), hot=hot(n), ps=pstats(n))
