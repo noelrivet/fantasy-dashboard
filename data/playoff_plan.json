@@ -1,0 +1,2298 @@
+{
+ "light": [
+  "2027-03-15",
+  "2027-03-19",
+  "2027-03-20",
+  "2027-03-21",
+  "2027-03-23",
+  "2027-03-25",
+  "2027-03-26",
+  "2027-03-27",
+  "2027-03-30",
+  "2027-04-01",
+  "2027-04-03"
+ ],
+ "generated": "2026-12-17T20:01",
+ "deadline": "2027-03-04",
+ "weeks": [
+  {
+   "num": 20,
+   "start": "2027-03-15",
+   "end": "2027-03-21",
+   "label": "Round 1",
+   "days": [
+    "2027-03-15",
+    "2027-03-16",
+    "2027-03-17",
+    "2027-03-18",
+    "2027-03-19",
+    "2027-03-20",
+    "2027-03-21"
+   ]
+  },
+  {
+   "num": 21,
+   "start": "2027-03-22",
+   "end": "2027-03-28",
+   "label": "Semifinal",
+   "days": [
+    "2027-03-22",
+    "2027-03-23",
+    "2027-03-24",
+    "2027-03-25",
+    "2027-03-26",
+    "2027-03-27",
+    "2027-03-28"
+   ]
+  },
+  {
+   "num": 22,
+   "start": "2027-03-29",
+   "end": "2027-04-04",
+   "label": "Final",
+   "days": [
+    "2027-03-29",
+    "2027-03-30",
+    "2027-03-31",
+    "2027-04-01",
+    "2027-04-02",
+    "2027-04-03",
+    "2027-04-04"
+   ]
+  }
+ ],
+ "days": [
+  "2027-03-15",
+  "2027-03-16",
+  "2027-03-17",
+  "2027-03-18",
+  "2027-03-19",
+  "2027-03-20",
+  "2027-03-21",
+  "2027-03-22",
+  "2027-03-23",
+  "2027-03-24",
+  "2027-03-25",
+  "2027-03-26",
+  "2027-03-27",
+  "2027-03-28",
+  "2027-03-29",
+  "2027-03-30",
+  "2027-03-31",
+  "2027-04-01",
+  "2027-04-02",
+  "2027-04-03",
+  "2027-04-04"
+ ],
+ "nights": [
+  {
+   "teams": [
+    "ATL",
+    "BKN",
+    "CHI",
+    "DAL",
+    "IND",
+    "MEM",
+    "ORL",
+    "PHI",
+    "PHX",
+    "TOR"
+   ],
+   "d": "2027-03-15",
+   "dow": "Mo",
+   "dn": 15,
+   "nba": 5,
+   "playing": 8,
+   "start": 8,
+   "empty": 2,
+   "sit": []
+  },
+  {
+   "teams": [
+    "BOS",
+    "CHA",
+    "CLE",
+    "DEN",
+    "DET",
+    "GSW",
+    "HOU",
+    "IND",
+    "LAC",
+    "LAL",
+    "MIL",
+    "MIN",
+    "NOP",
+    "NYK",
+    "OKC",
+    "ORL",
+    "POR",
+    "SAC",
+    "SAS",
+    "WAS"
+   ],
+   "d": "2027-03-16",
+   "dow": "Tu",
+   "dn": 16,
+   "nba": 10,
+   "playing": 7,
+   "start": 7,
+   "empty": 3,
+   "sit": []
+  },
+  {
+   "teams": [
+    "ATL",
+    "BKN",
+    "CHI",
+    "DAL",
+    "GSW",
+    "HOU",
+    "LAL",
+    "MEM",
+    "MIA",
+    "NYK",
+    "OKC",
+    "PHI",
+    "PHX",
+    "POR",
+    "SAC",
+    "UTA"
+   ],
+   "d": "2027-03-17",
+   "dow": "We",
+   "dn": 17,
+   "nba": 8,
+   "playing": 8,
+   "start": 8,
+   "empty": 2,
+   "sit": []
+  },
+  {
+   "teams": [
+    "BKN",
+    "BOS",
+    "CHA",
+    "CLE",
+    "DEN",
+    "DET",
+    "IND",
+    "LAC",
+    "MEM",
+    "MIL",
+    "MIN",
+    "NOP",
+    "ORL",
+    "PHI",
+    "SAS",
+    "TOR",
+    "UTA",
+    "WAS"
+   ],
+   "d": "2027-03-18",
+   "dow": "Th",
+   "dn": 18,
+   "nba": 9,
+   "playing": 10,
+   "start": 10,
+   "empty": 0,
+   "sit": []
+  },
+  {
+   "teams": [
+    "ATL",
+    "DAL",
+    "GSW",
+    "HOU",
+    "LAL",
+    "MIA",
+    "NOP",
+    "PHX",
+    "POR",
+    "SAC",
+    "SAS",
+    "TOR"
+   ],
+   "d": "2027-03-19",
+   "dow": "Fr",
+   "dn": 19,
+   "nba": 6,
+   "playing": 4,
+   "start": 4,
+   "empty": 6,
+   "sit": []
+  },
+  {
+   "teams": [
+    "ATL",
+    "CHA",
+    "CHI",
+    "CLE",
+    "DEN",
+    "DET",
+    "IND",
+    "LAC",
+    "MEM",
+    "MIL",
+    "NYK",
+    "OKC",
+    "ORL",
+    "WAS"
+   ],
+   "d": "2027-03-20",
+   "dow": "Sa",
+   "dn": 20,
+   "nba": 7,
+   "playing": 7,
+   "start": 7,
+   "empty": 3,
+   "sit": []
+  },
+  {
+   "teams": [
+    "BKN",
+    "BOS",
+    "DAL",
+    "DEN",
+    "LAL",
+    "MIA",
+    "NOP",
+    "PHI",
+    "PHX",
+    "POR",
+    "SAC",
+    "SAS",
+    "TOR",
+    "UTA"
+   ],
+   "d": "2027-03-21",
+   "dow": "Su",
+   "dn": 21,
+   "nba": 7,
+   "playing": 7,
+   "start": 7,
+   "empty": 3,
+   "sit": []
+  },
+  {
+   "teams": [
+    "ATL",
+    "CHA",
+    "CHI",
+    "CLE",
+    "DAL",
+    "DET",
+    "GSW",
+    "HOU",
+    "IND",
+    "LAC",
+    "MEM",
+    "MIL",
+    "MIN",
+    "ORL",
+    "SAC",
+    "WAS"
+   ],
+   "d": "2027-03-22",
+   "dow": "Mo",
+   "dn": 22,
+   "nba": 8,
+   "playing": 10,
+   "start": 10,
+   "empty": 0,
+   "sit": []
+  },
+  {
+   "teams": [
+    "BKN",
+    "BOS",
+    "LAL",
+    "MIA",
+    "NOP",
+    "NYK",
+    "OKC",
+    "PHI",
+    "PHX",
+    "POR",
+    "TOR",
+    "UTA"
+   ],
+   "d": "2027-03-23",
+   "dow": "Tu",
+   "dn": 23,
+   "nba": 6,
+   "playing": 5,
+   "start": 5,
+   "empty": 5,
+   "sit": []
+  },
+  {
+   "teams": [
+    "ATL",
+    "BOS",
+    "CHA",
+    "CHI",
+    "DAL",
+    "DEN",
+    "DET",
+    "GSW",
+    "HOU",
+    "IND",
+    "LAC",
+    "MEM",
+    "MIL",
+    "MIN",
+    "NYK",
+    "OKC",
+    "ORL",
+    "PHI",
+    "PHX",
+    "SAC",
+    "SAS",
+    "WAS"
+   ],
+   "d": "2027-03-24",
+   "dow": "We",
+   "dn": 24,
+   "nba": 11,
+   "playing": 11,
+   "start": 10,
+   "empty": 0,
+   "sit": [
+    "Naz Reid"
+   ]
+  },
+  {
+   "teams": [
+    "BKN",
+    "CHI",
+    "CLE",
+    "DEN",
+    "DET",
+    "GSW",
+    "HOU",
+    "IND",
+    "LAL",
+    "MEM",
+    "MIA",
+    "SAS",
+    "TOR",
+    "UTA"
+   ],
+   "d": "2027-03-25",
+   "dow": "Th",
+   "dn": 25,
+   "nba": 7,
+   "playing": 8,
+   "start": 8,
+   "empty": 2,
+   "sit": []
+  },
+  {
+   "teams": [
+    "CHA",
+    "DAL",
+    "LAC",
+    "MIL",
+    "MIN",
+    "NOP",
+    "NYK",
+    "OKC",
+    "ORL",
+    "PHI",
+    "PHX",
+    "POR"
+   ],
+   "d": "2027-03-26",
+   "dow": "Fr",
+   "dn": 26,
+   "nba": 6,
+   "playing": 5,
+   "start": 5,
+   "empty": 5,
+   "sit": []
+  },
+  {
+   "teams": [
+    "ATL",
+    "BOS",
+    "CHI",
+    "DET",
+    "GSW",
+    "LAC",
+    "MIA",
+    "MIL",
+    "POR",
+    "SAC",
+    "SAS",
+    "TOR",
+    "UTA",
+    "WAS"
+   ],
+   "d": "2027-03-27",
+   "dow": "Sa",
+   "dn": 27,
+   "nba": 7,
+   "playing": 8,
+   "start": 8,
+   "empty": 2,
+   "sit": []
+  },
+  {
+   "teams": [
+    "BKN",
+    "BOS",
+    "CHA",
+    "DAL",
+    "DEN",
+    "HOU",
+    "LAL",
+    "MEM",
+    "MIN",
+    "NOP",
+    "NYK",
+    "OKC",
+    "ORL",
+    "PHI",
+    "PHX",
+    "TOR",
+    "UTA",
+    "WAS"
+   ],
+   "d": "2027-03-28",
+   "dow": "Su",
+   "dn": 28,
+   "nba": 9,
+   "playing": 9,
+   "start": 9,
+   "empty": 1,
+   "sit": []
+  },
+  {
+   "teams": [
+    "ATL",
+    "BKN",
+    "CHI",
+    "CLE",
+    "DAL",
+    "DEN",
+    "DET",
+    "GSW",
+    "IND",
+    "LAC",
+    "MIA",
+    "MIL",
+    "MIN",
+    "PHX",
+    "SAC",
+    "SAS"
+   ],
+   "d": "2027-03-29",
+   "dow": "Mo",
+   "dn": 29,
+   "nba": 8,
+   "playing": 9,
+   "start": 9,
+   "empty": 1,
+   "sit": []
+  },
+  {
+   "teams": [
+    "BOS",
+    "CHA",
+    "HOU",
+    "IND",
+    "LAL",
+    "MEM",
+    "MIA",
+    "NYK",
+    "OKC",
+    "ORL",
+    "POR",
+    "UTA"
+   ],
+   "d": "2027-03-30",
+   "dow": "Tu",
+   "dn": 30,
+   "nba": 6,
+   "playing": 5,
+   "start": 5,
+   "empty": 5,
+   "sit": []
+  },
+  {
+   "teams": [
+    "ATL",
+    "BKN",
+    "CHI",
+    "CLE",
+    "DAL",
+    "DEN",
+    "DET",
+    "GSW",
+    "HOU",
+    "LAC",
+    "MIL",
+    "MIN",
+    "NOP",
+    "PHI",
+    "PHX",
+    "POR",
+    "SAC",
+    "SAS",
+    "TOR",
+    "WAS"
+   ],
+   "d": "2027-03-31",
+   "dow": "We",
+   "dn": 31,
+   "nba": 10,
+   "playing": 10,
+   "start": 10,
+   "empty": 0,
+   "sit": []
+  },
+  {
+   "teams": [
+    "BOS",
+    "CHA",
+    "CLE",
+    "IND",
+    "LAL",
+    "NYK",
+    "OKC",
+    "ORL"
+   ],
+   "d": "2027-04-01",
+   "dow": "Th",
+   "dn": 1,
+   "nba": 4,
+   "playing": 3,
+   "start": 3,
+   "empty": 7,
+   "sit": []
+  },
+  {
+   "teams": [
+    "ATL",
+    "BKN",
+    "BOS",
+    "CHA",
+    "CHI",
+    "DAL",
+    "DEN",
+    "DET",
+    "GSW",
+    "HOU",
+    "LAC",
+    "MEM",
+    "MIA",
+    "MIL",
+    "MIN",
+    "NYK",
+    "PHI",
+    "PHX",
+    "POR",
+    "SAC",
+    "SAS",
+    "TOR",
+    "UTA",
+    "WAS"
+   ],
+   "d": "2027-04-02",
+   "dow": "Fr",
+   "dn": 2,
+   "nba": 12,
+   "playing": 13,
+   "start": 10,
+   "empty": 0,
+   "sit": [
+    "Domantas Sabonis",
+    "Jaren Jackson Jr.",
+    "Naz Reid"
+   ]
+  },
+  {
+   "teams": [
+    "NOP",
+    "OKC",
+    "ORL",
+    "WAS"
+   ],
+   "d": "2027-04-03",
+   "dow": "Sa",
+   "dn": 3,
+   "nba": 2,
+   "playing": 2,
+   "start": 2,
+   "empty": 8,
+   "sit": []
+  },
+  {
+   "teams": [
+    "ATL",
+    "BKN",
+    "BOS",
+    "CHA",
+    "CHI",
+    "CLE",
+    "DAL",
+    "DEN",
+    "DET",
+    "GSW",
+    "HOU",
+    "IND",
+    "LAC",
+    "LAL",
+    "MEM",
+    "MIA",
+    "MIL",
+    "MIN",
+    "NYK",
+    "PHI",
+    "PHX",
+    "POR",
+    "SAC",
+    "SAS",
+    "TOR",
+    "UTA"
+   ],
+   "d": "2027-04-04",
+   "dow": "Su",
+   "dn": 4,
+   "nba": 13,
+   "playing": 13,
+   "start": 10,
+   "empty": 0,
+   "sit": [
+    "Domantas Sabonis",
+    "Jaren Jackson Jr.",
+    "Naz Reid"
+   ]
+  }
+ ],
+ "players": [
+  {
+   "name": "Cooper Flagg",
+   "team": "DAL",
+   "pos": "SG/SF/PF",
+   "z": 15.43,
+   "tag": "core",
+   "cells": [
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S"
+   ],
+   "opp": [
+    "vs ATL",
+    "",
+    "@ OKC",
+    "",
+    "@ SAS",
+    "",
+    "@ LAL",
+    "@ LAC",
+    "",
+    "@ MIN",
+    "",
+    "vs NOP",
+    "",
+    "@ WAS",
+    "@ MIL",
+    "",
+    "vs DEN",
+    "",
+    "vs SAC",
+    "",
+    "vs MIN"
+   ],
+   "wk": [
+    4,
+    4,
+    4
+   ],
+   "starts": [
+    4,
+    4,
+    4
+   ],
+   "b2b": 2,
+   "hs": "img/10468.webp"
+  },
+  {
+   "name": "Anthony Edwards",
+   "team": "MIN",
+   "pos": "PG/SG",
+   "z": 10.61,
+   "tag": "core",
+   "cells": [
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S"
+   ],
+   "opp": [
+    "",
+    "@ NOP",
+    "",
+    "@ UTA",
+    "",
+    "",
+    "",
+    "vs DET",
+    "",
+    "vs DAL",
+    "",
+    "vs ORL",
+    "",
+    "vs OKC",
+    "@ ATL",
+    "",
+    "vs SAC",
+    "",
+    "vs GSW",
+    "",
+    "@ DAL"
+   ],
+   "wk": [
+    2,
+    4,
+    4
+   ],
+   "starts": [
+    2,
+    4,
+    4
+   ],
+   "b2b": 1,
+   "hs": "img/6355.webp"
+  },
+  {
+   "name": "Bam Adebayo",
+   "team": "MIA",
+   "pos": "PF/C",
+   "z": 6.91,
+   "tag": "core",
+   "cells": [
+    "",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "S",
+    "",
+    "",
+    "S",
+    "",
+    "S"
+   ],
+   "opp": [
+    "",
+    "",
+    "@ POR",
+    "",
+    "@ PHX",
+    "",
+    "vs DEN",
+    "",
+    "vs LAL",
+    "",
+    "vs UTA",
+    "",
+    "vs BOS",
+    "",
+    "@ CLE",
+    "@ CHA",
+    "",
+    "",
+    "@ BOS",
+    "",
+    "@ DET"
+   ],
+   "wk": [
+    3,
+    3,
+    4
+   ],
+   "starts": [
+    3,
+    3,
+    4
+   ],
+   "b2b": 1,
+   "hs": "img/5827.webp"
+  },
+  {
+   "name": "Ausar Thompson",
+   "team": "DET",
+   "pos": "SG/SF/PF",
+   "z": 6.16,
+   "tag": "core",
+   "cells": [
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S"
+   ],
+   "opp": [
+    "",
+    "@ IND",
+    "",
+    "@ MIL",
+    "",
+    "vs CHA",
+    "",
+    "@ MIN",
+    "",
+    "@ CHA",
+    "vs HOU",
+    "",
+    "vs SAS",
+    "",
+    "vs LAC",
+    "",
+    "vs TOR",
+    "",
+    "@ CHI",
+    "",
+    "vs MIA"
+   ],
+   "wk": [
+    3,
+    4,
+    4
+   ],
+   "starts": [
+    3,
+    4,
+    4
+   ],
+   "b2b": 1,
+   "hs": "img/10096.webp"
+  },
+  {
+   "name": "Joel Embiid",
+   "team": "PHI",
+   "pos": "C",
+   "z": 5.12,
+   "tag": "core",
+   "cells": [
+    "S",
+    "",
+    "S",
+    "S",
+    "",
+    "",
+    "S",
+    "",
+    "S",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S"
+   ],
+   "opp": [
+    "vs TOR",
+    "",
+    "vs CHI",
+    "@ WAS",
+    "",
+    "",
+    "vs SAS",
+    "",
+    "@ UTA",
+    "@ GSW",
+    "",
+    "@ POR",
+    "",
+    "@ DEN",
+    "",
+    "",
+    "vs GSW",
+    "",
+    "@ WAS",
+    "",
+    "vs ATL"
+   ],
+   "wk": [
+    4,
+    4,
+    3
+   ],
+   "starts": [
+    4,
+    4,
+    3
+   ],
+   "b2b": 2,
+   "hs": "img/5294.webp"
+  },
+  {
+   "name": "Desmond Bane",
+   "team": "ORL",
+   "pos": "SG/SF",
+   "z": 3.88,
+   "tag": "core",
+   "cells": [
+    "S",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    ""
+   ],
+   "opp": [
+    "@ CHI",
+    "@ MIL",
+    "",
+    "@ BOS",
+    "",
+    "vs DEN",
+    "",
+    "vs IND",
+    "",
+    "@ CHI",
+    "",
+    "@ MIN",
+    "",
+    "vs NYK",
+    "",
+    "vs NYK",
+    "",
+    "@ IND",
+    "",
+    "vs WAS",
+    ""
+   ],
+   "wk": [
+    4,
+    4,
+    3
+   ],
+   "starts": [
+    4,
+    4,
+    3
+   ],
+   "b2b": 1,
+   "hs": "img/6422.webp"
+  },
+  {
+   "name": "Kelly Oubre Jr.",
+   "team": "IND",
+   "pos": "SF/PF",
+   "z": 0.14,
+   "tag": "hold",
+   "cells": [
+    "S",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "S",
+    "",
+    "",
+    "",
+    "S",
+    "S",
+    "",
+    "S",
+    "",
+    "",
+    "S"
+   ],
+   "opp": [
+    "@ BKN",
+    "vs DET",
+    "",
+    "vs TOR",
+    "",
+    "@ MIL",
+    "",
+    "@ ORL",
+    "",
+    "vs MEM",
+    "vs SAS",
+    "",
+    "",
+    "",
+    "@ CHI",
+    "vs BOS",
+    "",
+    "vs ORL",
+    "",
+    "",
+    "@ TOR"
+   ],
+   "wk": [
+    4,
+    3,
+    4
+   ],
+   "starts": [
+    4,
+    3,
+    4
+   ],
+   "b2b": 3,
+   "hs": "img/5475.webp"
+  },
+  {
+   "name": "Trey Murphy III",
+   "team": "BKN",
+   "pos": "SG/SF",
+   "z": 0.07,
+   "tag": "hold",
+   "cells": [
+    "S",
+    "",
+    "S",
+    "S",
+    "",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "",
+    "S",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S"
+   ],
+   "opp": [
+    "vs IND",
+    "",
+    "@ HOU",
+    "@ SAS",
+    "",
+    "",
+    "vs SAC",
+    "",
+    "vs BOS",
+    "",
+    "vs DEN",
+    "",
+    "",
+    "vs MEM",
+    "vs GSW",
+    "",
+    "vs CLE",
+    "",
+    "vs NYK",
+    "",
+    "@ MIL"
+   ],
+   "wk": [
+    4,
+    3,
+    4
+   ],
+   "starts": [
+    4,
+    3,
+    4
+   ],
+   "b2b": 2,
+   "hs": "img/6559.webp"
+  },
+  {
+   "name": "AJ Dybantsa",
+   "team": "WAS",
+   "pos": "SF",
+   "z": -0.91,
+   "tag": "trade",
+   "cells": [
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "",
+    "S",
+    "S",
+    "",
+    "",
+    "S",
+    "",
+    "S",
+    "S",
+    ""
+   ],
+   "opp": [
+    "",
+    "vs NYK",
+    "",
+    "vs PHI",
+    "",
+    "@ NYK",
+    "",
+    "@ MIL",
+    "",
+    "vs DEN",
+    "",
+    "",
+    "vs GSW",
+    "vs DAL",
+    "",
+    "",
+    "vs CHI",
+    "",
+    "vs PHI",
+    "@ ORL",
+    ""
+   ],
+   "wk": [
+    3,
+    4,
+    3
+   ],
+   "starts": [
+    3,
+    4,
+    3
+   ],
+   "b2b": 2,
+   "hs": "img/10599.webp"
+  },
+  {
+   "name": "Norman Powell",
+   "team": "CHI",
+   "pos": "SG/SF",
+   "z": -2.41,
+   "tag": "hold",
+   "cells": [
+    "S",
+    "",
+    "S",
+    "",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S"
+   ],
+   "opp": [
+    "vs ORL",
+    "",
+    "@ PHI",
+    "",
+    "",
+    "@ CLE",
+    "",
+    "vs SAC",
+    "",
+    "vs ORL",
+    "@ MEM",
+    "",
+    "vs LAC",
+    "",
+    "vs IND",
+    "",
+    "@ WAS",
+    "",
+    "vs DET",
+    "",
+    "@ HOU"
+   ],
+   "wk": [
+    3,
+    4,
+    4
+   ],
+   "starts": [
+    3,
+    4,
+    4
+   ],
+   "b2b": 1,
+   "hs": "img/5506.webp"
+  },
+  {
+   "name": "Immanuel Quickley",
+   "team": "TOR",
+   "pos": "PG/SG",
+   "z": -2.6,
+   "tag": "hold",
+   "cells": [
+    "S",
+    "",
+    "",
+    "S",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "S",
+    "",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S"
+   ],
+   "opp": [
+    "@ PHI",
+    "",
+    "",
+    "@ IND",
+    "vs SAC",
+    "",
+    "@ UTA",
+    "",
+    "@ POR",
+    "",
+    "@ GSW",
+    "",
+    "@ SAC",
+    "@ PHX",
+    "",
+    "",
+    "@ DET",
+    "",
+    "vs ATL",
+    "",
+    "vs IND"
+   ],
+   "wk": [
+    4,
+    4,
+    3
+   ],
+   "starts": [
+    4,
+    4,
+    3
+   ],
+   "b2b": 2,
+   "hs": "img/6417.webp"
+  },
+  {
+   "name": "Matas Buzelis",
+   "team": "CHI",
+   "pos": "SF/PF",
+   "z": -3.25,
+   "tag": "trade",
+   "cells": [
+    "S",
+    "",
+    "S",
+    "",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S"
+   ],
+   "opp": [
+    "vs ORL",
+    "",
+    "@ PHI",
+    "",
+    "",
+    "@ CLE",
+    "",
+    "vs SAC",
+    "",
+    "vs ORL",
+    "@ MEM",
+    "",
+    "vs LAC",
+    "",
+    "vs IND",
+    "",
+    "@ WAS",
+    "",
+    "vs DET",
+    "",
+    "@ HOU"
+   ],
+   "wk": [
+    3,
+    4,
+    4
+   ],
+   "starts": [
+    3,
+    4,
+    4
+   ],
+   "b2b": 1,
+   "hs": "img/10265.webp"
+  },
+  {
+   "name": "Domantas Sabonis",
+   "team": "SAC",
+   "pos": "PF/C",
+   "z": -3.5,
+   "tag": "hold",
+   "cells": [
+    "",
+    "S",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "S",
+    "",
+    "S",
+    "",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "B",
+    "",
+    "B"
+   ],
+   "opp": [
+    "",
+    "@ BOS",
+    "@ NYK",
+    "",
+    "@ TOR",
+    "",
+    "@ BKN",
+    "@ CHI",
+    "",
+    "vs ATL",
+    "",
+    "",
+    "vs TOR",
+    "",
+    "vs DEN",
+    "",
+    "@ MIN",
+    "",
+    "@ DAL",
+    "",
+    "vs GSW"
+   ],
+   "wk": [
+    4,
+    3,
+    4
+   ],
+   "starts": [
+    4,
+    3,
+    2
+   ],
+   "b2b": 2,
+   "hs": "img/5642.webp"
+  },
+  {
+   "name": "Jaren Jackson Jr.",
+   "team": "UTA",
+   "pos": "PF/C",
+   "z": -4.25,
+   "tag": "hold",
+   "cells": [
+    "",
+    "",
+    "S",
+    "S",
+    "",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "S",
+    "",
+    "S",
+    "",
+    "",
+    "B",
+    "",
+    "B"
+   ],
+   "opp": [
+    "",
+    "",
+    "vs ATL",
+    "vs MIN",
+    "",
+    "",
+    "vs TOR",
+    "",
+    "vs PHI",
+    "",
+    "@ MIA",
+    "",
+    "@ ATL",
+    "@ CHA",
+    "",
+    "vs OKC",
+    "",
+    "",
+    "@ POR",
+    "",
+    "vs POR"
+   ],
+   "wk": [
+    3,
+    4,
+    3
+   ],
+   "starts": [
+    3,
+    4,
+    1
+   ],
+   "b2b": 2,
+   "hs": "img/6015.webp"
+  },
+  {
+   "name": "Naz Reid",
+   "team": "CHA",
+   "pos": "PF/C",
+   "z": -4.33,
+   "tag": "trade",
+   "cells": [
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "B",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "B",
+    "",
+    "B"
+   ],
+   "opp": [
+    "",
+    "@ OKC",
+    "",
+    "@ NOP",
+    "",
+    "@ DET",
+    "",
+    "@ MEM",
+    "",
+    "vs DET",
+    "",
+    "vs NYK",
+    "",
+    "vs UTA",
+    "",
+    "vs MIA",
+    "",
+    "@ NYK",
+    "@ MIL",
+    "",
+    "@ CLE"
+   ],
+   "wk": [
+    3,
+    4,
+    4
+   ],
+   "starts": [
+    3,
+    3,
+    2
+   ],
+   "b2b": 1,
+   "hs": "img/6253.webp"
+  }
+ ],
+ "league": [
+  {
+   "team": "Panathinaikos B.C.",
+   "me": false,
+   "weeks": [
+    49,
+    53,
+    53
+   ],
+   "games": [
+    51,
+    58,
+    54
+   ],
+   "rank": [
+    5,
+    3,
+    1
+   ]
+  },
+  {
+   "team": "Extra chromosome strength",
+   "me": false,
+   "weeks": [
+    52,
+    54,
+    49
+   ],
+   "games": [
+    53,
+    56,
+    54
+   ],
+   "rank": [
+    2,
+    2,
+    4
+   ]
+  },
+  {
+   "team": "The Truth.",
+   "me": true,
+   "weeks": [
+    51,
+    55,
+    49
+   ],
+   "games": [
+    51,
+    56,
+    55
+   ],
+   "rank": [
+    3,
+    1,
+    5
+   ]
+  },
+  {
+   "team": "Luka & Bums Co.",
+   "me": false,
+   "weeks": [
+    56,
+    49,
+    50
+   ],
+   "games": [
+    58,
+    49,
+    56
+   ],
+   "rank": [
+    1,
+    7,
+    3
+   ]
+  },
+  {
+   "team": "Kobe wagyu w/ side of curry",
+   "me": false,
+   "weeks": [
+    49,
+    53,
+    47
+   ],
+   "games": [
+    50,
+    54,
+    55
+   ],
+   "rank": [
+    6,
+    4,
+    7
+   ]
+  },
+  {
+   "team": "Retirement Home",
+   "me": false,
+   "weeks": [
+    51,
+    53,
+    45
+   ],
+   "games": [
+    52,
+    56,
+    52
+   ],
+   "rank": [
+    4,
+    5,
+    8
+   ]
+  },
+  {
+   "team": "Growling Carpetbaggers",
+   "me": false,
+   "weeks": [
+    47,
+    49,
+    51
+   ],
+   "games": [
+    49,
+    51,
+    59
+   ],
+   "rank": [
+    8,
+    8,
+    2
+   ]
+  },
+  {
+   "team": "LaOne Seed",
+   "me": false,
+   "weeks": [
+    47,
+    52,
+    47
+   ],
+   "games": [
+    50,
+    52,
+    55
+   ],
+   "rank": [
+    7,
+    6,
+    6
+   ]
+  }
+ ],
+ "nba": [
+  {
+   "t": "PHX",
+   "wk": [
+    4,
+    4,
+    4
+   ],
+   "light": 5
+  },
+  {
+   "t": "DAL",
+   "wk": [
+    4,
+    4,
+    4
+   ],
+   "light": 4
+  },
+  {
+   "t": "ORL",
+   "wk": [
+    4,
+    4,
+    3
+   ],
+   "light": 6
+  },
+  {
+   "t": "POR",
+   "wk": [
+    4,
+    3,
+    4
+   ],
+   "light": 6
+  },
+  {
+   "t": "TOR",
+   "wk": [
+    4,
+    4,
+    3
+   ],
+   "light": 6
+  },
+  {
+   "t": "BOS",
+   "wk": [
+    3,
+    4,
+    4
+   ],
+   "light": 5
+  },
+  {
+   "t": "IND",
+   "wk": [
+    4,
+    3,
+    4
+   ],
+   "light": 5
+  },
+  {
+   "t": "NYK",
+   "wk": [
+    3,
+    4,
+    4
+   ],
+   "light": 5
+  },
+  {
+   "t": "ATL",
+   "wk": [
+    4,
+    3,
+    4
+   ],
+   "light": 4
+  },
+  {
+   "t": "BKN",
+   "wk": [
+    4,
+    3,
+    4
+   ],
+   "light": 4
+  },
+  {
+   "t": "CHA",
+   "wk": [
+    3,
+    4,
+    4
+   ],
+   "light": 4
+  },
+  {
+   "t": "CHI",
+   "wk": [
+    3,
+    4,
+    4
+   ],
+   "light": 4
+  },
+  {
+   "t": "MEM",
+   "wk": [
+    4,
+    4,
+    3
+   ],
+   "light": 4
+  },
+  {
+   "t": "PHI",
+   "wk": [
+    4,
+    4,
+    3
+   ],
+   "light": 4
+  },
+  {
+   "t": "SAS",
+   "wk": [
+    4,
+    3,
+    4
+   ],
+   "light": 4
+  },
+  {
+   "t": "DEN",
+   "wk": [
+    4,
+    3,
+    4
+   ],
+   "light": 3
+  },
+  {
+   "t": "DET",
+   "wk": [
+    3,
+    4,
+    4
+   ],
+   "light": 3
+  },
+  {
+   "t": "GSW",
+   "wk": [
+    3,
+    4,
+    4
+   ],
+   "light": 3
+  },
+  {
+   "t": "HOU",
+   "wk": [
+    3,
+    4,
+    4
+   ],
+   "light": 3
+  },
+  {
+   "t": "LAC",
+   "wk": [
+    3,
+    4,
+    4
+   ],
+   "light": 3
+  },
+  {
+   "t": "MIL",
+   "wk": [
+    3,
+    4,
+    4
+   ],
+   "light": 3
+  },
+  {
+   "t": "SAC",
+   "wk": [
+    4,
+    3,
+    4
+   ],
+   "light": 3
+  },
+  {
+   "t": "LAL",
+   "wk": [
+    4,
+    3,
+    3
+   ],
+   "light": 6
+  },
+  {
+   "t": "MIA",
+   "wk": [
+    3,
+    3,
+    4
+   ],
+   "light": 6
+  },
+  {
+   "t": "OKC",
+   "wk": [
+    3,
+    4,
+    3
+   ],
+   "light": 6
+  },
+  {
+   "t": "UTA",
+   "wk": [
+    3,
+    4,
+    3
+   ],
+   "light": 5
+  },
+  {
+   "t": "WAS",
+   "wk": [
+    3,
+    4,
+    3
+   ],
+   "light": 3
+  },
+  {
+   "t": "MIN",
+   "wk": [
+    2,
+    4,
+    4
+   ],
+   "light": 1
+  },
+  {
+   "t": "NOP",
+   "wk": [
+    4,
+    3,
+    2
+   ],
+   "light": 5
+  },
+  {
+   "t": "CLE",
+   "wk": [
+    3,
+    2,
+    4
+   ],
+   "light": 3
+  }
+ ],
+ "trades": [
+  {
+   "kind": "1for1",
+   "give": [
+    "AJ Dybantsa"
+   ],
+   "get": "Anthony Black",
+   "owner": "Luka & Bums Co.",
+   "starts": 2,
+   "dw": [
+    1,
+    0,
+    1
+   ],
+   "gain": 5.2,
+   "tq": "ORL",
+   "posq": "PG/SG/SF",
+   "zq": -0.95,
+   "wq": [
+    4,
+    4,
+    3
+   ],
+   "zg": [
+    -0.91
+   ],
+   "tg": [
+    "WAS"
+   ],
+   "tags": [
+    "trade"
+   ],
+   "plus": [
+    "STL",
+    "3P%",
+    "AST"
+   ],
+   "minus": [
+    "DD",
+    "REB"
+   ],
+   "hs": null,
+   "hsg": [
+    "img/10599.webp"
+   ]
+  },
+  {
+   "kind": "1for1",
+   "give": [
+    "Naz Reid"
+   ],
+   "get": "Isaiah Hartenstein",
+   "owner": "Growling Carpetbaggers",
+   "starts": 1,
+   "dw": [
+    0,
+    0,
+    1
+   ],
+   "gain": 7.0,
+   "tq": "OKC",
+   "posq": "C",
+   "zq": -3.63,
+   "wq": [
+    3,
+    4,
+    3
+   ],
+   "zg": [
+    -4.33
+   ],
+   "tg": [
+    "CHA"
+   ],
+   "tags": [
+    "trade"
+   ],
+   "plus": [
+    "FG%",
+    "TO",
+    "BLK"
+   ],
+   "minus": [
+    "3PM",
+    "PTS"
+   ],
+   "hs": null,
+   "hsg": [
+    "img/6253.webp"
+   ]
+  },
+  {
+   "kind": "2for1",
+   "give": [
+    "Norman Powell",
+    "Naz Reid"
+   ],
+   "get": "Miles Bridges",
+   "owner": "Extra chromosome strength",
+   "starts": 10,
+   "streams": [
+    7,
+    6,
+    4
+   ],
+   "dw": [
+    5,
+    3,
+    2
+   ],
+   "gain": 30.7,
+   "tq": "PHX",
+   "posq": "PF",
+   "zq": -1.04,
+   "wq": [
+    4,
+    4,
+    4
+   ],
+   "zg": [
+    -2.41,
+    -4.33
+   ],
+   "tg": [
+    "CHI",
+    "CHA"
+   ],
+   "tags": [
+    "hold",
+    "trade"
+   ],
+   "plus": [
+    "TO",
+    "FG%",
+    "3P%"
+   ],
+   "minus": [
+    "REB",
+    "PTS"
+   ],
+   "hs": null,
+   "hsg": [
+    "img/5506.webp",
+    "img/6253.webp"
+   ]
+  },
+  {
+   "kind": "2for1",
+   "give": [
+    "AJ Dybantsa",
+    "Jaren Jackson Jr."
+   ],
+   "get": "Derrick White",
+   "owner": "Growling Carpetbaggers",
+   "starts": 10,
+   "streams": [
+    7,
+    6,
+    5
+   ],
+   "dw": [
+    4,
+    2,
+    4
+   ],
+   "gain": 27.8,
+   "tq": "BOS",
+   "posq": "PG/SG",
+   "zq": 0.31,
+   "wq": [
+    3,
+    4,
+    4
+   ],
+   "zg": [
+    -0.91,
+    -4.25
+   ],
+   "tg": [
+    "WAS",
+    "UTA"
+   ],
+   "tags": [
+    "trade",
+    "hold"
+   ],
+   "plus": [
+    "TO",
+    "AST",
+    "3PM"
+   ],
+   "minus": [
+    "REB",
+    "DD"
+   ],
+   "hs": null,
+   "hsg": [
+    "img/10599.webp",
+    "img/6015.webp"
+   ]
+  }
+ ],
+ "dropped": [
+  "Scoot Henderson"
+ ],
+ "totals": {
+  "starts": [
+   51,
+   55,
+   49
+  ],
+  "empty": [
+   19,
+   15,
+   21
+  ],
+  "sit": [
+   0,
+   1,
+   6
+  ]
+ }
+}

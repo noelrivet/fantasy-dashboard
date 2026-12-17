@@ -796,6 +796,11 @@ def main():
     save('swaps', swaps)
     if trade:
         save('trade', trade)
+    try:  # playoff planner page (playoffs.html); never let it break the hourly refresh
+        import playoff_plan
+        playoff_plan.main(fetch=not fx.fixtures)
+    except Exception as e:  # noqa: BLE001
+        print('playoff_plan failed:', e)
     write_meta(now, st, through=through, est_days=est_days, logs_ok=logs_ok, nplayers=len(P), inj_ok=inj_ok, box_ok=box_ok)
     print('week %d vs %s: now %s, expected %.1f cats (%.1f with moves), playoff odds %d%%' %
           (cur_wk['num'], cur_wk['opp'], summary['now'], E, plans['any']['exp'], summary['playoff_odds']))
