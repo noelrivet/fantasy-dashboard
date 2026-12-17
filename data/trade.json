@@ -3995,7 +3995,7 @@
 "o": "Panathinaikos B.C.",
 "t": "BOS",
 "pos": "SF/PF",
-"inj": "DTD",
+"inj": "",
 "ret": null,
 "start": null,
 "s": [
@@ -4394,8 +4394,8 @@
 "o": "Extra chromosome strength",
 "t": "CHA",
 "pos": "PG/SG",
-"inj": "",
-"ret": null,
+"inj": "O",
+"ret": "2026-12-18",
 "start": null,
 "s": [
 28.333,
@@ -6176,7 +6176,7 @@
 "o": "Growling Carpetbaggers",
 "t": "OKC",
 "pos": "C",
-"inj": "DTD",
+"inj": "",
 "ret": null,
 "start": null,
 "s": [
@@ -6404,7 +6404,7 @@
 "o": "Growling Carpetbaggers",
 "t": "BOS",
 "pos": "PG/SG",
-"inj": "DTD",
+"inj": "",
 "ret": null,
 "start": null,
 "s": [
