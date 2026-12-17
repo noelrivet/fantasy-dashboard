@@ -5,7 +5,7 @@
 "nba": "MIN",
 "pos": "PG/SG",
 "availability": "Free agent",
-"injury": "Q",
+"injury": "O",
 "rostered": "44%",
 "games_next7": 3,
 "fit_score": 7.82,
@@ -28,14 +28,14 @@
 "add_rank": 1,
 "drop_player": "Scoot Henderson",
 "fit_gain": 14.18,
-"next_game": "Tonight vs LAL",
+"next_game": "Fri Dec 18 vs LAL",
 "games_left_week": 1,
 "games_next_week": 4,
 "usable_change_this_week": -2,
 "usable_change_next_week": 1,
 "headshot": "img/6568.webp",
-"injury_flag": "Day-to-day",
-"injury_summary": "Day-to-day with a shin issue (questionable Wednesday). Hasn't missed a game this season. Played 70 games in 2025-26 and 24 in 2024-25.",
+"injury_flag": "Out",
+"injury_summary": "Hyland (shin) has been ruled out for Wednesday's game against the Lakers, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
 "games_missed": 0,
 "days_since_missed": null,
 "early_exit": "",
@@ -45,7 +45,10 @@
 "games_drop": "Matas Buzelis",
 "games_drop_this_week": -1,
 "games_drop_next_week": 1,
-"games_drop_fit_gain": 11.18
+"games_drop_fit_gain": 11.18,
+"game_days": "Fri 18:full|Mon 21:full|Wed 23:full|Fri 25:open|Sun 27:full",
+"open_games_this_week": 0,
+"open_games_next_week": 1
 },
 {
 "rank": 2,
@@ -55,7 +58,7 @@
 "availability": "Free agent",
 "injury": "O",
 "rostered": "86%",
-"games_next7": null,
+"games_next7": 4,
 "fit_score": 5.85,
 "trend": 14.45,
 "min_season": 29.6,
@@ -76,7 +79,7 @@
 "add_rank": null,
 "drop_player": "Scoot Henderson",
 "fit_gain": 12.21,
-"next_game": "Tonight @ TOR",
+"next_game": "Fri Dec 18 vs CHI",
 "games_left_week": 2,
 "games_next_week": 4,
 "usable_change_this_week": -1,
@@ -93,7 +96,10 @@
 "games_drop": "Matas Buzelis",
 "games_drop_this_week": 0,
 "games_drop_next_week": 1,
-"games_drop_fit_gain": 9.21
+"games_drop_fit_gain": 9.21,
+"game_days": "Fri 18:full|Sun 20:open|Mon 21:full|Wed 23:full|Fri 25:open|Sun 27:full",
+"open_games_this_week": 1,
+"open_games_next_week": 1
 },
 {
 "rank": 3,
@@ -124,7 +130,7 @@
 "add_rank": 2,
 "drop_player": "Scoot Henderson",
 "fit_gain": 9.58,
-"next_game": "Tonight @ DET",
+"next_game": "Fri Dec 18 @ MIL",
 "games_left_week": 2,
 "games_next_week": 3,
 "usable_change_this_week": -1,
@@ -141,7 +147,10 @@
 "games_drop": "Matas Buzelis",
 "games_drop_this_week": 0,
 "games_drop_next_week": 0,
-"games_drop_fit_gain": 6.58
+"games_drop_fit_gain": 6.58,
+"game_days": "Fri 18:full|Sun 20:open|Mon 21:full|Wed 23:full|Sat 26:full",
+"open_games_this_week": 1,
+"open_games_next_week": 0
 },
 {
 "rank": 4,
@@ -172,7 +181,7 @@
 "add_rank": 3,
 "drop_player": "Scoot Henderson",
 "fit_gain": 6.94,
-"next_game": "Tonight vs DAL",
+"next_game": "Fri Dec 18 vs ORL",
 "games_left_week": 2,
 "games_next_week": 4,
 "usable_change_this_week": -1,
@@ -189,7 +198,10 @@
 "games_drop": "Naz Reid",
 "games_drop_this_week": 0,
 "games_drop_next_week": 0,
-"games_drop_fit_gain": 7.81
+"games_drop_fit_gain": 7.81,
+"game_days": "Fri 18:full|Sun 20:open|Mon 21:full|Wed 23:full|Sat 26:full|Sun 27:full",
+"open_games_this_week": 1,
+"open_games_next_week": 0
 },
 {
 "rank": 5,
@@ -220,7 +232,7 @@
 "add_rank": 4,
 "drop_player": "Scoot Henderson",
 "fit_gain": 6.84,
-"next_game": "Tonight vs CLE",
+"next_game": "Fri Dec 18 @ BKN",
 "games_left_week": 2,
 "games_next_week": 4,
 "usable_change_this_week": -1,
@@ -237,7 +249,10 @@
 "games_drop": "Matas Buzelis",
 "games_drop_this_week": 0,
 "games_drop_next_week": 0,
-"games_drop_fit_gain": 3.84
+"games_drop_fit_gain": 3.84,
+"game_days": "Fri 18:full|Sat 19:open|Mon 21:full|Wed 23:full|Sat 26:full|Sun 27:full",
+"open_games_this_week": 1,
+"open_games_next_week": 0
 },
 {
 "rank": 6,
@@ -247,7 +262,7 @@
 "availability": "Free agent",
 "injury": "O",
 "rostered": "38%",
-"games_next7": 3,
+"games_next7": 4,
 "fit_score": 0.47,
 "trend": 8.92,
 "min_season": 25.6,
@@ -268,7 +283,7 @@
 "add_rank": null,
 "drop_player": "Scoot Henderson",
 "fit_gain": 6.83,
-"next_game": "Tonight @ DET",
+"next_game": "Fri Dec 18 @ MIL",
 "games_left_week": 2,
 "games_next_week": 3,
 "usable_change_this_week": -1,
@@ -285,7 +300,10 @@
 "games_drop": "Matas Buzelis",
 "games_drop_this_week": 0,
 "games_drop_next_week": 0,
-"games_drop_fit_gain": 3.83
+"games_drop_fit_gain": 3.83,
+"game_days": "Fri 18:full|Sun 20:open|Mon 21:full|Wed 23:full|Sat 26:full",
+"open_games_this_week": 1,
+"open_games_next_week": 0
 },
 {
 "rank": 7,
@@ -316,7 +334,7 @@
 "add_rank": 5,
 "drop_player": "Scoot Henderson",
 "fit_gain": 6.55,
-"next_game": "Tonight vs SAC",
+"next_game": "Fri Dec 18 @ CHA",
 "games_left_week": 2,
 "games_next_week": 4,
 "usable_change_this_week": -1,
@@ -333,7 +351,10 @@
 "games_drop": "Immanuel Quickley",
 "games_drop_this_week": 0,
 "games_drop_next_week": 1,
-"games_drop_fit_gain": 5.97
+"games_drop_fit_gain": 5.97,
+"game_days": "Fri 18:full|Sun 20:open|Tue 22:open|Wed 23:full|Fri 25:open|Sun 27:full",
+"open_games_this_week": 1,
+"open_games_next_week": 2
 },
 {
 "rank": 8,
@@ -364,7 +385,7 @@
 "add_rank": 6,
 "drop_player": "Scoot Henderson",
 "fit_gain": 6.18,
-"next_game": "Tonight @ OKC",
+"next_game": "Fri Dec 18 @ NOP",
 "games_left_week": 2,
 "games_next_week": 3,
 "usable_change_this_week": -1,
@@ -381,7 +402,10 @@
 "games_drop": "Matas Buzelis",
 "games_drop_this_week": 0,
 "games_drop_next_week": 0,
-"games_drop_fit_gain": 3.18
+"games_drop_fit_gain": 3.18,
+"game_days": "Fri 18:full|Sun 20:open|Mon 21:full|Wed 23:full|Sun 27:full",
+"open_games_this_week": 1,
+"open_games_next_week": 0
 },
 {
 "rank": 9,
@@ -412,7 +436,7 @@
 "add_rank": 7,
 "drop_player": "Scoot Henderson",
 "fit_gain": 5.9,
-"next_game": "Tonight @ CHA",
+"next_game": "Fri Dec 18 @ MIA",
 "games_left_week": 2,
 "games_next_week": 4,
 "usable_change_this_week": -1,
@@ -429,7 +453,10 @@
 "games_drop": "Matas Buzelis",
 "games_drop_this_week": 0,
 "games_drop_next_week": 0,
-"games_drop_fit_gain": 2.9
+"games_drop_fit_gain": 2.9,
+"game_days": "Fri 18:full|Sun 20:open|Mon 21:full|Wed 23:full|Sat 26:full|Sun 27:full",
+"open_games_this_week": 1,
+"open_games_next_week": 0
 },
 {
 "rank": 10,
@@ -460,7 +487,7 @@
 "add_rank": 8,
 "drop_player": "Scoot Henderson",
 "fit_gain": 5.18,
-"next_game": "Tonight @ CHI",
+"next_game": "Fri Dec 18 @ BOS",
 "games_left_week": 2,
 "games_next_week": 3,
 "usable_change_this_week": -1,
@@ -477,7 +504,10 @@
 "games_drop": "Naz Reid",
 "games_drop_this_week": 0,
 "games_drop_next_week": -1,
-"games_drop_fit_gain": 6.05
+"games_drop_fit_gain": 6.05,
+"game_days": "Fri 18:full|Sun 20:open|Wed 23:full|Sat 26:full|Sun 27:full",
+"open_games_this_week": 1,
+"open_games_next_week": 0
 },
 {
 "rank": 11,
@@ -508,7 +538,7 @@
 "add_rank": 9,
 "drop_player": "Scoot Henderson",
 "fit_gain": 4.36,
-"next_game": "Tonight @ CHI",
+"next_game": "Fri Dec 18 @ BOS",
 "games_left_week": 2,
 "games_next_week": 3,
 "usable_change_this_week": -1,
@@ -525,7 +555,10 @@
 "games_drop": "AJ Dybantsa",
 "games_drop_this_week": 0,
 "games_drop_next_week": -1,
-"games_drop_fit_gain": 2.12
+"games_drop_fit_gain": 2.12,
+"game_days": "Fri 18:full|Sun 20:open|Wed 23:full|Sat 26:full|Sun 27:full",
+"open_games_this_week": 1,
+"open_games_next_week": 0
 },
 {
 "rank": 12,
@@ -556,7 +589,7 @@
 "add_rank": 10,
 "drop_player": "Scoot Henderson",
 "fit_gain": 4.25,
-"next_game": "Tonight vs WAS",
+"next_game": "Fri Dec 18 vs UTA",
 "games_left_week": 2,
 "games_next_week": 2,
 "usable_change_this_week": -1,
@@ -573,7 +606,10 @@
 "games_drop": "AJ Dybantsa",
 "games_drop_this_week": 0,
 "games_drop_next_week": 0,
-"games_drop_fit_gain": 2.01
+"games_drop_fit_gain": 2.01,
+"game_days": "Fri 18:full|Sun 20:open|Wed 23:full|Fri 25:open",
+"open_games_this_week": 1,
+"open_games_next_week": 1
 },
 {
 "rank": 14,
@@ -604,14 +640,14 @@
 "add_rank": 11,
 "drop_player": "Scoot Henderson",
 "fit_gain": 3.77,
-"next_game": "Tonight vs MIL",
+"next_game": "Fri Dec 18 @ MEM",
 "games_left_week": 2,
 "games_next_week": 2,
 "usable_change_this_week": -1,
 "usable_change_next_week": -2,
 "headshot": "img/6707.webp",
-"injury_flag": "Unknown",
-"injury_summary": "Injury history not available.",
+"injury_flag": "Healthy",
+"injury_summary": "No longer on the ESPN injury report.",
 "games_missed": null,
 "days_since_missed": null,
 "early_exit": "",
@@ -621,7 +657,10 @@
 "games_drop": "AJ Dybantsa",
 "games_drop_this_week": 0,
 "games_drop_next_week": -1,
-"games_drop_fit_gain": 1.53
+"games_drop_fit_gain": 1.53,
+"game_days": "Fri 18:full|Sun 20:open|Wed 23:full|Sun 27:full",
+"open_games_this_week": 1,
+"open_games_next_week": 0
 },
 {
 "rank": 15,
@@ -652,7 +691,7 @@
 "add_rank": 12,
 "drop_player": "Scoot Henderson",
 "fit_gain": 3.71,
-"next_game": "Tonight @ MEM",
+"next_game": "Fri Dec 18 vs LAC",
 "games_left_week": 2,
 "games_next_week": 4,
 "usable_change_this_week": -1,
@@ -669,6 +708,9 @@
 "games_drop": "Matas Buzelis",
 "games_drop_this_week": 0,
 "games_drop_next_week": 1,
-"games_drop_fit_gain": 0.71
+"games_drop_fit_gain": 0.71,
+"game_days": "Fri 18:full|Sun 20:open|Mon 21:full|Wed 23:full|Fri 25:open|Sun 27:full",
+"open_games_this_week": 1,
+"open_games_next_week": 1
 }
 ]

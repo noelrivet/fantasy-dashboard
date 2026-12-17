@@ -10,8 +10,8 @@
 {
 "level": "Gap",
 "text": "Sat Dec 19: 4 of 10 lineup spots are empty.",
-"changes": "MIN:-5|FTM:-14|FT%:2|3PM:-4|REB:10|STL:-4|BLK:16|DD:4",
-"exp_gain": 0.05,
+"changes": "MIN:-4|FG%:-2|FTM:-6|3PM:-6|3P%:-2|REB:12|BLK:15|DD:4",
+"exp_gain": 0.13,
 "alt_changes": "",
 "alt_exp_gain": 0,
 "add": "Jalen Smith (CHI, waiver)",
