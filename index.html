@@ -304,6 +304,8 @@ body { padding: 20px 16px 60px; max-width: 1200px; margin: 0 auto; }
     <p class="meta" style="margin:8px 0 0"><a href="#matchup">Full matchup and move plans ↓</a></p>
     <div class="ahead"><div class="pcard" data-draw="lineupbars" data-source="streaming"></div><div class="pcard" data-draw="addsdots" data-source="week_summary"></div></div>
     <div class="ahead" style="margin-top:var(--cds-gap-lg)"><div class="pcard mini" data-draw="nextmini" data-source="week_summary"></div><div class="pcard mini" data-draw="playmini" data-source="playoffs"></div></div>
+    <div class="pcard mini bl" style="margin-top:var(--cds-gap-md)" data-draw="buylow" data-source="my_roster"></div>
+<style>.bl .blh{font-size:11.5px;font-weight:700;text-transform:uppercase;margin:8px 0 2px}.bl .blr{display:grid;grid-template-columns:26px 1fr auto;gap:8px;align-items:center;padding:4.6px 0;font-size:13.5px}.bl .blr img{width:26px;height:26px;border-radius:50%}.bl .blr small{display:block;font-size:11.5px;color:var(--color-fg-muted)}.sg .sgr{display:grid;grid-template-columns:48px 110px 1fr 44px;gap:10px;align-items:center;padding:5px 0;border-bottom:1px solid var(--color-border-line);font-size:13.5px}.sg .sgr span{color:var(--color-fg-muted)}.sg .sgb{height:8px;border-radius:4px;background:var(--color-border-line)}.sg .sgb i{display:block;height:100%;border-radius:4px;background:var(--color-warn)}.sg .sgc{margin-top:8px;font-size:13px}.sg .sgc span{font-weight:600;margin-right:4px}.sg .sgc i{font-style:normal;padding:1px 8px;border-radius:999px;border:1px solid var(--color-border-line);margin:2px;display:inline-block}</style>
   </section>
 
   <section id="alerts" data-embeddable>
@@ -315,6 +317,7 @@ body { padding: 20px 16px 60px; max-width: 1200px; margin: 0 auto; }
       <div class="pcard"><div class="ph">⭐ Top pickups right now <span class="meta">✓ = game on a night you have an open spot</span></div><div data-draw="top3" data-source="waivers"></div><a class="meta" href="#pickups">All pickups ↓</a></div>
     </div>
       <div class="sw" id="swap" data-draw="swap" data-source="swaps"></div>
+      <div class="pcard sg" style="margin-top:var(--cds-gap-md)" data-draw="swingcats" data-source="matchup"></div>
   </section>
   </div>
 
@@ -1194,6 +1197,28 @@ dash.draw('wk', () => {
     el.appendChild(E('div', 'sm', 'vs ' + ws.next_opp + ' · ' + ws.next_dates));
     const w = Math.round(ws.next_exp), b = E('div', 'big', w + ' – ' + (15 - w)); b.style.color = w >= 8 ? 'var(--color-ok)' : w >= 6 ? 'var(--color-warn)' : 'var(--color-bad)'; el.appendChild(b);
     el.appendChild(E('div', 'sm', 'projected · ' + Math.round(ws.next_games_you) + ' games vs ' + Math.round(ws.next_games_opp)));
+  });
+  dash.draw('buylow', (el) => {
+    el.innerHTML = '';
+    const f = (v) => v.toFixed(3).replace(/^0/, '');
+    const rr = (dash.data('my_roster').data || []).filter((p) => p.fgp_l14 && p.fgp_season).map((p) => ({ ...p, d: p.fgp_l14 - p.fgp_season })).sort((a, b) => a.d - b.d);
+    el.appendChild(E('div', 'ph', '📉 Buy low / 📈 sell high')); el.appendChild(E('div', 'sm', 'FG% last 2 wks vs season'));
+    const sec = (lab, col, list) => { const h = E('div', 'blh', lab); h.style.color = col; el.appendChild(h);
+      for (const p of list) { const r = E('div', 'blr'); const im = document.createElement('img'); im.src = p.headshot || ''; im.alt = ''; r.appendChild(im);
+        const sp = E('span'); sp.appendChild(E('b', null, p.player)); sp.appendChild(E('small', null, f(p.fgp_l14) + ' vs ' + f(p.fgp_season))); r.appendChild(sp);
+        const v = E('b', null, (p.d >= 0 ? '+' : '') + (p.d * 100).toFixed(1)); v.style.color = col; r.appendChild(v); el.appendChild(r); } };
+    sec('Buy low', 'var(--color-ok)', rr.slice(0, 5)); sec('Sell high', 'var(--color-bad)', rr.slice().reverse().slice(0, 5));
+  });
+  dash.draw('swingcats', (el) => {
+    el.innerHTML = '';
+    const m = dash.data('matchup').data || [];
+    const f = (v) => typeof v === 'number' && v < 1 && v > 0 ? v.toFixed(3).replace(/^0/, '') : String(Math.round(v * 10) / 10);
+    const g = (w) => w >= 75 ? 'won' : w <= 10 ? 'lost' : 'swing';
+    const h = E('div', 'ph', '🎯 Swing categories '); h.appendChild(E('span', 'meta', 'close enough to flip by Sunday · chance to win')); el.appendChild(h);
+    for (const c of m.filter((c) => g(c.win_pct) === 'swing')) { const r = E('div', 'sgr'); r.appendChild(E('b', null, c.category)); r.appendChild(E('span', null, f(c.now_you) + ' vs ' + f(c.now_opp)));
+      const b = E('div', 'sgb'), i = E('i'); i.style.width = c.win_pct + '%'; b.appendChild(i); r.appendChild(b); r.appendChild(E('b', null, c.win_pct + '%')); el.appendChild(r); }
+    for (const [k, lab, col] of [['won', 'Hold', 'var(--color-ok)'], ['lost', 'Punt', 'var(--color-bad)']]) { const d = E('div', 'sgc'), s = E('span', null, lab); s.style.color = col; d.appendChild(s);
+      for (const c of m.filter((c) => g(c.win_pct) === k)) d.appendChild(E('i', null, c.category)); el.appendChild(d); }
   });
   dash.draw('playmini', (el) => {
     const ws = (dash.data('week_summary').data || [])[0], po = dash.data('playoffs').data || []; el.textContent = '';
