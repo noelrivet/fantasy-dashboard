@@ -287,7 +287,7 @@ body { padding: 20px 16px 60px; max-width: 1200px; margin: 0 auto; }
 </style></head><body>
 <script>
 (() => {
-  const sets = ['waivers','trade_targets','my_roster','calendar','matchup','moves','streaming','next_week','playoffs','alerts','week_summary','meta','swaps','trade'];
+  const sets = ['waivers','trade_targets','my_roster','calendar','matchup','moves','streaming','next_week','playoffs','alerts','week_summary','meta','swaps','trade','stream_plan'];
   const store = {}; const fns = {};
   for (const s of sets) store[s] = { status: 'loading', data: null };
   const run = (name) => { const f = fns[name]; if (!f) return; for (const el of document.querySelectorAll('[data-draw="' + name + '"]')) { try { f(el); } catch (e) { console.error(name, e); } } };
@@ -341,6 +341,55 @@ body { padding: 20px 16px 60px; max-width: 1200px; margin: 0 auto; }
       <div class="pcard sg" style="margin-top:var(--cds-gap-md)" data-draw="swingcats" data-source="matchup"></div>
   </section>
   </div>
+
+  <section id="streamplan" data-embeddable>
+    <h2>Streaming plan, rest of this week</h2>
+    <p class="sub" id="sp-sub">For each night with an open lineup spot, the free agent who most raises your expected categories, aimed at your swing categories and kept inside the weekly add limit. Updates hourly. Suggestions only; make moves in Yahoo.</p>
+    <div class="spg dash-skeleton" data-draw="streamplan" data-source="stream_plan"></div>
+<style>
+.spg{display:grid;grid-template-columns:minmax(280px,380px) 1fr;gap:var(--cds-gap-lg);align-items:stretch;margin-top:var(--cds-gap-sm)}
+.spg .sps{gap:8px;padding:var(--cds-pad-lg)}
+.spg .seg{display:flex;border:1px solid var(--color-border-line);border-radius:999px;overflow:hidden;font-size:12.5px}
+.spg .seg button{flex:1;font:inherit;background:none;border:0;color:var(--color-fg-muted);padding:5px 8px;cursor:pointer}
+.spg .seg button.on{background:var(--color-fg);color:var(--color-bg);font-weight:600}
+.spg .big{font-size:30px;font-weight:600;font-variant-numeric:tabular-nums;line-height:1.1}
+.spg .big small{font-size:15px;color:var(--color-ok);margin-left:6px}
+.spg .kv{display:flex;justify-content:space-between;font-size:13px;color:var(--color-fg-muted)}.spg .kv b{color:var(--color-fg);font-weight:600}
+.spg .sch{font-size:11.5px;font-weight:700;text-transform:uppercase;margin:6px 0 0;color:var(--color-fg-muted)}
+.spg .scr{display:grid;grid-template-columns:40px 1fr 74px;gap:8px;align-items:center;font-size:13px;padding:2px 0}
+.spg .scb{position:relative;height:8px;border-radius:4px;background:var(--color-border-line)}
+.spg .scb i{position:absolute;left:0;top:0;height:100%;border-radius:4px;background:var(--color-warn);opacity:.45}
+.spg .scb u{position:absolute;left:0;top:0;height:100%;border-radius:4px;background:var(--color-ok)}
+.spg .scb u.dn{background:var(--color-bad)}.spg .scb u.nc{background:var(--color-warn)}
+.spg .scr span{text-align:right;font-variant-numeric:tabular-nums;color:var(--color-fg-muted)}.spg .scr span.g{color:var(--color-ok)}.spg .scr span.r{color:var(--color-bad)}
+.spg .spn{font-size:12px;color:var(--color-fg-muted);line-height:1.45;border-top:1px solid var(--color-border-line);padding-top:8px;margin-top:auto}
+.spg .spn b{color:var(--color-fg);font-weight:600}
+.spg .days{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--cds-gap-md)}
+.spg .day{gap:8px;padding:var(--cds-pad-md) var(--cds-pad-lg);min-width:0}
+.spg .day.today{border-color:var(--color-warn)}
+.spg .day.wide{grid-column:1/-1}
+.spg .dh{display:flex;justify-content:space-between;align-items:baseline;gap:6px}
+.spg .dh b{font-size:14px}.spg .dh span{font-size:11.5px;color:var(--color-fg-muted);white-space:nowrap}
+.spg .pips{display:flex;gap:3px}.spg .pips i{flex:1;height:7px;border-radius:2px;background:var(--color-border-line)}
+.spg .pips i.f{background:var(--color-ok);opacity:.5}.spg .pips i.n{background:var(--color-ok)}
+.spg .pipl{font-size:11.5px;color:var(--color-fg-muted);margin-top:-4px}
+.spg .quiet{font-size:12.5px;color:var(--color-fg-muted);line-height:1.45}.spg .quiet b{color:var(--color-warn);font-weight:600}
+.spg .pk{border-top:1px solid var(--color-border-line);padding-top:8px;display:flex;flex-direction:column;gap:6px}
+.spg .who{display:grid;grid-template-columns:34px 1fr auto;gap:8px;align-items:center}
+.spg .av{width:34px;height:34px;border-radius:50%;object-fit:cover;background:var(--color-bg);border:1px solid var(--color-border-line);display:grid;place-items:center;font-size:12px;font-weight:600;color:var(--color-fg-muted)}
+.spg .nm{font-size:14px;font-weight:600;line-height:1.2}.spg .nm small{display:block;font-weight:400;font-size:11.5px;color:var(--color-fg-muted)}
+.spg .gn{font-size:15px;font-weight:600;color:var(--color-ok);text-align:right;line-height:1.1}.spg .gn small{display:block;font-size:10.5px;font-weight:400;color:var(--color-fg-muted)}
+.spg .mv{display:flex;flex-wrap:wrap;gap:4px;font-size:12px}
+.spg .mv span{padding:1px 8px;border-radius:999px;border:1px solid currentColor;white-space:nowrap}
+.spg .mv .a{color:var(--color-ok)}.spg .mv .d{color:var(--color-bad)}
+.spg .why{display:flex;flex-wrap:wrap;gap:4px}
+.spg .why i{font-style:normal;font-size:11.5px;padding:1px 6px;border-radius:6px;background:var(--color-bg);font-variant-numeric:tabular-nums;white-space:nowrap}
+.spg .why i.g{color:var(--color-ok)}.spg .why i.r{color:var(--color-bad)}
+.spg .alt{font-size:11.5px;color:var(--color-fg-muted);line-height:1.4}
+@media (max-width:760px){.spg{grid-template-columns:1fr}}
+@media (max-width:560px){.spg .days{grid-template-columns:1fr}.spg .day.short{flex-direction:row;justify-content:space-between;align-items:center}.spg .day.short .pips,.spg .day.short .pipl{display:none}}
+</style>
+  </section>
 
   <section id="pickups" data-embeddable>
     <div class="sechead">
@@ -1250,6 +1299,81 @@ dash.draw('wk', () => {
         const v = E('b', null, (p.d >= 0 ? '+' : '') + (p.d * 100).toFixed(1)); v.style.color = col; r.appendChild(v); el.appendChild(r); } };
     sec('Buy low', 'var(--color-ok)', rr.slice(0, 5)); sec('Sell high', 'var(--color-bad)', rr.slice().reverse().slice(0, 5));
   });
+  dash.draw('streamplan', (el) => {
+    const D = dash.data('stream_plan').data;
+    el.classList.remove('dash-skeleton'); el.textContent = '';
+    if (!D || !D.safe) { el.appendChild(E('p', 'empty', 'The streaming plan shows up after the next hourly refresh.')); return; }
+    const mode = el.dataset.mode || 'safe', P = D[mode];
+    const short = (n) => { const p = n.split(' '); return p[0][0] + '. ' + p.slice(1).join(' '); };
+    const ini = (n) => n.split(' ').filter((w) => !/^(Jr\.|Sr\.|II|III|IV)$/.test(w)).map((w) => w[0]).slice(0, 2).join('');
+    const imgs = {}; for (const s of ['waivers', 'my_roster', 'trade_targets']) for (const r of dash.data(s).data || []) if (r.headshot) imgs[r.player] = r.headshot;
+    const av = (n) => { if (imgs[n]) { const i = E('img', 'av'); i.src = imgs[n]; i.alt = ''; i.loading = 'lazy'; return i; } return E('div', 'av', ini(n)); };
+    const ln = (n) => { const w = n.split(' '); return /^(Jr\.|Sr\.|II|III|IV)$/.test(w[w.length - 1]) ? w[w.length - 2] : w[w.length - 1]; };
+    const sg = (v, d = 0) => (v > 0 ? '+' : v < 0 ? '−' : '±') + Math.abs(v).toFixed(d);
+    const ST = { REB: (l) => l.reb + ' reb', BLK: (l) => l.blk + ' blk', '3PM': (l) => l.tpm + ' 3pm', FTM: (l) => l.ftm + ' ftm', STL: (l) => l.st + ' stl', AST: (l) => l.ast + ' ast', PTS: (l) => l.pts + ' pts',
+      DD: (l) => l.dd + ' dd', 'FG%': (l) => l.fg == null ? null : Math.round(l.fg * 100) + '% fg', '3P%': (l) => l.tp == null ? null : Math.round(l.tp * 100) + '% 3p' };
+    // left: summary
+    const L = E('div', 'pcard sps');
+    const seg = E('div', 'seg');
+    for (const [k, lab] of [['safe', 'Churn ' + D.safe.spots.map(ln).join(' & ')], ['bold', '+ drop ' + D.bold.spots.filter((n) => !D.safe.spots.includes(n)).map(ln).join(', ') + ' too']]) {
+      if (k === 'bold' && D.bold.spots.length === D.safe.spots.length) continue;
+      const b = E('button', mode === k ? 'on' : '', lab); b.onclick = () => { el.dataset.mode = k; dash.draw('streamplan'); }; seg.appendChild(b);
+    }
+    L.appendChild(seg);
+    L.appendChild(E('div', 'meta', 'Expected categories won by Sunday vs ' + D.opp));
+    const big = E('div', 'big', P.base_exp.toFixed(1) + ' → ' + P.plan_exp.toFixed(1)); big.appendChild(E('small', null, sg(P.plan_exp - P.base_exp, 1))); L.appendChild(big);
+    const kv = (k, v) => { const r = E('div', 'kv'); r.appendChild(E('span', null, k)); r.appendChild(E('b', null, v)); L.appendChild(r); };
+    kv('Lineup games', P.base_games + ' → ' + P.plan_games);
+    kv('Adds this plan uses', P.adds + ' of ' + D.adds_left + ' left');
+    L.appendChild(E('div', 'sch', 'Swing categories · win chance now → with plan'));
+    for (const c of P.cats.filter((c) => P.swing.includes(c.cat))) {
+      const d = c.plan - c.now, r = E('div', 'scr'); r.appendChild(E('b', null, c.cat));
+      const b = E('div', 'scb'), i = E('i'), u = E('u', d <= -2 ? 'dn' : d < 2 ? 'nc' : ''); i.style.width = Math.max(c.now, c.plan) + '%'; u.style.width = c.plan + '%'; b.appendChild(i); b.appendChild(u); r.appendChild(b);
+      r.appendChild(E('span', d >= 2 ? 'g' : d <= -2 ? 'r' : '', c.now + '→' + c.plan + '%')); L.appendChild(r);
+    }
+    const last = P.days.flatMap((d) => d.picks).slice(-1)[0];
+    const n = E('div', 'spn');
+    for (const r of D.returns || []) { const p = E('div'); p.append(E('b', null, r.label + ': '), r.player + ' is back. ' + (last ? last.add + '\'s spot is the one to free.' : 'Clear a roster spot.')); n.appendChild(p); }
+    if ((D.next_light || []).length) { const p = E('div'); p.append(E('b', null, 'Next week\'s light nights: '), D.next_light.map((x) => x.label + ' (' + x.games + ' games)').join(', ') + '.'); n.appendChild(p); }
+    if (n.childNodes.length) L.appendChild(n);
+    el.appendChild(L);
+    // right: one card per night
+    const days = E('div', 'days');
+    P.days.forEach((d, idx) => {
+      const short_ = ['full', 'nogames', 'locked'].includes(d.note);
+      const box = E('div', 'pcard day' + (d.today ? ' today' : '') + (short_ ? ' short' : '') + (idx === P.days.length - 1 && P.days.length % 2 ? ' wide' : ''));
+      const dh = E('div', 'dh'); dh.appendChild(E('b', null, (d.today ? 'Tonight · ' : '') + d.label)); dh.appendChild(E('span', null, d.nba_games + ' NBA games')); box.appendChild(dh);
+      if (d.note !== 'nogames') {
+        const after = 10 - d.open_after, pips = E('div', 'pips');
+        for (let i = 0; i < 10; i++) pips.appendChild(E('i', i < d.starters ? 'f' : i < after ? 'n' : ''));
+        box.appendChild(pips); box.appendChild(E('div', 'pipl', d.starters + ' of 10 filled' + (after > d.starters ? ' → ' + after + ' with plan' : '')));
+      }
+      const q = (bold, rest) => { const x = E('div', 'quiet'); if (bold) x.appendChild(E('b', null, bold)); x.append(rest); box.appendChild(x); };
+      if (d.note === 'full') q('No move.', ' Full lineup.');
+      else if (d.note === 'nogames') q('No NBA games.', '');
+      else if (d.note === 'locked') q('Games have started.', ' Adds now count from tomorrow.');
+      else if (d.note === 'none') q('Save the add.', ' ' + d.open + ' spots open, but no free agent I track plays (' + d.teams.join(', ') + ').');
+      else if (d.note === 'small') q('Skip.', ' Best option, ' + d.best_small.add + ', adds only +' + d.best_small.gain.toFixed(2) + ' categories.');
+      for (const p of d.picks) {
+        const pk = E('div', 'pk'), who = E('div', 'who'); who.appendChild(av(p.add));
+        const nm = E('div', 'nm', p.add); nm.appendChild(E('small', null, p.team + ' · ' + p.pos + ' · ' + p.opp_tonight + ' · ' + p.games_left + (p.games_left === 1 ? ' game' : ' games') + ' left')); who.appendChild(nm);
+        const gn = E('div', 'gn', '+' + p.gain.toFixed(2)); gn.appendChild(E('small', null, 'categories')); who.appendChild(gn); pk.appendChild(who);
+        const mv = E('div', 'mv'); mv.appendChild(E('span', 'a', p.waiver ? '⏳ Claim (clears ' + p.clears + ')' : '➕ Add ' + (d.today ? 'today' : d.label.split(' ')[0] + ' morning')));
+        mv.appendChild(E('span', 'd', '➖ ' + short(p.drop) + (p.drop_is_streamer ? ' (earlier streamer)' : ''))); pk.appendChild(mv);
+        const why = E('div', 'why');
+        for (const [c, v] of p.helps.filter(([c]) => P.swing.includes(c)).sort((a, b) => b[1] - a[1]).slice(0, 4)) { const s = ST[c] && ST[c](p.line); why.appendChild(E('i', 'g', '▲ ' + c + ' +' + v + '%' + (s ? ' · ' + s : ''))); }
+        for (const [c, v] of p.hurts.slice(0, 2)) why.appendChild(E('i', 'r', '▼ ' + c + ' ' + sg(v) + '%'));
+        pk.appendChild(why);
+        pk.appendChild(E('div', 'alt', p.fills ? '✓ Fills an open spot.' + (p.drop_loses.length ? ' Costs ' + short(p.drop) + '’s ' + p.drop_loses.join('/') + ' game.' : ' ' + short(p.drop) + ' has no games left this week.')
+          : '🔁 Upgrade, not an extra game: takes ' + short(p.drop) + '’s ' + p.drop_loses.join('/') + ' game with a better line.'));
+        if (p.alts.length) pk.appendChild(E('div', 'alt', 'If he’s gone: ' + p.alts.map((a) => a.add + ' (' + a.team + ') +' + a.gain.toFixed(2)).join(' · ')));
+        box.appendChild(pk);
+      }
+      if (d.picks.length && d.open_after > 0) q('', d.open_after + ' still open. Filling more means dropping a keeper.');
+      days.appendChild(box);
+    });
+    el.appendChild(days);
+  });
   dash.draw('swingcats', (el) => {
     el.innerHTML = '';
     const m = dash.data('matchup').data || [];
@@ -1273,7 +1397,7 @@ dash.draw('wk', () => {
 </script>
 <script>
 (() => {
-  const PAGES = { home: ['topgrid'], pickups: ['pickups', 'streaming', 'calendar'], matchup: ['matchup', 'nextweek'], league: ['tradetest', 'playoffs', 'trades'], team: ['roster'] };
+  const PAGES = { home: ['topgrid', 'streamplan'], pickups: ['pickups', 'streaming', 'calendar'], matchup: ['matchup', 'nextweek'], league: ['tradetest', 'playoffs', 'trades'], team: ['roster'] };
   const HASH = { home: 'home', 'pickups-page': 'pickups', 'matchup-page': 'matchup', league: 'league', team: 'team' };
   const secPage = {}; for (const [p, ids] of Object.entries(PAGES)) for (const id of ids) secPage[id] = p;
   secPage.glance = secPage.alerts = 'home';
