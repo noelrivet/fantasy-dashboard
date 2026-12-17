@@ -136,6 +136,10 @@ body { padding: 20px 16px 60px; max-width: 1200px; margin: 0 auto; }
 .tt .dots { display: grid; grid-template-columns: repeat(5, 12px); gap: 5px; margin: 4px 0; }
 .tt .dots i { width: 12px; height: 12px; border-radius: 50%; border: 1.5px solid var(--color-fg-muted); display: block; box-sizing: border-box; }
 .tt .dots i.f { background: var(--color-ok); border-color: var(--color-ok); }
+.tt .gdays { display: flex; flex-wrap: wrap; gap: 3px; }
+.tt .gd { font-size: 11px; padding: 0 6px; border-radius: 999px; border: 1px solid var(--color-border-line); color: var(--color-fg-muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.tt .gd.open { border-color: var(--color-ok); color: var(--color-ok); font-weight: var(--cds-font-weight-medium); }
+.tt .gd.full { text-decoration: line-through; opacity: .7; }
 .tt .sb .lab { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
 .tt .sb .score { font-size: 34px; font-weight: var(--cds-font-weight-medium); font-variant-numeric: tabular-nums; line-height: 1.1; }
 .tt .sb .score small { font-size: var(--cds-font-size-caption); color: var(--color-warn); font-weight: var(--cds-font-weight-medium); margin-left: 8px; }
@@ -145,7 +149,7 @@ body { padding: 20px 16px 60px; max-width: 1200px; margin: 0 auto; }
 </style></head><body>
 <script>
 (() => {
-  const sets = ['waivers','trade_targets','my_roster','calendar','matchup','moves','streaming','next_week','playoffs','alerts','week_summary'];
+  const sets = ['waivers','trade_targets','my_roster','calendar','matchup','moves','streaming','next_week','playoffs','alerts','week_summary','meta'];
   const store = {}; const fns = {};
   for (const s of sets) store[s] = { status: 'loading', data: null };
   const run = (name) => { const f = fns[name]; if (!f) return; for (const el of document.querySelectorAll('[data-draw="' + name + '"]')) { try { f(el); } catch (e) { console.error(name, e); } } };
@@ -158,10 +162,11 @@ body { padding: 20px 16px 60px; max-width: 1200px; margin: 0 auto; }
     .then(() => { for (const n of Object.keys(fns)) run(n); });
 })();
 </script>
+
 <div class="tt">
   <header id="top">
     <h1>The Truth. · Waiver &amp; trade radar</h1>
-    <p class="sub"><span class="updated" id="upd"></span> Eurobums League · stats pulled from Yahoo on Dec 16, 2026 · schedules and injury reports from Yahoo and ESPN · "2 wks" = last 14 days</p>
+    <p class="sub"><span class="updated" id="upd" data-draw="meta"></span><span data-draw="wk" hidden></span> Eurobums League · <span id="src">stats from ESPN, rosters and matchup totals from Yahoo</span> · "2 wks" = last 14 days</p>
     <p class="lede">Best add right now: <b data-draw="topadd">—</b>. Most improved player on a rival roster: <b data-draw="toptrade">—</b>.</p>
     <div class="holes"><span>Your holes:</span>
       <span class="chip hole">FG%</span><span class="chip hole">3PM</span><span class="chip hole">3P%</span><span class="chip hole">AST</span><span class="chip hole">BLK</span><span class="chip hole">PTS</span>
@@ -175,7 +180,7 @@ body { padding: 20px 16px 60px; max-width: 1200px; margin: 0 auto; }
   <div class="topgrid">
   <section id="glance" data-embeddable>
     <h2>This week at a glance</h2>
-    <p class="sub">vs LaOne Seed (1st), Dec 14–20 · now 2–12–1. Each bar leans toward whoever is likely to win that category by Sunday.</p>
+    <p class="sub" id="wk-glance">vs LaOne Seed (1st), Dec 14–20 · now 2–12–1. Each bar leans toward whoever is likely to win that category by Sunday.</p>
     <div class="sb dash-skeleton" data-draw="glance" data-source="matchup"></div>
     <p class="meta" style="margin:8px 0 0"><a href="#matchup">Full matchup and move plans ↓</a></p>
     <div class="ahead"><div class="pcard" data-draw="lineupbars" data-source="streaming"></div><div class="pcard" data-draw="addsdots" data-source="week_summary"></div></div>
@@ -187,7 +192,7 @@ body { padding: 20px 16px 60px; max-width: 1200px; margin: 0 auto; }
     <div class="alerts dash-skeleton" data-draw="alerts" data-source="alerts"></div>
     <div class="pulse" id="pulse">
       <div class="pcard"><div class="ph">🔥 Hot &amp; 🧊 cold on your roster <span class="meta">pts/game, last 2 wks (season)</span></div><div data-draw="hotcold" data-source="my_roster"></div></div>
-      <div class="pcard"><div class="ph">⭐ Top pickups right now</div><div data-draw="top3" data-source="waivers"></div><a class="meta" href="#pickups">All pickups ↓</a></div>
+      <div class="pcard"><div class="ph">⭐ Top pickups right now <span class="meta">✓ = game on a night you have an open spot</span></div><div data-draw="top3" data-source="waivers"></div><a class="meta" href="#pickups">All pickups ↓</a></div>
     </div>
   </section>
   </div>
@@ -231,8 +236,8 @@ body { padding: 20px 16px 60px; max-width: 1200px; margin: 0 auto; }
   </section>
 
   <section id="matchup" data-embeddable>
-    <h2>This week vs LaOne Seed: projected final</h2>
-    <p class="sub">Week 8 (Dec 14–20), you trail 2–12–1. Each lineup is simulated night by night from tonight to Sunday, using a 50/50 blend of season and last-2-week stats, a 10-spot position limit, and nobody listed Out. Win chance is how often you'd take that category given normal game-to-game swings.</p>
+    <h2 id="wk-h2">This week vs LaOne Seed: projected final</h2>
+    <p class="sub"><span id="wk-sub">Week 8 (Dec 14–20), you trail 2–12–1.</span> Each lineup is simulated night by night from tonight to Sunday, using a 50/50 blend of season and last-2-week stats, a 10-spot position limit, and nobody listed Out. Win chance is how often you'd take that category given normal game-to-game swings.</p>
     <div class="tiles" data-draw="wk-tiles" data-source="week_summary"></div>
     <div class="tblwrap">
       <table data-source="matchup" data-row-key="category">
@@ -243,17 +248,16 @@ body { padding: 20px 16px 60px; max-width: 1200px; margin: 0 auto; }
           <th class="r" data-field="proj_you">Proj. you</th>
           <th class="r" data-field="proj_opp">Proj. them</th>
           <th data-field="win_pct">Win chance now</th>
-          <th data-field="win_pct_plan">With Plan A</th>
-          <th data-field="win_pct_plan_any">With Plan B</th>
+          <th data-field="win_pct_plan_any">With suggested moves</th>
           <th data-field="advice">Advice</th>
         </tr></thead>
         <tbody data-draw="mu-body" class="dash-skeleton"></tbody>
       </table>
     </div>
     <h2 style="margin-top:var(--cds-gap-lg)">Moves that help win losing categories</h2>
-    <p class="sub">Found by testing every free agent against every non-core player on your roster in the projection above, then adding the next best move on top. Flagg, Bane, Adebayo, Embiid, Ausar and Edwards are never dropped. Plan A also keeps Dybantsa, Kuminga, Reid and Buzelis, since your trade thread is shopping them. Each plan uses 3 of your 14 remaining adds. Gains are in expected categories won.</p>
+    <p class="sub">Found by testing every free agent against every non-core player on your roster in the projection above, then adding the next best move on top. Flagg, Bane, Adebayo, Embiid, Ausar and Edwards are never dropped. Moves that add less than a small gain are left out. Gains are in expected categories won.</p>
     <div class="plans dash-skeleton" data-draw="plans" data-source="moves"></div>
-    <p class="note" style="margin-top:var(--cds-gap-sm)">Bottom line: PTS, FGM, AST, STL and 3PM are out of reach this week, because LaOne Seed's lineup is simply bigger. Your realistic swing categories are BLK and REB (both move to coin-flip or better with these adds), and keeping FT% and TO. That can turn a 2–13 type loss into roughly 5–10. I can't make these moves for you; they're suggestions to make in Yahoo.</p>
+    <p class="note" id="wk-bottom" style="margin-top:var(--cds-gap-sm)">Bottom line: PTS, FGM, AST, STL and 3PM are out of reach this week because LaOne Seed's lineup is bigger. Your swing categories are BLK, REB, FTM and DD; hold FT% and TO. I can't make moves for you; these are suggestions to make in Yahoo.</p>
   </section>
 
   <section id="streaming" data-embeddable>
@@ -349,7 +353,7 @@ body { padding: 20px 16px 60px; max-width: 1200px; margin: 0 auto; }
     <p>Fit: each player's per-game stats are compared with the 143 players rostered in your league (FG% and 3P% are weighted by attempts). Your holes count about 1.5x and your strengths about 0.6x. The blend is last 2 weeks 45%, season 30%, last week 25%. A fit of 0 is an average rostered player. Trend is how much the last 1–2 weeks beat the season.</p>
     <p>Usable games: for each night, your lineup (PG, SG, G, SF, PF, F, C, C, Util, Util) is filled from players with a game, matching positions. A pickup only adds a game on nights when a spot would otherwise be empty. "This week" is Thu Dec 17–Sun Dec 20 (adds take effect tomorrow); "next week" is Mon Dec 21–Sun Dec 27. Players are assumed healthy unless listed out.</p>
     <p>Health: games missed compares team games with games played (ESPN game logs). Multi-year concern means 25+ games missed in each of the last two seasons. Body parts come from recent ESPN injury reports, which only go back a couple of months, so older injuries won't be listed.</p>
-    <p>Headshots from Yahoo Sports. Ask Claude in the project to refresh this page. Nothing here changes your Yahoo team.</p>
+    <p>Headshots from Yahoo Sports. Ask Claude in the project to refresh this page; stats, injuries and schedules refresh every hour from ESPN, and rosters and matchup totals refresh each morning from Yahoo. Nothing here changes your Yahoo team.</p>
   </details>
 </div>
 
@@ -395,7 +399,7 @@ window.ttSched = (src, r) => {
   s.appendChild(a);
   const b = window.ttEl('span');
   b.appendChild(window.ttMark(window.ttEl('b', null, String(r.games_left_week ?? '–')), src, 'games_left_week', r.player));
-  b.appendChild(document.createTextNode(' left this week (Thu–Sun)'));
+  b.appendChild(document.createTextNode(' left this week'));
   s.appendChild(b);
   const c = window.ttEl('span');
   c.appendChild(window.ttMark(window.ttEl('b', null, String(r.games_next_week ?? '–')), src, 'games_next_week', r.player));
@@ -403,8 +407,16 @@ window.ttSched = (src, r) => {
   s.appendChild(c);
   return s;
 };
+window.ttGameDays = (r) => {
+  const w = window.ttEl('div', 'gdays');
+  const parts = String(r.game_days || '').split('|').filter(Boolean);
+  if (!parts.length) { w.appendChild(window.ttEl('span', 'meta', 'No upcoming games')); return w; }
+  for (const p of parts) { const i = p.lastIndexOf(':'); const lab = p.slice(0, i), st = p.slice(i + 1); const c = window.ttEl('span', 'gd ' + st, (st === 'open' ? '✓ ' : '') + lab); c.title = st === 'open' ? 'You have an open lineup spot that night' : 'Your lineup is already full that night'; w.appendChild(c); }
+  return w;
+};
 window.ttState = { faSort: 'fit', faHealthy: false, trCheap: false };
 </script>
+
 <script>
 for (const el of document.querySelectorAll('#fa-sort')) el.addEventListener('change', () => { window.ttState.faSort = el.value; dash.draw('fa-cards'); });
 for (const el of document.querySelectorAll('#fa-healthy')) el.addEventListener('change', () => { window.ttState.faHealthy = el.checked; dash.draw('fa-cards'); });
@@ -470,6 +482,7 @@ dash.draw('fa-cards', (el) => {
     top.appendChild(main);
     c.appendChild(top);
     c.appendChild(window.ttSched('waivers', r));
+    const gdw = window.ttEl('div'); gdw.appendChild(window.ttEl('div', 'meta', 'Upcoming games (✓ = fills an open spot)')); gdw.appendChild(window.ttGameDays(r)); c.appendChild(gdw);
     const cmp = window.ttEl('div', 'cmp');
     cmp.appendChild(window.ttStat('Pts 2 wks', 'waivers', 'pts_l14', r.player, r.pts_l14, window.ttNum, r.pts_season, 'pts_season'));
     cmp.appendChild(window.ttStat('Min 2 wks', 'waivers', 'min_l14', r.player, r.min_l14, window.ttNum, r.min_season, 'min_season'));
@@ -570,7 +583,7 @@ dash.draw('glance', (el) => {
   sc.appendChild(big);
   const g = window.ttEl('div', 'tow');
   g.appendChild(window.ttEl('span', 'hd', ''));
-  g.appendChild(window.ttEl('span', 'hd', '◀ LaOne Seed'));
+  g.appendChild(window.ttEl('span', 'hd', '◀ ' + (((dash.data('week_summary').data || [])[0] || {}).opponent || 'Opponent')));
   const yh = window.ttEl('span', 'hd', 'You ▶'); yh.style.textAlign = 'right'; g.appendChild(yh);
   const mh = window.ttEl('span', 'hd', 'Gap'); mh.style.textAlign = 'right'; g.appendChild(mh);
   for (const r of rows) {
@@ -618,6 +631,7 @@ dash.draw('top3', (el) => {
     wrap.appendChild(p);
     const sub = window.ttEl('div', 'meta', (r.pts_l14 != null ? r.pts_l14.toFixed(1) + ' pts last 2 wks' : '') + (r.drop_player ? ' · drop ' + r.drop_player : ''));
     sub.style.marginLeft = '38px'; wrap.appendChild(sub);
+    const gd = window.ttGameDays(r); gd.style.marginLeft = '38px'; gd.style.marginTop = '2px'; wrap.appendChild(gd);
     return wrap;
   }));
 });
@@ -692,22 +706,21 @@ dash.draw('wk-tiles', (el) => {
   const r = d.data[0];
   el.replaceChildren(
     tile('Expected categories won, no moves', ttNum(r.exp_now) + ' of 15', 'Projected games: you ' + ttNum(r.games_you, 0) + ', them ' + ttNum(r.games_opp, 0), 'week_summary', 'exp_now'),
-    tile('With Plan A (keeps trade pieces)', ttNum(r.exp_safe) + ' of 15', ttNum(r.games_safe, 0) + ' games', 'week_summary', 'exp_safe'),
-    tile('With Plan B (drops Kuminga)', ttNum(r.exp_any) + ' of 15', ttNum(r.games_any, 0) + ' games', 'week_summary', 'exp_any'),
+    tile('With suggested moves', ttNum(r.exp_any) + ' of 15', ttNum(r.games_any, 0) + ' games', 'week_summary', 'exp_any'),
     tile('Adds used this week', r.moves_used + ' of ' + r.move_limit, (r.move_limit - r.moves_used) + ' left until Monday', 'week_summary', 'moves_used'));
 });
 
 dash.draw('mu-body', (el) => {
   const d = dash.data('matchup');
   if (d.status !== 'loading') el.classList.remove('dash-skeleton');
-  if (d.status === 'error') return failRow(el, 'Could not load the matchup.', 9);
+  if (d.status === 'error') return failRow(el, 'Could not load the matchup.', 8);
   if (d.status !== 'ok') { el.replaceChildren(); return; }
   const adv = { Hold: ['pill ok', '🛡️ Hold'], Chase: ['pill warn', '🎯 Chase'], Punt: ['pill muted', 'Punt'] };
   el.replaceChildren(...d.data.map((r) => {
     const tr = window.ttEl('tr'); tr.setAttribute('data-key', window.ttEnc(r.category));
     tr.appendChild(window.ttEl('td', null, r.category + (r.category === 'TO' ? ' (fewer wins)' : '')));
     for (const f of ['now_you', 'now_opp', 'proj_you', 'proj_opp']) tr.appendChild(window.ttMark(window.ttEl('td', 'r', catFmt(r.category, r[f])), 'matchup', f, r.category, 'category'));
-    for (const f of ['win_pct', 'win_pct_plan', 'win_pct_plan_any']) { const td = window.ttEl('td'); td.appendChild(meter(r[f])); tr.appendChild(window.ttMark(td, 'matchup', f, r.category, 'category')); }
+    for (const f of ['win_pct', 'win_pct_plan_any']) { const td = window.ttEl('td'); td.appendChild(meter(r[f])); tr.appendChild(window.ttMark(td, 'matchup', f, r.category, 'category')); }
     const a = adv[r.advice] || ['pill muted', r.advice]; const td = window.ttEl('td'); td.appendChild(window.ttEl('span', a[0], a[1])); tr.appendChild(td);
     return tr;
   }));
@@ -865,6 +878,34 @@ dash.draw('roster-body', (el) => {
     tr.appendChild(window.ttEl('td', null, r.note + (r.injury_flag && r.injury_flag !== 'Healthy' ? ' 🩺 ' + (r.injury_summary || '') : '')));
     return tr;
   }));
+});
+</script>
+<script>
+dash.draw('meta', () => {
+  const d = dash.data('meta'); const m = d.status === 'ok' && d.data && d.data[0];
+  const u = document.getElementById('upd'), s = document.getElementById('src');
+  if (!m) { if (u) u.textContent = ''; return; }
+  if (u) u.textContent = 'Updated ' + m.updated + ' ·';
+  if (s) s.textContent = 'stats, injuries and schedule from ESPN · rosters, free agents and matchup totals from Yahoo as of ' + m.league_as_of + (m.est_days && m.est_days.length ? ' plus box scores through ' + m.through : '') + (m.stale ? ' · needs a Yahoo refresh for this week' : '');
+});
+</script>
+<script>
+dash.draw('wk', () => {
+  const ws = ((dash.data('week_summary').data) || [])[0]; if (!ws) return;
+  const po = (dash.data('playoffs').data || []).find((t) => t.team === ws.opponent);
+  const ord = (n) => n + (['th','st','nd','rd'][(n % 100 > 10 && n % 100 < 14) ? 0 : Math.min(n % 10, 4) % 4] || 'th');
+  const [w, l] = String(ws.now).split('–').map(Number);
+  const set = (id, t) => { const e = document.getElementById(id); if (e) e.textContent = t; };
+  set('wk-glance', 'vs ' + ws.opponent + (po ? ' (' + ord(po.rank) + ')' : '') + ', ' + ws.dates + ' · now ' + ws.now + '. Each bar leans toward whoever is likely to win that category by Sunday.');
+  set('wk-h2', 'This week vs ' + ws.opponent + ': projected final');
+  set('wk-sub', 'Week ' + ws.week + ' (' + ws.dates + '), you ' + (w > l ? 'lead' : w < l ? 'trail' : 'are tied') + ' ' + ws.now + '.');
+  const m = dash.data('matchup').data || [];
+  const pick = (f) => m.filter(f).map((r) => r.category);
+  const out = pick((r) => r.win_pct_plan_any <= 12), swing = pick((r) => r.win_pct_plan_any > 12 && r.win_pct_plan_any < 70), hold = pick((r) => r.win_pct_plan_any >= 70);
+  const list = (a) => a.length > 1 ? a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1] : a[0];
+  set('wk-bottom', 'Bottom line: ' + [out.length ? list(out) + (out.length > 1 ? ' are' : ' is') + ' out of reach this week.' : '',
+    swing.length ? 'Your swing categories are ' + list(swing) + '.' : '', hold.length ? 'Hold ' + list(hold) + '.' : ''].filter(Boolean).join(' ') +
+    " I can't make moves for you; these are suggestions to make in Yahoo.");
 });
 </script>
 </body></html>
