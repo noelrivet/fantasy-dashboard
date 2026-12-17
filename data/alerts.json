@@ -10,11 +10,11 @@
 {
 "level": "Gap",
 "text": "Sat Dec 19: 4 of 10 lineup spots are empty.",
-"changes": "FTM:-6|3PM:-8|REB:10|STL:2|BLK:9|DD:2",
+"changes": "FTM:-8|3PM:-7|REB:10|STL:2|BLK:10|DD:3",
 "exp_gain": 0.06,
 "alt_changes": "",
 "alt_exp_gain": 0,
-"add": "Jalen Smith (CHI, waiver)",
+"add": "Jalen Smith (CHI)",
 "drop": "Norman Powell",
 "drop_alt": "",
 "others": "Wendell Carter Jr. (ORL), Grayson Allen (CHA)"
