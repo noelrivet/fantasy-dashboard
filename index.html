@@ -171,6 +171,17 @@ body { padding: 20px 16px 60px; max-width: 1200px; margin: 0 auto; }
 .sw .foot{font-size:11.5px;color:var(--color-fg-muted);margin-top:6px}
 .mini .big{font-size:26px;font-weight:600;margin:4px 0}.mini .sm{font-size:12.5px;color:var(--color-fg-muted)}
 @media (max-width:760px){.sw .swcols,.sw .swpick{grid-template-columns:1fr}}
+
+.sw .dd{position:relative}
+.sw .ddb{width:100%;text-align:left;font:inherit;background:#181818;color:#fff;border:2px solid #f0b43c;border-radius:9px;padding:4px 10px;display:flex;justify-content:space-between;align-items:center;cursor:pointer}
+.sw .ddb .k{font-size:10px;letter-spacing:.05em;text-transform:uppercase;color:#f0b43c;display:block}
+.sw .ddb b{font-size:15px}.sw .ddb .car{color:#fff;font-size:12px}
+.sw .ddl{position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:30;background:#181818;border:1px solid #3a3a3a;border-radius:9px;max-height:330px;overflow-y:auto;box-shadow:0 10px 28px rgba(0,0,0,.35)}
+.sw .ddo{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 12px;font-size:15px;color:#fff;border-bottom:1px solid #262626;cursor:pointer}
+.sw .ddo:hover{background:#262626}.sw .ddo.on{background:#4a3812}
+.sw .ddo .s{font-size:12.5px;color:#b5b5b5;white-space:nowrap}.sw .ddo.on .s{color:#fff}
+.sw .tg{font-size:10.5px;font-weight:700;border-radius:999px;padding:0 6px;margin-left:6px;white-space:nowrap}
+.sw .tg.o{background:#5c2420;color:#ffb3ab}.sw .tg.w{background:#5a4416;color:#ffd894}.sw .tg.q{background:#4d3b1c;color:#ffcf8a}.sw .tg.c{background:#2f3a52;color:#b8cdf5}
 </style></head><body>
 <script>
 (() => {
@@ -938,7 +949,8 @@ dash.draw('wk', () => {
 <script>
 (() => {
   const E = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
-  const st = { week: 'this', a: null, d: null };
+  const st = { week: 'this', a: null, d: null, open: null };
+  document.addEventListener('click', () => { if (st.open) { st.open = null; dash.draw('swap'); } });
   dash.draw('swap', (el) => {
     const D = dash.data('swaps'); const sw = D.data;
     el.textContent = '';
@@ -954,13 +966,29 @@ dash.draw('wk', () => {
     }
     hd.appendChild(tog); el.appendChild(hd);
     const pick = E('div', 'swpick');
-    const mk = (cls, k, list, cur, fmt, on) => {
-      const l = E('label', 'sel ' + cls); l.appendChild(E('span', 'k', k));
-      const s = E('select'); list.forEach((p, i) => { const o = E('option', null, fmt(p)); o.value = i; if (i === cur) o.selected = true; s.appendChild(o); });
-      s.onchange = () => { on(+s.value); dash.draw('swap'); }; l.appendChild(s); return l;
+    const tags = (p) => { const t = []; if (p.inj === 'O') t.push(['o', 'OUT']); else if (p.inj) t.push(['q', 'DTD']); if (p.w) t.push(['w', 'WAIVERS']); if (p.core) t.push(['c', 'CORE']); return t; };
+    const mk = (key, k, list, cur, on) => {
+      const dd = E('div', 'dd');
+      const b = E('button', 'ddb'); b.type = 'button';
+      const lab = E('span'); lab.appendChild(E('span', 'k', k)); lab.appendChild(E('b', null, list[cur].n)); b.appendChild(lab); b.appendChild(E('span', 'car', st.open === key ? '▲' : '▼'));
+      b.onclick = (ev) => { ev.stopPropagation(); st.open = st.open === key ? null : key; dash.draw('swap'); };
+      dd.appendChild(b);
+      if (st.open === key) {
+        const l = E('div', 'ddl');
+        list.forEach((p, i) => {
+          const o = E('div', 'ddo' + (i === cur ? ' on' : ''));
+          const nm = E('span'); nm.appendChild(E('b', null, p.n)); for (const [c, t] of tags(p)) nm.appendChild(E('span', 'tg ' + c, t));
+          o.appendChild(nm); o.appendChild(E('span', 's', p.t + ' · ' + p.pos));
+          o.onclick = (ev) => { ev.stopPropagation(); on(i); st.open = null; dash.draw('swap'); };
+          l.appendChild(o);
+        });
+        dd.appendChild(l);
+        setTimeout(() => { const on2 = l.querySelector('.on'); if (on2) l.scrollTop = on2.offsetTop - 40; }, 0);
+      }
+      return dd;
     };
-    pick.appendChild(mk('add', 'Pick up', sw.adds, st.a, (p) => p.n + ' · ' + p.t + ' ' + p.pos + (p.w ? ' · waivers' : '') + (p.inj === 'O' ? ' · out' : p.inj ? ' · DTD' : ''), (v) => { st.a = v; }));
-    pick.appendChild(mk('drop', 'Drop', sw.drops, st.d, (p) => p.n + ' · ' + p.t + ' ' + p.pos + (p.core ? ' · core' : ''), (v) => { st.d = v; }));
+    pick.appendChild(mk('add', 'Pick up', sw.adds, st.a, (v) => { st.a = v; }));
+    pick.appendChild(mk('drop', 'Drop', sw.drops, st.d, (v) => { st.d = v; }));
     el.appendChild(pick);
     const W = sw.weeks[st.week], pr = (sw.pairs[st.a + '-' + st.d] || {})[st.week];
     if (!pr) { el.appendChild(E('div', 'mut', 'No projection for this pair.')); return; }
