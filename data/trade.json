@@ -3880,8 +3880,8 @@
 "o": "Panathinaikos B.C.",
 "t": "DAL",
 "pos": "PG/SG",
-"inj": "DTD",
-"ret": null,
+"inj": "O",
+"ret": "2026-12-17",
 "start": null,
 "s": [
 29.542,
@@ -4858,8 +4858,8 @@
 "o": "Extra chromosome strength",
 "t": "IND",
 "pos": "PG/SG",
-"inj": "DTD",
-"ret": null,
+"inj": "O",
+"ret": "2026-12-20",
 "start": null,
 "s": [
 24.375,
