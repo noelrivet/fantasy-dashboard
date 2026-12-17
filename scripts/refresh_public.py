@@ -293,6 +293,99 @@ def advice(p):
     return 'Hold' if p >= 0.7 else 'Punt' if p <= 0.12 else 'Chase'
 
 
+def stream_plan(M, S, ME, FA, rem, opp_tot, cu, ct, base_ev, CORE, TRADE, add_start, left, today, fa_start, spots):
+    """Day-by-day streaming plan for the rest of the week: for each night with an open lineup spot, the free agent
+    (and which churnable player to drop) that most raises expected categories won. Churnable = `spots` (roster spots
+    Noel is willing to stream with) plus anyone the plan itself adds."""
+    P = M.P
+
+    def score(moves):
+        tot, g, per = dict(ZERO), 0.0, {}
+        for ds in rem:
+            roster, start = list(ME), {}
+            for d, x, y in moves:
+                start[x] = max(d, add_start(x))
+                if d <= ds:
+                    roster = [m for m in roster if m != y] + [x]
+            L = M.lineup(roster, ds, start)
+            per[ds] = (roster, L)
+            for n in L:
+                w = M.avail(n, ds, start)
+                g += w
+                for f in F:
+                    tot[f] += w * P[n]['s'][f]
+        e = ev(tot, opp_tot, cu, ct)
+        return sum(q['p'] for q in e), e, g, per
+
+    plan = []
+    E0, ev0, g0, per = score([])
+    cur_E, cur_ev, cur_g = E0, ev0, g0
+    out_days = []
+    for ds in rem:
+        roster, L = per[ds]
+        day = dict(date=ds, label=label(ds, '%a {d}'), today=ds == today, nba_games=len(S.get(ds, {})) // 2,
+                   teams=sorted(S.get(ds, {})), starters=len(L), open=10 - len(L), picks=[], note='')
+        if not S.get(ds):
+            day['note'] = 'nogames'
+        elif len(L) == 10:
+            day['note'] = 'full'
+        elif ds < fa_start:
+            day['note'] = 'locked'
+        while ds >= fa_start and len(L) < 10 and len(plan) < left:
+            added = [m[1] for m in plan]
+            drops = [y for y in roster if y in spots or y in added]
+            cands = []
+            for x in FA:
+                if x in roster or x in added or P[x]['inj'] == 'O' or P[x]['team'] not in S.get(ds, {}) or add_start(x) > ds:
+                    continue
+                if match([elig(P[m]['pos']) for m in L] + [elig(P[x]['pos'])]) != len(L) + 1:
+                    continue
+                for y in drops:
+                    E, e, g, per2 = score(plan + [(ds, x, y)])
+                    if x in per2[ds][1]:
+                        cands.append((E, x, y, e, g, len(per2[ds][1]) > len(L)))
+            if not cands:
+                if not day['picks'] and not day['note']:
+                    day['note'] = 'none'
+                break
+            cands.sort(key=lambda c: -c[0])
+            E, x, y, e, g, fills = cands[0]
+            if E - cur_E < 0.03:
+                if not day['picks']:
+                    day['note'] = 'small'
+                    day['best_small'] = dict(add=x, gain=round(E - cur_E, 2))
+                break
+            alts, seen = [], {x}
+            for c in cands[1:]:
+                if c[1] not in seen:
+                    seen.add(c[1])
+                    alts.append(dict(add=c[1], team=P[c[1]]['team'], gain=round(c[0] - cur_E, 2)))
+                if len(alts) == 2:
+                    break
+            q = P[x]['s']
+            d_ = [(e[i]['cat'], round(100 * (e[i]['p'] - cur_ev[i]['p']))) for i in range(15)]
+            day['picks'].append(dict(
+                add=x, team=P[x]['team'], pos=P[x]['pos'], opp_tonight=S[ds][P[x]['team']], waiver=P[x]['owner'].startswith('W'),
+                clears=P[x]['owner'][3:-1] if P[x]['owner'].startswith('W (') else None,
+                games_left=sum(1 for d in rem if d >= ds and P[x]['team'] in S.get(d, {})),
+                drop=y, drop_is_streamer=y in added, drop_loses=[label(d, '%a') for d in rem if d >= ds and P[y]['team'] in S.get(d, {})],
+                fills=fills, gain=round(E - cur_E, 2), games_added=round(g - cur_g, 1),
+                helps=[c for c in d_ if c[1] >= 2], hurts=[c for c in d_ if c[1] <= -2],
+                line=dict(pts=round(q['pts'], 1), reb=round(q['reb'], 1), ast=round(q['ast'], 1), st=round(q['st'], 1), blk=round(q['blk'], 1),
+                          tpm=round(q['tpm'], 1), ftm=round(q['ftm'], 1), dd=round(q['dd'], 2),
+                          fg=round(q['fgm'] / q['fga'], 3) if q['fga'] else None, tp=round(q['tpm'] / q['tpa'], 3) if q['tpa'] else None),
+                alts=alts))
+            plan.append((ds, x, y))
+            cur_E, cur_ev, cur_g, per = score(plan)
+            roster, L = per[ds]
+        day['open_after'] = 10 - len(L)
+        out_days.append(day)
+    return dict(spots=spots, base_exp=round(E0, 2), plan_exp=round(cur_E, 2), base_games=round(g0, 1), plan_games=round(cur_g, 1),
+                adds=len(plan), swing=[r['cat'] for r in base_ev if 0.12 < r['p'] < 0.75],
+                cats=[dict(cat=b['cat'], now=round(100 * b['p']), plan=round(100 * c['p'])) for b, c in zip(base_ev, cur_ev)],
+                days=out_days)
+
+
 def last_name(n):
     parts = n.split()
     return parts[-2] if parts[-1] in ('Jr.', 'Sr.', 'II', 'III', 'IV') and len(parts) > 1 else parts[-1]
@@ -793,7 +886,22 @@ def main():
     save('alerts', alerts)
     save('week_summary', [summary])
     save('calendar', cal)
+    # --- day-by-day streaming plan for the rest of this week (two levels of churn)
+    sp = dict(week=cur_wk['num'], opp=cur_wk['opp'], today=today, moves_used=moves_used, move_limit=st['move_limit'], adds_left=left,
+              returns=[dict(player=n, label=label(P[n]['ret'], '%a %b {d}')) for n in ME
+                       if P[n]['inj'] == 'O' and P[n].get('ret') and P[n]['ret'] <= horizon_end],
+              next_light=[dict(label=label(d, '%a %b {d}'), games=len(S.get(d, {})) // 2) for d in nxt_days if 0 < len(S.get(d, {})) // 2 <= 5])
+    # churnable spots: state 'stream' (safe) plus 'stream_bold' (extra); fallback = this week's adds, then lowest value
+    free = sorted([n for n in ME if n not in CORE and n not in TRADE and P[n]['inj'] != 'O'], key=M.val)
+    safe = [n for n in st.get('stream') or [] if n in free]
+    if not safe:
+        safe = [n for n in free if n in (st.get('moves_note') or '')][:2]
+        safe += [n for n in free if n not in safe][:2 - len(safe)]
+    extra = [n for n in st.get('stream_bold') or [] if n in free and n not in safe] or [n for n in free if n not in safe][:1]
+    for key, spots in (('safe', safe), ('bold', safe + extra)):
+        sp[key] = stream_plan(M, S, ME, FA, rem, th, cu, ct, B, CORE, TRADE, add_start, left, today, fa_start, spots)
     save('swaps', swaps)
+    save('stream_plan', sp)
     if trade:
         save('trade', trade)
     try:  # playoff planner page (playoffs.html); never let it break the hourly refresh
