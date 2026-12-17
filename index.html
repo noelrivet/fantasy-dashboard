@@ -267,6 +267,16 @@ body { padding: 20px 16px 60px; max-width: 1200px; margin: 0 auto; }
 .tr .fload{font:inherit;font-size:12.5px;font-weight:600;border:1px solid #f0b43c;background:transparent;color:#f0b43c;border-radius:7px;padding:3px 10px;cursor:pointer}
 .tr .modebar{display:flex;align-items:center;gap:8px;margin:0 0 8px;font-size:12px}
 .stalebar{border:1px solid var(--color-warn);background:color-mix(in srgb,var(--color-warn) 14%,transparent);color:var(--color-fg);border-radius:9px;padding:7px 12px;font-size:13px;margin-top:10px}
+</style><style>
+:root{--g:#5cc27a;--r:#ec6a5e;--y:#e8c547}
+.opt{font-size:11px;color:var(--color-fg-muted,#999);margin:10px 0 3px;text-transform:uppercase;letter-spacing:.05em}
+.tA{display:flex;flex-wrap:wrap;gap:6px;font-size:13px}
+.tA span{padding:2px 9px;border-radius:99px;border:1px solid}
+.tA .g{color:var(--g);border-color:var(--g)}.tA .r{color:var(--r);border-color:var(--r)}.tA .y{color:var(--y);border-color:var(--y)}
+.tB{font-size:13px;line-height:1.5;margin:10px 0 4px}@media(min-width:900px){.tt{gap:14px!important}header{margin-bottom:6px!important;padding-bottom:0!important}header .lede{margin:4px 0!important}.tabs{margin:8px 0 0!important}.tB{margin:8px 0 0!important;padding:6px 10px;border-radius:8px;background:rgba(255,255,255,.035)}.topgrid{margin-top:12px!important}.topgrid section{margin-top:0!important}section{margin-top:18px!important}section h2{margin-top:0!important}section>.sub{margin-bottom:8px!important}}.tB i{display:inline-block;width:8px;height:8px;border-radius:50%;margin:0 4px 0 10px}.tB i:first-child{margin-left:0}
+.tC{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;font-size:12px}
+.tC div{border-left:3px solid;padding:3px 8px;background:rgba(255,255,255,.04);border-radius:4px}
+.tC b{display:block;font-size:13px}
 </style></head><body>
 <script>
 (() => {
@@ -299,6 +309,7 @@ body { padding: 20px 16px 60px; max-width: 1200px; margin: 0 auto; }
     <a href="#home" data-p="home">🏠 This week</a><a href="#pickups-page" data-p="pickups">➕ Pickups</a><a href="#matchup-page" data-p="matchup">📊 Matchup</a><a href="#league" data-p="league">💱 Trades &amp; league</a><a href="#team" data-p="team">👥 My team</a>
   </nav>
 
+<div class="tB" data-draw="today" aria-label="Today"></div>
   <div class="topgrid">
   <section id="glance" data-embeddable>
     <h2>This week at a glance</h2>
@@ -562,6 +573,21 @@ function gchg(src, field, player, v) {
   return window.ttMark(window.ttEl('span', 'num ' + (v > 0 ? 'up' : v < 0 ? 'down' : 'flat'), v == null ? '?' : (v > 0 ? '+' : '') + v), src, field, player);
 }
 
+dash.draw('today', (el) => {
+  const r = dash.data('my_roster'), w = dash.data('waivers');
+  if (r.status !== 'ok') { el.style.display = 'none'; return; }
+  const last = (n) => n.split(' ').slice(1).join(' ') || n;
+  const items = [];
+  const out = r.data.filter((p) => p.injury_flag === 'Out');
+  const tonight = r.data.filter((p) => /^Tonight/.test(p.next_game || '') && p.injury_flag !== 'Out').length;
+  items.push(['--g', tonight + ' play tonight']);
+  for (const p of out.slice(0, 2)) { const m = (p.injury_summary || '').match(/back ~([A-Z][a-z]{2} \d+)/); items.push(['--r', last(p.player) + ' out' + (m ? ' (~' + m[1] + ')' : '')]); }
+  if (w.status === 'ok') { const b = w.data.filter((x) => x.add_rank != null).sort((a, c) => a.add_rank - c.add_rank)[0]; if (b) items.push(['--g', 'Add ' + last(b.player) + (b.drop_player ? ', drop ' + last(b.drop_player) : '')]); }
+  const watch = r.data.filter((p) => p.injury_flag === 'Recent issue' && p.days_since_missed != null && p.days_since_missed <= 7).sort((a, c) => c.games_missed - a.games_missed)[0];
+  if (watch) items.push(['--y', 'Watch ' + last(watch.player)]);
+  el.textContent = '';
+  for (const [c, t] of items) { const i = document.createElement('i'); i.style.background = 'var(' + c + ')'; el.appendChild(i); el.appendChild(document.createTextNode(t)); }
+});
 dash.draw('topadd', (el) => {
   const d = dash.data('waivers');
   if (d.status !== 'ok') { el.textContent = '—'; return; }
