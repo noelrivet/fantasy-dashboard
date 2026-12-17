@@ -277,6 +277,13 @@ body { padding: 20px 16px 60px; max-width: 1200px; margin: 0 auto; }
 .tC{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;font-size:12px}
 .tC div{border-left:3px solid;padding:3px 8px;background:rgba(255,255,255,.04);border-radius:4px}
 .tC b{display:block;font-size:13px}
+</style><style>
+.nwo{position:fixed;inset:0;background:#000a;z-index:50;display:none;align-items:flex-start;justify-content:center;padding:60px 12px}
+.nwo.on{display:flex}.nws{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:12px;padding:12px 14px;width:100%;max-width:380px;max-height:85vh;overflow:auto;box-shadow:0 12px 40px #000c;font-size:13px;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--color-fg)}
+.nws .hd{display:flex;justify-content:space-between;align-items:center;font-weight:600}.nws .hd button{background:none;border:0;color:var(--color-fg-muted);font-size:16px;cursor:pointer}
+.nws .gp{font-size:11px;color:var(--color-fg-muted);text-transform:uppercase;letter-spacing:.05em;margin:10px 0 2px}
+.nws .rw{display:grid;grid-template-columns:48px 1fr 40px;padding:2px 0}.nws .rw span:nth-child(2){color:var(--color-fg-muted);text-align:center;font-variant-numeric:tabular-nums}.nws .rw span:last-child{text-align:right}
+[data-draw=nextmini]{cursor:pointer}[data-draw=nextmini] .ph::after{content:' ›';color:var(--color-fg-muted)}
 </style></head><body>
 <script>
 (() => {
@@ -1586,4 +1593,12 @@ dash.draw('wk', () => {
   });
 })();
 </script>
-</body></html>
+<script>
+(function(){const o=document.createElement('div');o.className='nwo';o.innerHTML='<div class="nws" id="nws"></div>';document.body.appendChild(o);
+o.onclick=e=>{if(e.target===o||e.target.closest('.x'))o.classList.remove('on')};
+const pf=c=>/%/.test(c),f=(c,v)=>pf(c)?v.toFixed(3).replace(/^0/,''):(v>=100?Math.round(v):v.toFixed(1)),col=p=>p>=60?'ok':p<=40?'bad':'warn';
+async function open(){const d=await (await fetch('data/next_week.json',{cache:'no-store'})).json();const rows=d.data||d;const ws=((dash.data('week_summary').data)||[])[0]||{};
+const g=(t,fn)=>{const r=rows.filter(fn).sort((a,b)=>b.win_pct-a.win_pct);return r.length?'<div class="gp">'+t+' ('+r.length+')</div>'+r.map(x=>'<div class="rw"><span>'+x.category+'</span><span>'+f(x.category,x.proj_you)+' vs '+f(x.category,x.proj_opp)+'</span><span style="color:var(--color-'+col(x.win_pct)+')">'+x.win_pct+'%</span></div>').join(''):''};
+nws.innerHTML='<div class="hd"><span>📅 Next week · vs '+(ws.next_opp||'')+'</span><button class="x" aria-label="Close">✕</button></div><div style="color:var(--color-fg-muted);font-size:12px">'+(ws.next_dates||'')+' · '+(ws.next_exp??'')+' expected categories · you vs them, win chance</div>'+g('Likely wins',x=>x.win_pct>=60)+g('Close / swing',x=>x.win_pct>40&&x.win_pct<60)+g('Likely losses',x=>x.win_pct<=40);o.classList.add('on')}
+document.addEventListener('click',e=>{if(e.target.closest('[data-draw=nextmini]'))open()});window.nwOpen=open})();
+</script></body></html>
