@@ -4262,7 +4262,7 @@
 "o": "Extra chromosome strength",
 "t": "MIA",
 "pos": "PG",
-"inj": "",
+"inj": "DTD",
 "ret": null,
 "start": null,
 "s": [
@@ -6272,8 +6272,8 @@
 "o": "Growling Carpetbaggers",
 "t": "GSW",
 "pos": "PF/C",
-"inj": "DTD",
-"ret": null,
+"inj": "O",
+"ret": "2026-12-20",
 "start": null,
 "s": [
 26.833,
@@ -7940,7 +7940,7 @@
 "o": "Retirement Home",
 "t": "WAS",
 "pos": "C",
-"inj": "",
+"inj": "DTD",
 "ret": null,
 "start": null,
 "s": [
@@ -8738,7 +8738,7 @@
 "o": "FA",
 "t": "MIN",
 "pos": "PG/SG",
-"inj": "DTD",
+"inj": "",
 "ret": null,
 "start": null,
 "s": [
