@@ -2972,7 +2972,7 @@
    "team": "NYK",
    "pos": "SF/PF",
    "inj": "",
-   "owner": "Panathinaikos B.C.",
+   "owner": "W (Dec 19)",
    "espn": "3147657",
    "stats": {
     "min": 29.4,
@@ -5114,6 +5114,81 @@
     "blk": 0.9,
     "to": 2.7,
     "dd": 0.1,
+    "td": 0.0
+   }
+  },
+  {
+   "name": "Kentavious Caldwell-Pope",
+   "team": "PHI",
+   "pos": "SG/SF",
+   "inj": "",
+   "owner": "Extra chromosome strength",
+   "espn": "2581018",
+   "stats": {
+    "min": 0.0,
+    "fgm": 0.0,
+    "fga": 0.0,
+    "ftm": 0.0,
+    "fta": 0.0,
+    "tpm": 0.0,
+    "tpa": 0.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "ast": 0.0,
+    "st": 0.0,
+    "blk": 0.0,
+    "to": 0.0,
+    "dd": 0.0,
+    "td": 0.0
+   }
+  },
+  {
+   "name": "Caleb Martin",
+   "team": "DAL",
+   "pos": "SF/PF",
+   "inj": "",
+   "owner": "Panathinaikos B.C.",
+   "espn": "3138160",
+   "stats": {
+    "min": 0.0,
+    "fgm": 0.0,
+    "fga": 0.0,
+    "ftm": 0.0,
+    "fta": 0.0,
+    "tpm": 0.0,
+    "tpa": 0.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "ast": 0.0,
+    "st": 0.0,
+    "blk": 0.0,
+    "to": 0.0,
+    "dd": 0.0,
+    "td": 0.0
+   }
+  },
+  {
+   "name": "Morez Johnson Jr.",
+   "team": "DAL",
+   "pos": "PF",
+   "inj": "",
+   "owner": "Extra chromosome strength",
+   "espn": "4873153",
+   "stats": {
+    "min": 0.0,
+    "fgm": 0.0,
+    "fga": 0.0,
+    "ftm": 0.0,
+    "fta": 0.0,
+    "tpm": 0.0,
+    "tpa": 0.0,
+    "pts": 0.0,
+    "reb": 0.0,
+    "ast": 0.0,
+    "st": 0.0,
+    "blk": 0.0,
+    "to": 0.0,
+    "dd": 0.0,
     "td": 0.0
    }
   }
