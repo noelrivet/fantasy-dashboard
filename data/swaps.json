@@ -69,7 +69,7 @@
 "t": "MIN",
 "pos": "PG/SG",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "DTD",
 "s": [
 17.2,
@@ -89,7 +89,7 @@
 "t": "PHX",
 "pos": "SF/PF",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 22.6,
@@ -149,7 +149,7 @@
 "t": "MIL",
 "pos": "PG/SG",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 13.4,
@@ -169,7 +169,7 @@
 "t": "UTA",
 "pos": "SF/PF",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 14.5,
@@ -209,7 +209,7 @@
 "t": "CHI",
 "pos": "PF/C",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 10.5,
@@ -229,7 +229,7 @@
 "t": "BOS",
 "pos": "C",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 11.5,
@@ -269,7 +269,7 @@
 "t": "OKC",
 "pos": "PG/SG",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 16.6,
@@ -289,7 +289,7 @@
 "t": "NOP",
 "pos": "SG/SF",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 14.1,
@@ -309,7 +309,7 @@
 "t": "ORL",
 "pos": "C",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 11.6,
@@ -329,7 +329,7 @@
 "t": "UTA",
 "pos": "SG/SF/PF",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 14.2,
@@ -349,7 +349,7 @@
 "t": "LAC",
 "pos": "SF/PF",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "O",
 "s": [
 12.4,
@@ -369,7 +369,7 @@
 "t": "HOU",
 "pos": "SG/SF/PF",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 11.2,
@@ -389,7 +389,7 @@
 "t": "DET",
 "pos": "SG/SF",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 14.8,
@@ -409,7 +409,7 @@
 "t": "CHA",
 "pos": "SG/SF",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 13.1,
@@ -429,7 +429,7 @@
 "t": "MIL",
 "pos": "PG/SG",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 11.9,
@@ -449,7 +449,7 @@
 "t": "UTA",
 "pos": "C",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 11.2,
@@ -469,7 +469,7 @@
 "t": "BKN",
 "pos": "PF/C",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 10.9,
@@ -489,7 +489,7 @@
 "t": "CHI",
 "pos": "PG/SG",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 12.4,
@@ -509,7 +509,7 @@
 "t": "NOP",
 "pos": "SF/PF",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 11.6,
@@ -529,7 +529,7 @@
 "t": "SAC",
 "pos": "SF/PF",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "O",
 "s": [
 10.7,
@@ -549,7 +549,7 @@
 "t": "CLE",
 "pos": "SF/PF",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 10.6,
@@ -569,7 +569,7 @@
 "t": "NYK",
 "pos": "SG/SF",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 12.7,
@@ -589,7 +589,7 @@
 "t": "BOS",
 "pos": "SG/SF",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "DTD",
 "s": [
 9.6,
@@ -629,7 +629,7 @@
 "t": "MEM",
 "pos": "PF/C",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 11.0,
@@ -649,7 +649,7 @@
 "t": "CHI",
 "pos": "SG/SF",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 11.6,
@@ -669,7 +669,7 @@
 "t": "LAC",
 "pos": "SF/PF",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "O",
 "s": [
 10.3,
@@ -689,7 +689,7 @@
 "t": "LAL",
 "pos": "SF/PF",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 7.5,
@@ -709,7 +709,7 @@
 "t": "TOR",
 "pos": "PG/SG",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 10.1,
@@ -729,7 +729,7 @@
 "t": "ORL",
 "pos": "SF/PF",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 12.9,
@@ -749,7 +749,7 @@
 "t": "ORL",
 "pos": "C",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 7.3,
@@ -769,7 +769,7 @@
 "t": "CLE",
 "pos": "SG/SF",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 8.6,
@@ -809,7 +809,7 @@
 "t": "GSW",
 "pos": "C",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 9.6,
@@ -829,7 +829,7 @@
 "t": "LAL",
 "pos": "SG/SF",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 6.2,
@@ -849,7 +849,7 @@
 "t": "LAC",
 "pos": "C",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 8.3,
@@ -869,7 +869,7 @@
 "t": "OKC",
 "pos": "SG/SF",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "O",
 "s": [
 8.1,
@@ -889,7 +889,7 @@
 "t": "MIA",
 "pos": "SG/SF",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 9.2,
@@ -909,7 +909,7 @@
 "t": "BKN",
 "pos": "PF/C",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 9.3,
@@ -929,7 +929,7 @@
 "t": "PHX",
 "pos": "C",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 8.0,
@@ -949,7 +949,7 @@
 "t": "LAC",
 "pos": "SG",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 10.6,
@@ -969,7 +969,7 @@
 "t": "MIA",
 "pos": "SG",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 11.0,
@@ -989,7 +989,7 @@
 "t": "BOS",
 "pos": "C",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 6.0,
@@ -1009,7 +1009,7 @@
 "t": "MEM",
 "pos": "SG/SF",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 9.4,
@@ -1029,7 +1029,7 @@
 "t": "TOR",
 "pos": "PG",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 6.7,
@@ -1049,7 +1049,7 @@
 "t": "CLE",
 "pos": "SG",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 9.9,
@@ -1069,7 +1069,7 @@
 "t": "CHI",
 "pos": "C",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 8.0,
@@ -1089,7 +1089,7 @@
 "t": "BOS",
 "pos": "SF/PF",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 8.2,
@@ -1109,7 +1109,7 @@
 "t": "MIA",
 "pos": "SG/SF/PF",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 7.9,
@@ -1129,7 +1129,7 @@
 "t": "LAL",
 "pos": "SG/SF",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "",
 "s": [
 7.9,
@@ -1149,7 +1149,7 @@
 "t": "LAC",
 "pos": "PG/SG",
 "w": false,
-"start": "Thu 17",
+"start": "Fri 18",
 "inj": "O",
 "s": [
 4.2,
