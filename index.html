@@ -446,6 +446,14 @@ header#top{position:relative}header#top .teamname,header#top>.sub{padding-right:
           <option value="trend">Hottest trend</option>
           <option value="games">Most usable games</option>
         </select></label>
+        <label>Position <select class="dash-select" id="fa-pos" aria-label="Filter pickups by position">
+          <option value="">All</option>
+          <option value="PG">PG</option>
+          <option value="SG">SG</option>
+          <option value="SF">SF</option>
+          <option value="PF">PF</option>
+          <option value="C">C</option>
+        </select></label>
         <label><input type="checkbox" id="fa-healthy"> Healthy only</label>
       </div>
     </div>
@@ -657,11 +665,12 @@ window.ttGameDays = (r) => {
   for (const p of parts) { const i = p.lastIndexOf(':'); const lab = p.slice(0, i), st = p.slice(i + 1); const c = window.ttEl('span', 'gd ' + st, (st === 'open' ? '✓ ' : '') + lab); c.title = st === 'open' ? 'You have an open lineup spot that night' : 'Your lineup is already full that night'; w.appendChild(c); }
   return w;
 };
-window.ttState = { faSort: 'fit', faHealthy: false, trCheap: false };
+window.ttState = { faSort: 'fit', faPos: '', faHealthy: false, trCheap: false };
 </script>
 
 <script>
 for (const el of document.querySelectorAll('#fa-sort')) el.addEventListener('change', () => { window.ttState.faSort = el.value; dash.draw('fa-cards'); });
+for (const el of document.querySelectorAll('#fa-pos')) el.addEventListener('change', () => { window.ttState.faPos = el.value; dash.draw('fa-cards'); });
 for (const el of document.querySelectorAll('#fa-healthy')) el.addEventListener('change', () => { window.ttState.faHealthy = el.checked; dash.draw('fa-cards'); });
 for (const el of document.querySelectorAll('#tr-cheap')) el.addEventListener('change', () => { window.ttState.trCheap = el.checked; dash.draw('trade-cards'); });
 
@@ -710,11 +719,14 @@ dash.draw('fa-cards', (el) => {
   const st = window.ttState;
   let rows = d.data.slice();
   if (st.faHealthy) rows = rows.filter((r) => !r.injury && r.injury_flag !== 'Out');
+  const hasPos = (r, p) => String(r.pos || '').split('/').includes(p);
+  for (const sel of document.querySelectorAll('#fa-pos')) for (const o of sel.options) o.textContent = o.value ? o.value + ' (' + rows.filter((r) => hasPos(r, o.value)).length + ')' : 'All (' + rows.length + ')';
+  if (st.faPos) rows = rows.filter((r) => hasPos(r, st.faPos));
   const usable = (r) => Math.max((r.usable_change_this_week || 0) + (r.usable_change_next_week || 0), (r.games_drop_this_week || 0) + (r.games_drop_next_week || 0));
   if (st.faSort === 'trend') rows.sort((a, b) => b.trend - a.trend);
   else if (st.faSort === 'games') rows.sort((a, b) => usable(b) - usable(a) || (a.add_rank ?? 99) - (b.add_rank ?? 99));
   else rows.sort((a, b) => (a.add_rank ?? 99) - (b.add_rank ?? 99));
-  if (!rows.length) return failBox(el, 'No players match.');
+  if (!rows.length) return failBox(el, st.faPos ? 'No ' + st.faPos + ' pickups on the list right now' + (st.faHealthy ? ' (healthy only is on).' : '.') : 'No players match.');
   const medal = { 1: '🥇', 2: '🥈', 3: '🥉' };
   el.replaceChildren(...rows.map((r) => {
     const c = window.ttEl('article', 'card');
