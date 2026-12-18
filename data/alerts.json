@@ -10,14 +10,14 @@
 {
 "level": "Gap",
 "text": "Sat Dec 19: 4 of 10 lineup spots are empty.",
-"changes": "FTM:-6|3PM:-9|REB:8|STL:3|BLK:9|DD:2",
-"exp_gain": 0.07,
+"changes": "FTM:4|3PM:5",
+"exp_gain": 0.09,
 "alt_changes": "",
 "alt_exp_gain": 0,
-"add": "Wendell Carter Jr. (ORL)",
-"drop": "Norman Powell",
+"add": "Grayson Allen (CHA)",
+"drop": "Derrick Jones Jr.",
 "drop_alt": "",
-"others": "Grayson Allen (CHA), Tre Jones (CHI)"
+"others": "Tre Jones (CHI), Jake LaRavia (LAL)"
 },
 {
 "level": "Info",

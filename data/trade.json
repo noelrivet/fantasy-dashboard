@@ -703,8 +703,8 @@
 "o": "LaOne Seed",
 "t": "WAS",
 "pos": "PF/C",
-"inj": "",
-"ret": null,
+"inj": "O",
+"ret": "2026-12-20",
 "start": null,
 "s": [
 34.933,
@@ -4144,8 +4144,8 @@
 "o": "Panathinaikos B.C.",
 "t": "DAL",
 "pos": "PG/SG",
-"inj": "DTD",
-"ret": null,
+"inj": "O",
+"ret": "2026-12-22",
 "start": null,
 "s": [
 29.542,
@@ -4543,8 +4543,8 @@
 "o": "Extra chromosome strength",
 "t": "MIA",
 "pos": "PG",
-"inj": "DTD",
-"ret": null,
+"inj": "O",
+"ret": "2026-12-20",
 "start": null,
 "s": [
 34.531,
@@ -7645,8 +7645,8 @@
 "o": "Retirement Home",
 "t": "BOS",
 "pos": "PG",
-"inj": "O",
-"ret": "2026-12-18",
+"inj": "",
+"ret": null,
 "start": null,
 "s": [
 29.62,
@@ -8107,7 +8107,7 @@
 "o": "Retirement Home",
 "t": "WAS",
 "pos": "C",
-"inj": "DTD",
+"inj": "",
 "ret": null,
 "start": null,
 "s": [
@@ -8506,7 +8506,7 @@
 "o": "Retirement Home",
 "t": "GSW",
 "pos": "PG",
-"inj": "DTD",
+"inj": "",
 "ret": null,
 "start": null,
 "s": [

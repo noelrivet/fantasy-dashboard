@@ -26,8 +26,8 @@
 "Scoot Henderson",
 "Derrick Jones Jr."
 ],
-"base_exp": 4.55,
-"plan_exp": 5.25,
+"base_exp": 5.09,
+"plan_exp": 5.86,
 "base_games": 23.8,
 "plan_games": 26.0,
 "adds": 4,
@@ -36,14 +36,15 @@
 "3PM",
 "3P%",
 "REB",
+"STL",
 "BLK",
 "DD"
 ],
 "cats": [
 {
 "cat": "MIN",
-"now": 0,
-"plan": 3
+"now": 1,
+"plan": 12
 },
 {
 "cat": "FGM",
@@ -52,28 +53,28 @@
 },
 {
 "cat": "FG%",
-"now": 10,
+"now": 11,
 "plan": 12
 },
 {
 "cat": "FTM",
-"now": 20,
-"plan": 26
+"now": 30,
+"plan": 39
 },
 {
 "cat": "FT%",
 "now": 96,
-"plan": 95
+"plan": 96
 },
 {
 "cat": "3PM",
-"now": 23,
-"plan": 32
+"now": 24,
+"plan": 41
 },
 {
 "cat": "3P%",
-"now": 25,
-"plan": 29
+"now": 24,
+"plan": 30
 },
 {
 "cat": "PTS",
@@ -82,8 +83,8 @@
 },
 {
 "cat": "REB",
-"now": 26,
-"plan": 54
+"now": 46,
+"plan": 67
 },
 {
 "cat": "AST",
@@ -92,23 +93,23 @@
 },
 {
 "cat": "STL",
-"now": 10,
-"plan": 11
+"now": 13,
+"plan": 16
 },
 {
 "cat": "BLK",
-"now": 49,
-"plan": 64
+"now": 61,
+"plan": 70
 },
 {
 "cat": "TO",
-"now": 95,
-"plan": 91
+"now": 93,
+"plan": 90
 },
 {
 "cat": "DD",
-"now": 22,
-"plan": 27
+"now": 30,
+"plan": 34
 },
 {
 "cat": "TD",
@@ -173,67 +174,6 @@
 "open": 4,
 "picks": [
 {
-"add": "Goga Bitadze",
-"team": "ORL",
-"pos": "C",
-"opp_tonight": "@ ATL",
-"waiver": false,
-"clears": null,
-"games_left": 1,
-"drop": "Scoot Henderson",
-"drop_is_streamer": false,
-"drop_loses": [
-"Sat"
-],
-"fills": false,
-"gain": 0.08,
-"games_added": 0.0,
-"helps": [
-[
-"REB",
-7
-],
-[
-"BLK",
-8
-]
-],
-"hurts": [
-[
-"FTM",
--2
-],
-[
-"3PM",
--6
-]
-],
-"line": {
-"pts": 7.3,
-"reb": 7.3,
-"ast": 1.2,
-"st": 0.4,
-"blk": 1.3,
-"tpm": 0.0,
-"ftm": 1.0,
-"dd": 0.0,
-"fg": 0.554,
-"tp": 0.0
-},
-"alts": [
-{
-"add": "Grayson Allen",
-"team": "CHA",
-"gain": 0.08
-},
-{
-"add": "Wendell Carter Jr.",
-"team": "ORL",
-"gain": 0.06
-}
-]
-},
-{
 "add": "Grayson Allen",
 "team": "CHA",
 "pos": "SG/SF",
@@ -247,12 +187,12 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.07,
+"gain": 0.09,
 "games_added": 0.2,
 "helps": [
 [
 "FTM",
-3
+4
 ],
 [
 "3PM",
@@ -274,14 +214,79 @@
 },
 "alts": [
 {
-"add": "Wendell Carter Jr.",
+"add": "Goga Bitadze",
 "team": "ORL",
-"gain": 0.06
+"gain": 0.08
 },
 {
 "add": "Buddy Hield",
 "team": "CHI",
 "gain": 0.05
+}
+]
+},
+{
+"add": "Goga Bitadze",
+"team": "ORL",
+"pos": "C",
+"opp_tonight": "@ ATL",
+"waiver": false,
+"clears": null,
+"games_left": 1,
+"drop": "Scoot Henderson",
+"drop_is_streamer": false,
+"drop_loses": [
+"Sat"
+],
+"fills": false,
+"gain": 0.07,
+"games_added": 0.0,
+"helps": [
+[
+"REB",
+8
+],
+[
+"BLK",
+8
+]
+],
+"hurts": [
+[
+"FTM",
+-2
+],
+[
+"3PM",
+-7
+],
+[
+"STL",
+-2
+]
+],
+"line": {
+"pts": 7.3,
+"reb": 7.3,
+"ast": 1.2,
+"st": 0.4,
+"blk": 1.3,
+"tpm": 0.0,
+"ftm": 1.0,
+"dd": 0.0,
+"fg": 0.554,
+"tp": 0.0
+},
+"alts": [
+{
+"add": "Buddy Hield",
+"team": "CHI",
+"gain": 0.05
+},
+{
+"add": "Matisse Thybulle",
+"team": "LAL",
+"gain": 0.03
 }
 ]
 }
@@ -327,13 +332,17 @@
 "waiver": false,
 "clears": null,
 "games_left": 1,
-"drop": "Goga Bitadze",
+"drop": "Grayson Allen",
 "drop_is_streamer": true,
 "drop_loses": [],
 "fills": true,
-"gain": 0.28,
+"gain": 0.31,
 "games_added": 1.0,
 "helps": [
+[
+"MIN",
+3
+],
 [
 "FTM",
 2
@@ -356,7 +365,7 @@
 ],
 [
 "DD",
-3
+4
 ]
 ],
 "hurts": [
@@ -381,83 +390,74 @@
 {
 "add": "Neemias Queta",
 "team": "BOS",
-"gain": 0.26
-},
-{
-"add": "Tari Eason",
-"team": "HOU",
-"gain": 0.25
-}
-]
-},
-{
-"add": "Neemias Queta",
-"team": "BOS",
-"pos": "C",
-"opp_tonight": "vs DET",
-"waiver": false,
-"clears": null,
-"games_left": 1,
-"drop": "Grayson Allen",
-"drop_is_streamer": true,
-"drop_loses": [],
-"fills": true,
-"gain": 0.28,
-"games_added": 1.0,
-"helps": [
-[
-"MIN",
-2
-],
-[
-"FTM",
-4
-],
-[
-"3PM",
-2
-],
-[
-"REB",
-12
-],
-[
-"BLK",
-6
-],
-[
-"DD",
-2
-]
-],
-"hurts": [
-[
-"TO",
--2
-]
-],
-"line": {
-"pts": 11.5,
-"reb": 7.2,
-"ast": 2.9,
-"st": 0.5,
-"blk": 1.0,
-"tpm": 0.6,
-"ftm": 1.8,
-"dd": 0.18,
-"fg": 0.578,
-"tp": 0.659
-},
-"alts": [
-{
-"add": "Tari Eason",
-"team": "HOU",
-"gain": 0.27
+"gain": 0.29
 },
 {
 "add": "Brice Sensabaugh",
 "team": "UTA",
-"gain": 0.26
+"gain": 0.27
+}
+]
+},
+{
+"add": "Jared McCain",
+"team": "OKC",
+"pos": "PG/SG",
+"opp_tonight": "@ ATL",
+"waiver": false,
+"clears": null,
+"games_left": 1,
+"drop": "Goga Bitadze",
+"drop_is_streamer": true,
+"drop_loses": [],
+"fills": true,
+"gain": 0.31,
+"games_added": 1.0,
+"helps": [
+[
+"MIN",
+8
+],
+[
+"FTM",
+5
+],
+[
+"3PM",
+9
+],
+[
+"REB",
+4
+],
+[
+"STL",
+3
+]
+],
+"hurts": [],
+"line": {
+"pts": 16.6,
+"reb": 2.4,
+"ast": 1.8,
+"st": 1.0,
+"blk": 0.1,
+"tpm": 2.6,
+"ftm": 2.1,
+"dd": 0.0,
+"fg": 0.491,
+"tp": 0.421
+},
+"alts": [
+{
+"add": "Neemias Queta",
+"team": "BOS",
+"gain": 0.3
+},
+{
+"add": "Brice Sensabaugh",
+"team": "UTA",
+"gain": 0.3
 }
 ]
 }
@@ -473,8 +473,8 @@
 "Derrick Jones Jr.",
 "Jaren Jackson Jr."
 ],
-"base_exp": 4.55,
-"plan_exp": 5.25,
+"base_exp": 5.09,
+"plan_exp": 5.86,
 "base_games": 23.8,
 "plan_games": 26.0,
 "adds": 4,
@@ -483,14 +483,15 @@
 "3PM",
 "3P%",
 "REB",
+"STL",
 "BLK",
 "DD"
 ],
 "cats": [
 {
 "cat": "MIN",
-"now": 0,
-"plan": 3
+"now": 1,
+"plan": 12
 },
 {
 "cat": "FGM",
@@ -499,28 +500,28 @@
 },
 {
 "cat": "FG%",
-"now": 10,
+"now": 11,
 "plan": 12
 },
 {
 "cat": "FTM",
-"now": 20,
-"plan": 26
+"now": 30,
+"plan": 39
 },
 {
 "cat": "FT%",
 "now": 96,
-"plan": 95
+"plan": 96
 },
 {
 "cat": "3PM",
-"now": 23,
-"plan": 32
+"now": 24,
+"plan": 41
 },
 {
 "cat": "3P%",
-"now": 25,
-"plan": 29
+"now": 24,
+"plan": 30
 },
 {
 "cat": "PTS",
@@ -529,8 +530,8 @@
 },
 {
 "cat": "REB",
-"now": 26,
-"plan": 54
+"now": 46,
+"plan": 67
 },
 {
 "cat": "AST",
@@ -539,23 +540,23 @@
 },
 {
 "cat": "STL",
-"now": 10,
-"plan": 11
+"now": 13,
+"plan": 16
 },
 {
 "cat": "BLK",
-"now": 49,
-"plan": 64
+"now": 61,
+"plan": 70
 },
 {
 "cat": "TO",
-"now": 95,
-"plan": 91
+"now": 93,
+"plan": 90
 },
 {
 "cat": "DD",
-"now": 22,
-"plan": 27
+"now": 30,
+"plan": 34
 },
 {
 "cat": "TD",
@@ -620,67 +621,6 @@
 "open": 4,
 "picks": [
 {
-"add": "Goga Bitadze",
-"team": "ORL",
-"pos": "C",
-"opp_tonight": "@ ATL",
-"waiver": false,
-"clears": null,
-"games_left": 1,
-"drop": "Scoot Henderson",
-"drop_is_streamer": false,
-"drop_loses": [
-"Sat"
-],
-"fills": false,
-"gain": 0.08,
-"games_added": 0.0,
-"helps": [
-[
-"REB",
-7
-],
-[
-"BLK",
-8
-]
-],
-"hurts": [
-[
-"FTM",
--2
-],
-[
-"3PM",
--6
-]
-],
-"line": {
-"pts": 7.3,
-"reb": 7.3,
-"ast": 1.2,
-"st": 0.4,
-"blk": 1.3,
-"tpm": 0.0,
-"ftm": 1.0,
-"dd": 0.0,
-"fg": 0.554,
-"tp": 0.0
-},
-"alts": [
-{
-"add": "Grayson Allen",
-"team": "CHA",
-"gain": 0.08
-},
-{
-"add": "Wendell Carter Jr.",
-"team": "ORL",
-"gain": 0.06
-}
-]
-},
-{
 "add": "Grayson Allen",
 "team": "CHA",
 "pos": "SG/SF",
@@ -694,12 +634,12 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.07,
+"gain": 0.09,
 "games_added": 0.2,
 "helps": [
 [
 "FTM",
-3
+4
 ],
 [
 "3PM",
@@ -721,14 +661,79 @@
 },
 "alts": [
 {
-"add": "Wendell Carter Jr.",
+"add": "Goga Bitadze",
 "team": "ORL",
-"gain": 0.06
+"gain": 0.08
 },
 {
 "add": "Buddy Hield",
 "team": "CHI",
 "gain": 0.05
+}
+]
+},
+{
+"add": "Goga Bitadze",
+"team": "ORL",
+"pos": "C",
+"opp_tonight": "@ ATL",
+"waiver": false,
+"clears": null,
+"games_left": 1,
+"drop": "Scoot Henderson",
+"drop_is_streamer": false,
+"drop_loses": [
+"Sat"
+],
+"fills": false,
+"gain": 0.07,
+"games_added": 0.0,
+"helps": [
+[
+"REB",
+8
+],
+[
+"BLK",
+8
+]
+],
+"hurts": [
+[
+"FTM",
+-2
+],
+[
+"3PM",
+-7
+],
+[
+"STL",
+-2
+]
+],
+"line": {
+"pts": 7.3,
+"reb": 7.3,
+"ast": 1.2,
+"st": 0.4,
+"blk": 1.3,
+"tpm": 0.0,
+"ftm": 1.0,
+"dd": 0.0,
+"fg": 0.554,
+"tp": 0.0
+},
+"alts": [
+{
+"add": "Buddy Hield",
+"team": "CHI",
+"gain": 0.05
+},
+{
+"add": "Matisse Thybulle",
+"team": "LAL",
+"gain": 0.03
 }
 ]
 }
@@ -774,13 +779,17 @@
 "waiver": false,
 "clears": null,
 "games_left": 1,
-"drop": "Goga Bitadze",
+"drop": "Grayson Allen",
 "drop_is_streamer": true,
 "drop_loses": [],
 "fills": true,
-"gain": 0.28,
+"gain": 0.31,
 "games_added": 1.0,
 "helps": [
+[
+"MIN",
+3
+],
 [
 "FTM",
 2
@@ -803,7 +812,7 @@
 ],
 [
 "DD",
-3
+4
 ]
 ],
 "hurts": [
@@ -828,83 +837,74 @@
 {
 "add": "Neemias Queta",
 "team": "BOS",
-"gain": 0.26
-},
-{
-"add": "Tari Eason",
-"team": "HOU",
-"gain": 0.25
-}
-]
-},
-{
-"add": "Neemias Queta",
-"team": "BOS",
-"pos": "C",
-"opp_tonight": "vs DET",
-"waiver": false,
-"clears": null,
-"games_left": 1,
-"drop": "Grayson Allen",
-"drop_is_streamer": true,
-"drop_loses": [],
-"fills": true,
-"gain": 0.28,
-"games_added": 1.0,
-"helps": [
-[
-"MIN",
-2
-],
-[
-"FTM",
-4
-],
-[
-"3PM",
-2
-],
-[
-"REB",
-12
-],
-[
-"BLK",
-6
-],
-[
-"DD",
-2
-]
-],
-"hurts": [
-[
-"TO",
--2
-]
-],
-"line": {
-"pts": 11.5,
-"reb": 7.2,
-"ast": 2.9,
-"st": 0.5,
-"blk": 1.0,
-"tpm": 0.6,
-"ftm": 1.8,
-"dd": 0.18,
-"fg": 0.578,
-"tp": 0.659
-},
-"alts": [
-{
-"add": "Tari Eason",
-"team": "HOU",
-"gain": 0.27
+"gain": 0.29
 },
 {
 "add": "Brice Sensabaugh",
 "team": "UTA",
-"gain": 0.26
+"gain": 0.27
+}
+]
+},
+{
+"add": "Jared McCain",
+"team": "OKC",
+"pos": "PG/SG",
+"opp_tonight": "@ ATL",
+"waiver": false,
+"clears": null,
+"games_left": 1,
+"drop": "Goga Bitadze",
+"drop_is_streamer": true,
+"drop_loses": [],
+"fills": true,
+"gain": 0.31,
+"games_added": 1.0,
+"helps": [
+[
+"MIN",
+8
+],
+[
+"FTM",
+5
+],
+[
+"3PM",
+9
+],
+[
+"REB",
+4
+],
+[
+"STL",
+3
+]
+],
+"hurts": [],
+"line": {
+"pts": 16.6,
+"reb": 2.4,
+"ast": 1.8,
+"st": 1.0,
+"blk": 0.1,
+"tpm": 2.6,
+"ftm": 2.1,
+"dd": 0.0,
+"fg": 0.491,
+"tp": 0.421
+},
+"alts": [
+{
+"add": "Neemias Queta",
+"team": "BOS",
+"gain": 0.3
+},
+{
+"add": "Brice Sensabaugh",
+"team": "UTA",
+"gain": 0.3
 }
 ]
 }
