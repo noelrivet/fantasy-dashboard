@@ -283,7 +283,7 @@ body { padding: 20px 16px 60px; max-width: 1200px; margin: 0 auto; }
 .tA span{padding:2px 9px;border-radius:99px;border:1px solid}
 .tA .g{color:var(--g);border-color:var(--g)}.tA .r{color:var(--r);border-color:var(--r)}.tA .y{color:var(--y);border-color:var(--y)}
 .tB{font-size:13px;line-height:1.5;margin:10px 0 4px}@media(min-width:900px){.tt{gap:14px!important}header{margin-bottom:6px!important;padding-bottom:0!important}header .lede{margin:4px 0!important}.tabs{margin:8px 0 0!important}.tB{margin:8px 0 0!important;padding:6px 10px;border-radius:8px;background:rgba(255,255,255,.035)}.topgrid{margin-top:12px!important}.topgrid section{margin-top:0!important}section{margin-top:18px!important}section h2{margin-top:0!important}section>.sub{margin-bottom:8px!important}}.tB i{display:inline-block;width:8px;height:8px;border-radius:50%;margin:0 4px 0 10px}.tB i:first-child{margin-left:0}
-header{margin-bottom:-16px!important}.tabs{margin-bottom:-14px!important}.tt header .lede{margin-top:6px!important;line-height:1.4}.tt .holes{gap:4px 5px;margin-top:6px}.tt .holes .chip{padding:1px 7px;font-size:12px;line-height:1.35}.tt .holes>span:not(.chip){margin-right:1px}
+header{margin-bottom:-16px!important}.tabs{margin-bottom:-14px!important}.tt header .lede{margin-top:6px!important;line-height:1.4}.tt .holes{gap:4px 5px;margin-top:6px}.tt .holes .chip{padding:1px 7px;font-size:12px;line-height:1.35}.tt .holes>span:not(.chip){margin-right:1px}.tt .holes-below{margin-top:10px}
 .tC{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;font-size:12px}
 .tC div{border-left:3px solid;padding:3px 8px;background:rgba(255,255,255,.04);border-radius:4px}
 .tC b{display:block;font-size:13px}
@@ -350,10 +350,6 @@ header#top{position:relative}header#top .teamname,header#top>.sub{padding-right:
     <h1 class="teamname"><img class="teamlogo" src="img/team-logo.jpg" alt="The Truth team logo" width="44" height="44">The Truth. · Waiver &amp; trade radar</h1>
     <p class="sub" hidden><span class="updated" id="upd" data-draw="meta"></span><span data-draw="wk" hidden></span> Eurobums League · <span id="src">stats from ESPN, rosters and matchup totals from Yahoo</span> · "2 wks" = last 14 days</p>
     <p class="lede" data-only="home">Best add right now: <b data-draw="topadd">—</b>. Most improved player on a rival roster: <b data-draw="toptrade">—</b>.</p>
-    <div class="holes" data-only="home"><span>Your holes:</span>
-      <span class="chip hole">FG%</span><span class="chip hole">3PM</span><span class="chip hole">3P%</span><span class="chip hole">AST</span><span class="chip hole">BLK</span><span class="chip hole">PTS</span>
-      <span>Already strong:</span><span class="chip good">REB</span><span class="chip good">DD</span><span class="chip good">STL</span>
-    </div>
 
   </header>
   <nav class="tabs" id="tabs" aria-label="Pages">
@@ -366,6 +362,10 @@ header#top{position:relative}header#top .teamname,header#top>.sub{padding-right:
     <h2>This week at a glance</h2>
     <p class="sub" id="wk-glance">vs LaOne Seed (1st), Dec 14–20 · now 2–12–1. Each bar leans toward whoever is likely to win that category by Sunday.</p>
     <div class="sb dash-skeleton" data-draw="glance" data-source="matchup"></div>
+    <div class="holes holes-below" data-only="home"><span>Your holes:</span>
+      <span class="chip hole">FG%</span><span class="chip hole">3PM</span><span class="chip hole">3P%</span><span class="chip hole">AST</span><span class="chip hole">BLK</span><span class="chip hole">PTS</span>
+      <span>Already strong:</span><span class="chip good">REB</span><span class="chip good">DD</span><span class="chip good">STL</span>
+    </div>
     <p class="meta" style="margin:8px 0 0"><a href="#matchup">Full matchup and move plans ↓</a></p>
     <div class="ahead"><div class="pcard" data-draw="lineupbars" data-source="streaming"></div><div class="pcard" data-draw="addsdots" data-source="week_summary"></div></div>
     <div class="ahead" style="margin-top:var(--cds-gap-lg)"><div class="pcard mini" data-draw="nextmini" data-source="week_summary"></div><div class="pcard mini" data-draw="playmini" data-source="playoffs"></div></div>
