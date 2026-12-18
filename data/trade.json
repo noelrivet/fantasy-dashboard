@@ -5065,8 +5065,8 @@
 "o": "Extra chromosome strength",
 "t": "IND",
 "pos": "PG/SG",
-"inj": "DTD",
-"ret": null,
+"inj": "O",
+"ret": "2027-01-02",
 "start": null,
 "s": [
 24.375,
