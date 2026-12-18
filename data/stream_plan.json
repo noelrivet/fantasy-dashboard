@@ -26,8 +26,8 @@
 "Scoot Henderson",
 "Kelly Oubre Jr."
 ],
-"base_exp": 4.84,
-"plan_exp": 5.24,
+"base_exp": 4.81,
+"plan_exp": 5.22,
 "base_games": 28.0,
 "plan_games": 29.0,
 "adds": 2,
@@ -54,28 +54,28 @@
 },
 {
 "cat": "FG%",
-"now": 24,
-"plan": 26
+"now": 21,
+"plan": 23
 },
 {
 "cat": "FTM",
-"now": 40,
-"plan": 42
+"now": 37,
+"plan": 39
 },
 {
 "cat": "FT%",
-"now": 97,
-"plan": 96
+"now": 96,
+"plan": 95
 },
 {
 "cat": "3PM",
-"now": 32,
-"plan": 37
+"now": 31,
+"plan": 36
 },
 {
 "cat": "3P%",
-"now": 39,
-"plan": 42
+"now": 37,
+"plan": 40
 },
 {
 "cat": "PTS",
@@ -90,7 +90,7 @@
 {
 "cat": "AST",
 "now": 0,
-"plan": 1
+"plan": 0
 },
 {
 "cat": "STL",
@@ -99,376 +99,23 @@
 },
 {
 "cat": "BLK",
-"now": 47,
-"plan": 52
+"now": 50,
+"plan": 55
 },
 {
 "cat": "TO",
-"now": 93,
-"plan": 91
+"now": 91,
+"plan": 90
 },
 {
 "cat": "DD",
-"now": 36,
-"plan": 42
-},
-{
-"cat": "TD",
-"now": 34,
-"plan": 34
-}
-],
-"days": [
-{
-"date": "2026-12-17",
-"label": "Thu 17",
-"today": true,
-"nba_games": 3,
-"teams": [
-"ATL",
-"DAL",
-"DEN",
-"IND",
-"PHI",
-"POR"
-],
-"starters": 4,
-"open": 6,
-"picks": [],
-"note": "locked",
-"open_after": 6
-},
-{
-"date": "2026-12-18",
-"label": "Fri 18",
-"today": false,
-"nba_games": 12,
-"teams": [
-"BKN",
-"BOS",
-"CHA",
-"CHI",
-"CLE",
-"DET",
-"GSW",
-"HOU",
-"LAC",
-"LAL",
-"MEM",
-"MIA",
-"MIL",
-"MIN",
-"NOP",
-"NYK",
-"OKC",
-"ORL",
-"PHX",
-"SAC",
-"SAS",
-"TOR",
-"UTA",
-"WAS"
-],
-"starters": 10,
-"open": 0,
-"picks": [],
-"note": "full",
-"open_after": 0
-},
-{
-"date": "2026-12-19",
-"label": "Sat 19",
-"today": false,
-"nba_games": 4,
-"teams": [
-"ATL",
-"CHA",
-"CHI",
-"DAL",
-"DEN",
-"LAL",
-"ORL",
-"POR"
-],
-"starters": 6,
-"open": 4,
-"picks": [
-{
-"add": "Wendell Carter Jr.",
-"team": "ORL",
-"pos": "C",
-"opp_tonight": "@ ATL",
-"waiver": false,
-"clears": null,
-"games_left": 1,
-"drop": "Scoot Henderson",
-"drop_is_streamer": false,
-"drop_loses": [
-"Sat"
-],
-"fills": false,
-"gain": 0.12,
-"games_added": 0.0,
-"helps": [
-[
-"FG%",
-2
-],
-[
-"REB",
-9
-],
-[
-"BLK",
-3
-],
-[
-"DD",
-2
-]
-],
-"hurts": [
-[
-"3PM",
--4
-]
-],
-"line": {
-"pts": 11.6,
-"reb": 8.7,
-"ast": 1.0,
-"st": 0.5,
-"blk": 0.7,
-"tpm": 1.0,
-"ftm": 2.2,
-"dd": 0.18,
-"fg": 0.55,
-"tp": 0.363
-},
-"alts": [
-{
-"add": "Jalen Smith",
-"team": "CHI",
-"gain": 0.08
-},
-{
-"add": "Grayson Allen",
-"team": "CHA",
-"gain": 0.05
-}
-]
-}
-],
-"note": "",
-"open_after": 4
-},
-{
-"date": "2026-12-20",
-"label": "Sun 20",
-"today": false,
-"nba_games": 10,
-"teams": [
-"ATL",
-"BKN",
-"BOS",
-"CLE",
-"DET",
-"GSW",
-"HOU",
-"IND",
-"LAC",
-"MEM",
-"MIA",
-"MIL",
-"NOP",
-"OKC",
-"PHX",
-"SAC",
-"SAS",
-"TOR",
-"UTA",
-"WAS"
-],
-"starters": 8,
-"open": 2,
-"picks": [
-{
-"add": "Danny Wolf",
-"team": "BKN",
-"pos": "PF/C",
-"opp_tonight": "vs WAS",
-"waiver": false,
-"clears": null,
-"games_left": 1,
-"drop": "Wendell Carter Jr.",
-"drop_is_streamer": true,
-"drop_loses": [],
-"fills": true,
-"gain": 0.29,
-"games_added": 1.0,
-"helps": [
-[
-"MIN",
-2
-],
-[
-"FTM",
-2
-],
-[
-"3PM",
-9
-],
-[
-"3P%",
-3
-],
-[
-"REB",
-10
-],
-[
-"BLK",
-2
-],
-[
-"DD",
-4
-]
-],
-"hurts": [
-[
-"TO",
--2
-]
-],
-"line": {
-"pts": 10.9,
-"reb": 6.3,
-"ast": 2.6,
-"st": 0.4,
-"blk": 0.3,
-"tpm": 2.7,
-"ftm": 0.8,
-"dd": 0.32,
-"fg": 0.511,
-"tp": 0.543
-},
-"alts": [
-{
-"add": "Neemias Queta",
-"team": "BOS",
-"gain": 0.27
-},
-{
-"add": "Jaxson Hayes",
-"team": "UTA",
-"gain": 0.27
-}
-]
-}
-],
-"note": "",
-"open_after": 1
-}
-]
-},
-"bold": {
-"spots": [
-"Scoot Henderson",
-"Kelly Oubre Jr.",
-"Norman Powell"
-],
-"base_exp": 4.84,
-"plan_exp": 5.54,
-"base_games": 28.0,
-"plan_games": 30.0,
-"adds": 4,
-"swing": [
-"FG%",
-"FTM",
-"3PM",
-"3P%",
-"REB",
-"BLK",
-"DD",
-"TD"
-],
-"cats": [
-{
-"cat": "MIN",
-"now": 1,
-"plan": 5
-},
-{
-"cat": "FGM",
-"now": 0,
-"plan": 0
-},
-{
-"cat": "FG%",
-"now": 24,
-"plan": 27
-},
-{
-"cat": "FTM",
-"now": 40,
+"now": 35,
 "plan": 41
 },
 {
-"cat": "FT%",
-"now": 97,
-"plan": 95
-},
-{
-"cat": "3PM",
-"now": 32,
-"plan": 36
-},
-{
-"cat": "3P%",
-"now": 39,
-"plan": 42
-},
-{
-"cat": "PTS",
-"now": 0,
-"plan": 0
-},
-{
-"cat": "REB",
-"now": 36,
-"plan": 72
-},
-{
-"cat": "AST",
-"now": 0,
-"plan": 1
-},
-{
-"cat": "STL",
-"now": 5,
-"plan": 6
-},
-{
-"cat": "BLK",
-"now": 47,
-"plan": 61
-},
-{
-"cat": "TO",
-"now": 93,
-"plan": 89
-},
-{
-"cat": "DD",
-"now": 36,
-"plan": 46
-},
-{
 "cat": "TD",
-"now": 34,
-"plan": 34
+"now": 42,
+"plan": 42
 }
 ],
 "days": [
@@ -560,7 +207,7 @@
 "Sat"
 ],
 "fills": false,
-"gain": 0.12,
+"gain": 0.13,
 "games_added": 0.0,
 "helps": [
 [
@@ -602,77 +249,12 @@
 {
 "add": "Jalen Smith",
 "team": "CHI",
-"gain": 0.08
+"gain": 0.1
 },
 {
 "add": "Grayson Allen",
 "team": "CHA",
-"gain": 0.05
-}
-]
-},
-{
-"add": "Jalen Smith",
-"team": "CHI",
-"pos": "PF/C",
-"opp_tonight": "@ DAL",
-"waiver": false,
-"clears": null,
-"games_left": 1,
-"drop": "Norman Powell",
-"drop_is_streamer": false,
-"drop_loses": [
-"Sat"
-],
-"fills": false,
-"gain": 0.04,
-"games_added": 0.0,
-"helps": [
-[
-"REB",
-8
-],
-[
-"BLK",
-3
-],
-[
-"DD",
-2
-]
-],
-"hurts": [
-[
-"FTM",
--5
-],
-[
-"3PM",
--3
-]
-],
-"line": {
-"pts": 10.5,
-"reb": 7.9,
-"ast": 2.7,
-"st": 0.8,
-"blk": 0.8,
-"tpm": 1.7,
-"ftm": 1.2,
-"dd": 0.19,
-"fg": 0.423,
-"tp": 0.301
-},
-"alts": [
-{
-"add": "Goga Bitadze",
-"team": "ORL",
-"gain": 0.01
-},
-{
-"add": "Grayson Allen",
-"team": "CHA",
-"gain": 0.01
+"gain": 0.07
 }
 ]
 }
@@ -731,7 +313,7 @@
 ],
 [
 "3PM",
-8
+9
 ],
 [
 "3P%",
@@ -739,7 +321,7 @@
 ],
 [
 "REB",
-9
+10
 ],
 [
 "BLK",
@@ -753,7 +335,7 @@
 "hurts": [
 [
 "TO",
--2
+-3
 ]
 ],
 "line": {
@@ -780,12 +362,426 @@
 "gain": 0.26
 }
 ]
+}
+],
+"note": "",
+"open_after": 1
+}
+]
+},
+"bold": {
+"spots": [
+"Scoot Henderson",
+"Kelly Oubre Jr.",
+"Norman Powell"
+],
+"base_exp": 4.81,
+"plan_exp": 5.52,
+"base_games": 28.0,
+"plan_games": 30.0,
+"adds": 4,
+"swing": [
+"FG%",
+"FTM",
+"3PM",
+"3P%",
+"REB",
+"BLK",
+"DD",
+"TD"
+],
+"cats": [
+{
+"cat": "MIN",
+"now": 1,
+"plan": 4
+},
+{
+"cat": "FGM",
+"now": 0,
+"plan": 0
+},
+{
+"cat": "FG%",
+"now": 21,
+"plan": 25
+},
+{
+"cat": "FTM",
+"now": 37,
+"plan": 40
+},
+{
+"cat": "FT%",
+"now": 96,
+"plan": 95
+},
+{
+"cat": "3PM",
+"now": 31,
+"plan": 33
+},
+{
+"cat": "3P%",
+"now": 37,
+"plan": 39
+},
+{
+"cat": "PTS",
+"now": 0,
+"plan": 0
+},
+{
+"cat": "REB",
+"now": 36,
+"plan": 70
+},
+{
+"cat": "AST",
+"now": 0,
+"plan": 1
+},
+{
+"cat": "STL",
+"now": 5,
+"plan": 7
+},
+{
+"cat": "BLK",
+"now": 50,
+"plan": 64
+},
+{
+"cat": "TO",
+"now": 91,
+"plan": 88
+},
+{
+"cat": "DD",
+"now": 35,
+"plan": 44
+},
+{
+"cat": "TD",
+"now": 42,
+"plan": 42
+}
+],
+"days": [
+{
+"date": "2026-12-17",
+"label": "Thu 17",
+"today": true,
+"nba_games": 3,
+"teams": [
+"ATL",
+"DAL",
+"DEN",
+"IND",
+"PHI",
+"POR"
+],
+"starters": 4,
+"open": 6,
+"picks": [],
+"note": "locked",
+"open_after": 6
+},
+{
+"date": "2026-12-18",
+"label": "Fri 18",
+"today": false,
+"nba_games": 12,
+"teams": [
+"BKN",
+"BOS",
+"CHA",
+"CHI",
+"CLE",
+"DET",
+"GSW",
+"HOU",
+"LAC",
+"LAL",
+"MEM",
+"MIA",
+"MIL",
+"MIN",
+"NOP",
+"NYK",
+"OKC",
+"ORL",
+"PHX",
+"SAC",
+"SAS",
+"TOR",
+"UTA",
+"WAS"
+],
+"starters": 10,
+"open": 0,
+"picks": [],
+"note": "full",
+"open_after": 0
+},
+{
+"date": "2026-12-19",
+"label": "Sat 19",
+"today": false,
+"nba_games": 4,
+"teams": [
+"ATL",
+"CHA",
+"CHI",
+"DAL",
+"DEN",
+"LAL",
+"ORL",
+"POR"
+],
+"starters": 6,
+"open": 4,
+"picks": [
+{
+"add": "Wendell Carter Jr.",
+"team": "ORL",
+"pos": "C",
+"opp_tonight": "@ ATL",
+"waiver": false,
+"clears": null,
+"games_left": 1,
+"drop": "Scoot Henderson",
+"drop_is_streamer": false,
+"drop_loses": [
+"Sat"
+],
+"fills": false,
+"gain": 0.13,
+"games_added": 0.0,
+"helps": [
+[
+"FG%",
+2
+],
+[
+"REB",
+9
+],
+[
+"BLK",
+3
+],
+[
+"DD",
+2
+]
+],
+"hurts": [
+[
+"3PM",
+-4
+]
+],
+"line": {
+"pts": 11.6,
+"reb": 8.7,
+"ast": 1.0,
+"st": 0.5,
+"blk": 0.7,
+"tpm": 1.0,
+"ftm": 2.2,
+"dd": 0.18,
+"fg": 0.55,
+"tp": 0.363
+},
+"alts": [
+{
+"add": "Jalen Smith",
+"team": "CHI",
+"gain": 0.1
+},
+{
+"add": "Grayson Allen",
+"team": "CHA",
+"gain": 0.07
+}
+]
+},
+{
+"add": "Jalen Smith",
+"team": "CHI",
+"pos": "PF/C",
+"opp_tonight": "@ DAL",
+"waiver": false,
+"clears": null,
+"games_left": 1,
+"drop": "Norman Powell",
+"drop_is_streamer": false,
+"drop_loses": [
+"Sat"
+],
+"fills": false,
+"gain": 0.05,
+"games_added": 0.0,
+"helps": [
+[
+"REB",
+8
+],
+[
+"BLK",
+3
+],
+[
+"DD",
+2
+]
+],
+"hurts": [
+[
+"FTM",
+-5
+],
+[
+"3PM",
+-2
+]
+],
+"line": {
+"pts": 10.5,
+"reb": 7.9,
+"ast": 2.7,
+"st": 0.8,
+"blk": 0.8,
+"tpm": 1.7,
+"ftm": 1.2,
+"dd": 0.19,
+"fg": 0.423,
+"tp": 0.301
+},
+"alts": [
+{
+"add": "Goga Bitadze",
+"team": "ORL",
+"gain": 0.02
+},
+{
+"add": "Buddy Hield",
+"team": "CHI",
+"gain": 0.01
+}
+]
+}
+],
+"note": "",
+"open_after": 4
+},
+{
+"date": "2026-12-20",
+"label": "Sun 20",
+"today": false,
+"nba_games": 10,
+"teams": [
+"ATL",
+"BKN",
+"BOS",
+"CLE",
+"DET",
+"GSW",
+"HOU",
+"IND",
+"LAC",
+"MEM",
+"MIA",
+"MIL",
+"NOP",
+"OKC",
+"PHX",
+"SAC",
+"SAS",
+"TOR",
+"UTA",
+"WAS"
+],
+"starters": 8,
+"open": 2,
+"picks": [
+{
+"add": "Danny Wolf",
+"team": "BKN",
+"pos": "PF/C",
+"opp_tonight": "vs WAS",
+"waiver": false,
+"clears": null,
+"games_left": 1,
+"drop": "Wendell Carter Jr.",
+"drop_is_streamer": true,
+"drop_loses": [],
+"fills": true,
+"gain": 0.27,
+"games_added": 1.0,
+"helps": [
+[
+"FTM",
+2
+],
+[
+"3PM",
+8
+],
+[
+"3P%",
+3
+],
+[
+"REB",
+9
+],
+[
+"BLK",
+2
+],
+[
+"DD",
+4
+]
+],
+"hurts": [
+[
+"TO",
+-3
+]
+],
+"line": {
+"pts": 10.9,
+"reb": 6.3,
+"ast": 2.6,
+"st": 0.4,
+"blk": 0.3,
+"tpm": 2.7,
+"ftm": 0.8,
+"dd": 0.32,
+"fg": 0.511,
+"tp": 0.543
+},
+"alts": [
+{
+"add": "Jaxson Hayes",
+"team": "UTA",
+"gain": 0.25
 },
 {
 "add": "Neemias Queta",
 "team": "BOS",
+"gain": 0.25
+}
+]
+},
+{
+"add": "Jaxson Hayes",
+"team": "UTA",
 "pos": "C",
-"opp_tonight": "vs DET",
+"opp_tonight": "@ CLE",
 "waiver": false,
 "clears": null,
 "games_left": 1,
@@ -798,27 +794,23 @@
 "helps": [
 [
 "MIN",
-3
-],
-[
-"FTM",
-4
-],
-[
-"3PM",
 2
 ],
 [
+"FG%",
+2
+],
+[
+"FTM",
+6
+],
+[
 "REB",
-9
+8
 ],
 [
 "BLK",
 6
-],
-[
-"DD",
-2
 ]
 ],
 "hurts": [
@@ -828,21 +820,21 @@
 ]
 ],
 "line": {
-"pts": 11.5,
-"reb": 7.2,
-"ast": 2.9,
-"st": 0.5,
-"blk": 1.0,
-"tpm": 0.6,
-"ftm": 1.8,
-"dd": 0.18,
-"fg": 0.578,
-"tp": 0.659
+"pts": 11.2,
+"reb": 6.1,
+"ast": 1.9,
+"st": 0.7,
+"blk": 1.1,
+"tpm": 0.0,
+"ftm": 2.9,
+"dd": 0.12,
+"fg": 0.725,
+"tp": 0.0
 },
 "alts": [
 {
-"add": "Jaxson Hayes",
-"team": "UTA",
+"add": "Neemias Queta",
+"team": "BOS",
 "gain": 0.26
 },
 {

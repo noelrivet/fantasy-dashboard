@@ -7,7 +7,7 @@
 "add_status": "Free agent, plays from Fri Dec 18",
 "exp_gain": 0.1,
 "games_gain": 0.0,
-"helps": "REB +11%, BLK +10%",
+"helps": "REB +11%, BLK +9%",
 "team": "ORL",
 "pos": "C"
 },
@@ -31,7 +31,7 @@
 "add_status": "Free agent, plays from Fri Dec 18",
 "exp_gain": 0.03,
 "games_gain": 0.0,
-"helps": "FG% +7%, REB +5%, BLK +9%",
+"helps": "FG% +6%, REB +5%, BLK +9%",
 "team": "UTA",
 "pos": "C"
 }
