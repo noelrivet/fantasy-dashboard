@@ -353,7 +353,7 @@ header#top{position:relative}header#top .teamname,header#top>.sub{padding-right:
 
   </header>
   <nav class="tabs" id="tabs" aria-label="Pages">
-    <a href="#home" data-p="home">🏠 This week</a><a href="#pickups-page" data-p="pickups">➕ Pickups</a><a href="#matchup-page" data-p="matchup">📊 Matchup</a><a href="#league" data-p="league">💱 Trade</a><a href="#team" data-p="team">👥 My team</a><a href="roster.html">🏷️ Roster tags</a><a href="playoffs.html">🏆 Playoffs</a>
+    <a href="#home" data-p="home">🏠 This week</a><a href="#pickups-page" data-p="pickups">➕ Pickups</a><a href="#swap-page" data-p="swap">🔄 Swap tester</a><a href="#matchup-page" data-p="matchup">📊 Matchup</a><a href="#league" data-p="league">💱 Trade</a><a href="#team" data-p="team">👥 My team</a><a href="roster.html">🏷️ Roster tags</a><a href="playoffs.html">🏆 Playoffs</a>
   </nav>
 
 <div class="tB" data-draw="today" aria-label="Today"></div>
@@ -381,10 +381,13 @@ header#top{position:relative}header#top .teamname,header#top>.sub{padding-right:
       <div class="pcard"><div class="ph">🔥 Hot &amp; 🧊 cold on your roster <span class="meta">pts/game, last 2 wks (season)</span></div><div data-draw="hotcold" data-source="my_roster"></div></div>
       <div class="pcard"><div class="ph">⭐ Top pickups right now <span class="meta">✓ = game on a night you have an open spot</span></div><div data-draw="top3" data-source="waivers"></div><a class="meta" href="#pickups">All pickups ↓</a></div>
     </div>
-      <div class="sw" id="swap" data-draw="swap" data-source="swaps"></div>
       <div class="pcard sg" style="margin-top:var(--cds-gap-md)" data-draw="swingcats" data-source="matchup"></div>
   </section>
   </div>
+
+  <section id="swaptest" data-embeddable>
+    <div class="sw" id="swap" data-draw="swap" data-source="swaps"></div>
+  </section>
 
   <section id="streamplan" data-embeddable>
     <h2>Streaming plan, rest of this week</h2>
@@ -1453,8 +1456,8 @@ dash.draw('wk', () => {
 </script>
 <script>
 (() => {
-  const PAGES = { home: ['topgrid', 'streamplan'], pickups: ['pickups', 'streaming', 'calendar'], matchup: ['matchup', 'nextweek'], league: ['tradetest', 'playoffs', 'trades'], team: ['roster'] };
-  const HASH = { home: 'home', 'pickups-page': 'pickups', 'matchup-page': 'matchup', league: 'league', team: 'team' };
+  const PAGES = { home: ['topgrid', 'streamplan'], pickups: ['pickups', 'streaming', 'calendar'], swap: ['swaptest'], matchup: ['matchup', 'nextweek'], league: ['tradetest', 'playoffs', 'trades'], team: ['roster'] };
+  const HASH = { home: 'home', 'pickups-page': 'pickups', 'swap-page': 'swap', 'matchup-page': 'matchup', league: 'league', team: 'team' };
   const secPage = {}; for (const [p, ids] of Object.entries(PAGES)) for (const id of ids) secPage[id] = p;
   secPage.glance = secPage.alerts = 'home';
   const blocks = () => [document.querySelector('.topgrid'), ...[...document.querySelectorAll('.tt > section')]];
