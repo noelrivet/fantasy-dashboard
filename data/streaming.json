@@ -1,15 +1,5 @@
 [
 {
-"date": "2026-12-17",
-"nba_games": 3,
-"your_starters": 4,
-"open_slots": 6,
-"best_streamers": "",
-"verdict": "No streamers",
-"best_drop": "",
-"drop_note": ""
-},
-{
 "date": "2026-12-18",
 "nba_games": 12,
 "your_starters": 10,
@@ -37,7 +27,7 @@
 "open_slots": 2,
 "best_streamers": "Dillon Brooks (PHX), Isaiah Joe (DET, waiver), Brayden Burries (MIL)",
 "verdict": "Small gap",
-"best_drop": "Norman Powell",
+"best_drop": "Scoot Henderson",
 "drop_note": "",
 "add": "Dillon Brooks"
 },

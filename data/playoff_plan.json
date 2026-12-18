@@ -12,7 +12,7 @@
   "2027-04-01",
   "2027-04-03"
  ],
- "generated": "2026-12-18T04:01",
+ "generated": "2026-12-18T05:00",
  "deadline": "2027-03-04",
  "weeks": [
   {
@@ -675,7 +675,7 @@
    "name": "Cooper Flagg",
    "team": "DAL",
    "pos": "SG/SF/PF",
-   "z": 17.36,
+   "z": 17.38,
    "tag": "core",
    "cells": [
     "S",
@@ -740,7 +740,7 @@
    "name": "Anthony Edwards",
    "team": "MIN",
    "pos": "PG/SG",
-   "z": 10.79,
+   "z": 10.78,
    "tag": "core",
    "cells": [
     "",
@@ -805,7 +805,7 @@
    "name": "Bam Adebayo",
    "team": "MIA",
    "pos": "PF/C",
-   "z": 7.09,
+   "z": 7.32,
    "tag": "core",
    "cells": [
     "",
@@ -870,7 +870,7 @@
    "name": "Ausar Thompson",
    "team": "DET",
    "pos": "SG/SF/PF",
-   "z": 6.23,
+   "z": 6.31,
    "tag": "core",
    "cells": [
     "",
@@ -1000,7 +1000,7 @@
    "name": "Desmond Bane",
    "team": "ORL",
    "pos": "SG/SF",
-   "z": 4.17,
+   "z": 4.18,
    "tag": "core",
    "cells": [
     "S",
@@ -1065,7 +1065,7 @@
    "name": "Trey Murphy III",
    "team": "BKN",
    "pos": "SG/SF",
-   "z": 0.27,
+   "z": 0.26,
    "tag": "hold",
    "cells": [
     "S",
@@ -1130,7 +1130,7 @@
    "name": "AJ Dybantsa",
    "team": "WAS",
    "pos": "SF",
-   "z": -0.79,
+   "z": -1.69,
    "tag": "trade",
    "cells": [
     "",
@@ -1195,7 +1195,7 @@
    "name": "Norman Powell",
    "team": "CHI",
    "pos": "SG/SF",
-   "z": -2.24,
+   "z": -2.2,
    "tag": "hold",
    "cells": [
     "S",
@@ -1260,7 +1260,7 @@
    "name": "Kelly Oubre Jr.",
    "team": "IND",
    "pos": "SF/PF",
-   "z": -2.4,
+   "z": -2.38,
    "tag": "hold",
    "cells": [
     "S",
@@ -1325,7 +1325,7 @@
    "name": "Immanuel Quickley",
    "team": "TOR",
    "pos": "PG/SG",
-   "z": -2.55,
+   "z": -2.45,
    "tag": "hold",
    "cells": [
     "S",
@@ -1390,7 +1390,7 @@
    "name": "Matas Buzelis",
    "team": "CHI",
    "pos": "SF/PF",
-   "z": -3.06,
+   "z": -2.98,
    "tag": "trade",
    "cells": [
     "S",
@@ -1455,7 +1455,7 @@
    "name": "Domantas Sabonis",
    "team": "SAC",
    "pos": "PF/C",
-   "z": -3.27,
+   "z": -3.18,
    "tag": "hold",
    "cells": [
     "",
@@ -1585,7 +1585,7 @@
    "name": "Naz Reid",
    "team": "CHA",
    "pos": "PF/C",
-   "z": -4.15,
+   "z": -4.08,
    "tag": "trade",
    "cells": [
     "",
@@ -1662,9 +1662,28 @@
     54
    ],
    "rank": [
-    5,
-    2,
+    4,
+    3,
     1
+   ]
+  },
+  {
+   "team": "Luka & Bums Co.",
+   "me": false,
+   "weeks": [
+    55,
+    50,
+    51
+   ],
+   "games": [
+    57,
+    50,
+    55
+   ],
+   "rank": [
+    1,
+    7,
+    2
    ]
   },
   {
@@ -1682,7 +1701,7 @@
    ],
    "rank": [
     2,
-    3,
+    4,
     4
    ]
   },
@@ -1706,25 +1725,6 @@
    ]
   },
   {
-   "team": "Luka & Bums Co.",
-   "me": false,
-   "weeks": [
-    56,
-    49,
-    50
-   ],
-   "games": [
-    58,
-    49,
-    56
-   ],
-   "rank": [
-    1,
-    7,
-    3
-   ]
-  },
-  {
    "team": "Kobe wagyu w/ side of curry",
    "me": false,
    "weeks": [
@@ -1738,8 +1738,8 @@
     55
    ],
    "rank": [
-    6,
-    4,
+    5,
+    5,
     7
    ]
   },
@@ -1747,18 +1747,18 @@
    "team": "Retirement Home",
    "me": false,
    "weeks": [
-    51,
-    53,
+    49,
+    55,
     45
    ],
    "games": [
-    52,
-    56,
+    50,
+    57,
     52
    ],
    "rank": [
-    4,
-    5,
+    6,
+    2,
     8
    ]
   },
@@ -1778,7 +1778,7 @@
    "rank": [
     8,
     8,
-    2
+    3
    ]
   },
   {
@@ -2087,17 +2087,17 @@
     0,
     1
    ],
-   "gain": 6.8,
+   "gain": 15.6,
    "tq": "ORL",
    "posq": "PG/SG/SF",
-   "zq": -0.71,
+   "zq": -0.74,
    "wq": [
     4,
     4,
     3
    ],
    "zg": [
-    -0.79
+    -1.69
    ],
    "tg": [
     "WAS"
@@ -2122,46 +2122,46 @@
   {
    "kind": "1for1",
    "give": [
-    "Matas Buzelis"
+    "Norman Powell"
    ],
-   "get": "Toumani Camara",
-   "owner": "Panathinaikos B.C.",
+   "get": "Ja Morant",
+   "owner": "LaOne Seed",
    "starts": 1,
    "dw": [
     1,
     0,
     0
    ],
-   "gain": 10.6,
+   "gain": 10.2,
    "tq": "POR",
-   "posq": "SF/PF",
-   "zq": -2.17,
+   "posq": "PG",
+   "zq": -1.36,
    "wq": [
     4,
     3,
     4
    ],
    "zg": [
-    -3.06
+    -2.2
    ],
    "tg": [
     "CHI"
    ],
    "tags": [
-    "trade"
+    "hold"
    ],
    "plus": [
     "STL",
-    "3PM",
-    "3P%"
+    "AST",
+    "DD"
    ],
    "minus": [
-    "BLK",
-    "FT%"
+    "TO",
+    "3P%"
    ],
    "hs": null,
    "hsg": [
-    "img/10265.webp"
+    "img/5506.webp"
    ]
   },
   {
@@ -2183,18 +2183,18 @@
     3,
     2
    ],
-   "gain": 29.9,
+   "gain": 29.2,
    "tq": "PHX",
    "posq": "PF",
-   "zq": -0.83,
+   "zq": -0.8,
    "wq": [
     4,
     4,
     4
    ],
    "zg": [
-    -2.24,
-    -4.15
+    -2.2,
+    -4.08
    ],
    "tg": [
     "CHI",
@@ -2225,30 +2225,30 @@
     "AJ Dybantsa",
     "Jaren Jackson Jr."
    ],
-   "get": "Derrick White",
-   "owner": "Growling Carpetbaggers",
-   "starts": 10,
+   "get": "Ty Jerome",
+   "owner": "Retirement Home",
+   "starts": 9,
    "streams": [
     7,
-    6,
+    5,
     5
    ],
    "dw": [
-    4,
-    2,
-    4
+    5,
+    1,
+    3
    ],
-   "gain": 25.7,
-   "tq": "BOS",
+   "gain": 25.9,
+   "tq": "MEM",
    "posq": "PG/SG",
-   "zq": 0.46,
+   "zq": -0.24,
    "wq": [
-    3,
     4,
-    4
+    4,
+    3
    ],
    "zg": [
-    -0.79,
+    -1.69,
     -3.96
    ],
    "tg": [
@@ -2260,12 +2260,12 @@
     "hold"
    ],
    "plus": [
-    "TO",
     "3PM",
-    "AST"
+    "AST",
+    "PTS"
    ],
    "minus": [
-    "REB",
+    "BLK",
     "DD"
    ],
    "hs": null,

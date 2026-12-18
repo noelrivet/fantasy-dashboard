@@ -1,12 +1,14 @@
 [
 {
-"updated": "Thu Dec 17, 9:01 PM PT",
-"updated_iso": "2026-12-17T23:01-05:00",
+"updated": "Thu Dec 17, 10:00 PM PT",
+"updated_iso": "2026-12-18T00:00-05:00",
 "league_as_of": "Thu Dec 17, 9:26 AM PT",
 "league_as_of_iso": "2026-12-17T09:26-07:00",
 "stale": false,
-"through": "2026-12-16",
-"est_days": [],
+"through": "2026-12-17",
+"est_days": [
+"2026-12-17"
+],
 "logs_ok": 202,
 "nplayers": 202,
 "inj_ok": true,
