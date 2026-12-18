@@ -1,6 +1,6 @@
 {
- "snapshot_at": "2026-12-17T09:26:00-07:00",
- "totals_through": "2026-12-16",
+ "snapshot_at": "2026-12-18T12:52:00-07:00",
+ "totals_through": "2026-12-17",
  "me": "The Truth.",
  "weeks": [
   {
@@ -17,45 +17,43 @@
   }
  ],
  "cur_us": {
-  "min": 632,
-  "fgm": 135,
-  "fga": 285,
-  "ftm": 92,
-  "fta": 102,
-  "tpm": 37,
-  "tpa": 109,
-  "pts": 399,
-  "reb": 115,
-  "ast": 79,
-  "st": 21,
-  "blk": 15,
-  "to": 46,
-  "dd": 4,
-  "td": 0
+  "min": 748,
+  "fgm": 159,
+  "fga": 345,
+  "ftm": 104,
+  "fta": 118,
+  "tpm": 41,
+  "tpa": 132,
+  "pts": 463,
+  "reb": 135,
+  "ast": 97,
+  "st": 29,
+  "blk": 17,
+  "to": 62,
+  "dd": 5,
+  "td": 1
  },
  "cur_th": {
-  "min": 745,
-  "fgm": 163,
-  "fga": 347,
-  "ftm": 91,
-  "fta": 117,
-  "tpm": 43,
-  "tpa": 119,
-  "pts": 460,
-  "reb": 132,
-  "ast": 98,
-  "st": 29,
-  "blk": 18,
-  "to": 51,
-  "dd": 5,
+  "min": 890,
+  "fgm": 199,
+  "fga": 407,
+  "ftm": 104,
+  "fta": 133,
+  "tpm": 48,
+  "tpa": 133,
+  "pts": 550,
+  "reb": 161,
+  "ast": 126,
+  "st": 34,
+  "blk": 20,
+  "to": 70,
+  "dd": 7,
   "td": 0
  },
- "moves_used": 2,
+ "moves_used": 3,
  "move_limit": 15,
- "moves_note": "Scoot Henderson Dec 14, Kelly Oubre Jr. Dec 16",
- "start_dates": {
-  "Kelly Oubre Jr.": "2026-12-17"
- },
+ "moves_note": "Scoot Henderson Dec 14, Kelly Oubre Jr. Dec 16, Derrick Jones Jr. Dec 18",
+ "start_dates": {},
  "return_dates": {
   "Anthony Edwards": "2026-12-21"
  },
@@ -71,13 +69,6 @@
   "AJ Dybantsa",
   "Naz Reid",
   "Matas Buzelis"
- ],
- "stream": [
-  "Scoot Henderson",
-  "Kelly Oubre Jr."
- ],
- "stream_bold": [
-  "Norman Powell"
  ],
  "standings": [
   [
@@ -196,7 +187,7 @@
    "name": "Alperen Şengün",
    "team": "HOU",
    "pos": "PF/C",
-   "inj": "Q",
+   "inj": "",
    "owner": "LaOne Seed",
    "espn": "4871144",
    "stats": {
@@ -797,7 +788,7 @@
    "team": "MIN",
    "pos": "SF/PF",
    "inj": "",
-   "owner": "W (Dec 18)",
+   "owner": "FA",
    "espn": "4433247",
    "stats": {
     "min": 32.34,
@@ -847,7 +838,7 @@
    "team": "GSW",
    "pos": "PG/SG",
    "inj": "",
-   "owner": "LaOne Seed",
+   "owner": "W (Dec 20)",
    "espn": "4066436",
    "stats": {
     "min": 23.46,
@@ -972,7 +963,7 @@
    "team": "DET",
    "pos": "SG/SF",
    "inj": "",
-   "owner": "FA",
+   "owner": "Luka & Bums Co.",
    "espn": "3157465",
    "stats": {
     "min": 30.05,
@@ -1047,7 +1038,7 @@
    "team": "ORL",
    "pos": "SF/PF",
    "inj": "",
-   "owner": "FA",
+   "owner": "Panathinaikos B.C.",
    "espn": "4702382",
    "stats": {
     "min": 30.33,
@@ -1072,7 +1063,7 @@
    "team": "PHX",
    "pos": "SF/PF",
    "inj": "",
-   "owner": "FA",
+   "owner": "Extra chromosome strength",
    "espn": "3155526",
    "stats": {
     "min": 31.02,
@@ -1122,7 +1113,7 @@
    "team": "CHI",
    "pos": "PF/C",
    "inj": "",
-   "owner": "FA",
+   "owner": "Luka & Bums Co.",
    "espn": "4397189",
    "stats": {
     "min": 25.5,
@@ -1171,8 +1162,8 @@
    "name": "Derrick Jones Jr.",
    "team": "LAC",
    "pos": "SF/PF",
-   "inj": "",
-   "owner": "FA",
+   "inj": "Q",
+   "owner": "The Truth.",
    "espn": "3936099",
    "stats": {
     "min": 29.07,
@@ -1272,7 +1263,7 @@
    "team": "IND",
    "pos": "SF/PF",
    "inj": "",
-   "owner": "The Truth.",
+   "owner": "W (Dec 20)",
    "espn": "3133603",
    "stats": {
     "min": 27.88,
@@ -1322,7 +1313,7 @@
    "team": "SAS",
    "pos": "SF/PF",
    "inj": "",
-   "owner": "W (Dec 18)",
+   "owner": "FA",
    "espn": "4592479",
    "stats": {
     "min": 27.96,
@@ -1596,7 +1587,7 @@
    "name": "Bones Hyland",
    "team": "MIN",
    "pos": "PG/SG",
-   "inj": "Q",
+   "inj": "",
    "owner": "FA",
    "espn": "4592492",
    "stats": {
@@ -2247,7 +2238,7 @@
    "team": "LAC",
    "pos": "PF/C",
    "inj": "",
-   "owner": "W (Dec 18)",
+   "owner": "FA",
    "espn": "3064290",
    "stats": {
     "min": 28.2,
@@ -2263,6 +2254,106 @@
     "st": 0.8,
     "blk": 0.5,
     "to": 1.0,
+    "dd": 0.0,
+    "td": 0.0
+   }
+  },
+  {
+   "name": "Mikal Bridges",
+   "team": "NYK",
+   "pos": "SF/PF",
+   "inj": "",
+   "owner": "W (Dec 19)",
+   "espn": "3147657",
+   "stats": {
+    "min": 29.4,
+    "fgm": 4.6,
+    "fga": 9.9,
+    "ftm": 0.4,
+    "fta": 0.6,
+    "tpm": 1.5,
+    "tpa": 4.5,
+    "pts": 11.1,
+    "reb": 3.7,
+    "ast": 2.8,
+    "st": 1.0,
+    "blk": 0.6,
+    "to": 1.3,
+    "dd": 0.0,
+    "td": 0.0
+   }
+  },
+  {
+   "name": "Naji Marshall",
+   "team": "DAL",
+   "pos": "SG/SF/PF",
+   "inj": "",
+   "owner": "W (Dec 20)",
+   "espn": "4278594",
+   "stats": {
+    "min": 22.91,
+    "fgm": 3.77,
+    "fga": 8.41,
+    "ftm": 1.77,
+    "fta": 2.36,
+    "tpm": 0.95,
+    "tpa": 3.18,
+    "pts": 10.27,
+    "reb": 2.36,
+    "ast": 3.05,
+    "st": 1.59,
+    "blk": 0.09,
+    "to": 1.55,
+    "dd": 0.0,
+    "td": 0.0
+   }
+  },
+  {
+   "name": "Luguentz Dort",
+   "team": "ATL",
+   "pos": "SG/SF",
+   "inj": "",
+   "owner": "W (Dec 20)",
+   "espn": "4397020",
+   "stats": {
+    "min": 24.65,
+    "fgm": 3.17,
+    "fga": 8.26,
+    "ftm": 1.65,
+    "fta": 2.09,
+    "tpm": 1.61,
+    "tpa": 4.7,
+    "pts": 9.61,
+    "reb": 3.04,
+    "ast": 1.26,
+    "st": 1.22,
+    "blk": 0.22,
+    "to": 0.96,
+    "dd": 0.0,
+    "td": 0.0
+   }
+  },
+  {
+   "name": "Obi Toppin",
+   "team": "IND",
+   "pos": "SF/PF",
+   "inj": "",
+   "owner": "W (Dec 20)",
+   "espn": "4278355",
+   "stats": {
+    "min": 20.3,
+    "fgm": 4.22,
+    "fga": 8.26,
+    "ftm": 1.3,
+    "fta": 1.65,
+    "tpm": 1.43,
+    "tpa": 4.26,
+    "pts": 11.17,
+    "reb": 4.0,
+    "ast": 1.48,
+    "st": 0.39,
+    "blk": 0.22,
+    "to": 0.96,
     "dd": 0.0,
     "td": 0.0
    }
@@ -2446,7 +2537,7 @@
    "name": "Dylan Harper",
    "team": "SAS",
    "pos": "PG/SG/SF",
-   "inj": "Q",
+   "inj": "",
    "owner": "Luka & Bums Co.",
    "espn": "5037871",
    "stats": {
@@ -2521,8 +2612,8 @@
    "name": "Isaiah Joe",
    "team": "DET",
    "pos": "SG/SF",
-   "inj": "Q",
-   "owner": "W (Dec 18)",
+   "inj": "",
+   "owner": "FA",
    "espn": "4395702",
    "stats": {
     "min": 29.57,
@@ -2968,31 +3059,6 @@
    }
   },
   {
-   "name": "Mikal Bridges",
-   "team": "NYK",
-   "pos": "SF/PF",
-   "inj": "",
-   "owner": "W (Dec 19)",
-   "espn": "3147657",
-   "stats": {
-    "min": 29.4,
-    "fgm": 4.6,
-    "fga": 9.9,
-    "ftm": 0.4,
-    "fta": 0.6,
-    "tpm": 1.5,
-    "tpa": 4.5,
-    "pts": 11.1,
-    "reb": 3.7,
-    "ast": 2.8,
-    "st": 1.0,
-    "blk": 0.6,
-    "to": 1.3,
-    "dd": 0.0,
-    "td": 0.0
-   }
-  },
-  {
    "name": "Day'Ron Sharpe",
    "team": "BKN",
    "pos": "C",
@@ -3046,7 +3112,7 @@
    "name": "Kyrie Irving",
    "team": "DAL",
    "pos": "PG/SG",
-   "inj": "DTD",
+   "inj": "Q",
    "owner": "Panathinaikos B.C.",
    "espn": "6442",
    "stats": {
@@ -3096,7 +3162,7 @@
    "name": "Paul George",
    "team": "BOS",
    "pos": "SF/PF",
-   "inj": "Q",
+   "inj": "",
    "owner": "Panathinaikos B.C.",
    "espn": "4251",
    "stats": {
@@ -3218,35 +3284,10 @@
    }
   },
   {
-   "name": "Naji Marshall",
-   "team": "DAL",
-   "pos": "SG/SF/PF",
-   "inj": "",
-   "owner": "Panathinaikos B.C.",
-   "espn": "4278594",
-   "stats": {
-    "min": 22.91,
-    "fgm": 3.77,
-    "fga": 8.41,
-    "ftm": 1.77,
-    "fta": 2.36,
-    "tpm": 0.95,
-    "tpa": 3.18,
-    "pts": 10.27,
-    "reb": 2.36,
-    "ast": 3.05,
-    "st": 1.59,
-    "blk": 0.09,
-    "to": 1.55,
-    "dd": 0.0,
-    "td": 0.0
-   }
-  },
-  {
    "name": "Davion Mitchell",
    "team": "MIA",
    "pos": "PG",
-   "inj": "",
+   "inj": "DTD",
    "owner": "Extra chromosome strength",
    "espn": "4278053",
    "stats": {
@@ -3271,7 +3312,7 @@
    "name": "Coby White",
    "team": "CHA",
    "pos": "PG/SG",
-   "inj": "",
+   "inj": "O",
    "owner": "Extra chromosome strength",
    "espn": "4395651",
    "stats": {
@@ -3346,7 +3387,7 @@
    "name": "Scottie Barnes",
    "team": "TOR",
    "pos": "SF/PF/C",
-   "inj": "Q",
+   "inj": "O",
    "owner": "Extra chromosome strength",
    "espn": "4433134",
    "stats": {
@@ -3471,7 +3512,7 @@
    "name": "Tyrese Haliburton",
    "team": "IND",
    "pos": "PG/SG",
-   "inj": "DTD",
+   "inj": "Q",
    "owner": "Extra chromosome strength",
    "espn": "4396993",
    "stats": {
@@ -3621,7 +3662,7 @@
    "name": "Jaylen Brown",
    "team": "PHI",
    "pos": "SG/SF/PF",
-   "inj": "O",
+   "inj": "",
    "owner": "Extra chromosome strength",
    "espn": "3917376",
    "stats": {
@@ -3689,56 +3730,6 @@
     "blk": 0.2,
     "to": 1.6,
     "dd": 0.1,
-    "td": 0.0
-   }
-  },
-  {
-   "name": "Luguentz Dort",
-   "team": "ATL",
-   "pos": "SG/SF",
-   "inj": "",
-   "owner": "Luka & Bums Co.",
-   "espn": "4397020",
-   "stats": {
-    "min": 24.65,
-    "fgm": 3.17,
-    "fga": 8.26,
-    "ftm": 1.65,
-    "fta": 2.09,
-    "tpm": 1.61,
-    "tpa": 4.7,
-    "pts": 9.61,
-    "reb": 3.04,
-    "ast": 1.26,
-    "st": 1.22,
-    "blk": 0.22,
-    "to": 0.96,
-    "dd": 0.0,
-    "td": 0.0
-   }
-  },
-  {
-   "name": "Obi Toppin",
-   "team": "IND",
-   "pos": "SF/PF",
-   "inj": "",
-   "owner": "Luka & Bums Co.",
-   "espn": "4278355",
-   "stats": {
-    "min": 20.3,
-    "fgm": 4.22,
-    "fga": 8.26,
-    "ftm": 1.3,
-    "fta": 1.65,
-    "tpm": 1.43,
-    "tpa": 4.26,
-    "pts": 11.17,
-    "reb": 4.0,
-    "ast": 1.48,
-    "st": 0.39,
-    "blk": 0.22,
-    "to": 0.96,
-    "dd": 0.0,
     "td": 0.0
    }
   },
@@ -4046,7 +4037,7 @@
    "name": "Isaiah Hartenstein",
    "team": "OKC",
    "pos": "C",
-   "inj": "Q",
+   "inj": "",
    "owner": "Growling Carpetbaggers",
    "espn": "4222252",
    "stats": {
@@ -4096,7 +4087,7 @@
    "name": "Aaron Wiggins",
    "team": "ATL",
    "pos": "SG/SF",
-   "inj": "",
+   "inj": "Q",
    "owner": "Growling Carpetbaggers",
    "espn": "4397183",
    "stats": {
@@ -4121,7 +4112,7 @@
    "name": "Draymond Green",
    "team": "GSW",
    "pos": "PF/C",
-   "inj": "",
+   "inj": "O",
    "owner": "Growling Carpetbaggers",
    "espn": "6589",
    "stats": {
@@ -4146,7 +4137,7 @@
    "name": "Derrick White",
    "team": "BOS",
    "pos": "PG/SG",
-   "inj": "Q",
+   "inj": "",
    "owner": "Growling Carpetbaggers",
    "espn": "3078576",
    "stats": {
@@ -4196,7 +4187,7 @@
    "name": "Jaime Jaquez Jr.",
    "team": "MIL",
    "pos": "SG/SF/PF",
-   "inj": "Q",
+   "inj": "O",
    "owner": "Growling Carpetbaggers",
    "espn": "4432848",
    "stats": {
@@ -4296,7 +4287,7 @@
    "name": "Tyler Herro",
    "team": "MIL",
    "pos": "PG/SG",
-   "inj": "",
+   "inj": "Q",
    "owner": "Kobe wagyu w/ side of curry",
    "espn": "4395725",
    "stats": {
@@ -4846,7 +4837,7 @@
    "name": "Alex Sarr",
    "team": "WAS",
    "pos": "C",
-   "inj": "",
+   "inj": "Q",
    "owner": "Retirement Home",
    "espn": "5160992",
    "stats": {
@@ -5116,81 +5107,186 @@
     "dd": 0.1,
     "td": 0.0
    }
-  },
-  {
-   "name": "Kentavious Caldwell-Pope",
-   "team": "PHI",
-   "pos": "SG/SF",
-   "inj": "",
-   "owner": "Extra chromosome strength",
-   "espn": "2581018",
-   "stats": {
-    "min": 0.0,
-    "fgm": 0.0,
-    "fga": 0.0,
-    "ftm": 0.0,
-    "fta": 0.0,
-    "tpm": 0.0,
-    "tpa": 0.0,
-    "pts": 0.0,
-    "reb": 0.0,
-    "ast": 0.0,
-    "st": 0.0,
-    "blk": 0.0,
-    "to": 0.0,
-    "dd": 0.0,
-    "td": 0.0
-   }
-  },
-  {
-   "name": "Caleb Martin",
-   "team": "DAL",
-   "pos": "SF/PF",
-   "inj": "",
-   "owner": "Panathinaikos B.C.",
-   "espn": "3138160",
-   "stats": {
-    "min": 0.0,
-    "fgm": 0.0,
-    "fga": 0.0,
-    "ftm": 0.0,
-    "fta": 0.0,
-    "tpm": 0.0,
-    "tpa": 0.0,
-    "pts": 0.0,
-    "reb": 0.0,
-    "ast": 0.0,
-    "st": 0.0,
-    "blk": 0.0,
-    "to": 0.0,
-    "dd": 0.0,
-    "td": 0.0
-   }
-  },
-  {
-   "name": "Morez Johnson Jr.",
-   "team": "DAL",
-   "pos": "PF",
-   "inj": "",
-   "owner": "Extra chromosome strength",
-   "espn": "4873153",
-   "stats": {
-    "min": 0.0,
-    "fgm": 0.0,
-    "fga": 0.0,
-    "ftm": 0.0,
-    "fta": 0.0,
-    "tpm": 0.0,
-    "tpa": 0.0,
-    "pts": 0.0,
-    "reb": 0.0,
-    "ast": 0.0,
-    "st": 0.0,
-    "blk": 0.0,
-    "to": 0.0,
-    "dd": 0.0,
-    "td": 0.0
-   }
   }
- ]
+ ],
+ "league_matchups": {
+  "8": {
+   "pairs": [
+    [
+     "The Truth.",
+     "LaOne Seed"
+    ],
+    [
+     "Panathinaikos B.C.",
+     "Luka & Bums Co."
+    ],
+    [
+     "Extra chromosome strength",
+     "Growling Carpetbaggers"
+    ],
+    [
+     "Kobe wagyu w/ side of curry",
+     "Retirement Home"
+    ]
+   ],
+   "totals": {
+    "The Truth.": {
+     "min": 748.0,
+     "fgm": 159.0,
+     "fga": 345.0,
+     "ftm": 104.0,
+     "fta": 118.0,
+     "tpm": 41.0,
+     "tpa": 132.0,
+     "pts": 463.0,
+     "reb": 135.0,
+     "ast": 97.0,
+     "st": 29.0,
+     "blk": 17.0,
+     "to": 62.0,
+     "dd": 5.0,
+     "td": 1.0
+    },
+    "LaOne Seed": {
+     "min": 890.0,
+     "fgm": 199.0,
+     "fga": 407.0,
+     "ftm": 104.0,
+     "fta": 133.0,
+     "tpm": 48.0,
+     "tpa": 133.0,
+     "pts": 550.0,
+     "reb": 161.0,
+     "ast": 126.0,
+     "st": 34.0,
+     "blk": 20.0,
+     "to": 70.0,
+     "dd": 7.0,
+     "td": 0.0
+    },
+    "Panathinaikos B.C.": {
+     "min": 765.0,
+     "fgm": 139.0,
+     "fga": 323.0,
+     "ftm": 75.0,
+     "fta": 94.0,
+     "tpm": 37.0,
+     "tpa": 119.0,
+     "pts": 390.0,
+     "reb": 135.0,
+     "ast": 84.0,
+     "st": 22.0,
+     "blk": 11.0,
+     "to": 51.0,
+     "dd": 3.0,
+     "td": 0.0
+    },
+    "Luka & Bums Co.": {
+     "min": 968.0,
+     "fgm": 162.0,
+     "fga": 364.0,
+     "ftm": 105.0,
+     "fta": 127.0,
+     "tpm": 61.0,
+     "tpa": 163.0,
+     "pts": 490.0,
+     "reb": 153.0,
+     "ast": 147.0,
+     "st": 40.0,
+     "blk": 17.0,
+     "to": 76.0,
+     "dd": 5.0,
+     "td": 0.0
+    },
+    "Extra chromosome strength": {
+     "min": 736.0,
+     "fgm": 159.0,
+     "fga": 328.0,
+     "ftm": 91.0,
+     "fta": 117.0,
+     "tpm": 33.0,
+     "tpa": 109.0,
+     "pts": 442.0,
+     "reb": 126.0,
+     "ast": 115.0,
+     "st": 18.0,
+     "blk": 8.0,
+     "to": 57.0,
+     "dd": 6.0,
+     "td": 0.0
+    },
+    "Growling Carpetbaggers": {
+     "min": 671.0,
+     "fgm": 116.0,
+     "fga": 222.0,
+     "ftm": 42.0,
+     "fta": 66.0,
+     "tpm": 31.0,
+     "tpa": 73.0,
+     "pts": 305.0,
+     "reb": 139.0,
+     "ast": 79.0,
+     "st": 20.0,
+     "blk": 13.0,
+     "to": 35.0,
+     "dd": 5.0,
+     "td": 1.0
+    },
+    "Kobe wagyu w/ side of curry": {
+     "min": 615.0,
+     "fgm": 123.0,
+     "fga": 271.0,
+     "ftm": 68.0,
+     "fta": 80.0,
+     "tpm": 40.0,
+     "tpa": 117.0,
+     "pts": 354.0,
+     "reb": 132.0,
+     "ast": 77.0,
+     "st": 17.0,
+     "blk": 19.0,
+     "to": 39.0,
+     "dd": 7.0,
+     "td": 0.0
+    },
+    "Retirement Home": {
+     "min": 770.0,
+     "fgm": 153.0,
+     "fga": 323.0,
+     "ftm": 67.0,
+     "fta": 82.0,
+     "tpm": 59.0,
+     "tpa": 147.0,
+     "pts": 432.0,
+     "reb": 141.0,
+     "ast": 86.0,
+     "st": 21.0,
+     "blk": 19.0,
+     "to": 42.0,
+     "dd": 3.0,
+     "td": 0.0
+    }
+   }
+  },
+  "9": {
+   "pairs": [
+    [
+     "The Truth.",
+     "Luka & Bums Co."
+    ],
+    [
+     "Panathinaikos B.C.",
+     "Growling Carpetbaggers"
+    ],
+    [
+     "Extra chromosome strength",
+     "Retirement Home"
+    ],
+    [
+     "LaOne Seed",
+     "Kobe wagyu w/ side of curry"
+    ]
+   ]
+  }
+ }
 }
