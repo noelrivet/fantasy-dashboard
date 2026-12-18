@@ -4,11 +4,11 @@
 "day": "Fri Dec 18",
 "week": "This week",
 "nba_games": 12,
-"players_with_games": 12,
+"players_with_games": 13,
 "starters": 10,
 "open_slots": 0,
-"benched_with_game": 2,
-"playing": "Adebayo, Bane, Buzelis, Dybantsa, Edwards, Jackson, Murphy, Powell, Quickley, Reid, Sabonis, Thompson"
+"benched_with_game": 3,
+"playing": "Adebayo, Bane, Buzelis, Dybantsa, Edwards, Jackson, Jones, Murphy, Powell, Quickley, Reid, Sabonis, Thompson"
 },
 {
 "date": "2026-12-19",
@@ -30,7 +30,7 @@
 "starters": 8,
 "open_slots": 2,
 "benched_with_game": 0,
-"playing": "Adebayo, Dybantsa, Jackson, Murphy, Oubre, Quickley, Sabonis, Thompson"
+"playing": "Adebayo, Dybantsa, Jackson, Jones, Murphy, Quickley, Sabonis, Thompson"
 },
 {
 "date": "2026-12-21",
@@ -41,7 +41,7 @@
 "starters": 10,
 "open_slots": 0,
 "benched_with_game": 1,
-"playing": "Adebayo, Bane, Buzelis, Edwards, Embiid, Henderson, Murphy, Oubre, Powell, Reid, Sabonis"
+"playing": "Adebayo, Bane, Buzelis, Edwards, Embiid, Henderson, Jones, Murphy, Powell, Reid, Sabonis"
 },
 {
 "date": "2026-12-22",
@@ -63,7 +63,7 @@
 "starters": 10,
 "open_slots": 0,
 "benched_with_game": 6,
-"playing": "Adebayo, Bane, Buzelis, Dybantsa, Edwards, Embiid, Flagg, Henderson, Jackson, Murphy, Oubre, Powell, Quickley, Reid, Sabonis, Thompson"
+"playing": "Adebayo, Bane, Buzelis, Dybantsa, Edwards, Embiid, Flagg, Henderson, Jackson, Jones, Murphy, Powell, Quickley, Reid, Sabonis, Thompson"
 },
 {
 "date": "2026-12-24",
@@ -96,7 +96,7 @@
 "starters": 10,
 "open_slots": 0,
 "benched_with_game": 2,
-"playing": "Bane, Buzelis, Dybantsa, Flagg, Henderson, Jackson, Murphy, Oubre, Powell, Quickley, Reid, Thompson"
+"playing": "Bane, Buzelis, Dybantsa, Flagg, Henderson, Jackson, Jones, Murphy, Powell, Quickley, Reid, Thompson"
 },
 {
 "date": "2026-12-27",
@@ -107,6 +107,6 @@
 "starters": 10,
 "open_slots": 0,
 "benched_with_game": 2,
-"playing": "Adebayo, Bane, Dybantsa, Edwards, Embiid, Henderson, Jackson, Murphy, Oubre, Reid, Sabonis, Thompson"
+"playing": "Adebayo, Bane, Dybantsa, Edwards, Embiid, Henderson, Jackson, Jones, Murphy, Reid, Sabonis, Thompson"
 }
 ]

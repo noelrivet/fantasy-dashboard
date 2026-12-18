@@ -4,19 +4,23 @@
 "text": "Anthony Edwards is expected back around Dec 21. Clear a roster spot before next week starts."
 },
 {
+"level": "Watch",
+"text": "Derrick Jones Jr. is day-to-day. Check his status before his next game."
+},
+{
 "level": "Gap",
 "text": "Sat Dec 19: 4 of 10 lineup spots are empty.",
-"changes": "FTM:-6|3PM:-6|3P%:-2|REB:9|STL:3|BLK:11|DD:2",
-"exp_gain": 0.1,
+"changes": "FTM:-6|3PM:-9|REB:8|STL:3|BLK:9|DD:2",
+"exp_gain": 0.07,
 "alt_changes": "",
 "alt_exp_gain": 0,
-"add": "Jalen Smith (CHI)",
+"add": "Wendell Carter Jr. (ORL)",
 "drop": "Norman Powell",
 "drop_alt": "",
-"others": "Wendell Carter Jr. (ORL), Grayson Allen (CHA)"
+"others": "Grayson Allen (CHA), Tre Jones (CHI)"
 },
 {
 "level": "Info",
-"text": "Moves this week: 2 of 15 used (Scoot Henderson Dec 14, Kelly Oubre Jr. Dec 16)."
+"text": "Moves this week: 3 of 15 used (Scoot Henderson Dec 14, Kelly Oubre Jr. Dec 16, Derrick Jones Jr. Dec 18)."
 }
 ]
