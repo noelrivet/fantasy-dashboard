@@ -6382,8 +6382,8 @@
 "o": "Growling Carpetbaggers",
 "t": "ATL",
 "pos": "SG/SF",
-"inj": "DTD",
-"ret": null,
+"inj": "O",
+"ret": "2026-12-20",
 "start": null,
 "s": [
 26.785,
