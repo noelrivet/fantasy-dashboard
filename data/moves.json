@@ -2,37 +2,37 @@
 {
 "plan": "Suggested next moves",
 "step": 1,
-"add": "Wendell Carter Jr.",
-"drop": "Norman Powell",
-"add_status": "Free agent, plays from Fri Dec 18",
-"exp_gain": 0.13,
-"games_gain": 0.0,
-"helps": "REB +11%, BLK +10%",
-"team": "ORL",
-"pos": "C"
-},
-{
-"plan": "Suggested next moves",
-"step": 2,
 "add": "Danny Wolf",
 "drop": "Scoot Henderson",
 "add_status": "Free agent, plays from Fri Dec 18",
-"exp_gain": 0.13,
+"exp_gain": 0.12,
 "games_gain": 0.0,
-"helps": "3P% +3%, REB +6%, DD +3%",
+"helps": "3P% +3%, REB +5%, DD +3%",
 "team": "BKN",
 "pos": "PF/C"
 },
 {
 "plan": "Suggested next moves",
-"step": 3,
+"step": 2,
 "add": "Neemias Queta",
-"drop": "Jaren Jackson Jr.",
+"drop": "Norman Powell",
 "add_status": "Free agent, plays from Fri Dec 18",
-"exp_gain": 0.05,
+"exp_gain": 0.12,
 "games_gain": 0.0,
-"helps": "REB +12%",
+"helps": "REB +9%, BLK +12%",
 "team": "BOS",
 "pos": "C"
+},
+{
+"plan": "Suggested next moves",
+"step": 3,
+"add": "Tari Eason",
+"drop": "Jaren Jackson Jr.",
+"add_status": "Free agent, plays from Fri Dec 18",
+"exp_gain": 0.03,
+"games_gain": 0.0,
+"helps": "REB +10%",
+"team": "HOU",
+"pos": "SG/SF/PF"
 }
 ]

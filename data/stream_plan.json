@@ -27,7 +27,7 @@
 "Kelly Oubre Jr."
 ],
 "base_exp": 4.49,
-"plan_exp": 4.9,
+"plan_exp": 4.86,
 "base_games": 24.0,
 "plan_games": 25.0,
 "adds": 2,
@@ -53,12 +53,12 @@
 {
 "cat": "FG%",
 "now": 10,
-"plan": 12
+"plan": 11
 },
 {
 "cat": "FTM",
 "now": 20,
-"plan": 22
+"plan": 20
 },
 {
 "cat": "FT%",
@@ -68,12 +68,12 @@
 {
 "cat": "3PM",
 "now": 23,
-"plan": 28
+"plan": 30
 },
 {
 "cat": "3P%",
 "now": 24,
-"plan": 28
+"plan": 27
 },
 {
 "cat": "PTS",
@@ -83,7 +83,7 @@
 {
 "cat": "REB",
 "now": 24,
-"plan": 42
+"plan": 40
 },
 {
 "cat": "AST",
@@ -98,7 +98,7 @@
 {
 "cat": "BLK",
 "now": 48,
-"plan": 53
+"plan": 54
 },
 {
 "cat": "TO",
@@ -108,7 +108,7 @@
 {
 "cat": "DD",
 "now": 22,
-"plan": 27
+"plan": 26
 },
 {
 "cat": "TD",
@@ -173,10 +173,10 @@
 "open": 4,
 "picks": [
 {
-"add": "Wendell Carter Jr.",
-"team": "ORL",
-"pos": "C",
-"opp_tonight": "@ ATL",
+"add": "Jalen Smith",
+"team": "CHI",
+"pos": "PF/C",
+"opp_tonight": "@ DAL",
 "waiver": false,
 "clears": null,
 "games_left": 1,
@@ -186,54 +186,41 @@
 "Sat"
 ],
 "fills": false,
-"gain": 0.13,
+"gain": 0.09,
 "games_added": 0.0,
 "helps": [
 [
-"FG%",
-2
-],
-[
 "REB",
-8
+7
 ],
 [
 "BLK",
 4
-],
-[
-"DD",
-2
 ]
 ],
-"hurts": [
-[
-"3PM",
--3
-]
-],
+"hurts": [],
 "line": {
-"pts": 11.6,
-"reb": 8.7,
-"ast": 1.0,
-"st": 0.5,
+"pts": 10.0,
+"reb": 7.7,
+"ast": 2.5,
+"st": 0.7,
 "blk": 0.7,
-"tpm": 1.0,
-"ftm": 2.2,
-"dd": 0.18,
-"fg": 0.55,
-"tp": 0.363
+"tpm": 1.6,
+"ftm": 1.2,
+"dd": 0.11,
+"fg": 0.402,
+"tp": 0.285
 },
 "alts": [
-{
-"add": "Jalen Smith",
-"team": "CHI",
-"gain": 0.09
-},
 {
 "add": "Goga Bitadze",
 "team": "ORL",
 "gain": 0.08
+},
+{
+"add": "Grayson Allen",
+"team": "CHA",
+"gain": 0.07
 }
 ]
 }
@@ -279,7 +266,7 @@
 "waiver": false,
 "clears": null,
 "games_left": 1,
-"drop": "Wendell Carter Jr.",
+"drop": "Jalen Smith",
 "drop_is_streamer": true,
 "drop_loses": [],
 "fills": true,
@@ -333,7 +320,7 @@
 {
 "add": "Neemias Queta",
 "team": "BOS",
-"gain": 0.26
+"gain": 0.25
 },
 {
 "add": "Tari Eason",
@@ -355,7 +342,7 @@
 "Norman Powell"
 ],
 "base_exp": 4.49,
-"plan_exp": 5.2,
+"plan_exp": 5.13,
 "base_games": 24.0,
 "plan_games": 26.0,
 "adds": 4,
@@ -386,7 +373,7 @@
 {
 "cat": "FTM",
 "now": 20,
-"plan": 21
+"plan": 19
 },
 {
 "cat": "FT%",
@@ -396,12 +383,12 @@
 {
 "cat": "3PM",
 "now": 23,
-"plan": 27
+"plan": 24
 },
 {
 "cat": "3P%",
 "now": 24,
-"plan": 27
+"plan": 26
 },
 {
 "cat": "PTS",
@@ -411,7 +398,7 @@
 {
 "cat": "REB",
 "now": 24,
-"plan": 62
+"plan": 60
 },
 {
 "cat": "AST",
@@ -426,7 +413,7 @@
 {
 "cat": "BLK",
 "now": 48,
-"plan": 63
+"plan": 67
 },
 {
 "cat": "TO",
@@ -436,7 +423,7 @@
 {
 "cat": "DD",
 "now": 22,
-"plan": 30
+"plan": 28
 },
 {
 "cat": "TD",
@@ -501,10 +488,10 @@
 "open": 4,
 "picks": [
 {
-"add": "Wendell Carter Jr.",
-"team": "ORL",
-"pos": "C",
-"opp_tonight": "@ ATL",
+"add": "Jalen Smith",
+"team": "CHI",
+"pos": "PF/C",
+"opp_tonight": "@ DAL",
 "waiver": false,
 "clears": null,
 "games_left": 1,
@@ -514,97 +501,19 @@
 "Sat"
 ],
 "fills": false,
-"gain": 0.13,
+"gain": 0.09,
 "games_added": 0.0,
 "helps": [
 [
-"FG%",
-2
-],
-[
 "REB",
-8
+7
 ],
 [
 "BLK",
 4
-],
-[
-"DD",
-2
 ]
 ],
-"hurts": [
-[
-"3PM",
--3
-]
-],
-"line": {
-"pts": 11.6,
-"reb": 8.7,
-"ast": 1.0,
-"st": 0.5,
-"blk": 0.7,
-"tpm": 1.0,
-"ftm": 2.2,
-"dd": 0.18,
-"fg": 0.55,
-"tp": 0.363
-},
-"alts": [
-{
-"add": "Jalen Smith",
-"team": "CHI",
-"gain": 0.09
-},
-{
-"add": "Goga Bitadze",
-"team": "ORL",
-"gain": 0.08
-}
-]
-},
-{
-"add": "Jalen Smith",
-"team": "CHI",
-"pos": "PF/C",
-"opp_tonight": "@ DAL",
-"waiver": false,
-"clears": null,
-"games_left": 1,
-"drop": "Norman Powell",
-"drop_is_streamer": false,
-"drop_loses": [
-"Sat"
-],
-"fills": false,
-"gain": 0.05,
-"games_added": 0.0,
-"helps": [
-[
-"REB",
-8
-],
-[
-"BLK",
-3
-]
-],
-"hurts": [
-[
-"FTM",
--4
-],
-[
-"3PM",
--2
-],
-[
-"3P%",
--2
-]
-],
+"hurts": [],
 "line": {
 "pts": 10.0,
 "reb": 7.7,
@@ -621,11 +530,72 @@
 {
 "add": "Goga Bitadze",
 "team": "ORL",
-"gain": 0.04
+"gain": 0.08
 },
 {
 "add": "Grayson Allen",
 "team": "CHA",
+"gain": 0.07
+}
+]
+},
+{
+"add": "Goga Bitadze",
+"team": "ORL",
+"pos": "C",
+"opp_tonight": "@ ATL",
+"waiver": false,
+"clears": null,
+"games_left": 1,
+"drop": "Norman Powell",
+"drop_is_streamer": false,
+"drop_loses": [
+"Sat"
+],
+"fills": false,
+"gain": 0.03,
+"games_added": 0.0,
+"helps": [
+[
+"REB",
+8
+],
+[
+"BLK",
+7
+]
+],
+"hurts": [
+[
+"FTM",
+-4
+],
+[
+"3PM",
+-7
+]
+],
+"line": {
+"pts": 7.3,
+"reb": 7.3,
+"ast": 1.2,
+"st": 0.4,
+"blk": 1.3,
+"tpm": 0.0,
+"ftm": 1.0,
+"dd": 0.0,
+"fg": 0.554,
+"tp": 0.0
+},
+"alts": [
+{
+"add": "Grayson Allen",
+"team": "CHA",
+"gain": 0.02
+},
+{
+"add": "Wendell Carter Jr.",
+"team": "ORL",
 "gain": 0.02
 }
 ]
@@ -672,16 +642,16 @@
 "waiver": false,
 "clears": null,
 "games_left": 1,
-"drop": "Wendell Carter Jr.",
+"drop": "Jalen Smith",
 "drop_is_streamer": true,
 "drop_loses": [],
 "fills": true,
-"gain": 0.27,
+"gain": 0.26,
 "games_added": 1.0,
 "helps": [
 [
 "3PM",
-8
+7
 ],
 [
 "3P%",
@@ -722,7 +692,7 @@
 {
 "add": "Tari Eason",
 "team": "HOU",
-"gain": 0.24
+"gain": 0.23
 }
 ]
 },
@@ -734,11 +704,11 @@
 "waiver": false,
 "clears": null,
 "games_left": 1,
-"drop": "Jalen Smith",
+"drop": "Goga Bitadze",
 "drop_is_streamer": true,
 "drop_loses": [],
 "fills": true,
-"gain": 0.26,
+"gain": 0.25,
 "games_added": 1.0,
 "helps": [
 [
@@ -784,7 +754,7 @@
 {
 "add": "Tari Eason",
 "team": "HOU",
-"gain": 0.25
+"gain": 0.24
 },
 {
 "add": "Brice Sensabaugh",
