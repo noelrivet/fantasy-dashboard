@@ -12,7 +12,7 @@
   "2027-04-01",
   "2027-04-03"
  ],
- "generated": "2026-12-18T02:59",
+ "generated": "2026-12-18T03:01",
  "deadline": "2027-03-04",
  "weeks": [
   {
@@ -675,7 +675,7 @@
    "name": "Cooper Flagg",
    "team": "DAL",
    "pos": "SG/SF/PF",
-   "z": 17.21,
+   "z": 17.36,
    "tag": "core",
    "cells": [
     "S",
@@ -740,7 +740,7 @@
    "name": "Anthony Edwards",
    "team": "MIN",
    "pos": "PG/SG",
-   "z": 10.69,
+   "z": 10.79,
    "tag": "core",
    "cells": [
     "",
@@ -805,7 +805,7 @@
    "name": "Bam Adebayo",
    "team": "MIA",
    "pos": "PF/C",
-   "z": 6.91,
+   "z": 7.09,
    "tag": "core",
    "cells": [
     "",
@@ -870,7 +870,7 @@
    "name": "Ausar Thompson",
    "team": "DET",
    "pos": "SG/SF/PF",
-   "z": 5.96,
+   "z": 6.23,
    "tag": "core",
    "cells": [
     "",
@@ -935,7 +935,7 @@
    "name": "Joel Embiid",
    "team": "PHI",
    "pos": "C",
-   "z": 5.17,
+   "z": 5.36,
    "tag": "core",
    "cells": [
     "S",
@@ -1000,7 +1000,7 @@
    "name": "Desmond Bane",
    "team": "ORL",
    "pos": "SG/SF",
-   "z": 3.99,
+   "z": 4.17,
    "tag": "core",
    "cells": [
     "S",
@@ -1065,7 +1065,7 @@
    "name": "Trey Murphy III",
    "team": "BKN",
    "pos": "SG/SF",
-   "z": 0.05,
+   "z": 0.27,
    "tag": "hold",
    "cells": [
     "S",
@@ -1130,7 +1130,7 @@
    "name": "AJ Dybantsa",
    "team": "WAS",
    "pos": "SF",
-   "z": -0.94,
+   "z": -0.79,
    "tag": "trade",
    "cells": [
     "",
@@ -1195,7 +1195,7 @@
    "name": "Norman Powell",
    "team": "CHI",
    "pos": "SG/SF",
-   "z": -2.41,
+   "z": -2.24,
    "tag": "hold",
    "cells": [
     "S",
@@ -1260,7 +1260,7 @@
    "name": "Kelly Oubre Jr.",
    "team": "IND",
    "pos": "SF/PF",
-   "z": -2.62,
+   "z": -2.4,
    "tag": "hold",
    "cells": [
     "S",
@@ -1325,7 +1325,7 @@
    "name": "Immanuel Quickley",
    "team": "TOR",
    "pos": "PG/SG",
-   "z": -2.74,
+   "z": -2.55,
    "tag": "hold",
    "cells": [
     "S",
@@ -1390,7 +1390,7 @@
    "name": "Matas Buzelis",
    "team": "CHI",
    "pos": "SF/PF",
-   "z": -3.29,
+   "z": -3.06,
    "tag": "trade",
    "cells": [
     "S",
@@ -1455,7 +1455,7 @@
    "name": "Domantas Sabonis",
    "team": "SAC",
    "pos": "PF/C",
-   "z": -3.53,
+   "z": -3.27,
    "tag": "hold",
    "cells": [
     "",
@@ -1520,7 +1520,7 @@
    "name": "Jaren Jackson Jr.",
    "team": "UTA",
    "pos": "PF/C",
-   "z": -4.24,
+   "z": -3.96,
    "tag": "hold",
    "cells": [
     "",
@@ -1585,7 +1585,7 @@
    "name": "Naz Reid",
    "team": "CHA",
    "pos": "PF/C",
-   "z": -4.36,
+   "z": -4.15,
    "tag": "trade",
    "cells": [
     "",
@@ -2087,17 +2087,17 @@
     0,
     1
    ],
-   "gain": 5.4,
+   "gain": 6.8,
    "tq": "ORL",
    "posq": "PG/SG/SF",
-   "zq": -0.95,
+   "zq": -0.71,
    "wq": [
     4,
     4,
     3
    ],
    "zg": [
-    -0.94
+    -0.79
    ],
    "tg": [
     "WAS"
@@ -2132,17 +2132,17 @@
     0,
     0
    ],
-   "gain": 10.8,
+   "gain": 10.6,
    "tq": "POR",
    "posq": "SF/PF",
-   "zq": -2.37,
+   "zq": -2.17,
    "wq": [
     4,
     3,
     4
    ],
    "zg": [
-    -3.29
+    -3.06
    ],
    "tg": [
     "CHI"
@@ -2183,18 +2183,18 @@
     3,
     2
    ],
-   "gain": 30.8,
+   "gain": 29.9,
    "tq": "PHX",
    "posq": "PF",
-   "zq": -1.05,
+   "zq": -0.83,
    "wq": [
     4,
     4,
     4
    ],
    "zg": [
-    -2.41,
-    -4.36
+    -2.24,
+    -4.15
    ],
    "tg": [
     "CHI",
@@ -2211,7 +2211,7 @@
    ],
    "minus": [
     "REB",
-    "PTS"
+    "DD"
    ],
    "hs": null,
    "hsg": [
@@ -2238,18 +2238,18 @@
     2,
     4
    ],
-   "gain": 27.8,
+   "gain": 25.7,
    "tq": "BOS",
    "posq": "PG/SG",
-   "zq": 0.29,
+   "zq": 0.46,
    "wq": [
     3,
     4,
     4
    ],
    "zg": [
-    -0.94,
-    -4.24
+    -0.79,
+    -3.96
    ],
    "tg": [
     "WAS",
@@ -2261,8 +2261,8 @@
    ],
    "plus": [
     "TO",
-    "AST",
-    "3PM"
+    "3PM",
+    "AST"
    ],
    "minus": [
     "REB",
