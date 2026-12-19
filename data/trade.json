@@ -1,7 +1,7 @@
 {
-"eff": "2026-12-20",
-"eff_label": "Sun Dec 20",
-"fa_start": "2026-12-18",
+"eff": "2026-12-21",
+"eff_label": "Mon Dec 21",
+"fa_start": "2026-12-19",
 "me": "The Truth.",
 "teams": [
 "Panathinaikos B.C.",
@@ -2593,7 +2593,7 @@
 "o": "Luka & Bums Co.",
 "t": "LAL",
 "pos": "PG/SG",
-"inj": "DTD",
+"inj": "",
 "ret": null,
 "start": null,
 "s": [
@@ -3685,7 +3685,7 @@
 "o": "Panathinaikos B.C.",
 "t": "OKC",
 "pos": "PG/SG/SF",
-"inj": "",
+"inj": "DTD",
 "ret": null,
 "start": null,
 "s": [
@@ -4201,7 +4201,7 @@
 "o": "Panathinaikos B.C.",
 "t": "DET",
 "pos": "C",
-"inj": "",
+"inj": "DTD",
 "ret": null,
 "start": null,
 "s": [
@@ -5066,7 +5066,7 @@
 "t": "IND",
 "pos": "PG/SG",
 "inj": "O",
-"ret": "2027-01-02",
+"ret": "2027-01-09",
 "start": null,
 "s": [
 24.375,
@@ -6844,8 +6844,8 @@
 "o": "Kobe wagyu w/ side of curry",
 "t": "MIL",
 "pos": "PG/SG",
-"inj": "DTD",
-"ret": null,
+"inj": "O",
+"ret": "2026-12-20",
 "start": null,
 "s": [
 31.308,
@@ -8794,7 +8794,7 @@
 "o": "FA",
 "t": "DET",
 "pos": "SG/SF",
-"inj": "DTD",
+"inj": "",
 "ret": null,
 "start": null,
 "s": [

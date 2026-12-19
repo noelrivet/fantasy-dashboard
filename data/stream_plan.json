@@ -27,7 +27,7 @@
 "Derrick Jones Jr."
 ],
 "base_exp": 5.09,
-"plan_exp": 5.86,
+"plan_exp": 5.88,
 "base_games": 23.8,
 "plan_games": 26.0,
 "adds": 4,
@@ -44,7 +44,7 @@
 {
 "cat": "MIN",
 "now": 1,
-"plan": 12
+"plan": 11
 },
 {
 "cat": "FGM",
@@ -54,7 +54,7 @@
 {
 "cat": "FG%",
 "now": 11,
-"plan": 12
+"plan": 11
 },
 {
 "cat": "FTM",
@@ -74,7 +74,7 @@
 {
 "cat": "3P%",
 "now": 24,
-"plan": 30
+"plan": 29
 },
 {
 "cat": "PTS",
@@ -84,7 +84,7 @@
 {
 "cat": "REB",
 "now": 46,
-"plan": 67
+"plan": 68
 },
 {
 "cat": "AST",
@@ -94,17 +94,17 @@
 {
 "cat": "STL",
 "now": 13,
-"plan": 16
+"plan": 18
 },
 {
 "cat": "BLK",
 "now": 61,
-"plan": 70
+"plan": 71
 },
 {
 "cat": "TO",
 "now": 93,
-"plan": 90
+"plan": 89
 },
 {
 "cat": "DD",
@@ -393,17 +393,17 @@
 "gain": 0.29
 },
 {
-"add": "Brice Sensabaugh",
-"team": "UTA",
-"gain": 0.27
+"add": "Isaiah Joe",
+"team": "DET",
+"gain": 0.28
 }
 ]
 },
 {
-"add": "Jared McCain",
-"team": "OKC",
-"pos": "PG/SG",
-"opp_tonight": "@ ATL",
+"add": "Isaiah Joe",
+"team": "DET",
+"pos": "SG/SF",
+"opp_tonight": "@ BOS",
 "waiver": false,
 "clears": null,
 "games_left": 1,
@@ -411,20 +411,20 @@
 "drop_is_streamer": true,
 "drop_loses": [],
 "fills": true,
-"gain": 0.31,
+"gain": 0.32,
 "games_added": 1.0,
 "helps": [
 [
 "MIN",
-8
+7
 ],
 [
 "FTM",
-5
+4
 ],
 [
 "3PM",
-9
+10
 ],
 [
 "REB",
@@ -432,31 +432,36 @@
 ],
 [
 "STL",
-3
+5
 ]
 ],
-"hurts": [],
+"hurts": [
+[
+"TO",
+-2
+]
+],
 "line": {
-"pts": 16.6,
-"reb": 2.4,
-"ast": 1.8,
-"st": 1.0,
-"blk": 0.1,
-"tpm": 2.6,
-"ftm": 2.1,
-"dd": 0.0,
-"fg": 0.491,
-"tp": 0.421
+"pts": 13.7,
+"reb": 2.9,
+"ast": 3.9,
+"st": 1.6,
+"blk": 0.3,
+"tpm": 2.8,
+"ftm": 1.8,
+"dd": 0.03,
+"fg": 0.418,
+"tp": 0.382
 },
 "alts": [
 {
-"add": "Neemias Queta",
-"team": "BOS",
-"gain": 0.3
+"add": "Jared McCain",
+"team": "OKC",
+"gain": 0.31
 },
 {
-"add": "Brice Sensabaugh",
-"team": "UTA",
+"add": "Neemias Queta",
+"team": "BOS",
 "gain": 0.3
 }
 ]
@@ -474,7 +479,7 @@
 "Jaren Jackson Jr."
 ],
 "base_exp": 5.09,
-"plan_exp": 5.86,
+"plan_exp": 5.88,
 "base_games": 23.8,
 "plan_games": 26.0,
 "adds": 4,
@@ -491,7 +496,7 @@
 {
 "cat": "MIN",
 "now": 1,
-"plan": 12
+"plan": 11
 },
 {
 "cat": "FGM",
@@ -501,7 +506,7 @@
 {
 "cat": "FG%",
 "now": 11,
-"plan": 12
+"plan": 11
 },
 {
 "cat": "FTM",
@@ -521,7 +526,7 @@
 {
 "cat": "3P%",
 "now": 24,
-"plan": 30
+"plan": 29
 },
 {
 "cat": "PTS",
@@ -531,7 +536,7 @@
 {
 "cat": "REB",
 "now": 46,
-"plan": 67
+"plan": 68
 },
 {
 "cat": "AST",
@@ -541,17 +546,17 @@
 {
 "cat": "STL",
 "now": 13,
-"plan": 16
+"plan": 18
 },
 {
 "cat": "BLK",
 "now": 61,
-"plan": 70
+"plan": 71
 },
 {
 "cat": "TO",
 "now": 93,
-"plan": 90
+"plan": 89
 },
 {
 "cat": "DD",
@@ -840,17 +845,17 @@
 "gain": 0.29
 },
 {
-"add": "Brice Sensabaugh",
-"team": "UTA",
-"gain": 0.27
+"add": "Isaiah Joe",
+"team": "DET",
+"gain": 0.28
 }
 ]
 },
 {
-"add": "Jared McCain",
-"team": "OKC",
-"pos": "PG/SG",
-"opp_tonight": "@ ATL",
+"add": "Isaiah Joe",
+"team": "DET",
+"pos": "SG/SF",
+"opp_tonight": "@ BOS",
 "waiver": false,
 "clears": null,
 "games_left": 1,
@@ -858,20 +863,20 @@
 "drop_is_streamer": true,
 "drop_loses": [],
 "fills": true,
-"gain": 0.31,
+"gain": 0.32,
 "games_added": 1.0,
 "helps": [
 [
 "MIN",
-8
+7
 ],
 [
 "FTM",
-5
+4
 ],
 [
 "3PM",
-9
+10
 ],
 [
 "REB",
@@ -879,31 +884,36 @@
 ],
 [
 "STL",
-3
+5
 ]
 ],
-"hurts": [],
+"hurts": [
+[
+"TO",
+-2
+]
+],
 "line": {
-"pts": 16.6,
-"reb": 2.4,
-"ast": 1.8,
-"st": 1.0,
-"blk": 0.1,
-"tpm": 2.6,
-"ftm": 2.1,
-"dd": 0.0,
-"fg": 0.491,
-"tp": 0.421
+"pts": 13.7,
+"reb": 2.9,
+"ast": 3.9,
+"st": 1.6,
+"blk": 0.3,
+"tpm": 2.8,
+"ftm": 1.8,
+"dd": 0.03,
+"fg": 0.418,
+"tp": 0.382
 },
 "alts": [
 {
-"add": "Neemias Queta",
-"team": "BOS",
-"gain": 0.3
+"add": "Jared McCain",
+"team": "OKC",
+"gain": 0.31
 },
 {
-"add": "Brice Sensabaugh",
-"team": "UTA",
+"add": "Neemias Queta",
+"team": "BOS",
 "gain": 0.3
 }
 ]
