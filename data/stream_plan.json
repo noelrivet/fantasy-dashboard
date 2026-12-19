@@ -26,10 +26,10 @@
 "Scoot Henderson",
 "Derrick Jones Jr."
 ],
-"base_exp": 5.94,
-"plan_exp": 6.42,
-"base_games": 14.0,
-"plan_games": 15.0,
+"base_exp": 5.86,
+"plan_exp": 6.35,
+"base_games": 13.8,
+"plan_games": 14.8,
 "adds": 3,
 "swing": [
 "FTM",
@@ -58,8 +58,8 @@
 },
 {
 "cat": "FTM",
-"now": 38,
-"plan": 48
+"now": 35,
+"plan": 45
 },
 {
 "cat": "FT%",
@@ -68,12 +68,12 @@
 },
 {
 "cat": "3PM",
-"now": 40,
-"plan": 62
+"now": 37,
+"plan": 59
 },
 {
 "cat": "3P%",
-"now": 46,
+"now": 45,
 "plan": 52
 },
 {
@@ -83,8 +83,8 @@
 },
 {
 "cat": "REB",
-"now": 63,
-"plan": 72
+"now": 62,
+"plan": 71
 },
 {
 "cat": "AST",
@@ -93,8 +93,8 @@
 },
 {
 "cat": "STL",
-"now": 30,
-"plan": 33
+"now": 29,
+"plan": 32
 },
 {
 "cat": "BLK",
@@ -103,8 +103,8 @@
 },
 {
 "cat": "TO",
-"now": 48,
-"plan": 39
+"now": 50,
+"plan": 41
 },
 {
 "cat": "DD",
@@ -378,10 +378,10 @@
 "Derrick Jones Jr.",
 "Jaren Jackson Jr."
 ],
-"base_exp": 5.94,
-"plan_exp": 6.47,
-"base_games": 14.0,
-"plan_games": 15.0,
+"base_exp": 5.86,
+"plan_exp": 6.4,
+"base_games": 13.8,
+"plan_games": 14.8,
 "adds": 4,
 "swing": [
 "FTM",
@@ -410,22 +410,22 @@
 },
 {
 "cat": "FTM",
-"now": 38,
-"plan": 43
+"now": 35,
+"plan": 40
 },
 {
 "cat": "FT%",
 "now": 92,
-"plan": 93
+"plan": 94
 },
 {
 "cat": "3PM",
-"now": 40,
-"plan": 64
+"now": 37,
+"plan": 61
 },
 {
 "cat": "3P%",
-"now": 46,
+"now": 45,
 "plan": 52
 },
 {
@@ -435,8 +435,8 @@
 },
 {
 "cat": "REB",
-"now": 63,
-"plan": 77
+"now": 62,
+"plan": 76
 },
 {
 "cat": "AST",
@@ -445,8 +445,8 @@
 },
 {
 "cat": "STL",
-"now": 30,
-"plan": 32
+"now": 29,
+"plan": 31
 },
 {
 "cat": "BLK",
@@ -455,8 +455,8 @@
 },
 {
 "cat": "TO",
-"now": 48,
-"plan": 42
+"now": 50,
+"plan": 44
 },
 {
 "cat": "DD",
@@ -671,12 +671,12 @@
 "Sun"
 ],
 "fills": false,
-"gain": 0.05,
+"gain": 0.06,
 "games_added": 0.0,
 "helps": [
 [
 "3PM",
-8
+9
 ],
 [
 "STL",
@@ -694,7 +694,7 @@
 ],
 [
 "BLK",
--3
+-4
 ]
 ],
 "line": {
@@ -741,7 +741,7 @@
 "helps": [
 [
 "REB",
-2
+3
 ],
 [
 "BLK",

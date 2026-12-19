@@ -1645,7 +1645,7 @@
 "o": "The Truth.",
 "t": "CHI",
 "pos": "SG/SF",
-"inj": "",
+"inj": "DTD",
 "ret": null,
 "start": null,
 "s": [
@@ -2509,7 +2509,7 @@
 "o": "Luka & Bums Co.",
 "t": "CHI",
 "pos": "PF/C",
-"inj": "",
+"inj": "DTD",
 "ret": null,
 "start": null,
 "s": [
@@ -2800,8 +2800,8 @@
 "o": "Luka & Bums Co.",
 "t": "LAL",
 "pos": "PG/SG",
-"inj": "",
-"ret": null,
+"inj": "O",
+"ret": "2026-12-21",
 "start": null,
 "s": [
 36.362,

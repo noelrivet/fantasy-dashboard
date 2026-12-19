@@ -14,25 +14,25 @@
 {
 "plan": "Suggested next moves",
 "step": 2,
-"add": "Isaiah Joe",
-"drop": "Jaren Jackson Jr.",
+"add": "Jared McCain",
+"drop": "Norman Powell",
 "add_status": "Free agent, plays from Sat Dec 19",
-"exp_gain": 0.06,
-"games_gain": 0.0,
-"helps": "3PM +9%",
-"team": "DET",
-"pos": "SG/SF"
+"exp_gain": 0.09,
+"games_gain": 0.2,
+"helps": "3PM +4%",
+"team": "OKC",
+"pos": "PG/SG"
 },
 {
 "plan": "Suggested next moves",
 "step": 3,
-"add": "Tari Eason",
-"drop": "Derrick Jones Jr.",
+"add": "Isaiah Joe",
+"drop": "Jaren Jackson Jr.",
 "add_status": "Free agent, plays from Sat Dec 19",
-"exp_gain": 0.05,
-"games_gain": 0.0,
-"helps": "BLK +3%",
-"team": "HOU",
-"pos": "SG/SF/PF"
+"exp_gain": 0.06,
+"games_gain": 0.2,
+"helps": "3PM +9%",
+"team": "DET",
+"pos": "SG/SF"
 }
 ]
