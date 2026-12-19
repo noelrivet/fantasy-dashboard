@@ -7,32 +7,32 @@
 "add_status": "Free agent, plays from Sat Dec 19",
 "exp_gain": 0.14,
 "games_gain": 0.0,
-"helps": "3PM +3%, 3P% +3%",
+"helps": "FTM +3%, 3PM +3%, 3P% +3%",
 "team": "CHA",
 "pos": "SG/SF"
 },
 {
 "plan": "Suggested next moves",
 "step": 2,
-"add": "Danny Wolf",
+"add": "Isaiah Joe",
 "drop": "Derrick Jones Jr.",
 "add_status": "Free agent, plays from Sat Dec 19",
 "exp_gain": 0.11,
 "games_gain": 0.2,
-"helps": "3PM +6%, REB +5%, DD +4%",
-"team": "BKN",
-"pos": "PF/C"
+"helps": "FTM +4%, 3PM +7%, STL +4%",
+"team": "DET",
+"pos": "SG/SF"
 },
 {
 "plan": "Suggested next moves",
 "step": 3,
-"add": "Isaiah Joe",
+"add": "Ja'Kobe Walter",
 "drop": "Jaren Jackson Jr.",
 "add_status": "Free agent, plays from Sat Dec 19",
-"exp_gain": 0.04,
+"exp_gain": 0.05,
 "games_gain": 0.2,
-"helps": "3PM +6%",
-"team": "DET",
-"pos": "SG/SF"
+"helps": "MIN +3%, TO +5%",
+"team": "TOR",
+"pos": "PG/SG"
 }
 ]

@@ -1,7 +1,7 @@
 {
 "week": 8,
 "opp": "LaOne Seed",
-"today": "2026-12-18",
+"today": "2026-12-19",
 "moves_used": 3,
 "move_limit": 15,
 "adds_left": 12,
@@ -26,8 +26,8 @@
 "Scoot Henderson",
 "Derrick Jones Jr."
 ],
-"base_exp": 6.54,
-"plan_exp": 7.47,
+"base_exp": 6.79,
+"plan_exp": 7.76,
 "base_games": 13.8,
 "plan_games": 16.0,
 "adds": 4,
@@ -35,7 +35,6 @@
 "FTM",
 "3PM",
 "3P%",
-"REB",
 "STL",
 "TO",
 "DD"
@@ -43,8 +42,8 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 1,
-"plan": 30
+"now": 2,
+"plan": 37
 },
 {
 "cat": "FGM",
@@ -58,23 +57,23 @@
 },
 {
 "cat": "FTM",
-"now": 37,
-"plan": 54
+"now": 43,
+"plan": 60
 },
 {
 "cat": "FT%",
 "now": 92,
-"plan": 93
+"plan": 92
 },
 {
 "cat": "3PM",
-"now": 69,
-"plan": 88
+"now": 70,
+"plan": 89
 },
 {
 "cat": "3P%",
 "now": 57,
-"plan": 61
+"plan": 62
 },
 {
 "cat": "PTS",
@@ -83,8 +82,8 @@
 },
 {
 "cat": "REB",
-"now": 74,
-"plan": 85
+"now": 80,
+"plan": 89
 },
 {
 "cat": "AST",
@@ -93,23 +92,23 @@
 },
 {
 "cat": "STL",
-"now": 51,
-"plan": 68
+"now": 56,
+"plan": 72
 },
 {
 "cat": "BLK",
-"now": 86,
-"plan": 87
+"now": 88,
+"plan": 89
 },
 {
 "cat": "TO",
-"now": 44,
-"plan": 38
+"now": 41,
+"plan": 36
 },
 {
 "cat": "DD",
-"now": 47,
-"plan": 48
+"now": 54,
+"plan": 54
 },
 {
 "cat": "TD",
@@ -121,7 +120,7 @@
 {
 "date": "2026-12-19",
 "label": "Sat 19",
-"today": false,
+"today": true,
 "nba_games": 4,
 "teams": [
 "ATL",
@@ -183,12 +182,12 @@
 {
 "add": "Buddy Hield",
 "team": "CHI",
-"gain": 0.08
+"gain": 0.07
 },
 {
 "add": "Jake LaRavia",
 "team": "LAL",
-"gain": 0.07
+"gain": 0.06
 }
 ]
 },
@@ -209,10 +208,6 @@
 "gain": 0.05,
 "games_added": 0.2,
 "helps": [
-[
-"REB",
-2
-],
 [
 "STL",
 3
@@ -238,7 +233,7 @@
 "gain": 0.05
 },
 {
-"add": "Goga Bitadze",
+"add": "Wendell Carter Jr.",
 "team": "ORL",
 "gain": 0.04
 }
@@ -279,73 +274,6 @@
 "open": 3,
 "picks": [
 {
-"add": "Ja'Kobe Walter",
-"team": "TOR",
-"pos": "PG/SG",
-"opp_tonight": "vs HOU",
-"waiver": false,
-"clears": null,
-"games_left": 1,
-"drop": "Grayson Allen",
-"drop_is_streamer": true,
-"drop_loses": [],
-"fills": true,
-"gain": 0.33,
-"games_added": 1.0,
-"helps": [
-[
-"MIN",
-8
-],
-[
-"FTM",
-8
-],
-[
-"3PM",
-7
-],
-[
-"REB",
-6
-],
-[
-"STL",
-7
-]
-],
-"hurts": [
-[
-"TO",
--4
-]
-],
-"line": {
-"pts": 10.7,
-"reb": 4.1,
-"ast": 2.2,
-"st": 1.1,
-"blk": 0.2,
-"tpm": 2.0,
-"ftm": 2.5,
-"dd": 0.0,
-"fg": 0.365,
-"tp": 0.354
-},
-"alts": [
-{
-"add": "Jared McCain",
-"team": "OKC",
-"gain": 0.33
-},
-{
-"add": "Isaiah Joe",
-"team": "DET",
-"gain": 0.33
-}
-]
-},
-{
 "add": "Jared McCain",
 "team": "OKC",
 "pos": "PG/SG",
@@ -353,16 +281,16 @@
 "waiver": false,
 "clears": null,
 "games_left": 1,
-"drop": "Jake LaRavia",
+"drop": "Grayson Allen",
 "drop_is_streamer": true,
 "drop_loses": [],
 "fills": true,
-"gain": 0.41,
+"gain": 0.35,
 "games_added": 1.0,
 "helps": [
 [
 "MIN",
-19
+10
 ],
 [
 "FTM",
@@ -370,7 +298,7 @@
 ],
 [
 "3PM",
-8
+9
 ],
 [
 "3P%",
@@ -382,7 +310,7 @@
 ],
 [
 "STL",
-5
+6
 ]
 ],
 "hurts": [
@@ -405,14 +333,81 @@
 },
 "alts": [
 {
-"add": "Isaiah Joe",
-"team": "DET",
-"gain": 0.4
+"add": "Ja'Kobe Walter",
+"team": "TOR",
+"gain": 0.35
 },
 {
-"add": "Saddiq Bey",
-"team": "NOP",
-"gain": 0.38
+"add": "Isaiah Joe",
+"team": "DET",
+"gain": 0.34
+}
+]
+},
+{
+"add": "Ja'Kobe Walter",
+"team": "TOR",
+"pos": "PG/SG",
+"opp_tonight": "vs HOU",
+"waiver": false,
+"clears": null,
+"games_left": 1,
+"drop": "Jake LaRavia",
+"drop_is_streamer": true,
+"drop_loses": [],
+"fills": true,
+"gain": 0.43,
+"games_added": 1.0,
+"helps": [
+[
+"MIN",
+24
+],
+[
+"FTM",
+8
+],
+[
+"3PM",
+5
+],
+[
+"REB",
+5
+],
+[
+"STL",
+6
+]
+],
+"hurts": [
+[
+"TO",
+-4
+]
+],
+"line": {
+"pts": 10.7,
+"reb": 4.1,
+"ast": 2.2,
+"st": 1.1,
+"blk": 0.2,
+"tpm": 2.0,
+"ftm": 2.5,
+"dd": 0.0,
+"fg": 0.365,
+"tp": 0.354
+},
+"alts": [
+{
+"add": "Isaiah Joe",
+"team": "DET",
+"gain": 0.41
+},
+{
+"add": "Ace Bailey",
+"team": "UTA",
+"gain": 0.39
 }
 ]
 }
@@ -428,8 +423,8 @@
 "Derrick Jones Jr.",
 "Jaren Jackson Jr."
 ],
-"base_exp": 6.54,
-"plan_exp": 7.56,
+"base_exp": 6.79,
+"plan_exp": 7.86,
 "base_games": 13.8,
 "plan_games": 16.0,
 "adds": 5,
@@ -437,7 +432,6 @@
 "FTM",
 "3PM",
 "3P%",
-"REB",
 "STL",
 "TO",
 "DD"
@@ -445,8 +439,8 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 1,
-"plan": 38
+"now": 2,
+"plan": 46
 },
 {
 "cat": "FGM",
@@ -460,8 +454,8 @@
 },
 {
 "cat": "FTM",
-"now": 37,
-"plan": 54
+"now": 43,
+"plan": 59
 },
 {
 "cat": "FT%",
@@ -470,13 +464,13 @@
 },
 {
 "cat": "3PM",
-"now": 69,
-"plan": 91
+"now": 70,
+"plan": 92
 },
 {
 "cat": "3P%",
 "now": 57,
-"plan": 61
+"plan": 62
 },
 {
 "cat": "PTS",
@@ -485,8 +479,8 @@
 },
 {
 "cat": "REB",
-"now": 74,
-"plan": 84
+"now": 80,
+"plan": 88
 },
 {
 "cat": "AST",
@@ -495,23 +489,23 @@
 },
 {
 "cat": "STL",
-"now": 51,
-"plan": 69
+"now": 56,
+"plan": 73
 },
 {
 "cat": "BLK",
-"now": 86,
-"plan": 83
+"now": 88,
+"plan": 86
 },
 {
 "cat": "TO",
-"now": 44,
-"plan": 40
+"now": 41,
+"plan": 38
 },
 {
 "cat": "DD",
-"now": 47,
-"plan": 47
+"now": 54,
+"plan": 53
 },
 {
 "cat": "TD",
@@ -523,7 +517,7 @@
 {
 "date": "2026-12-19",
 "label": "Sat 19",
-"today": false,
+"today": true,
 "nba_games": 4,
 "teams": [
 "ATL",
@@ -585,12 +579,12 @@
 {
 "add": "Buddy Hield",
 "team": "CHI",
-"gain": 0.08
+"gain": 0.07
 },
 {
 "add": "Jake LaRavia",
 "team": "LAL",
-"gain": 0.07
+"gain": 0.06
 }
 ]
 },
@@ -611,10 +605,6 @@
 "gain": 0.05,
 "games_added": 0.2,
 "helps": [
-[
-"REB",
-2
-],
 [
 "STL",
 3
@@ -640,7 +630,7 @@
 "gain": 0.05
 },
 {
-"add": "Goga Bitadze",
+"add": "Wendell Carter Jr.",
 "team": "ORL",
 "gain": 0.04
 }
@@ -681,73 +671,6 @@
 "open": 3,
 "picks": [
 {
-"add": "Ja'Kobe Walter",
-"team": "TOR",
-"pos": "PG/SG",
-"opp_tonight": "vs HOU",
-"waiver": false,
-"clears": null,
-"games_left": 1,
-"drop": "Grayson Allen",
-"drop_is_streamer": true,
-"drop_loses": [],
-"fills": true,
-"gain": 0.33,
-"games_added": 1.0,
-"helps": [
-[
-"MIN",
-8
-],
-[
-"FTM",
-8
-],
-[
-"3PM",
-7
-],
-[
-"REB",
-6
-],
-[
-"STL",
-7
-]
-],
-"hurts": [
-[
-"TO",
--4
-]
-],
-"line": {
-"pts": 10.7,
-"reb": 4.1,
-"ast": 2.2,
-"st": 1.1,
-"blk": 0.2,
-"tpm": 2.0,
-"ftm": 2.5,
-"dd": 0.0,
-"fg": 0.365,
-"tp": 0.354
-},
-"alts": [
-{
-"add": "Jared McCain",
-"team": "OKC",
-"gain": 0.33
-},
-{
-"add": "Isaiah Joe",
-"team": "DET",
-"gain": 0.33
-}
-]
-},
-{
 "add": "Jared McCain",
 "team": "OKC",
 "pos": "PG/SG",
@@ -755,16 +678,16 @@
 "waiver": false,
 "clears": null,
 "games_left": 1,
-"drop": "Jake LaRavia",
+"drop": "Grayson Allen",
 "drop_is_streamer": true,
 "drop_loses": [],
 "fills": true,
-"gain": 0.41,
+"gain": 0.35,
 "games_added": 1.0,
 "helps": [
 [
 "MIN",
-19
+10
 ],
 [
 "FTM",
@@ -772,7 +695,7 @@
 ],
 [
 "3PM",
-8
+9
 ],
 [
 "3P%",
@@ -784,7 +707,7 @@
 ],
 [
 "STL",
-5
+6
 ]
 ],
 "hurts": [
@@ -807,14 +730,81 @@
 },
 "alts": [
 {
-"add": "Isaiah Joe",
-"team": "DET",
-"gain": 0.4
+"add": "Ja'Kobe Walter",
+"team": "TOR",
+"gain": 0.35
 },
 {
-"add": "Saddiq Bey",
-"team": "NOP",
-"gain": 0.38
+"add": "Isaiah Joe",
+"team": "DET",
+"gain": 0.34
+}
+]
+},
+{
+"add": "Ja'Kobe Walter",
+"team": "TOR",
+"pos": "PG/SG",
+"opp_tonight": "vs HOU",
+"waiver": false,
+"clears": null,
+"games_left": 1,
+"drop": "Jake LaRavia",
+"drop_is_streamer": true,
+"drop_loses": [],
+"fills": true,
+"gain": 0.43,
+"games_added": 1.0,
+"helps": [
+[
+"MIN",
+24
+],
+[
+"FTM",
+8
+],
+[
+"3PM",
+5
+],
+[
+"REB",
+5
+],
+[
+"STL",
+6
+]
+],
+"hurts": [
+[
+"TO",
+-4
+]
+],
+"line": {
+"pts": 10.7,
+"reb": 4.1,
+"ast": 2.2,
+"st": 1.1,
+"blk": 0.2,
+"tpm": 2.0,
+"ftm": 2.5,
+"dd": 0.0,
+"fg": 0.365,
+"tp": 0.354
+},
+"alts": [
+{
+"add": "Isaiah Joe",
+"team": "DET",
+"gain": 0.41
+},
+{
+"add": "Ace Bailey",
+"team": "UTA",
+"gain": 0.39
 }
 ]
 },
@@ -832,7 +822,7 @@
 "Sun"
 ],
 "fills": false,
-"gain": 0.09,
+"gain": 0.1,
 "games_added": 0.0,
 "helps": [
 [
@@ -851,7 +841,7 @@
 "hurts": [
 [
 "BLK",
--4
+-3
 ]
 ],
 "line": {
