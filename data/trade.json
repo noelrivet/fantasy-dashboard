@@ -2335,7 +2335,7 @@
 "o": "Panathinaikos B.C.",
 "t": "LAC",
 "pos": "SF/PF",
-"inj": "DTD",
+"inj": "",
 "ret": null,
 "start": null,
 "s": [
@@ -2626,7 +2626,7 @@
 "o": "The Truth.",
 "t": "LAC",
 "pos": "SF/PF",
-"inj": "DTD",
+"inj": "",
 "ret": null,
 "start": null,
 "s": [
@@ -7621,7 +7621,7 @@
 "o": "Kobe wagyu w/ side of curry",
 "t": "CHI",
 "pos": "PG/SG",
-"inj": "",
+"inj": "DTD",
 "ret": null,
 "start": null,
 "s": [
