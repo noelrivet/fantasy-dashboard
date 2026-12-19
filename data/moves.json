@@ -2,37 +2,37 @@
 {
 "plan": "Suggested next moves",
 "step": 1,
-"add": "Baylor Scheierman",
+"add": "Wendell Carter Jr.",
 "drop": "Scoot Henderson",
 "add_status": "Free agent, plays from Sat Dec 19",
-"exp_gain": 0.15,
+"exp_gain": 0.16,
 "games_gain": 0.0,
-"helps": "3P% +3%, REB +6%, DD +3%",
+"helps": "REB +12%, TO +4%",
+"team": "ORL",
+"pos": "C"
+},
+{
+"plan": "Suggested next moves",
+"step": 2,
+"add": "Baylor Scheierman",
+"drop": "Norman Powell",
+"add_status": "Free agent, plays from Sat Dec 19",
+"exp_gain": 0.1,
+"games_gain": 0.2,
+"helps": "REB +7%, DD +3%",
 "team": "BOS",
 "pos": "SG/SF"
 },
 {
 "plan": "Suggested next moves",
-"step": 2,
-"add": "Danny Wolf",
-"drop": "Norman Powell",
-"add_status": "Free agent, plays from Sat Dec 19",
-"exp_gain": 0.11,
-"games_gain": 0.2,
-"helps": "REB +8%, DD +4%",
-"team": "BKN",
-"pos": "PF/C"
-},
-{
-"plan": "Suggested next moves",
 "step": 3,
-"add": "Isaiah Joe",
+"add": "Danny Wolf",
 "drop": "Jaren Jackson Jr.",
 "add_status": "Free agent, plays from Sat Dec 19",
 "exp_gain": 0.06,
 "games_gain": 0.2,
-"helps": "3PM +9%",
-"team": "DET",
-"pos": "SG/SF"
+"helps": "3PM +7%, REB +4%",
+"team": "BKN",
+"pos": "PF/C"
 }
 ]
