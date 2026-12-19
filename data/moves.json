@@ -2,26 +2,26 @@
 {
 "plan": "Suggested next moves",
 "step": 1,
-"add": "Danny Wolf",
+"add": "Baylor Scheierman",
 "drop": "Scoot Henderson",
 "add_status": "Free agent, plays from Sat Dec 19",
 "exp_gain": 0.15,
 "games_gain": 0.0,
-"helps": "3P% +4%, REB +7%, DD +4%",
-"team": "BKN",
-"pos": "PF/C"
+"helps": "3P% +3%, REB +6%, DD +3%",
+"team": "BOS",
+"pos": "SG/SF"
 },
 {
 "plan": "Suggested next moves",
 "step": 2,
-"add": "Jared McCain",
+"add": "Danny Wolf",
 "drop": "Norman Powell",
 "add_status": "Free agent, plays from Sat Dec 19",
-"exp_gain": 0.09,
+"exp_gain": 0.11,
 "games_gain": 0.2,
-"helps": "3PM +4%",
-"team": "OKC",
-"pos": "PG/SG"
+"helps": "REB +8%, DD +4%",
+"team": "BKN",
+"pos": "PF/C"
 },
 {
 "plan": "Suggested next moves",
