@@ -10,14 +10,14 @@
 {
 "level": "Gap",
 "text": "Sat Dec 19: 4 of 10 lineup spots are empty.",
-"changes": "FTM:4|3PM:7",
-"exp_gain": 0.1,
+"changes": "FTM:3|3PM:3|3P%:3",
+"exp_gain": 0.14,
 "alt_changes": "",
 "alt_exp_gain": 0,
 "add": "Grayson Allen (CHA)",
-"drop": "Derrick Jones Jr.",
+"drop": "Scoot Henderson",
 "drop_alt": "",
-"others": "Tre Jones (CHI), Jake LaRavia (LAL)"
+"others": "Tre Jones (CHI), Goga Bitadze (ORL)"
 },
 {
 "level": "Info",

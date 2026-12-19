@@ -1,105 +1,105 @@
 [
 {
 "category": "MIN",
-"proj_you": 1489.4,
-"proj_opp": 1356.5,
+"proj_you": 1493.0,
+"proj_opp": 1360.0,
 "win_pct": 96,
 "projection": "Likely win"
 },
 {
 "category": "FGM",
-"proj_you": 303.8,
-"proj_opp": 274.7,
-"win_pct": 84,
+"proj_you": 302.9,
+"proj_opp": 284.4,
+"win_pct": 73,
 "projection": "Likely win"
 },
 {
 "category": "FG%",
-"proj_you": 0.459,
-"proj_opp": 0.474,
-"win_pct": 37,
+"proj_you": 0.458,
+"proj_opp": 0.476,
+"win_pct": 34,
 "projection": "Lean loss"
 },
 {
 "category": "FTM",
-"proj_you": 183.0,
-"proj_opp": 148.7,
-"win_pct": 94,
+"proj_you": 183.5,
+"proj_opp": 151.0,
+"win_pct": 93,
 "projection": "Likely win"
 },
 {
 "category": "FT%",
-"proj_you": 0.834,
-"proj_opp": 0.782,
-"win_pct": 80,
+"proj_you": 0.825,
+"proj_opp": 0.79,
+"win_pct": 71,
 "projection": "Likely win"
 },
 {
 "category": "3PM",
-"proj_you": 91.0,
-"proj_opp": 90.5,
-"win_pct": 51,
+"proj_you": 88.1,
+"proj_opp": 89.0,
+"win_pct": 48,
 "projection": "Toss-up"
 },
 {
 "category": "3P%",
-"proj_you": 0.364,
-"proj_opp": 0.381,
-"win_pct": 40,
+"proj_you": 0.361,
+"proj_opp": 0.371,
+"win_pct": 44,
 "projection": "Lean loss"
 },
 {
 "category": "PTS",
-"proj_you": 881.6,
-"proj_opp": 788.6,
-"win_pct": 91,
+"proj_you": 877.5,
+"proj_opp": 808.9,
+"win_pct": 83,
 "projection": "Likely win"
 },
 {
 "category": "REB",
-"proj_you": 299.9,
-"proj_opp": 265.4,
-"win_pct": 85,
+"proj_you": 312.5,
+"proj_opp": 259.0,
+"win_pct": 94,
 "projection": "Likely win"
 },
 {
 "category": "AST",
-"proj_you": 179.4,
-"proj_opp": 217.9,
-"win_pct": 6,
+"proj_you": 179.6,
+"proj_opp": 220.1,
+"win_pct": 5,
 "projection": "Likely loss"
 },
 {
 "category": "STL",
 "proj_you": 52.1,
-"proj_opp": 52.3,
-"win_pct": 49,
+"proj_opp": 52.8,
+"win_pct": 47,
 "projection": "Toss-up"
 },
 {
 "category": "BLK",
-"proj_you": 32.8,
+"proj_you": 33.4,
 "proj_opp": 24.1,
-"win_pct": 85,
+"win_pct": 87,
 "projection": "Likely win"
 },
 {
 "category": "TO",
-"proj_you": 113.2,
+"proj_you": 115.8,
 "proj_opp": 104.3,
-"win_pct": 30,
+"win_pct": 25,
 "projection": "Likely loss"
 },
 {
 "category": "DD",
-"proj_you": 11.4,
+"proj_you": 12.5,
 "proj_opp": 8.7,
-"win_pct": 73,
+"win_pct": 80,
 "projection": "Likely win"
 },
 {
 "category": "TD",
-"proj_you": 1.2,
+"proj_you": 1.1,
 "proj_opp": 0.3,
 "win_pct": 76,
 "projection": "Likely win"

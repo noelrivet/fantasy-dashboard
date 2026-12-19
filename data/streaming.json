@@ -1,22 +1,12 @@
 [
 {
-"date": "2026-12-18",
-"nba_games": 12,
-"your_starters": 10,
-"open_slots": 0,
-"best_streamers": "",
-"verdict": "Full",
-"best_drop": "",
-"drop_note": ""
-},
-{
 "date": "2026-12-19",
 "nba_games": 4,
 "your_starters": 6,
 "open_slots": 4,
-"best_streamers": "Grayson Allen (CHA), Tre Jones (CHI), Jake LaRavia (LAL)",
+"best_streamers": "Grayson Allen (CHA), Tre Jones (CHI), Goga Bitadze (ORL)",
 "verdict": "Stream",
-"best_drop": "Derrick Jones Jr.",
+"best_drop": "Scoot Henderson",
 "drop_note": "",
 "add": "Grayson Allen"
 },
@@ -25,11 +15,11 @@
 "nba_games": 10,
 "your_starters": 8,
 "open_slots": 2,
-"best_streamers": "Isaiah Joe (DET), Brayden Burries (MIL), Ace Bailey (UTA)",
+"best_streamers": "Brayden Burries (MIL), Isaiah Joe (DET), Jalen Green (NOP)",
 "verdict": "Small gap",
-"best_drop": "Derrick Jones Jr.",
+"best_drop": "Scoot Henderson",
 "drop_note": "",
-"add": "Isaiah Joe"
+"add": "Brayden Burries"
 },
 {
 "date": "2026-12-21",

@@ -12,7 +12,7 @@
   "2027-04-01",
   "2027-04-03"
  ],
- "generated": "2026-12-19T02:57",
+ "generated": "2026-12-19T03:56",
  "deadline": "2027-03-04",
  "weeks": [
   {
@@ -608,7 +608,7 @@
    "start": 10,
    "empty": 0,
    "sit": [
-    "Domantas Sabonis",
+    "Matas Buzelis",
     "Naz Reid",
     "Derrick Jones Jr.",
     "Jaren Jackson Jr."
@@ -678,7 +678,7 @@
    "name": "Cooper Flagg",
    "team": "DAL",
    "pos": "SG/SF/PF",
-   "z": 17.25,
+   "z": 17.15,
    "tag": "core",
    "cells": [
     "S",
@@ -743,7 +743,7 @@
    "name": "Anthony Edwards",
    "team": "MIN",
    "pos": "PG/SG",
-   "z": 10.66,
+   "z": 10.91,
    "tag": "core",
    "cells": [
     "",
@@ -808,7 +808,7 @@
    "name": "Bam Adebayo",
    "team": "MIA",
    "pos": "PF/C",
-   "z": 7.17,
+   "z": 6.92,
    "tag": "core",
    "cells": [
     "",
@@ -873,7 +873,7 @@
    "name": "Ausar Thompson",
    "team": "DET",
    "pos": "SG/SF/PF",
-   "z": 6.03,
+   "z": 5.78,
    "tag": "core",
    "cells": [
     "",
@@ -938,7 +938,7 @@
    "name": "Joel Embiid",
    "team": "PHI",
    "pos": "C",
-   "z": 5.12,
+   "z": 5.04,
    "tag": "core",
    "cells": [
     "S",
@@ -1003,7 +1003,7 @@
    "name": "Desmond Bane",
    "team": "ORL",
    "pos": "SG/SF",
-   "z": 3.97,
+   "z": 3.23,
    "tag": "core",
    "cells": [
     "S",
@@ -1068,7 +1068,7 @@
    "name": "Trey Murphy III",
    "team": "BKN",
    "pos": "SG/SF",
-   "z": 0.02,
+   "z": -0.22,
    "tag": "hold",
    "cells": [
     "S",
@@ -1130,10 +1130,75 @@
    "hs": "img/6559.webp"
   },
   {
+   "name": "Domantas Sabonis",
+   "team": "SAC",
+   "pos": "PF/C",
+   "z": -1.18,
+   "tag": "hold",
+   "cells": [
+    "",
+    "S",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "S",
+    "",
+    "S",
+    "",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S"
+   ],
+   "opp": [
+    "",
+    "@ BOS",
+    "@ NYK",
+    "",
+    "@ TOR",
+    "",
+    "@ BKN",
+    "@ CHI",
+    "",
+    "vs ATL",
+    "",
+    "",
+    "vs TOR",
+    "",
+    "vs DEN",
+    "",
+    "@ MIN",
+    "",
+    "@ DAL",
+    "",
+    "vs GSW"
+   ],
+   "wk": [
+    4,
+    3,
+    4
+   ],
+   "starts": [
+    4,
+    3,
+    4
+   ],
+   "b2b": 2,
+   "hs": "img/5642.webp"
+  },
+  {
    "name": "Immanuel Quickley",
    "team": "TOR",
    "pos": "PG/SG",
-   "z": -1.61,
+   "z": -1.68,
    "tag": "hold",
    "cells": [
     "S",
@@ -1263,7 +1328,7 @@
    "name": "Norman Powell",
    "team": "CHI",
    "pos": "SG/SF",
-   "z": -2.46,
+   "z": -1.95,
    "tag": "hold",
    "cells": [
     "S",
@@ -1328,7 +1393,7 @@
    "name": "Matas Buzelis",
    "team": "CHI",
    "pos": "SF/PF",
-   "z": -3.32,
+   "z": -3.34,
    "tag": "trade",
    "cells": [
     "S",
@@ -1349,7 +1414,7 @@
     "",
     "S",
     "",
-    "S",
+    "B",
     "",
     "S"
    ],
@@ -1384,81 +1449,16 @@
    "starts": [
     3,
     4,
-    4
+    3
    ],
    "b2b": 1,
    "hs": "img/10265.webp"
   },
   {
-   "name": "Domantas Sabonis",
-   "team": "SAC",
-   "pos": "PF/C",
-   "z": -3.52,
-   "tag": "hold",
-   "cells": [
-    "",
-    "S",
-    "S",
-    "",
-    "S",
-    "",
-    "S",
-    "S",
-    "",
-    "S",
-    "",
-    "",
-    "S",
-    "",
-    "S",
-    "",
-    "S",
-    "",
-    "B",
-    "",
-    "S"
-   ],
-   "opp": [
-    "",
-    "@ BOS",
-    "@ NYK",
-    "",
-    "@ TOR",
-    "",
-    "@ BKN",
-    "@ CHI",
-    "",
-    "vs ATL",
-    "",
-    "",
-    "vs TOR",
-    "",
-    "vs DEN",
-    "",
-    "@ MIN",
-    "",
-    "@ DAL",
-    "",
-    "vs GSW"
-   ],
-   "wk": [
-    4,
-    3,
-    4
-   ],
-   "starts": [
-    4,
-    3,
-    3
-   ],
-   "b2b": 2,
-   "hs": "img/5642.webp"
-  },
-  {
    "name": "Naz Reid",
    "team": "CHA",
    "pos": "PF/C",
-   "z": -3.77,
+   "z": -3.78,
    "tag": "trade",
    "cells": [
     "",
@@ -1523,7 +1523,7 @@
    "name": "Derrick Jones Jr.",
    "team": "LAC",
    "pos": "SF/PF",
-   "z": -5.15,
+   "z": -5.1,
    "tag": "",
    "cells": [
     "",
@@ -1588,7 +1588,7 @@
    "name": "Jaren Jackson Jr.",
    "team": "UTA",
    "pos": "PF/C",
-   "z": -5.17,
+   "z": -5.14,
    "tag": "hold",
    "cells": [
     "",
@@ -1666,7 +1666,7 @@
    ],
    "rank": [
     3,
-    2,
+    3,
     1
    ]
   },
@@ -1674,19 +1674,19 @@
    "team": "Extra chromosome strength",
    "me": false,
    "weeks": [
-    54,
-    54,
-    49
+    52,
+    53,
+    50
    ],
    "games": [
-    54,
+    53,
     56,
-    54
+    55
    ],
    "rank": [
     2,
-    3,
-    4
+    4,
+    3
    ]
   },
   {
@@ -1705,7 +1705,7 @@
    "rank": [
     1,
     7,
-    3
+    4
    ]
   },
   {
@@ -1751,17 +1751,17 @@
    "me": false,
    "weeks": [
     49,
-    54,
+    55,
     45
    ],
    "games": [
     50,
     57,
-    51
+    52
    ],
    "rank": [
     6,
-    4,
+    2,
     8
    ]
   },
@@ -2090,10 +2090,10 @@
     0,
     2
    ],
-   "gain": 13.9,
+   "gain": 14.0,
    "tq": "ORL",
    "posq": "PG/SG/SF",
-   "zq": -1.0,
+   "zq": -1.01,
    "wq": [
     4,
     4,
@@ -2115,7 +2115,7 @@
    ],
    "minus": [
     "DD",
-    "REB"
+    "PTS"
    ],
    "hs": null,
    "hsg": [
@@ -2125,110 +2125,55 @@
   {
    "kind": "1for1",
    "give": [
-    "Norman Powell"
+    "Matas Buzelis"
    ],
-   "get": "Ajay Mitchell",
-   "owner": "Panathinaikos B.C.",
+   "get": "Isaiah Hartenstein",
+   "owner": "Growling Carpetbaggers",
    "starts": 2,
    "dw": [
     0,
     0,
     2
    ],
-   "gain": 5.6,
+   "gain": 0.4,
    "tq": "OKC",
-   "posq": "PG/SG/SF",
-   "zq": -1.97,
+   "posq": "C",
+   "zq": -3.47,
    "wq": [
     3,
     4,
     3
    ],
    "zg": [
-    -2.46
+    -3.34
    ],
    "tg": [
     "CHI"
    ],
    "tags": [
-    "hold"
+    "trade"
    ],
    "plus": [
-    "STL",
-    "AST",
-    "REB"
-   ],
-   "minus": [
-    "3PM",
-    "PTS"
-   ],
-   "hs": null,
-   "hsg": [
-    "img/5506.webp"
-   ]
-  },
-  {
-   "kind": "2for1",
-   "give": [
-    "AJ Dybantsa",
-    "Jaren Jackson Jr."
-   ],
-   "get": "P.J. Washington",
-   "owner": "Growling Carpetbaggers",
-   "starts": 8,
-   "streams": [
-    7,
-    5,
-    3
-   ],
-   "dw": [
-    5,
-    1,
-    2
-   ],
-   "gain": 33.2,
-   "tq": "DAL",
-   "posq": "PF/C",
-   "zq": -0.35,
-   "wq": [
-    4,
-    4,
-    4
-   ],
-   "zg": [
-    -1.79,
-    -5.17
-   ],
-   "tg": [
-    "WAS",
-    "UTA"
-   ],
-   "tags": [
-    "trade",
-    "hold"
-   ],
-   "plus": [
-    "3PM",
-    "TO",
-    "3P%"
-   ],
-   "minus": [
+    "REB",
     "DD",
     "STL"
    ],
+   "minus": [
+    "3PM",
+    "BLK"
+   ],
    "hs": null,
    "hsg": [
-    "img/10599.webp",
-    "img/6015.webp"
+    "img/10265.webp"
    ]
   },
   {
    "kind": "2for1",
    "give": [
     "Norman Powell",
-    "Naz Reid"
+    "Jaren Jackson Jr."
    ],
-   "get": "Miles Bridges",
+   "get": "Dillon Brooks",
    "owner": "Extra chromosome strength",
    "starts": 10,
    "streams": [
@@ -2238,24 +2183,79 @@
    ],
    "dw": [
     5,
-    3,
-    2
+    2,
+    3
    ],
-   "gain": 25.5,
+   "gain": 32.4,
    "tq": "PHX",
-   "posq": "PF",
-   "zq": -1.08,
+   "posq": "SF/PF",
+   "zq": -0.59,
    "wq": [
     4,
     4,
     4
    ],
    "zg": [
-    -2.46,
-    -3.77
+    -1.95,
+    -5.14
    ],
    "tg": [
     "CHI",
+    "UTA"
+   ],
+   "tags": [
+    "hold",
+    "hold"
+   ],
+   "plus": [
+    "FT%",
+    "3P%",
+    "FG%"
+   ],
+   "minus": [
+    "BLK",
+    "STL"
+   ],
+   "hs": null,
+   "hsg": [
+    "img/5506.webp",
+    "img/6015.webp"
+   ]
+  },
+  {
+   "kind": "2for1",
+   "give": [
+    "Immanuel Quickley",
+    "Naz Reid"
+   ],
+   "get": "Miles Bridges",
+   "owner": "Extra chromosome strength",
+   "starts": 8,
+   "streams": [
+    7,
+    6,
+    3
+   ],
+   "dw": [
+    4,
+    2,
+    2
+   ],
+   "gain": 25.5,
+   "tq": "PHX",
+   "posq": "PF",
+   "zq": -0.25,
+   "wq": [
+    4,
+    4,
+    4
+   ],
+   "zg": [
+    -1.68,
+    -3.78
+   ],
+   "tg": [
+    "TOR",
     "CHA"
    ],
    "tags": [
@@ -2263,17 +2263,17 @@
     "trade"
    ],
    "plus": [
-    "TO",
     "FG%",
-    "3P%"
+    "3P%",
+    "TO"
    ],
    "minus": [
-    "REB",
-    "PTS"
+    "AST",
+    "REB"
    ],
    "hs": null,
    "hsg": [
-    "img/5506.webp",
+    "img/6417.webp",
     "img/6253.webp"
    ]
   }
