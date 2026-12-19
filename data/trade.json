@@ -4978,8 +4978,8 @@
 "o": "Extra chromosome strength",
 "t": "TOR",
 "pos": "SF/PF/C",
-"inj": "DTD",
-"ret": null,
+"inj": "O",
+"ret": "2026-12-22",
 "start": null,
 "s": [
 34.975,
@@ -7279,7 +7279,7 @@
 "o": "Kobe wagyu w/ side of curry",
 "t": "CHA",
 "pos": "SF/PF",
-"inj": "DTD",
+"inj": "",
 "ret": null,
 "start": null,
 "s": [
