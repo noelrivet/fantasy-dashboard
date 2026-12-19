@@ -3,36 +3,36 @@
 "plan": "Suggested next moves",
 "step": 1,
 "add": "Danny Wolf",
-"drop": "Scoot Henderson",
+"drop": "Derrick Jones Jr.",
 "add_status": "Free agent, plays from Sat Dec 19",
-"exp_gain": 0.13,
-"games_gain": 0.0,
-"helps": "3P% +3%, REB +6%, DD +4%",
+"exp_gain": 0.14,
+"games_gain": 0.2,
+"helps": "3PM +6%, REB +5%, DD +4%",
 "team": "BKN",
 "pos": "PF/C"
 },
 {
 "plan": "Suggested next moves",
 "step": 2,
-"add": "Neemias Queta",
-"drop": "Derrick Jones Jr.",
+"add": "Tari Eason",
+"drop": "Scoot Henderson",
 "add_status": "Free agent, plays from Sat Dec 19",
-"exp_gain": 0.12,
+"exp_gain": 0.1,
 "games_gain": 0.2,
-"helps": "REB +7%, BLK +4%",
-"team": "BOS",
-"pos": "C"
+"helps": "REB +5%, BLK +6%",
+"team": "HOU",
+"pos": "SG/SF/PF"
 },
 {
 "plan": "Suggested next moves",
 "step": 3,
-"add": "Tari Eason",
+"add": "Grayson Allen",
 "drop": "Norman Powell",
 "add_status": "Free agent, plays from Sat Dec 19",
-"exp_gain": 0.07,
+"exp_gain": 0.04,
 "games_gain": 0.2,
-"helps": "REB +7%, STL +5%, BLK +11%",
-"team": "HOU",
-"pos": "SG/SF/PF"
+"helps": "STL +3%, BLK +5%",
+"team": "CHA",
+"pos": "SG/SF"
 }
 ]

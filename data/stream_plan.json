@@ -26,8 +26,8 @@
 "Scoot Henderson",
 "Derrick Jones Jr."
 ],
-"base_exp": 5.09,
-"plan_exp": 5.88,
+"base_exp": 5.08,
+"plan_exp": 5.9,
 "base_games": 23.8,
 "plan_games": 26.0,
 "adds": 4,
@@ -36,7 +36,6 @@
 "3PM",
 "3P%",
 "REB",
-"STL",
 "BLK",
 "DD"
 ],
@@ -44,7 +43,7 @@
 {
 "cat": "MIN",
 "now": 1,
-"plan": 11
+"plan": 12
 },
 {
 "cat": "FGM",
@@ -53,13 +52,13 @@
 },
 {
 "cat": "FG%",
-"now": 11,
-"plan": 11
+"now": 12,
+"plan": 13
 },
 {
 "cat": "FTM",
-"now": 30,
-"plan": 39
+"now": 34,
+"plan": 43
 },
 {
 "cat": "FT%",
@@ -68,13 +67,13 @@
 },
 {
 "cat": "3PM",
-"now": 24,
-"plan": 41
+"now": 27,
+"plan": 46
 },
 {
 "cat": "3P%",
-"now": 24,
-"plan": 29
+"now": 26,
+"plan": 31
 },
 {
 "cat": "PTS",
@@ -83,8 +82,8 @@
 },
 {
 "cat": "REB",
-"now": 46,
-"plan": 68
+"now": 43,
+"plan": 65
 },
 {
 "cat": "AST",
@@ -93,23 +92,23 @@
 },
 {
 "cat": "STL",
-"now": 13,
-"plan": 18
+"now": 11,
+"plan": 16
 },
 {
 "cat": "BLK",
-"now": 61,
-"plan": 71
+"now": 57,
+"plan": 67
 },
 {
 "cat": "TO",
-"now": 93,
+"now": 94,
 "plan": 89
 },
 {
 "cat": "DD",
-"now": 30,
-"plan": 34
+"now": 27,
+"plan": 32
 },
 {
 "cat": "TD",
@@ -187,7 +186,7 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.09,
+"gain": 0.1,
 "games_added": 0.2,
 "helps": [
 [
@@ -196,21 +195,21 @@
 ],
 [
 "3PM",
-5
+7
 ]
 ],
 "hurts": [],
 "line": {
-"pts": 13.1,
-"reb": 3.0,
-"ast": 2.9,
+"pts": 14.7,
+"reb": 2.8,
+"ast": 3.1,
 "st": 1.1,
 "blk": 0.2,
-"tpm": 2.6,
+"tpm": 2.9,
 "ftm": 2.8,
 "dd": 0.0,
-"fg": 0.436,
-"tp": 0.432
+"fg": 0.47,
+"tp": 0.437
 },
 "alts": [
 {
@@ -242,6 +241,10 @@
 "gain": 0.07,
 "games_added": 0.0,
 "helps": [
+[
+"FG%",
+2
+],
 [
 "REB",
 8
@@ -284,8 +287,8 @@
 "gain": 0.05
 },
 {
-"add": "Matisse Thybulle",
-"team": "LAL",
+"add": "Nic Claxton",
+"team": "CHI",
 "gain": 0.03
 }
 ]
@@ -336,7 +339,7 @@
 "drop_is_streamer": true,
 "drop_loses": [],
 "fills": true,
-"gain": 0.31,
+"gain": 0.32,
 "games_added": 1.0,
 "helps": [
 [
@@ -388,13 +391,13 @@
 },
 "alts": [
 {
-"add": "Neemias Queta",
-"team": "BOS",
-"gain": 0.29
-},
-{
 "add": "Isaiah Joe",
 "team": "DET",
+"gain": 0.28
+},
+{
+"add": "Tari Eason",
+"team": "HOU",
 "gain": 0.28
 }
 ]
@@ -411,16 +414,16 @@
 "drop_is_streamer": true,
 "drop_loses": [],
 "fills": true,
-"gain": 0.32,
+"gain": 0.33,
 "games_added": 1.0,
 "helps": [
 [
 "MIN",
-7
+8
 ],
 [
 "FTM",
-4
+5
 ],
 [
 "3PM",
@@ -428,11 +431,15 @@
 ],
 [
 "REB",
-4
+5
 ],
 [
 "STL",
 5
+],
+[
+"BLK",
+2
 ]
 ],
 "hurts": [
@@ -460,9 +467,9 @@
 "gain": 0.31
 },
 {
-"add": "Neemias Queta",
-"team": "BOS",
-"gain": 0.3
+"add": "Ja'Kobe Walter",
+"team": "TOR",
+"gain": 0.31
 }
 ]
 }
@@ -478,17 +485,16 @@
 "Derrick Jones Jr.",
 "Jaren Jackson Jr."
 ],
-"base_exp": 5.09,
-"plan_exp": 5.88,
+"base_exp": 5.08,
+"plan_exp": 5.94,
 "base_games": 23.8,
 "plan_games": 26.0,
-"adds": 4,
+"adds": 5,
 "swing": [
 "FTM",
 "3PM",
 "3P%",
 "REB",
-"STL",
 "BLK",
 "DD"
 ],
@@ -496,7 +502,7 @@
 {
 "cat": "MIN",
 "now": 1,
-"plan": 11
+"plan": 18
 },
 {
 "cat": "FGM",
@@ -505,13 +511,13 @@
 },
 {
 "cat": "FG%",
-"now": 11,
-"plan": 11
+"now": 12,
+"plan": 12
 },
 {
 "cat": "FTM",
-"now": 30,
-"plan": 39
+"now": 34,
+"plan": 43
 },
 {
 "cat": "FT%",
@@ -520,13 +526,13 @@
 },
 {
 "cat": "3PM",
-"now": 24,
-"plan": 41
+"now": 27,
+"plan": 50
 },
 {
 "cat": "3P%",
-"now": 24,
-"plan": 29
+"now": 26,
+"plan": 31
 },
 {
 "cat": "PTS",
@@ -535,8 +541,8 @@
 },
 {
 "cat": "REB",
-"now": 46,
-"plan": 68
+"now": 43,
+"plan": 67
 },
 {
 "cat": "AST",
@@ -545,23 +551,23 @@
 },
 {
 "cat": "STL",
-"now": 13,
-"plan": 18
+"now": 11,
+"plan": 15
 },
 {
 "cat": "BLK",
-"now": 61,
-"plan": 71
+"now": 57,
+"plan": 62
 },
 {
 "cat": "TO",
-"now": 93,
-"plan": 89
+"now": 94,
+"plan": 91
 },
 {
 "cat": "DD",
-"now": 30,
-"plan": 34
+"now": 27,
+"plan": 31
 },
 {
 "cat": "TD",
@@ -639,7 +645,7 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.09,
+"gain": 0.1,
 "games_added": 0.2,
 "helps": [
 [
@@ -648,21 +654,21 @@
 ],
 [
 "3PM",
-5
+7
 ]
 ],
 "hurts": [],
 "line": {
-"pts": 13.1,
-"reb": 3.0,
-"ast": 2.9,
+"pts": 14.7,
+"reb": 2.8,
+"ast": 3.1,
 "st": 1.1,
 "blk": 0.2,
-"tpm": 2.6,
+"tpm": 2.9,
 "ftm": 2.8,
 "dd": 0.0,
-"fg": 0.436,
-"tp": 0.432
+"fg": 0.47,
+"tp": 0.437
 },
 "alts": [
 {
@@ -694,6 +700,10 @@
 "gain": 0.07,
 "games_added": 0.0,
 "helps": [
+[
+"FG%",
+2
+],
 [
 "REB",
 8
@@ -736,8 +746,8 @@
 "gain": 0.05
 },
 {
-"add": "Matisse Thybulle",
-"team": "LAL",
+"add": "Nic Claxton",
+"team": "CHI",
 "gain": 0.03
 }
 ]
@@ -788,7 +798,7 @@
 "drop_is_streamer": true,
 "drop_loses": [],
 "fills": true,
-"gain": 0.31,
+"gain": 0.32,
 "games_added": 1.0,
 "helps": [
 [
@@ -840,13 +850,13 @@
 },
 "alts": [
 {
-"add": "Neemias Queta",
-"team": "BOS",
-"gain": 0.29
-},
-{
 "add": "Isaiah Joe",
 "team": "DET",
+"gain": 0.28
+},
+{
+"add": "Tari Eason",
+"team": "HOU",
 "gain": 0.28
 }
 ]
@@ -863,16 +873,16 @@
 "drop_is_streamer": true,
 "drop_loses": [],
 "fills": true,
-"gain": 0.32,
+"gain": 0.33,
 "games_added": 1.0,
 "helps": [
 [
 "MIN",
-7
+8
 ],
 [
 "FTM",
-4
+5
 ],
 [
 "3PM",
@@ -880,11 +890,15 @@
 ],
 [
 "REB",
-4
+5
 ],
 [
 "STL",
 5
+],
+[
+"BLK",
+2
 ]
 ],
 "hurts": [
@@ -912,9 +926,74 @@
 "gain": 0.31
 },
 {
-"add": "Neemias Queta",
-"team": "BOS",
-"gain": 0.3
+"add": "Ja'Kobe Walter",
+"team": "TOR",
+"gain": 0.31
+}
+]
+},
+{
+"add": "Ja'Kobe Walter",
+"team": "TOR",
+"pos": "PG/SG",
+"opp_tonight": "vs HOU",
+"waiver": false,
+"clears": null,
+"games_left": 1,
+"drop": "Jaren Jackson Jr.",
+"drop_is_streamer": false,
+"drop_loses": [
+"Sun"
+],
+"fills": false,
+"gain": 0.04,
+"games_added": 0.0,
+"helps": [
+[
+"MIN",
+5
+],
+[
+"3PM",
+3
+],
+[
+"REB",
+2
+],
+[
+"TO",
+2
+]
+],
+"hurts": [
+[
+"BLK",
+-6
+]
+],
+"line": {
+"pts": 10.7,
+"reb": 4.1,
+"ast": 2.2,
+"st": 1.1,
+"blk": 0.2,
+"tpm": 2.0,
+"ftm": 2.5,
+"dd": 0.0,
+"fg": 0.365,
+"tp": 0.354
+},
+"alts": [
+{
+"add": "Jared McCain",
+"team": "OKC",
+"gain": 0.04
+},
+{
+"add": "Ace Bailey",
+"team": "UTA",
+"gain": 0.03
 }
 ]
 }
