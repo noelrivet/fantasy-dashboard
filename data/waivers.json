@@ -5,7 +5,7 @@
 "nba": "MIN",
 "pos": "PG/SG",
 "availability": "Free agent",
-"injury": "",
+"injury": "Q",
 "rostered": "44%",
 "games_next7": 3,
 "fit_score": 7.82,
@@ -34,8 +34,8 @@
 "usable_change_this_week": -2,
 "usable_change_next_week": 1,
 "headshot": "img/6568.webp",
-"injury_flag": "Healthy",
-"injury_summary": "No longer on the ESPN injury report.",
+"injury_flag": "Day-to-day",
+"injury_summary": "Hyland is questionable for Monday's game against the Suns due to a right ankle sprain.",
 "games_missed": 0,
 "days_since_missed": null,
 "early_exit": "",
@@ -46,9 +46,9 @@
 "games_drop_this_week": -1,
 "games_drop_next_week": 1,
 "games_drop_fit_gain": 11.18,
-"game_days": "Mon 21:full|Wed 23:full|Fri 25:open|Sun 27:full",
+"game_days": "Mon 21:open|Wed 23:full|Fri 25:open|Sun 27:full",
 "open_games_this_week": 0,
-"open_games_next_week": 1
+"open_games_next_week": 2
 },
 {
 "rank": 2,
@@ -97,9 +97,9 @@
 "games_drop_this_week": 0,
 "games_drop_next_week": 1,
 "games_drop_fit_gain": 9.21,
-"game_days": "Sun 20:open|Mon 21:full|Wed 23:full|Fri 25:open|Sun 27:full",
+"game_days": "Sun 20:open|Mon 21:open|Wed 23:full|Fri 25:open|Sun 27:full",
 "open_games_this_week": 1,
-"open_games_next_week": 1
+"open_games_next_week": 2
 },
 {
 "rank": 4,
@@ -148,9 +148,9 @@
 "games_drop_this_week": 0,
 "games_drop_next_week": 0,
 "games_drop_fit_gain": 7.81,
-"game_days": "Sun 20:open|Mon 21:full|Wed 23:full|Sat 26:full|Sun 27:full",
+"game_days": "Sun 20:open|Mon 21:open|Wed 23:full|Sat 26:full|Sun 27:full",
 "open_games_this_week": 1,
-"open_games_next_week": 0
+"open_games_next_week": 1
 },
 {
 "rank": 6,
@@ -199,9 +199,9 @@
 "games_drop_this_week": 0,
 "games_drop_next_week": 0,
 "games_drop_fit_gain": 3.83,
-"game_days": "Sun 20:open|Mon 21:full|Wed 23:full|Sat 26:full",
+"game_days": "Sun 20:open|Mon 21:open|Wed 23:full|Sat 26:full",
 "open_games_this_week": 1,
-"open_games_next_week": 0
+"open_games_next_week": 1
 },
 {
 "rank": 7,
@@ -505,8 +505,8 @@
 "games_drop_this_week": 0,
 "games_drop_next_week": 1,
 "games_drop_fit_gain": 0.71,
-"game_days": "Sun 20:open|Mon 21:full|Wed 23:full|Fri 25:open|Sun 27:full",
+"game_days": "Sun 20:open|Mon 21:open|Wed 23:full|Fri 25:open|Sun 27:full",
 "open_games_this_week": 1,
-"open_games_next_week": 1
+"open_games_next_week": 2
 }
 ]

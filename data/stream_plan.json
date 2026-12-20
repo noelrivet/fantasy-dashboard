@@ -5,12 +5,7 @@
 "moves_used": 3,
 "move_limit": 15,
 "adds_left": 12,
-"returns": [
-{
-"player": "Anthony Edwards",
-"label": "Mon Dec 21"
-}
-],
+"returns": [],
 "next_light": [
 {
 "label": "Tue Dec 22",
@@ -26,8 +21,8 @@
 "Scoot Henderson",
 "Derrick Jones Jr."
 ],
-"base_exp": 7.91,
-"plan_exp": 8.31,
+"base_exp": 7.87,
+"plan_exp": 8.27,
 "base_games": 8.0,
 "plan_games": 9.0,
 "adds": 2,
@@ -36,6 +31,7 @@
 "FTM",
 "3PM",
 "3P%",
+"REB",
 "TO",
 "DD"
 ],
@@ -52,13 +48,13 @@
 },
 {
 "cat": "FG%",
-"now": 50,
-"plan": 49
+"now": 51,
+"plan": 50
 },
 {
 "cat": "FTM",
-"now": 61,
-"plan": 68
+"now": 59,
+"plan": 66
 },
 {
 "cat": "FT%",
@@ -82,8 +78,8 @@
 },
 {
 "cat": "REB",
-"now": 75,
-"plan": 83
+"now": 74,
+"plan": 82
 },
 {
 "cat": "AST",
@@ -92,7 +88,7 @@
 },
 {
 "cat": "STL",
-"now": 79,
+"now": 80,
 "plan": 83
 },
 {
@@ -102,18 +98,18 @@
 },
 {
 "cat": "TO",
-"now": 51,
-"plan": 45
+"now": 50,
+"plan": 43
 },
 {
 "cat": "DD",
-"now": 53,
-"plan": 57
+"now": 51,
+"plan": 56
 },
 {
 "cat": "TD",
-"now": 96,
-"plan": 96
+"now": 97,
+"plan": 97
 }
 ],
 "days": [
@@ -176,7 +172,7 @@
 ],
 [
 "REB",
-10
+11
 ],
 [
 "STL",
@@ -184,7 +180,7 @@
 ],
 [
 "DD",
-4
+5
 ]
 ],
 "hurts": [
@@ -214,7 +210,7 @@
 {
 "add": "Brice Sensabaugh",
 "team": "UTA",
-"gain": 0.27
+"gain": 0.28
 }
 ]
 },
@@ -245,6 +241,10 @@
 ]
 ],
 "hurts": [
+[
+"FG%",
+-2
+],
 [
 "REB",
 -3
@@ -291,8 +291,8 @@
 "Derrick Jones Jr.",
 "Jaren Jackson Jr."
 ],
-"base_exp": 7.91,
-"plan_exp": 8.33,
+"base_exp": 7.87,
+"plan_exp": 8.29,
 "base_games": 8.0,
 "plan_games": 9.0,
 "adds": 2,
@@ -301,6 +301,7 @@
 "FTM",
 "3PM",
 "3P%",
+"REB",
 "TO",
 "DD"
 ],
@@ -317,13 +318,13 @@
 },
 {
 "cat": "FG%",
-"now": 50,
-"plan": 50
+"now": 51,
+"plan": 51
 },
 {
 "cat": "FTM",
-"now": 61,
-"plan": 64
+"now": 59,
+"plan": 62
 },
 {
 "cat": "FT%",
@@ -347,7 +348,7 @@
 },
 {
 "cat": "REB",
-"now": 75,
+"now": 74,
 "plan": 84
 },
 {
@@ -357,7 +358,7 @@
 },
 {
 "cat": "STL",
-"now": 79,
+"now": 80,
 "plan": 83
 },
 {
@@ -367,18 +368,18 @@
 },
 {
 "cat": "TO",
-"now": 51,
-"plan": 50
+"now": 50,
+"plan": 48
 },
 {
 "cat": "DD",
-"now": 53,
-"plan": 56
+"now": 51,
+"plan": 55
 },
 {
 "cat": "TD",
-"now": 96,
-"plan": 96
+"now": 97,
+"plan": 97
 }
 ],
 "days": [
@@ -441,7 +442,7 @@
 ],
 [
 "REB",
-10
+11
 ],
 [
 "STL",
@@ -449,7 +450,7 @@
 ],
 [
 "DD",
-4
+5
 ]
 ],
 "hurts": [
@@ -479,7 +480,7 @@
 {
 "add": "Brice Sensabaugh",
 "team": "UTA",
-"gain": 0.27
+"gain": 0.28
 }
 ]
 },
@@ -534,8 +535,8 @@
 "gain": 0.06
 },
 {
-"add": "Danny Wolf",
-"team": "BKN",
+"add": "Ja'Kobe Walter",
+"team": "TOR",
 "gain": 0.06
 }
 ]

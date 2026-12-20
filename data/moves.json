@@ -7,7 +7,7 @@
 "add_status": "Free agent, plays from Sun Dec 20",
 "exp_gain": 0.33,
 "games_gain": 1.0,
-"helps": "FTM +4%, 3PM +12%, 3P% +3%, REB +10%, STL +5%, DD +4%",
+"helps": "FTM +4%, 3PM +12%, 3P% +3%, REB +11%, STL +5%, DD +5%",
 "team": "BOS",
 "pos": "SG/SF"
 },
@@ -17,23 +17,23 @@
 "add": "Jared McCain",
 "drop": "Scoot Henderson",
 "add_status": "Free agent, plays from Sun Dec 20",
-"exp_gain": 0.24,
+"exp_gain": 0.25,
 "games_gain": 2.0,
-"helps": "FTM +8%, 3PM +10%, STL +4%",
+"helps": "FTM +8%, 3PM +10%, REB +3%, STL +4%",
 "team": "OKC",
 "pos": "PG/SG"
 },
 {
 "plan": "Plan A: keeps your trade pieces",
 "step": 3,
-"add": "Brice Sensabaugh",
+"add": "Ja'Kobe Walter",
 "drop": "Jaren Jackson Jr.",
 "add_status": "Free agent, plays from Sun Dec 20",
-"exp_gain": 0.05,
+"exp_gain": 0.06,
 "games_gain": 2.0,
-"helps": "3PM +3%",
-"team": "UTA",
-"pos": "SG/SF/PF"
+"helps": "TO +7%",
+"team": "TOR",
+"pos": "PG/SG"
 },
 {
 "plan": "Plan B: best overall",
@@ -43,7 +43,7 @@
 "add_status": "Free agent, plays from Sun Dec 20",
 "exp_gain": 0.33,
 "games_gain": 1.0,
-"helps": "FTM +4%, 3PM +12%, 3P% +3%, REB +10%, STL +5%, DD +4%",
+"helps": "FTM +4%, 3PM +12%, 3P% +3%, REB +11%, STL +5%, DD +5%",
 "team": "BOS",
 "pos": "SG/SF"
 },
@@ -53,22 +53,22 @@
 "add": "Jared McCain",
 "drop": "Naz Reid",
 "add_status": "Free agent, plays from Sun Dec 20",
-"exp_gain": 0.24,
+"exp_gain": 0.25,
 "games_gain": 2.0,
-"helps": "FTM +8%, 3PM +10%, STL +4%",
+"helps": "FTM +8%, 3PM +10%, REB +3%, STL +4%",
 "team": "OKC",
 "pos": "PG/SG"
 },
 {
 "plan": "Plan B: best overall",
 "step": 3,
-"add": "Brice Sensabaugh",
+"add": "Ja'Kobe Walter",
 "drop": "Jaren Jackson Jr.",
 "add_status": "Free agent, plays from Sun Dec 20",
-"exp_gain": 0.05,
+"exp_gain": 0.06,
 "games_gain": 2.0,
-"helps": "3PM +3%",
-"team": "UTA",
-"pos": "SG/SF/PF"
+"helps": "TO +7%",
+"team": "TOR",
+"pos": "PG/SG"
 }
 ]
