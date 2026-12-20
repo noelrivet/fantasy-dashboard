@@ -26,8 +26,8 @@
 "Scoot Henderson",
 "Derrick Jones Jr."
 ],
-"base_exp": 8.01,
-"plan_exp": 8.39,
+"base_exp": 7.83,
+"plan_exp": 8.23,
 "base_games": 8.0,
 "plan_games": 9.0,
 "adds": 2,
@@ -36,6 +36,7 @@
 "FTM",
 "3PM",
 "3P%",
+"REB",
 "TO",
 "DD"
 ],
@@ -52,23 +53,23 @@
 },
 {
 "cat": "FG%",
-"now": 50,
+"now": 49,
 "plan": 48
 },
 {
 "cat": "FTM",
-"now": 64,
-"plan": 71
+"now": 58,
+"plan": 66
 },
 {
 "cat": "FT%",
 "now": 94,
-"plan": 96
+"plan": 95
 },
 {
 "cat": "3PM",
 "now": 65,
-"plan": 84
+"plan": 83
 },
 {
 "cat": "3P%",
@@ -82,8 +83,8 @@
 },
 {
 "cat": "REB",
-"now": 82,
-"plan": 88
+"now": 75,
+"plan": 82
 },
 {
 "cat": "AST",
@@ -92,8 +93,8 @@
 },
 {
 "cat": "STL",
-"now": 80,
-"plan": 84
+"now": 78,
+"plan": 82
 },
 {
 "cat": "BLK",
@@ -102,13 +103,13 @@
 },
 {
 "cat": "TO",
-"now": 50,
-"plan": 44
+"now": 53,
+"plan": 46
 },
 {
 "cat": "DD",
-"now": 56,
-"plan": 60
+"now": 51,
+"plan": 56
 },
 {
 "cat": "TD",
@@ -159,7 +160,7 @@
 "drop_is_streamer": false,
 "drop_loses": [],
 "fills": true,
-"gain": 0.31,
+"gain": 0.34,
 "games_added": 1.0,
 "helps": [
 [
@@ -172,11 +173,11 @@
 ],
 [
 "3P%",
-4
+3
 ],
 [
 "REB",
-8
+11
 ],
 [
 "STL",
@@ -209,12 +210,12 @@
 {
 "add": "Jared McCain",
 "team": "OKC",
-"gain": 0.29
+"gain": 0.3
 },
 {
 "add": "Danny Wolf",
 "team": "BKN",
-"gain": 0.26
+"gain": 0.29
 }
 ]
 },
@@ -237,7 +238,7 @@
 "helps": [
 [
 "FTM",
-3
+4
 ],
 [
 "3PM",
@@ -247,6 +248,10 @@
 "hurts": [
 [
 "REB",
+-3
+],
+[
+"STL",
 -2
 ]
 ],
@@ -264,13 +269,13 @@
 },
 "alts": [
 {
-"add": "Brice Sensabaugh",
-"team": "UTA",
+"add": "Danny Wolf",
+"team": "BKN",
 "gain": 0.04
 },
 {
-"add": "Danny Wolf",
-"team": "BKN",
+"add": "Brice Sensabaugh",
+"team": "UTA",
 "gain": 0.04
 }
 ]
@@ -287,8 +292,8 @@
 "Derrick Jones Jr.",
 "Jaren Jackson Jr."
 ],
-"base_exp": 8.01,
-"plan_exp": 8.42,
+"base_exp": 7.83,
+"plan_exp": 8.26,
 "base_games": 8.0,
 "plan_games": 9.0,
 "adds": 2,
@@ -297,6 +302,7 @@
 "FTM",
 "3PM",
 "3P%",
+"REB",
 "TO",
 "DD"
 ],
@@ -304,7 +310,7 @@
 {
 "cat": "MIN",
 "now": 0,
-"plan": 1
+"plan": 0
 },
 {
 "cat": "FGM",
@@ -313,13 +319,13 @@
 },
 {
 "cat": "FG%",
-"now": 50,
+"now": 49,
 "plan": 49
 },
 {
 "cat": "FTM",
-"now": 64,
-"plan": 67
+"now": 58,
+"plan": 61
 },
 {
 "cat": "FT%",
@@ -329,7 +335,7 @@
 {
 "cat": "3PM",
 "now": 65,
-"plan": 85
+"plan": 84
 },
 {
 "cat": "3P%",
@@ -339,12 +345,12 @@
 {
 "cat": "PTS",
 "now": 0,
-"plan": 1
+"plan": 0
 },
 {
 "cat": "REB",
-"now": 82,
-"plan": 89
+"now": 75,
+"plan": 84
 },
 {
 "cat": "AST",
@@ -353,8 +359,8 @@
 },
 {
 "cat": "STL",
-"now": 80,
-"plan": 84
+"now": 78,
+"plan": 82
 },
 {
 "cat": "BLK",
@@ -363,13 +369,13 @@
 },
 {
 "cat": "TO",
-"now": 50,
-"plan": 48
+"now": 53,
+"plan": 51
 },
 {
 "cat": "DD",
-"now": 56,
-"plan": 59
+"now": 51,
+"plan": 54
 },
 {
 "cat": "TD",
@@ -420,7 +426,7 @@
 "drop_is_streamer": false,
 "drop_loses": [],
 "fills": true,
-"gain": 0.31,
+"gain": 0.34,
 "games_added": 1.0,
 "helps": [
 [
@@ -433,11 +439,11 @@
 ],
 [
 "3P%",
-4
+3
 ],
 [
 "REB",
-8
+11
 ],
 [
 "STL",
@@ -470,12 +476,12 @@
 {
 "add": "Jared McCain",
 "team": "OKC",
-"gain": 0.29
+"gain": 0.3
 },
 {
 "add": "Danny Wolf",
 "team": "BKN",
-"gain": 0.26
+"gain": 0.29
 }
 ]
 },
@@ -493,7 +499,7 @@
 "Sun"
 ],
 "fills": false,
-"gain": 0.1,
+"gain": 0.09,
 "games_added": 0.0,
 "helps": [
 [
@@ -532,7 +538,7 @@
 {
 "add": "Danny Wolf",
 "team": "BKN",
-"gain": 0.05
+"gain": 0.06
 }
 ]
 }

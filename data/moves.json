@@ -5,9 +5,9 @@
 "add": "Baylor Scheierman",
 "drop": "Norman Powell",
 "add_status": "Free agent, plays from Sun Dec 20",
-"exp_gain": 0.31,
+"exp_gain": 0.34,
 "games_gain": 1.0,
-"helps": "FTM +4%, 3PM +12%, 3P% +4%, REB +8%, STL +5%, DD +4%",
+"helps": "FTM +4%, 3PM +12%, 3P% +3%, REB +11%, STL +5%, DD +4%",
 "team": "BOS",
 "pos": "SG/SF"
 },
@@ -19,7 +19,7 @@
 "add_status": "Free agent, plays from Sun Dec 20",
 "exp_gain": 0.25,
 "games_gain": 2.0,
-"helps": "FTM +7%, 3PM +10%, STL +3%",
+"helps": "FTM +8%, 3PM +10%, STL +4%",
 "team": "OKC",
 "pos": "PG/SG"
 },
@@ -29,9 +29,9 @@
 "add": "Ja'Kobe Walter",
 "drop": "Jaren Jackson Jr.",
 "add_status": "Free agent, plays from Sun Dec 20",
-"exp_gain": 0.06,
+"exp_gain": 0.05,
 "games_gain": 2.0,
-"helps": "MIN +4%, TO +6%",
+"helps": "TO +6%",
 "team": "TOR",
 "pos": "PG/SG"
 },
@@ -41,9 +41,9 @@
 "add": "Baylor Scheierman",
 "drop": "Norman Powell",
 "add_status": "Free agent, plays from Sun Dec 20",
-"exp_gain": 0.31,
+"exp_gain": 0.34,
 "games_gain": 1.0,
-"helps": "FTM +4%, 3PM +12%, 3P% +4%, REB +8%, STL +5%, DD +4%",
+"helps": "FTM +4%, 3PM +12%, 3P% +3%, REB +11%, STL +5%, DD +4%",
 "team": "BOS",
 "pos": "SG/SF"
 },
@@ -55,7 +55,7 @@
 "add_status": "Free agent, plays from Sun Dec 20",
 "exp_gain": 0.25,
 "games_gain": 2.0,
-"helps": "FTM +7%, 3PM +10%, STL +3%",
+"helps": "FTM +8%, 3PM +10%, STL +4%",
 "team": "OKC",
 "pos": "PG/SG"
 },
@@ -65,9 +65,9 @@
 "add": "Ja'Kobe Walter",
 "drop": "Jaren Jackson Jr.",
 "add_status": "Free agent, plays from Sun Dec 20",
-"exp_gain": 0.06,
+"exp_gain": 0.05,
 "games_gain": 2.0,
-"helps": "MIN +4%, TO +6%",
+"helps": "TO +6%",
 "team": "TOR",
 "pos": "PG/SG"
 }
