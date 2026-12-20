@@ -68,7 +68,7 @@
 },
 {
 "cat": "3PM",
-"now": 38,
+"now": 39,
 "plan": 55
 },
 {
@@ -83,7 +83,7 @@
 },
 {
 "cat": "REB",
-"now": 63,
+"now": 62,
 "plan": 77
 },
 {
@@ -93,13 +93,13 @@
 },
 {
 "cat": "STL",
-"now": 31,
-"plan": 31
+"now": 30,
+"plan": 30
 },
 {
 "cat": "BLK",
 "now": 87,
-"plan": 87
+"plan": 88
 },
 {
 "cat": "TO",
@@ -300,7 +300,7 @@
 {
 "add": "Isaiah Joe",
 "team": "DET",
-"gain": 0.06
+"gain": 0.05
 },
 {
 "add": "Jared McCain",
@@ -322,7 +322,7 @@
 "Jaren Jackson Jr."
 ],
 "base_exp": 5.92,
-"plan_exp": 6.36,
+"plan_exp": 6.37,
 "base_games": 14.0,
 "plan_games": 15.0,
 "adds": 3,
@@ -354,7 +354,7 @@
 {
 "cat": "FTM",
 "now": 38,
-"plan": 40
+"plan": 41
 },
 {
 "cat": "FT%",
@@ -363,7 +363,7 @@
 },
 {
 "cat": "3PM",
-"now": 38,
+"now": 39,
 "plan": 63
 },
 {
@@ -378,7 +378,7 @@
 },
 {
 "cat": "REB",
-"now": 63,
+"now": 62,
 "plan": 76
 },
 {
@@ -388,7 +388,7 @@
 },
 {
 "cat": "STL",
-"now": 31,
+"now": 30,
 "plan": 32
 },
 {
