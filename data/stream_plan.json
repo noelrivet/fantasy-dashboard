@@ -26,12 +26,13 @@
 "Scoot Henderson",
 "Derrick Jones Jr."
 ],
-"base_exp": 5.92,
-"plan_exp": 6.31,
+"base_exp": 6.04,
+"plan_exp": 6.43,
 "base_games": 14.0,
 "plan_games": 15.0,
 "adds": 2,
 "swing": [
+"FG%",
 "FTM",
 "3PM",
 "3P%",
@@ -53,13 +54,13 @@
 },
 {
 "cat": "FG%",
-"now": 11,
-"plan": 10
+"now": 13,
+"plan": 12
 },
 {
 "cat": "FTM",
-"now": 38,
-"plan": 41
+"now": 40,
+"plan": 43
 },
 {
 "cat": "FT%",
@@ -69,12 +70,12 @@
 {
 "cat": "3PM",
 "now": 39,
-"plan": 55
+"plan": 56
 },
 {
 "cat": "3P%",
-"now": 45,
-"plan": 50
+"now": 47,
+"plan": 51
 },
 {
 "cat": "PTS",
@@ -83,7 +84,7 @@
 },
 {
 "cat": "REB",
-"now": 62,
+"now": 63,
 "plan": 77
 },
 {
@@ -93,23 +94,23 @@
 },
 {
 "cat": "STL",
-"now": 30,
-"plan": 30
+"now": 34,
+"plan": 34
 },
 {
 "cat": "BLK",
-"now": 87,
-"plan": 88
+"now": 88,
+"plan": 89
 },
 {
 "cat": "TO",
-"now": 48,
-"plan": 40
+"now": 49,
+"plan": 41
 },
 {
 "cat": "DD",
-"now": 54,
-"plan": 61
+"now": 52,
+"plan": 60
 },
 {
 "cat": "TD",
@@ -321,12 +322,13 @@
 "Derrick Jones Jr.",
 "Jaren Jackson Jr."
 ],
-"base_exp": 5.92,
-"plan_exp": 6.37,
+"base_exp": 6.04,
+"plan_exp": 6.48,
 "base_games": 14.0,
 "plan_games": 15.0,
 "adds": 3,
 "swing": [
+"FG%",
 "FTM",
 "3PM",
 "3P%",
@@ -348,13 +350,13 @@
 },
 {
 "cat": "FG%",
-"now": 11,
-"plan": 9
+"now": 13,
+"plan": 10
 },
 {
 "cat": "FTM",
-"now": 38,
-"plan": 41
+"now": 40,
+"plan": 42
 },
 {
 "cat": "FT%",
@@ -364,12 +366,12 @@
 {
 "cat": "3PM",
 "now": 39,
-"plan": 63
+"plan": 64
 },
 {
 "cat": "3P%",
-"now": 45,
-"plan": 49
+"now": 47,
+"plan": 51
 },
 {
 "cat": "PTS",
@@ -378,7 +380,7 @@
 },
 {
 "cat": "REB",
-"now": 62,
+"now": 63,
 "plan": 76
 },
 {
@@ -388,23 +390,23 @@
 },
 {
 "cat": "STL",
-"now": 30,
-"plan": 32
+"now": 34,
+"plan": 36
 },
 {
 "cat": "BLK",
-"now": 87,
-"plan": 84
+"now": 88,
+"plan": 85
 },
 {
 "cat": "TO",
-"now": 48,
-"plan": 42
+"now": 49,
+"plan": 44
 },
 {
 "cat": "DD",
-"now": 54,
-"plan": 60
+"now": 52,
+"plan": 59
 },
 {
 "cat": "TD",
@@ -665,7 +667,7 @@
 {
 "add": "Tari Eason",
 "team": "HOU",
-"gain": 0.04
+"gain": 0.03
 }
 ]
 }
