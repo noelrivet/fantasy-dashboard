@@ -26,8 +26,8 @@
 "Scoot Henderson",
 "Derrick Jones Jr."
 ],
-"base_exp": 5.94,
-"plan_exp": 6.32,
+"base_exp": 5.92,
+"plan_exp": 6.31,
 "base_games": 14.0,
 "plan_games": 15.0,
 "adds": 2,
@@ -68,13 +68,13 @@
 },
 {
 "cat": "3PM",
-"now": 40,
-"plan": 56
+"now": 38,
+"plan": 55
 },
 {
 "cat": "3P%",
-"now": 46,
-"plan": 51
+"now": 45,
+"plan": 50
 },
 {
 "cat": "PTS",
@@ -93,12 +93,12 @@
 },
 {
 "cat": "STL",
-"now": 30,
-"plan": 30
+"now": 31,
+"plan": 31
 },
 {
 "cat": "BLK",
-"now": 86,
+"now": 87,
 "plan": 87
 },
 {
@@ -300,7 +300,7 @@
 {
 "add": "Isaiah Joe",
 "team": "DET",
-"gain": 0.05
+"gain": 0.06
 },
 {
 "add": "Jared McCain",
@@ -321,8 +321,8 @@
 "Derrick Jones Jr.",
 "Jaren Jackson Jr."
 ],
-"base_exp": 5.94,
-"plan_exp": 6.37,
+"base_exp": 5.92,
+"plan_exp": 6.36,
 "base_games": 14.0,
 "plan_games": 15.0,
 "adds": 3,
@@ -354,7 +354,7 @@
 {
 "cat": "FTM",
 "now": 38,
-"plan": 41
+"plan": 40
 },
 {
 "cat": "FT%",
@@ -363,13 +363,13 @@
 },
 {
 "cat": "3PM",
-"now": 40,
-"plan": 65
+"now": 38,
+"plan": 63
 },
 {
 "cat": "3P%",
-"now": 46,
-"plan": 50
+"now": 45,
+"plan": 49
 },
 {
 "cat": "PTS",
@@ -388,13 +388,13 @@
 },
 {
 "cat": "STL",
-"now": 30,
-"plan": 31
+"now": 31,
+"plan": 32
 },
 {
 "cat": "BLK",
-"now": 86,
-"plan": 83
+"now": 87,
+"plan": 84
 },
 {
 "cat": "TO",
@@ -543,7 +543,7 @@
 "waiver": false,
 "clears": null,
 "games_left": 1,
-"drop": "Derrick Jones Jr.",
+"drop": "Jaren Jackson Jr.",
 "drop_is_streamer": false,
 "drop_loses": [
 "Sun"
@@ -554,7 +554,7 @@
 "helps": [
 [
 "3PM",
-6
+7
 ],
 [
 "3P%",
@@ -562,20 +562,24 @@
 ],
 [
 "REB",
-3
+5
 ],
 [
 "DD",
-4
+3
 ]
 ],
 "hurts": [
+[
+"FTM",
+-4
+],
 [
 "STL",
 -6
 ],
 [
-"TO",
+"BLK",
 -2
 ]
 ],
@@ -595,7 +599,7 @@
 {
 "add": "Isaiah Joe",
 "team": "DET",
-"gain": 0.05
+"gain": 0.06
 },
 {
 "add": "Jared McCain",
@@ -612,7 +616,7 @@
 "waiver": false,
 "clears": null,
 "games_left": 1,
-"drop": "Jaren Jackson Jr.",
+"drop": "Derrick Jones Jr.",
 "drop_is_streamer": false,
 "drop_loses": [
 "Sun"
@@ -622,22 +626,22 @@
 "games_added": 0.0,
 "helps": [
 [
+"FTM",
+3
+],
+[
 "3PM",
-8
-],
-[
-"STL",
-2
-],
-[
-"TO",
-2
+7
 ]
 ],
 "hurts": [
 [
-"BLK",
--4
+"FG%",
+-2
+],
+[
+"REB",
+-3
 ]
 ],
 "line": {

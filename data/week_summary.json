@@ -13,7 +13,7 @@
 "games_any": 14.0,
 "moves_used": 3,
 "move_limit": 15,
-"playoff_odds": 67,
+"playoff_odds": 68,
 "sixth": "Retirement Home",
 "sixth_gap": 0.5,
 "weeks_left": 12,
@@ -21,6 +21,6 @@
 "next_dates": "Dec 21–27",
 "next_games_you": 47.0,
 "next_games_opp": 44.0,
-"next_exp": 9.6
+"next_exp": 9.8
 }
 ]
