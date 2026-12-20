@@ -2,26 +2,26 @@
 {
 "plan": "Plan A: keeps your trade pieces",
 "step": 1,
-"add": "Jared McCain",
+"add": "Baylor Scheierman",
 "drop": "Norman Powell",
 "add_status": "Free agent, plays from Sun Dec 20",
-"exp_gain": 0.29,
+"exp_gain": 0.31,
 "games_gain": 1.0,
-"helps": "FTM +8%, 3PM +14%, REB +4%, STL +5%",
-"team": "OKC",
-"pos": "PG/SG"
+"helps": "FTM +4%, 3PM +12%, 3P% +4%, REB +8%, STL +5%, DD +4%",
+"team": "BOS",
+"pos": "SG/SF"
 },
 {
 "plan": "Plan A: keeps your trade pieces",
 "step": 2,
-"add": "Baylor Scheierman",
+"add": "Jared McCain",
 "drop": "Scoot Henderson",
 "add_status": "Free agent, plays from Sun Dec 20",
 "exp_gain": 0.25,
 "games_gain": 2.0,
-"helps": "FTM +4%, 3PM +7%, REB +7%, STL +4%, DD +4%",
-"team": "BOS",
-"pos": "SG/SF"
+"helps": "FTM +7%, 3PM +10%, STL +3%",
+"team": "OKC",
+"pos": "PG/SG"
 },
 {
 "plan": "Plan A: keeps your trade pieces",
@@ -38,26 +38,26 @@
 {
 "plan": "Plan B: best overall",
 "step": 1,
-"add": "Jared McCain",
+"add": "Baylor Scheierman",
 "drop": "Norman Powell",
 "add_status": "Free agent, plays from Sun Dec 20",
-"exp_gain": 0.29,
+"exp_gain": 0.31,
 "games_gain": 1.0,
-"helps": "FTM +8%, 3PM +14%, REB +4%, STL +5%",
-"team": "OKC",
-"pos": "PG/SG"
+"helps": "FTM +4%, 3PM +12%, 3P% +4%, REB +8%, STL +5%, DD +4%",
+"team": "BOS",
+"pos": "SG/SF"
 },
 {
 "plan": "Plan B: best overall",
 "step": 2,
-"add": "Baylor Scheierman",
+"add": "Jared McCain",
 "drop": "Naz Reid",
 "add_status": "Free agent, plays from Sun Dec 20",
 "exp_gain": 0.25,
 "games_gain": 2.0,
-"helps": "FTM +4%, 3PM +7%, REB +7%, STL +4%, DD +4%",
-"team": "BOS",
-"pos": "SG/SF"
+"helps": "FTM +7%, 3PM +10%, STL +3%",
+"team": "OKC",
+"pos": "PG/SG"
 },
 {
 "plan": "Plan B: best overall",
