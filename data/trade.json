@@ -2441,8 +2441,8 @@
 "o": "Extra chromosome strength",
 "t": "PHX",
 "pos": "SF/PF",
-"inj": "DTD",
-"ret": null,
+"inj": "O",
+"ret": "2026-12-21",
 "start": null,
 "s": [
 29.157,
