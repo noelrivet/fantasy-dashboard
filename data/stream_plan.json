@@ -26,18 +26,16 @@
 "Scoot Henderson",
 "Derrick Jones Jr."
 ],
-"base_exp": 6.04,
-"plan_exp": 6.43,
-"base_games": 14.0,
-"plan_games": 15.0,
+"base_exp": 8.02,
+"plan_exp": 8.38,
+"base_games": 8.0,
+"plan_games": 9.0,
 "adds": 2,
 "swing": [
 "FG%",
 "FTM",
 "3PM",
 "3P%",
-"REB",
-"STL",
 "TO",
 "DD"
 ],
@@ -54,38 +52,38 @@
 },
 {
 "cat": "FG%",
-"now": 13,
-"plan": 12
+"now": 49,
+"plan": 48
 },
 {
 "cat": "FTM",
-"now": 40,
-"plan": 43
+"now": 64,
+"plan": 72
 },
 {
 "cat": "FT%",
-"now": 92,
-"plan": 93
+"now": 94,
+"plan": 96
 },
 {
 "cat": "3PM",
-"now": 39,
-"plan": 56
+"now": 65,
+"plan": 83
 },
 {
 "cat": "3P%",
-"now": 47,
-"plan": 51
+"now": 65,
+"plan": 68
 },
 {
 "cat": "PTS",
 "now": 0,
-"plan": 0
+"plan": 1
 },
 {
 "cat": "REB",
-"now": 63,
-"plan": 77
+"now": 82,
+"plan": 88
 },
 {
 "cat": "AST",
@@ -94,52 +92,31 @@
 },
 {
 "cat": "STL",
-"now": 34,
-"plan": 34
+"now": 80,
+"plan": 83
 },
 {
 "cat": "BLK",
-"now": 88,
-"plan": 89
+"now": 100,
+"plan": 100
 },
 {
 "cat": "TO",
-"now": 49,
-"plan": 41
+"now": 50,
+"plan": 44
 },
 {
 "cat": "DD",
-"now": 52,
+"now": 56,
 "plan": 60
 },
 {
 "cat": "TD",
-"now": 86,
-"plan": 86
+"now": 95,
+"plan": 95
 }
 ],
 "days": [
-{
-"date": "2026-12-19",
-"label": "Sat 19",
-"today": true,
-"nba_games": 4,
-"teams": [
-"ATL",
-"CHA",
-"CHI",
-"DAL",
-"DEN",
-"LAL",
-"ORL",
-"POR"
-],
-"starters": 6,
-"open": 4,
-"picks": [],
-"note": "locked",
-"open_after": 4
-},
 {
 "date": "2026-12-20",
 "label": "Sun 20",
@@ -171,10 +148,10 @@
 "open": 2,
 "picks": [
 {
-"add": "Baylor Scheierman",
-"team": "BOS",
-"pos": "SG/SF",
-"opp_tonight": "vs DET",
+"add": "Jared McCain",
+"team": "OKC",
+"pos": "PG/SG",
+"opp_tonight": "@ ATL",
 "waiver": false,
 "clears": null,
 "games_left": 1,
@@ -182,38 +159,95 @@
 "drop_is_streamer": false,
 "drop_loses": [],
 "fills": true,
-"gain": 0.33,
+"gain": 0.29,
 "games_added": 1.0,
 "helps": [
 [
 "FTM",
-4
+8
 ],
 [
 "3PM",
-10
-],
-[
-"3P%",
-3
+14
 ],
 [
 "REB",
-11
+4
 ],
 [
 "STL",
-6
-],
-[
-"DD",
-3
+5
 ]
 ],
 "hurts": [
 [
 "TO",
--6
+-5
+]
+],
+"line": {
+"pts": 17.2,
+"reb": 2.2,
+"ast": 2.2,
+"st": 0.9,
+"blk": 0.1,
+"tpm": 2.8,
+"ftm": 2.2,
+"dd": 0.0,
+"fg": 0.487,
+"tp": 0.41
+},
+"alts": [
+{
+"add": "Baylor Scheierman",
+"team": "BOS",
+"gain": 0.28
+},
+{
+"add": "Danny Wolf",
+"team": "BKN",
+"gain": 0.26
+}
+]
+},
+{
+"add": "Baylor Scheierman",
+"team": "BOS",
+"pos": "SG/SF",
+"opp_tonight": "vs DET",
+"waiver": false,
+"clears": null,
+"games_left": 1,
+"drop": "Derrick Jones Jr.",
+"drop_is_streamer": false,
+"drop_loses": [
+"Sun"
+],
+"fills": false,
+"gain": 0.07,
+"games_added": 0.0,
+"helps": [
+[
+"FT%",
+2
+],
+[
+"3PM",
+3
+],
+[
+"REB",
+2
+],
+[
+"DD",
+4
+]
+],
+"hurts": [
+[
+"FG%",
+-2
 ]
 ],
 "line": {
@@ -230,83 +264,14 @@
 },
 "alts": [
 {
-"add": "Danny Wolf",
-"team": "BKN",
-"gain": 0.32
-},
-{
-"add": "Isaiah Joe",
-"team": "DET",
-"gain": 0.31
-}
-]
+"add": "Brice Sensabaugh",
+"team": "UTA",
+"gain": 0.04
 },
 {
 "add": "Danny Wolf",
 "team": "BKN",
-"pos": "PF/C",
-"opp_tonight": "vs WAS",
-"waiver": false,
-"clears": null,
-"games_left": 1,
-"drop": "Derrick Jones Jr.",
-"drop_is_streamer": false,
-"drop_loses": [
-"Sun"
-],
-"fills": false,
-"gain": 0.06,
-"games_added": 0.0,
-"helps": [
-[
-"3PM",
-6
-],
-[
-"3P%",
-2
-],
-[
-"REB",
-3
-],
-[
-"DD",
-4
-]
-],
-"hurts": [
-[
-"STL",
--6
-],
-[
-"TO",
--2
-]
-],
-"line": {
-"pts": 10.2,
-"reb": 6.3,
-"ast": 2.5,
-"st": 0.3,
-"blk": 0.6,
-"tpm": 2.5,
-"ftm": 1.0,
-"dd": 0.28,
-"fg": 0.45,
-"tp": 0.483
-},
-"alts": [
-{
-"add": "Isaiah Joe",
-"team": "DET",
-"gain": 0.05
-},
-{
-"add": "Jared McCain",
-"team": "OKC",
-"gain": 0.05
+"gain": 0.04
 }
 ]
 }
@@ -322,18 +287,16 @@
 "Derrick Jones Jr.",
 "Jaren Jackson Jr."
 ],
-"base_exp": 6.04,
-"plan_exp": 6.48,
-"base_games": 14.0,
-"plan_games": 15.0,
-"adds": 3,
+"base_exp": 8.02,
+"plan_exp": 8.4,
+"base_games": 8.0,
+"plan_games": 9.0,
+"adds": 2,
 "swing": [
 "FG%",
 "FTM",
 "3PM",
 "3P%",
-"REB",
-"STL",
 "TO",
 "DD"
 ],
@@ -341,7 +304,7 @@
 {
 "cat": "MIN",
 "now": 0,
-"plan": 0
+"plan": 1
 },
 {
 "cat": "FGM",
@@ -350,38 +313,38 @@
 },
 {
 "cat": "FG%",
-"now": 13,
-"plan": 10
+"now": 49,
+"plan": 49
 },
 {
 "cat": "FTM",
-"now": 40,
-"plan": 42
+"now": 64,
+"plan": 68
 },
 {
 "cat": "FT%",
-"now": 92,
-"plan": 94
+"now": 94,
+"plan": 95
 },
 {
 "cat": "3PM",
-"now": 39,
-"plan": 64
+"now": 65,
+"plan": 84
 },
 {
 "cat": "3P%",
-"now": 47,
-"plan": 51
+"now": 65,
+"plan": 68
 },
 {
 "cat": "PTS",
 "now": 0,
-"plan": 0
+"plan": 1
 },
 {
 "cat": "REB",
-"now": 63,
-"plan": 76
+"now": 82,
+"plan": 89
 },
 {
 "cat": "AST",
@@ -390,52 +353,31 @@
 },
 {
 "cat": "STL",
-"now": 34,
-"plan": 36
+"now": 80,
+"plan": 83
 },
 {
 "cat": "BLK",
-"now": 88,
-"plan": 85
+"now": 100,
+"plan": 100
 },
 {
 "cat": "TO",
-"now": 49,
-"plan": 44
+"now": 50,
+"plan": 49
 },
 {
 "cat": "DD",
-"now": 52,
+"now": 56,
 "plan": 59
 },
 {
 "cat": "TD",
-"now": 86,
-"plan": 86
+"now": 95,
+"plan": 95
 }
 ],
 "days": [
-{
-"date": "2026-12-19",
-"label": "Sat 19",
-"today": true,
-"nba_games": 4,
-"teams": [
-"ATL",
-"CHA",
-"CHI",
-"DAL",
-"DEN",
-"LAL",
-"ORL",
-"POR"
-],
-"starters": 6,
-"open": 4,
-"picks": [],
-"note": "locked",
-"open_after": 4
-},
 {
 "date": "2026-12-20",
 "label": "Sun 20",
@@ -467,10 +409,10 @@
 "open": 2,
 "picks": [
 {
-"add": "Baylor Scheierman",
-"team": "BOS",
-"pos": "SG/SF",
-"opp_tonight": "vs DET",
+"add": "Jared McCain",
+"team": "OKC",
+"pos": "PG/SG",
+"opp_tonight": "@ ATL",
 "waiver": false,
 "clears": null,
 "games_left": 1,
@@ -478,38 +420,99 @@
 "drop_is_streamer": false,
 "drop_loses": [],
 "fills": true,
-"gain": 0.33,
+"gain": 0.29,
 "games_added": 1.0,
 "helps": [
 [
 "FTM",
-4
+8
 ],
 [
 "3PM",
-10
-],
-[
-"3P%",
-3
+14
 ],
 [
 "REB",
-11
+4
 ],
 [
 "STL",
-6
-],
-[
-"DD",
-3
+5
 ]
 ],
 "hurts": [
 [
 "TO",
--6
+-5
+]
+],
+"line": {
+"pts": 17.2,
+"reb": 2.2,
+"ast": 2.2,
+"st": 0.9,
+"blk": 0.1,
+"tpm": 2.8,
+"ftm": 2.2,
+"dd": 0.0,
+"fg": 0.487,
+"tp": 0.41
+},
+"alts": [
+{
+"add": "Baylor Scheierman",
+"team": "BOS",
+"gain": 0.28
+},
+{
+"add": "Danny Wolf",
+"team": "BKN",
+"gain": 0.26
+}
+]
+},
+{
+"add": "Baylor Scheierman",
+"team": "BOS",
+"pos": "SG/SF",
+"opp_tonight": "vs DET",
+"waiver": false,
+"clears": null,
+"games_left": 1,
+"drop": "Jaren Jackson Jr.",
+"drop_is_streamer": false,
+"drop_loses": [
+"Sun"
+],
+"fills": false,
+"gain": 0.09,
+"games_added": 0.0,
+"helps": [
+[
+"3PM",
+4
+],
+[
+"3P%",
+2
+],
+[
+"REB",
+4
+],
+[
+"TO",
+4
+],
+[
+"DD",
+2
+]
+],
+"hurts": [
+[
+"FTM",
+-4
 ]
 ],
 "line": {
@@ -526,148 +529,14 @@
 },
 "alts": [
 {
-"add": "Danny Wolf",
-"team": "BKN",
-"gain": 0.32
-},
-{
-"add": "Isaiah Joe",
-"team": "DET",
-"gain": 0.31
-}
-]
+"add": "Brice Sensabaugh",
+"team": "UTA",
+"gain": 0.07
 },
 {
 "add": "Danny Wolf",
 "team": "BKN",
-"pos": "PF/C",
-"opp_tonight": "vs WAS",
-"waiver": false,
-"clears": null,
-"games_left": 1,
-"drop": "Jaren Jackson Jr.",
-"drop_is_streamer": false,
-"drop_loses": [
-"Sun"
-],
-"fills": false,
-"gain": 0.06,
-"games_added": 0.0,
-"helps": [
-[
-"3PM",
-7
-],
-[
-"3P%",
-2
-],
-[
-"REB",
-5
-],
-[
-"DD",
-3
-]
-],
-"hurts": [
-[
-"FTM",
--4
-],
-[
-"STL",
--6
-],
-[
-"BLK",
--2
-]
-],
-"line": {
-"pts": 10.2,
-"reb": 6.3,
-"ast": 2.5,
-"st": 0.3,
-"blk": 0.6,
-"tpm": 2.5,
-"ftm": 1.0,
-"dd": 0.28,
-"fg": 0.45,
-"tp": 0.483
-},
-"alts": [
-{
-"add": "Isaiah Joe",
-"team": "DET",
-"gain": 0.06
-},
-{
-"add": "Jared McCain",
-"team": "OKC",
-"gain": 0.05
-}
-]
-},
-{
-"add": "Isaiah Joe",
-"team": "DET",
-"pos": "SG/SF",
-"opp_tonight": "@ BOS",
-"waiver": false,
-"clears": null,
-"games_left": 1,
-"drop": "Derrick Jones Jr.",
-"drop_is_streamer": false,
-"drop_loses": [
-"Sun"
-],
-"fills": false,
-"gain": 0.05,
-"games_added": 0.0,
-"helps": [
-[
-"FTM",
-3
-],
-[
-"3PM",
-7
-]
-],
-"hurts": [
-[
-"FG%",
--2
-],
-[
-"REB",
--3
-]
-],
-"line": {
-"pts": 13.7,
-"reb": 2.5,
-"ast": 3.7,
-"st": 1.5,
-"blk": 0.2,
-"tpm": 2.8,
-"ftm": 2.1,
-"dd": 0.03,
-"fg": 0.395,
-"tp": 0.368
-},
-"alts": [
-{
-"add": "Jared McCain",
-"team": "OKC",
-"gain": 0.05
-},
-{
-"add": "Tari Eason",
-"team": "HOU",
-"gain": 0.03
+"gain": 0.07
 }
 ]
 }
