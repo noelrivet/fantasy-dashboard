@@ -1,7 +1,7 @@
 {
-"eff": "2026-12-21",
-"eff_label": "Mon Dec 21",
-"fa_start": "2026-12-19",
+"eff": "2026-12-22",
+"eff_label": "Tue Dec 22",
+"fa_start": "2026-12-20",
 "me": "The Truth.",
 "teams": [
 "Panathinaikos B.C.",
@@ -1645,7 +1645,7 @@
 "o": "The Truth.",
 "t": "CHI",
 "pos": "SG/SF",
-"inj": "DTD",
+"inj": "",
 "ret": null,
 "start": null,
 "s": [
@@ -2509,8 +2509,8 @@
 "o": "Luka & Bums Co.",
 "t": "CHI",
 "pos": "PF/C",
-"inj": "DTD",
-"ret": null,
+"inj": "O",
+"ret": "2026-12-21",
 "start": null,
 "s": [
 25.021,
@@ -7621,7 +7621,7 @@
 "o": "Kobe wagyu w/ side of curry",
 "t": "CHI",
 "pos": "PG/SG",
-"inj": "DTD",
+"inj": "",
 "ret": null,
 "start": null,
 "s": [
