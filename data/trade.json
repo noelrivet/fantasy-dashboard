@@ -896,7 +896,7 @@
 "o": "The Truth.",
 "t": "PHI",
 "pos": "C",
-"inj": "",
+"inj": "DTD",
 "ret": null,
 "start": null,
 "s": [
@@ -8754,7 +8754,7 @@
 "t": "MEM",
 "pos": "PF/C",
 "inj": "O",
-"ret": "2026-12-20",
+"ret": "2026-12-21",
 "start": null,
 "s": [
 30.75,
