@@ -2228,8 +2228,8 @@
 "o": "Extra chromosome strength",
 "t": "PHX",
 "pos": "SF/PF",
-"inj": "DTD",
-"ret": null,
+"inj": "O",
+"ret": "2026-12-23",
 "start": null,
 "s": [
 28.474,
@@ -6657,7 +6657,7 @@
 "t": "MIL",
 "pos": "SG/SF/PF",
 "inj": "O",
-"ret": "2026-12-21",
+"ret": "2026-12-23",
 "start": null,
 "s": [
 29.604,
@@ -6884,8 +6884,8 @@
 "o": "Kobe wagyu w/ side of curry",
 "t": "MIL",
 "pos": "PG/SG",
-"inj": "DTD",
-"ret": null,
+"inj": "O",
+"ret": "2026-12-23",
 "start": null,
 "s": [
 31.433,
