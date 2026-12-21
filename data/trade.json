@@ -4187,8 +4187,8 @@
 "o": "Panathinaikos B.C.",
 "t": "DET",
 "pos": "C",
-"inj": "DTD",
-"ret": null,
+"inj": "O",
+"ret": "2026-12-23",
 "start": null,
 "s": [
 18.333,
