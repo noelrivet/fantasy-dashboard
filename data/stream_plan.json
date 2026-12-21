@@ -21,8 +21,8 @@
 "Scoot Henderson",
 "Derrick Jones Jr."
 ],
-"base_exp": 7.93,
-"plan_exp": 7.93,
+"base_exp": 7.91,
+"plan_exp": 7.91,
 "base_games": 8.0,
 "plan_games": 8.0,
 "adds": 0,
@@ -77,8 +77,8 @@
 },
 {
 "cat": "REB",
-"now": 78,
-"plan": 78
+"now": 77,
+"plan": 77
 },
 {
 "cat": "AST",
@@ -97,13 +97,13 @@
 },
 {
 "cat": "TO",
-"now": 52,
-"plan": 52
+"now": 53,
+"plan": 53
 },
 {
 "cat": "DD",
-"now": 50,
-"plan": 50
+"now": 49,
+"plan": 49
 },
 {
 "cat": "TD",
@@ -153,8 +153,8 @@
 "Derrick Jones Jr.",
 "Jaren Jackson Jr."
 ],
-"base_exp": 7.93,
-"plan_exp": 7.93,
+"base_exp": 7.91,
+"plan_exp": 7.91,
 "base_games": 8.0,
 "plan_games": 8.0,
 "adds": 0,
@@ -209,8 +209,8 @@
 },
 {
 "cat": "REB",
-"now": 78,
-"plan": 78
+"now": 77,
+"plan": 77
 },
 {
 "cat": "AST",
@@ -229,13 +229,13 @@
 },
 {
 "cat": "TO",
-"now": 52,
-"plan": 52
+"now": 53,
+"plan": 53
 },
 {
 "cat": "DD",
-"now": 50,
-"plan": 50
+"now": 49,
+"plan": 49
 },
 {
 "cat": "TD",
