@@ -797,7 +797,7 @@
 "o": "LaOne Seed",
 "t": "NOP",
 "pos": "SG/SF/PF",
-"inj": "",
+"inj": "DTD",
 "ret": null,
 "start": null,
 "s": [
@@ -1139,8 +1139,8 @@
 "o": "The Truth.",
 "t": "BKN",
 "pos": "SG/SF",
-"inj": "",
-"ret": null,
+"inj": "O",
+"ret": "2026-12-23",
 "start": null,
 "s": [
 33.133,
@@ -3206,8 +3206,8 @@
 "o": "Luka & Bums Co.",
 "t": "BKN",
 "pos": "PG",
-"inj": "",
-"ret": null,
+"inj": "O",
+"ret": "2026-12-23",
 "start": null,
 "s": [
 28.851,
@@ -4013,7 +4013,7 @@
 "o": "Panathinaikos B.C.",
 "t": "BKN",
 "pos": "C",
-"inj": "",
+"inj": "DTD",
 "ret": null,
 "start": null,
 "s": [
@@ -5855,8 +5855,8 @@
 "o": "Growling Carpetbaggers",
 "t": "SAS",
 "pos": "SG/SF",
-"inj": "",
-"ret": null,
+"inj": "O",
+"ret": "2026-12-23",
 "start": null,
 "s": [
 32.49,
@@ -7226,8 +7226,8 @@
 "o": "Kobe wagyu w/ side of curry",
 "t": "SAS",
 "pos": "C",
-"inj": "",
-"ret": null,
+"inj": "O",
+"ret": "2026-12-21",
 "start": null,
 "s": [
 33.126,
@@ -8660,8 +8660,8 @@
 "o": "FA",
 "t": "MIN",
 "pos": "PG/SG",
-"inj": "DTD",
-"ret": null,
+"inj": "O",
+"ret": "2026-12-23",
 "start": null,
 "s": [
 21.857,

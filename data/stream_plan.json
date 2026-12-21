@@ -5,17 +5,22 @@
 "moves_used": 0,
 "move_limit": 15,
 "adds_left": 15,
-"returns": [],
+"returns": [
+{
+"player": "Trey Murphy III",
+"label": "Wed Dec 23"
+}
+],
 "next_light": [],
 "safe": {
 "spots": [
 "Derrick Jones Jr.",
 "Scoot Henderson"
 ],
-"base_exp": 7.1,
-"plan_exp": 8.88,
-"base_games": 44.0,
-"plan_games": 48.0,
+"base_exp": 7.01,
+"plan_exp": 8.84,
+"base_games": 43.0,
+"plan_games": 47.0,
 "adds": 5,
 "swing": [
 "MIN",
@@ -35,13 +40,13 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 52,
-"plan": 96
+"now": 50,
+"plan": 95
 },
 {
 "cat": "FGM",
 "now": 18,
-"plan": 49
+"plan": 50
 },
 {
 "cat": "FG%",
@@ -50,8 +55,8 @@
 },
 {
 "cat": "FTM",
-"now": 57,
-"plan": 74
+"now": 55,
+"plan": 73
 },
 {
 "cat": "FT%",
@@ -61,42 +66,42 @@
 {
 "cat": "3PM",
 "now": 19,
-"plan": 42
+"plan": 43
 },
 {
 "cat": "3P%",
-"now": 50,
-"plan": 54
+"now": 51,
+"plan": 55
 },
 {
 "cat": "PTS",
 "now": 18,
-"plan": 55
+"plan": 56
 },
 {
 "cat": "REB",
-"now": 79,
-"plan": 90
+"now": 78,
+"plan": 89
 },
 {
 "cat": "AST",
 "now": 0,
-"plan": 1
+"plan": 2
 },
 {
 "cat": "STL",
-"now": 35,
-"plan": 46
+"now": 33,
+"plan": 44
 },
 {
 "cat": "BLK",
-"now": 74,
-"plan": 78
+"now": 72,
+"plan": 76
 },
 {
 "cat": "TO",
-"now": 68,
-"plan": 57
+"now": 67,
+"plan": 55
 },
 {
 "cat": "DD",
@@ -137,8 +142,8 @@
 "SAC",
 "SAS"
 ],
-"starters": 9,
-"open": 1,
+"starters": 8,
+"open": 2,
 "picks": [
 {
 "add": "Quentin Grimes",
@@ -157,7 +162,7 @@
 "Sun"
 ],
 "fills": false,
-"gain": 0.62,
+"gain": 0.64,
 "games_added": 1.0,
 "helps": [
 [
@@ -170,7 +175,7 @@
 ],
 [
 "FTM",
-15
+16
 ],
 [
 "FT%",
@@ -219,12 +224,12 @@
 {
 "add": "Jonathan Kuminga",
 "team": "MIN",
-"gain": 0.52
+"gain": 0.53
 },
 {
 "add": "Cameron Johnson",
 "team": "DEN",
-"gain": 0.44
+"gain": 0.45
 }
 ]
 },
@@ -245,7 +250,7 @@
 "Sun"
 ],
 "fills": false,
-"gain": 0.21,
+"gain": 0.22,
 "games_added": 0.0,
 "helps": [
 [
@@ -288,7 +293,7 @@
 ],
 [
 "STL",
--6
+-5
 ]
 ],
 "line": {
@@ -310,15 +315,15 @@
 "gain": 0.13
 },
 {
-"add": "Bones Hyland",
-"team": "MIN",
-"gain": 0.11
+"add": "Ryan Rollins",
+"team": "MIL",
+"gain": 0.1
 }
 ]
 }
 ],
 "note": "",
-"open_after": 1
+"open_after": 2
 },
 {
 "date": "2026-12-22",
@@ -352,7 +357,7 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.8,
+"gain": 0.82,
 "games_added": 2.0,
 "helps": [
 [
@@ -361,7 +366,7 @@
 ],
 [
 "FGM",
-17
+18
 ],
 [
 "FG%",
@@ -415,7 +420,7 @@
 {
 "add": "Alex Caruso",
 "team": "OKC",
-"gain": -0.02
+"gain": -0.03
 }
 ]
 },
@@ -435,7 +440,7 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.03,
+"gain": 0.04,
 "games_added": 1.0,
 "helps": [
 [
@@ -466,7 +471,7 @@
 ],
 [
 "3PM",
--12
+-13
 ],
 [
 "3P%",
@@ -494,7 +499,7 @@
 {
 "add": "Alex Caruso",
 "team": "OKC",
-"gain": -0.23
+"gain": -0.24
 }
 ]
 }
@@ -627,7 +632,7 @@
 ],
 [
 "REB",
--3
+-4
 ],
 [
 "BLK",
@@ -741,10 +746,10 @@
 "Scoot Henderson",
 "Jaren Jackson Jr."
 ],
-"base_exp": 7.1,
-"plan_exp": 9.37,
-"base_games": 44.0,
-"plan_games": 50.0,
+"base_exp": 7.01,
+"plan_exp": 9.35,
+"base_games": 43.0,
+"plan_games": 49.0,
 "adds": 6,
 "swing": [
 "MIN",
@@ -764,38 +769,38 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 52,
-"plan": 100
+"now": 50,
+"plan": 99
 },
 {
 "cat": "FGM",
 "now": 18,
-"plan": 58
+"plan": 60
 },
 {
 "cat": "FG%",
 "now": 44,
-"plan": 48
+"plan": 50
 },
 {
 "cat": "FTM",
-"now": 57,
-"plan": 82
+"now": 55,
+"plan": 80
 },
 {
 "cat": "FT%",
 "now": 57,
-"plan": 59
+"plan": 58
 },
 {
 "cat": "3PM",
 "now": 19,
-"plan": 58
+"plan": 54
 },
 {
 "cat": "3P%",
-"now": 50,
-"plan": 56
+"now": 51,
+"plan": 57
 },
 {
 "cat": "PTS",
@@ -804,8 +809,8 @@
 },
 {
 "cat": "REB",
-"now": 79,
-"plan": 93
+"now": 78,
+"plan": 94
 },
 {
 "cat": "AST",
@@ -814,23 +819,23 @@
 },
 {
 "cat": "STL",
-"now": 35,
-"plan": 44
+"now": 33,
+"plan": 40
 },
 {
 "cat": "BLK",
-"now": 74,
-"plan": 79
+"now": 72,
+"plan": 80
 },
 {
 "cat": "TO",
-"now": 68,
+"now": 67,
 "plan": 49
 },
 {
 "cat": "DD",
 "now": 68,
-"plan": 69
+"plan": 71
 },
 {
 "cat": "TD",
@@ -866,8 +871,8 @@
 "SAC",
 "SAS"
 ],
-"starters": 9,
-"open": 1,
+"starters": 8,
+"open": 2,
 "picks": [
 {
 "add": "Quentin Grimes",
@@ -886,7 +891,7 @@
 "Sun"
 ],
 "fills": false,
-"gain": 0.62,
+"gain": 0.64,
 "games_added": 1.0,
 "helps": [
 [
@@ -899,7 +904,7 @@
 ],
 [
 "FTM",
-15
+16
 ],
 [
 "FT%",
@@ -948,12 +953,12 @@
 {
 "add": "Jonathan Kuminga",
 "team": "MIN",
-"gain": 0.52
+"gain": 0.53
 },
 {
 "add": "Cameron Johnson",
 "team": "DEN",
-"gain": 0.44
+"gain": 0.45
 }
 ]
 },
@@ -973,12 +978,12 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.4,
+"gain": 0.42,
 "games_added": 1.0,
 "helps": [
 [
 "MIN",
-17
+18
 ],
 [
 "FGM",
@@ -990,7 +995,7 @@
 ],
 [
 "3PM",
-11
+12
 ],
 [
 "3P%",
@@ -998,7 +1003,7 @@
 ],
 [
 "PTS",
-9
+10
 ],
 [
 "REB",
@@ -1035,18 +1040,73 @@
 {
 "add": "Cameron Johnson",
 "team": "DEN",
-"gain": 0.35
+"gain": 0.37
 },
 {
 "add": "Wendell Carter Jr.",
 "team": "ORL",
-"gain": 0.35
+"gain": 0.36
+}
+]
+},
+{
+"add": "Cameron Johnson",
+"team": "DEN",
+"pos": "SF/PF",
+"opp_tonight": "@ LAC",
+"waiver": true,
+"clears": "Dec 20",
+"games_left": 4,
+"drop": "Scoot Henderson",
+"drop_is_streamer": false,
+"drop_loses": [
+"Mon",
+"Wed",
+"Sat",
+"Sun"
+],
+"fills": false,
+"gain": 0.12,
+"games_added": 0.0,
+"helps": [
+[
+"STL",
+4
+],
+[
+"TO",
+5
+]
+],
+"hurts": [],
+"line": {
+"pts": 11.8,
+"reb": 3.4,
+"ast": 2.3,
+"st": 1.5,
+"blk": 0.3,
+"tpm": 2.0,
+"ftm": 1.7,
+"dd": 0.0,
+"fg": 0.429,
+"tp": 0.353
+},
+"alts": [
+{
+"add": "Wendell Carter Jr.",
+"team": "ORL",
+"gain": 0.11
+},
+{
+"add": "Ryan Rollins",
+"team": "MIL",
+"gain": 0.1
 }
 ]
 }
 ],
 "note": "",
-"open_after": 0
+"open_after": 1
 },
 {
 "date": "2026-12-22",
@@ -1072,15 +1132,15 @@
 "waiver": false,
 "clears": null,
 "games_left": 4,
-"drop": "Scoot Henderson",
-"drop_is_streamer": false,
+"drop": "Cameron Johnson",
+"drop_is_streamer": true,
 "drop_loses": [
 "Wed",
-"Sat",
+"Fri",
 "Sun"
 ],
 "fills": true,
-"gain": 0.83,
+"gain": 0.78,
 "games_added": 2.0,
 "helps": [
 [
@@ -1093,11 +1153,11 @@
 ],
 [
 "FG%",
-4
+3
 ],
 [
 "FTM",
-6
+7
 ],
 [
 "3PM",
@@ -1109,7 +1169,7 @@
 ],
 [
 "PTS",
-23
+24
 ],
 [
 "REB",
@@ -1117,13 +1177,13 @@
 ],
 [
 "STL",
-4
+2
 ]
 ],
 "hurts": [
 [
 "TO",
--4
+-6
 ]
 ],
 "line": {
@@ -1142,12 +1202,12 @@
 {
 "add": "Charles Bassey",
 "team": "GSW",
-"gain": 0.24
+"gain": 0.19
 },
 {
 "add": "Jakob Poeltl",
 "team": "TOR",
-"gain": 0.24
+"gain": 0.18
 }
 ]
 },
@@ -1199,6 +1259,10 @@
 [
 "3PM",
 -11
+],
+[
+"3P%",
+-2
 ]
 ],
 "line": {
@@ -1304,91 +1368,12 @@
 ],
 "starters": 4,
 "open": 6,
-"picks": [
-{
-"add": "Cameron Johnson",
-"team": "DEN",
-"pos": "SF/PF",
-"opp_tonight": "@ GSW",
-"waiver": true,
-"clears": "Dec 20",
-"games_left": 2,
-"drop": "Charles Bassey",
-"drop_is_streamer": true,
-"drop_loses": [
-"Fri",
-"Sun"
-],
-"fills": false,
-"gain": 0.1,
-"games_added": 0.0,
-"helps": [
-[
-"FT%",
-2
-],
-[
-"3PM",
-10
-],
-[
-"PTS",
-2
-],
-[
-"STL",
-7
-],
-[
-"TO",
-2
-]
-],
-"hurts": [
-[
-"FG%",
--4
-],
-[
-"REB",
--3
-],
-[
-"BLK",
--3
-],
-[
-"DD",
--4
-]
-],
-"line": {
-"pts": 11.8,
-"reb": 3.4,
-"ast": 2.3,
-"st": 1.5,
-"blk": 0.3,
-"tpm": 2.0,
-"ftm": 1.7,
-"dd": 0.0,
-"fg": 0.429,
-"tp": 0.353
-},
-"alts": [
-{
-"add": "Bones Hyland",
-"team": "MIN",
-"gain": 0.04
-},
-{
+"picks": [],
+"note": "small",
+"best_small": {
 "add": "Jake LaRavia",
-"team": "LAL",
 "gain": 0.02
-}
-]
-}
-],
-"note": "",
+},
 "open_after": 6
 },
 {
@@ -1425,13 +1410,13 @@
 "waiver": false,
 "clears": null,
 "games_left": 2,
-"drop": "Cameron Johnson",
+"drop": "Charles Bassey",
 "drop_is_streamer": true,
 "drop_loses": [
 "Sun"
 ],
 "fills": true,
-"gain": 0.21,
+"gain": 0.27,
 "games_added": 1.0,
 "helps": [
 [
@@ -1440,28 +1425,28 @@
 ],
 [
 "FTM",
-2
-],
-[
-"3PM",
 3
 ],
 [
-"PTS",
-5
+"3PM",
+8
 ],
 [
-"REB",
+"PTS",
+6
+],
+[
+"STL",
 2
 ],
 [
 "BLK",
-6
+4
 ]
 ],
 "hurts": [
 [
-"STL",
+"FG%",
 -2
 ]
 ],
@@ -1481,12 +1466,12 @@
 {
 "add": "Danny Wolf",
 "team": "BKN",
-"gain": 0.2
+"gain": 0.26
 },
 {
 "add": "Wendell Carter Jr.",
 "team": "ORL",
-"gain": 0.19
+"gain": 0.24
 }
 ]
 }
