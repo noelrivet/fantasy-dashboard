@@ -21,8 +21,8 @@
 "Scoot Henderson",
 "Derrick Jones Jr."
 ],
-"base_exp": 7.9,
-"plan_exp": 7.9,
+"base_exp": 7.93,
+"plan_exp": 7.93,
 "base_games": 8.0,
 "plan_games": 8.0,
 "adds": 0,
@@ -47,13 +47,13 @@
 },
 {
 "cat": "FG%",
-"now": 49,
-"plan": 49
+"now": 50,
+"plan": 50
 },
 {
 "cat": "FTM",
-"now": 61,
-"plan": 61
+"now": 62,
+"plan": 62
 },
 {
 "cat": "FT%",
@@ -62,13 +62,13 @@
 },
 {
 "cat": "3PM",
-"now": 64,
-"plan": 64
+"now": 66,
+"plan": 66
 },
 {
 "cat": "3P%",
-"now": 65,
-"plan": 65
+"now": 66,
+"plan": 66
 },
 {
 "cat": "PTS",
@@ -102,8 +102,8 @@
 },
 {
 "cat": "DD",
-"now": 52,
-"plan": 52
+"now": 50,
+"plan": 50
 },
 {
 "cat": "TD",
@@ -153,8 +153,8 @@
 "Derrick Jones Jr.",
 "Jaren Jackson Jr."
 ],
-"base_exp": 7.9,
-"plan_exp": 7.9,
+"base_exp": 7.93,
+"plan_exp": 7.93,
 "base_games": 8.0,
 "plan_games": 8.0,
 "adds": 0,
@@ -179,13 +179,13 @@
 },
 {
 "cat": "FG%",
-"now": 49,
-"plan": 49
+"now": 50,
+"plan": 50
 },
 {
 "cat": "FTM",
-"now": 61,
-"plan": 61
+"now": 62,
+"plan": 62
 },
 {
 "cat": "FT%",
@@ -194,13 +194,13 @@
 },
 {
 "cat": "3PM",
-"now": 64,
-"plan": 64
+"now": 66,
+"plan": 66
 },
 {
 "cat": "3P%",
-"now": 65,
-"plan": 65
+"now": 66,
+"plan": 66
 },
 {
 "cat": "PTS",
@@ -234,8 +234,8 @@
 },
 {
 "cat": "DD",
-"now": 52,
-"plan": 52
+"now": 50,
+"plan": 50
 },
 {
 "cat": "TD",
