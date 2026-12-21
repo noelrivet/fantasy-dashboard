@@ -12,8 +12,8 @@
 "Derrick Jones Jr.",
 "Scoot Henderson"
 ],
-"base_exp": 7.12,
-"plan_exp": 8.89,
+"base_exp": 7.1,
+"plan_exp": 8.88,
 "base_games": 44.0,
 "plan_games": 48.0,
 "adds": 5,
@@ -35,13 +35,13 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 54,
+"now": 52,
 "plan": 96
 },
 {
 "cat": "FGM",
-"now": 19,
-"plan": 50
+"now": 18,
+"plan": 49
 },
 {
 "cat": "FG%",
@@ -51,12 +51,12 @@
 {
 "cat": "FTM",
 "now": 57,
-"plan": 75
+"plan": 74
 },
 {
 "cat": "FT%",
-"now": 58,
-"plan": 59
+"now": 57,
+"plan": 58
 },
 {
 "cat": "3PM",
@@ -65,17 +65,17 @@
 },
 {
 "cat": "3P%",
-"now": 49,
-"plan": 53
+"now": 50,
+"plan": 54
 },
 {
 "cat": "PTS",
-"now": 19,
-"plan": 56
+"now": 18,
+"plan": 55
 },
 {
 "cat": "REB",
-"now": 80,
+"now": 79,
 "plan": 90
 },
 {
@@ -85,13 +85,13 @@
 },
 {
 "cat": "STL",
-"now": 33,
-"plan": 44
+"now": 34,
+"plan": 45
 },
 {
 "cat": "BLK",
-"now": 73,
-"plan": 77
+"now": 75,
+"plan": 79
 },
 {
 "cat": "TO",
@@ -162,7 +162,7 @@
 "helps": [
 [
 "MIN",
-22
+23
 ],
 [
 "FGM",
@@ -245,12 +245,12 @@
 "Sun"
 ],
 "fills": false,
-"gain": 0.2,
+"gain": 0.21,
 "games_added": 0.0,
 "helps": [
 [
 "MIN",
-9
+10
 ],
 [
 "FGM",
@@ -357,11 +357,11 @@
 "helps": [
 [
 "MIN",
-9
+10
 ],
 [
 "FGM",
-18
+17
 ],
 [
 "FG%",
@@ -369,7 +369,7 @@
 ],
 [
 "FTM",
-6
+7
 ],
 [
 "FT%",
@@ -410,7 +410,7 @@
 {
 "add": "Charles Bassey",
 "team": "GSW",
-"gain": 0.17
+"gain": 0.16
 },
 {
 "add": "Ja'Kobe Walter",
@@ -448,7 +448,7 @@
 ],
 [
 "REB",
-7
+8
 ],
 [
 "BLK",
@@ -657,8 +657,8 @@
 "gain": 0.04
 },
 {
-"add": "Bones Hyland",
-"team": "MIN",
+"add": "Jake LaRavia",
+"team": "LAL",
 "gain": 0.03
 }
 ]
@@ -741,7 +741,7 @@
 "Scoot Henderson",
 "Jaren Jackson Jr."
 ],
-"base_exp": 7.12,
+"base_exp": 7.1,
 "plan_exp": 9.37,
 "base_games": 44.0,
 "plan_games": 50.0,
@@ -764,12 +764,12 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 54,
+"now": 52,
 "plan": 100
 },
 {
 "cat": "FGM",
-"now": 19,
+"now": 18,
 "plan": 58
 },
 {
@@ -780,57 +780,57 @@
 {
 "cat": "FTM",
 "now": 57,
-"plan": 80
+"plan": 82
 },
 {
 "cat": "FT%",
-"now": 58,
-"plan": 60
+"now": 57,
+"plan": 59
 },
 {
 "cat": "3PM",
 "now": 19,
-"plan": 62
+"plan": 58
 },
 {
 "cat": "3P%",
-"now": 49,
-"plan": 57
+"now": 50,
+"plan": 56
 },
 {
 "cat": "PTS",
-"now": 19,
+"now": 18,
 "plan": 69
 },
 {
 "cat": "REB",
-"now": 80,
-"plan": 94
+"now": 79,
+"plan": 93
 },
 {
 "cat": "AST",
 "now": 0,
-"plan": 4
+"plan": 3
 },
 {
 "cat": "STL",
-"now": 33,
-"plan": 42
+"now": 34,
+"plan": 43
 },
 {
 "cat": "BLK",
-"now": 73,
-"plan": 76
+"now": 75,
+"plan": 80
 },
 {
 "cat": "TO",
 "now": 68,
-"plan": 45
+"plan": 49
 },
 {
 "cat": "DD",
 "now": 68,
-"plan": 72
+"plan": 69
 },
 {
 "cat": "TD",
@@ -891,7 +891,7 @@
 "helps": [
 [
 "MIN",
-22
+23
 ],
 [
 "FGM",
@@ -973,7 +973,7 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.39,
+"gain": 0.4,
 "games_added": 1.0,
 "helps": [
 [
@@ -998,7 +998,7 @@
 ],
 [
 "PTS",
-10
+9
 ],
 [
 "REB",
@@ -1040,7 +1040,7 @@
 {
 "add": "Wendell Carter Jr.",
 "team": "ORL",
-"gain": 0.34
+"gain": 0.35
 }
 ]
 }
@@ -1080,7 +1080,7 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.82,
+"gain": 0.83,
 "games_added": 2.0,
 "helps": [
 [
@@ -1147,7 +1147,7 @@
 {
 "add": "Ja'Kobe Walter",
 "team": "TOR",
-"gain": 0.05
+"gain": 0.06
 }
 ]
 },
@@ -1418,10 +1418,10 @@
 "open": 1,
 "picks": [
 {
-"add": "Danny Wolf",
-"team": "BKN",
-"pos": "PF/C",
-"opp_tonight": "vs NOP",
+"add": "Brook Lopez",
+"team": "LAC",
+"pos": "C",
+"opp_tonight": "vs MEM",
 "waiver": false,
 "clears": null,
 "games_left": 2,
@@ -1431,66 +1431,62 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.2,
+"gain": 0.21,
 "games_added": 1.0,
 "helps": [
 [
 "FGM",
-3
+5
 ],
 [
-"3PM",
-6
-],
-[
-"3P%",
+"FTM",
 2
 ],
 [
+"3PM",
+3
+],
+[
 "PTS",
-4
+5
 ],
 [
 "REB",
-3
+2
 ],
 [
 "BLK",
-3
-],
-[
-"DD",
-4
+6
 ]
 ],
 "hurts": [
 [
-"TO",
--5
+"STL",
+-2
 ]
 ],
 "line": {
-"pts": 9.7,
-"reb": 6.0,
-"ast": 2.4,
-"st": 0.6,
-"blk": 0.5,
-"tpm": 2.3,
-"ftm": 0.9,
-"dd": 0.25,
-"fg": 0.43,
-"tp": 0.474
+"pts": 10.9,
+"reb": 4.2,
+"ast": 1.4,
+"st": 0.5,
+"blk": 0.9,
+"tpm": 1.5,
+"ftm": 1.6,
+"dd": 0.04,
+"fg": 0.465,
+"tp": 0.389
 },
 "alts": [
+{
+"add": "Danny Wolf",
+"team": "BKN",
+"gain": 0.2
+},
 {
 "add": "Wendell Carter Jr.",
 "team": "ORL",
 "gain": 0.19
-},
-{
-"add": "Isaiah Stewart",
-"team": "MEM",
-"gain": 0.14
 }
 ]
 }
