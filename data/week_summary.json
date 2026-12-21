@@ -7,20 +7,20 @@
 "games_you": 8.0,
 "games_opp": 8.0,
 "exp_now": 7.9,
-"exp_safe": 8.5,
-"exp_any": 8.5,
-"games_safe": 10.0,
-"games_any": 10.0,
+"exp_safe": 7.9,
+"exp_any": 7.9,
+"games_safe": 8.0,
+"games_any": 8.0,
 "moves_used": 3,
 "move_limit": 15,
-"playoff_odds": 66,
+"playoff_odds": 62,
 "sixth": "Retirement Home",
 "sixth_gap": 0.5,
 "weeks_left": 12,
 "next_opp": "Luka & Bums Co.",
 "next_dates": "Dec 21–27",
 "next_games_you": 44.0,
-"next_games_opp": 43.0,
-"next_exp": 8.1
+"next_games_opp": 44.0,
+"next_exp": 7.3
 }
 ]

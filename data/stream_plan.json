@@ -21,17 +21,16 @@
 "Scoot Henderson",
 "Derrick Jones Jr."
 ],
-"base_exp": 7.87,
-"plan_exp": 8.27,
+"base_exp": 7.9,
+"plan_exp": 7.9,
 "base_games": 8.0,
-"plan_games": 9.0,
-"adds": 2,
+"plan_games": 8.0,
+"adds": 0,
 "swing": [
 "FG%",
 "FTM",
 "3PM",
 "3P%",
-"REB",
 "TO",
 "DD"
 ],
@@ -48,38 +47,38 @@
 },
 {
 "cat": "FG%",
-"now": 51,
-"plan": 50
+"now": 49,
+"plan": 49
 },
 {
 "cat": "FTM",
-"now": 59,
-"plan": 66
+"now": 61,
+"plan": 61
 },
 {
 "cat": "FT%",
-"now": 94,
-"plan": 95
+"now": 93,
+"plan": 93
 },
 {
 "cat": "3PM",
-"now": 66,
-"plan": 84
+"now": 64,
+"plan": 64
 },
 {
 "cat": "3P%",
-"now": 66,
-"plan": 70
+"now": 65,
+"plan": 65
 },
 {
 "cat": "PTS",
 "now": 0,
-"plan": 1
+"plan": 0
 },
 {
 "cat": "REB",
-"now": 74,
-"plan": 82
+"now": 78,
+"plan": 78
 },
 {
 "cat": "AST",
@@ -89,7 +88,7 @@
 {
 "cat": "STL",
 "now": 80,
-"plan": 83
+"plan": 80
 },
 {
 "cat": "BLK",
@@ -98,13 +97,13 @@
 },
 {
 "cat": "TO",
-"now": 50,
-"plan": 43
+"now": 52,
+"plan": 52
 },
 {
 "cat": "DD",
-"now": 51,
-"plan": 56
+"now": 52,
+"plan": 52
 },
 {
 "cat": "TD",
@@ -142,146 +141,9 @@
 ],
 "starters": 8,
 "open": 2,
-"picks": [
-{
-"add": "Baylor Scheierman",
-"team": "BOS",
-"pos": "SG/SF",
-"opp_tonight": "vs DET",
-"waiver": false,
-"clears": null,
-"games_left": 1,
-"drop": "Scoot Henderson",
-"drop_is_streamer": false,
-"drop_loses": [],
-"fills": true,
-"gain": 0.33,
-"games_added": 1.0,
-"helps": [
-[
-"FTM",
-4
-],
-[
-"3PM",
-12
-],
-[
-"3P%",
-3
-],
-[
-"REB",
-11
-],
-[
-"STL",
-5
-],
-[
-"DD",
-5
-]
-],
-"hurts": [
-[
-"TO",
--8
-]
-],
-"line": {
-"pts": 10.4,
-"reb": 6.0,
-"ast": 2.2,
-"st": 1.0,
-"blk": 0.1,
-"tpm": 2.3,
-"ftm": 1.0,
-"dd": 0.24,
-"fg": 0.487,
-"tp": 0.515
-},
-"alts": [
-{
-"add": "Jared McCain",
-"team": "OKC",
-"gain": 0.29
-},
-{
-"add": "Brice Sensabaugh",
-"team": "UTA",
-"gain": 0.28
-}
-]
-},
-{
-"add": "Jared McCain",
-"team": "OKC",
-"pos": "PG/SG",
-"opp_tonight": "@ ATL",
-"waiver": false,
-"clears": null,
-"games_left": 1,
-"drop": "Derrick Jones Jr.",
-"drop_is_streamer": false,
-"drop_loses": [
-"Sun"
-],
-"fills": false,
-"gain": 0.06,
-"games_added": 0.0,
-"helps": [
-[
-"FTM",
-4
-],
-[
-"3PM",
-6
-]
-],
-"hurts": [
-[
-"FG%",
--2
-],
-[
-"REB",
--3
-],
-[
-"STL",
--2
-]
-],
-"line": {
-"pts": 17.2,
-"reb": 2.2,
-"ast": 2.2,
-"st": 0.9,
-"blk": 0.1,
-"tpm": 2.8,
-"ftm": 2.2,
-"dd": 0.0,
-"fg": 0.487,
-"tp": 0.41
-},
-"alts": [
-{
-"add": "Brice Sensabaugh",
-"team": "UTA",
-"gain": 0.04
-},
-{
-"add": "Danny Wolf",
-"team": "BKN",
-"gain": 0.04
-}
-]
-}
-],
-"note": "",
-"open_after": 1
+"picks": [],
+"note": "locked",
+"open_after": 2
 }
 ]
 },
@@ -291,17 +153,16 @@
 "Derrick Jones Jr.",
 "Jaren Jackson Jr."
 ],
-"base_exp": 7.87,
-"plan_exp": 8.29,
+"base_exp": 7.9,
+"plan_exp": 7.9,
 "base_games": 8.0,
-"plan_games": 9.0,
-"adds": 2,
+"plan_games": 8.0,
+"adds": 0,
 "swing": [
 "FG%",
 "FTM",
 "3PM",
 "3P%",
-"REB",
 "TO",
 "DD"
 ],
@@ -318,38 +179,38 @@
 },
 {
 "cat": "FG%",
-"now": 51,
-"plan": 51
+"now": 49,
+"plan": 49
 },
 {
 "cat": "FTM",
-"now": 59,
-"plan": 62
+"now": 61,
+"plan": 61
 },
 {
 "cat": "FT%",
-"now": 94,
-"plan": 95
+"now": 93,
+"plan": 93
 },
 {
 "cat": "3PM",
-"now": 66,
-"plan": 85
+"now": 64,
+"plan": 64
 },
 {
 "cat": "3P%",
-"now": 66,
-"plan": 70
+"now": 65,
+"plan": 65
 },
 {
 "cat": "PTS",
 "now": 0,
-"plan": 1
+"plan": 0
 },
 {
 "cat": "REB",
-"now": 74,
-"plan": 84
+"now": 78,
+"plan": 78
 },
 {
 "cat": "AST",
@@ -359,22 +220,22 @@
 {
 "cat": "STL",
 "now": 80,
-"plan": 83
+"plan": 80
 },
 {
 "cat": "BLK",
 "now": 100,
-"plan": 99
+"plan": 100
 },
 {
 "cat": "TO",
-"now": 50,
-"plan": 48
+"now": 52,
+"plan": 52
 },
 {
 "cat": "DD",
-"now": 51,
-"plan": 55
+"now": 52,
+"plan": 52
 },
 {
 "cat": "TD",
@@ -412,138 +273,9 @@
 ],
 "starters": 8,
 "open": 2,
-"picks": [
-{
-"add": "Baylor Scheierman",
-"team": "BOS",
-"pos": "SG/SF",
-"opp_tonight": "vs DET",
-"waiver": false,
-"clears": null,
-"games_left": 1,
-"drop": "Scoot Henderson",
-"drop_is_streamer": false,
-"drop_loses": [],
-"fills": true,
-"gain": 0.33,
-"games_added": 1.0,
-"helps": [
-[
-"FTM",
-4
-],
-[
-"3PM",
-12
-],
-[
-"3P%",
-3
-],
-[
-"REB",
-11
-],
-[
-"STL",
-5
-],
-[
-"DD",
-5
-]
-],
-"hurts": [
-[
-"TO",
--8
-]
-],
-"line": {
-"pts": 10.4,
-"reb": 6.0,
-"ast": 2.2,
-"st": 1.0,
-"blk": 0.1,
-"tpm": 2.3,
-"ftm": 1.0,
-"dd": 0.24,
-"fg": 0.487,
-"tp": 0.515
-},
-"alts": [
-{
-"add": "Jared McCain",
-"team": "OKC",
-"gain": 0.29
-},
-{
-"add": "Brice Sensabaugh",
-"team": "UTA",
-"gain": 0.28
-}
-]
-},
-{
-"add": "Jared McCain",
-"team": "OKC",
-"pos": "PG/SG",
-"opp_tonight": "@ ATL",
-"waiver": false,
-"clears": null,
-"games_left": 1,
-"drop": "Jaren Jackson Jr.",
-"drop_is_streamer": false,
-"drop_loses": [
-"Sun"
-],
-"fills": false,
-"gain": 0.09,
-"games_added": 0.0,
-"helps": [
-[
-"3PM",
-7
-],
-[
-"TO",
-6
-]
-],
-"hurts": [
-[
-"STL",
--2
-]
-],
-"line": {
-"pts": 17.2,
-"reb": 2.2,
-"ast": 2.2,
-"st": 0.9,
-"blk": 0.1,
-"tpm": 2.8,
-"ftm": 2.2,
-"dd": 0.0,
-"fg": 0.487,
-"tp": 0.41
-},
-"alts": [
-{
-"add": "Brice Sensabaugh",
-"team": "UTA",
-"gain": 0.06
-},
-{
-"add": "Ja'Kobe Walter",
-"team": "TOR",
-"gain": 0.06
-}
-]
-}
-],
-"note": "",
-"open_after": 1
+"picks": [],
+"note": "locked",
+"open_after": 2
 }
 ]
 }

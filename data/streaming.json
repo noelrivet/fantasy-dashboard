@@ -4,11 +4,10 @@
 "nba_games": 10,
 "your_starters": 8,
 "open_slots": 2,
-"best_streamers": "Jalen Green (NOP), Ace Bailey (UTA), Tari Eason (HOU)",
+"best_streamers": "",
 "verdict": "Small gap",
-"best_drop": "Scoot Henderson",
-"drop_note": "",
-"add": "Jalen Green"
+"best_drop": "",
+"drop_note": ""
 },
 {
 "date": "2026-12-21",
@@ -26,7 +25,7 @@
 "nba_games": 3,
 "your_starters": 4,
 "open_slots": 6,
-"best_streamers": "Isaiah Joe (DET), Jared McCain (OKC), De'Anthony Melton (GSW, waiver)",
+"best_streamers": "Isaiah Joe (DET), Jared McCain (OKC), Ja'Kobe Walter (TOR)",
 "verdict": "Stream",
 "best_drop": "Derrick Jones Jr.",
 "drop_note": "",
