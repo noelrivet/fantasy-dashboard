@@ -8,7 +8,31 @@
 "text": "Joel Embiid is listed Out. He is taking a roster spot without playing."
 },
 {
+"level": "Gap",
+"text": "Tue Dec 22: 6 of 10 lineup spots are empty.",
+"changes": "MIN:19|FGM:12|FG%:5|FTM:4|3PM:10|3P%:4|PTS:14",
+"exp_gain": 0.7,
+"alt_changes": "",
+"alt_exp_gain": 0,
+"add": "Jared McCain (OKC)",
+"drop": "Scoot Henderson",
+"drop_alt": "",
+"others": "Isaiah Joe (DET), Ja'Kobe Walter (TOR)"
+},
+{
+"level": "Gap",
+"text": "Fri Dec 25: 9 of 10 lineup spots are empty.",
+"changes": "MIN:-9|FG%:2|FTM:-3|3PM:3|3P%:3|STL:-2|TO:3",
+"exp_gain": -0.05,
+"alt_changes": "",
+"alt_exp_gain": 0,
+"add": "Bones Hyland (MIN)",
+"drop": "Scoot Henderson",
+"drop_alt": "",
+"others": "Quentin Grimes (LAL), Jonathan Kuminga (MIN)"
+},
+{
 "level": "Info",
-"text": "Moves this week: 3 of 15 used (Scoot Henderson Dec 14, Kelly Oubre Jr. Dec 16, Derrick Jones Jr. Dec 18)."
+"text": "Moves this week: 0 of 15 used."
 }
 ]
