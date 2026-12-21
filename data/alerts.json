@@ -10,14 +10,14 @@
 {
 "level": "Gap",
 "text": "Tue Dec 22: 6 of 10 lineup spots are empty.",
-"changes": "MIN:19|FGM:12|FG%:5|FTM:4|3PM:10|3P%:4|PTS:13",
-"exp_gain": 0.7,
+"changes": "FGM:-2|FG%:3|FTM:-6|3PM:-3|PTS:-3|REB:2|STL:-4|TO:2|DD:2",
+"exp_gain": -0.08,
 "alt_changes": "",
 "alt_exp_gain": 0,
-"add": "Jared McCain (OKC)",
-"drop": "Scoot Henderson",
+"add": "Jakob Poeltl (TOR, waiver)",
+"drop": "Jaren Jackson Jr.",
 "drop_alt": "",
-"others": "Isaiah Joe (DET), Ja'Kobe Walter (TOR)"
+"others": "Jared McCain (OKC), Isaiah Joe (DET)"
 },
 {
 "level": "Gap",

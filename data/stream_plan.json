@@ -413,9 +413,9 @@
 "gain": 0.17
 },
 {
-"add": "Ja'Kobe Walter",
-"team": "TOR",
-"gain": -0.04
+"add": "Alex Caruso",
+"team": "OKC",
+"gain": -0.02
 }
 ]
 },
@@ -492,9 +492,9 @@
 "gain": -0.14
 },
 {
-"add": "Ja'Kobe Walter",
-"team": "TOR",
-"gain": -0.41
+"add": "Alex Caruso",
+"team": "OKC",
+"gain": -0.23
 }
 ]
 }
@@ -1145,9 +1145,9 @@
 "gain": 0.24
 },
 {
-"add": "Ja'Kobe Walter",
+"add": "Jakob Poeltl",
 "team": "TOR",
-"gain": 0.06
+"gain": 0.24
 }
 ]
 },
@@ -1220,9 +1220,9 @@
 "gain": -0.06
 },
 {
-"add": "Ja'Kobe Walter",
+"add": "Jakob Poeltl",
 "team": "TOR",
-"gain": -0.3
+"gain": -0.11
 }
 ]
 }
