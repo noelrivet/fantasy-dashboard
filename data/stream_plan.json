@@ -85,13 +85,13 @@
 },
 {
 "cat": "STL",
-"now": 34,
-"plan": 45
+"now": 35,
+"plan": 46
 },
 {
 "cat": "BLK",
-"now": 75,
-"plan": 79
+"now": 74,
+"plan": 78
 },
 {
 "cat": "TO",
@@ -288,7 +288,7 @@
 ],
 [
 "STL",
--5
+-6
 ]
 ],
 "line": {
@@ -410,7 +410,7 @@
 {
 "add": "Charles Bassey",
 "team": "GSW",
-"gain": 0.16
+"gain": 0.17
 },
 {
 "add": "Ja'Kobe Walter",
@@ -775,7 +775,7 @@
 {
 "cat": "FG%",
 "now": 44,
-"plan": 47
+"plan": 48
 },
 {
 "cat": "FTM",
@@ -814,13 +814,13 @@
 },
 {
 "cat": "STL",
-"now": 34,
-"plan": 43
+"now": 35,
+"plan": 44
 },
 {
 "cat": "BLK",
-"now": 75,
-"plan": 80
+"now": 74,
+"plan": 79
 },
 {
 "cat": "TO",

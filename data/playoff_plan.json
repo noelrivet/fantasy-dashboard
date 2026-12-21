@@ -12,7 +12,7 @@
   "2027-04-01",
   "2027-04-03"
  ],
- "generated": "2026-12-21T13:24",
+ "generated": "2026-12-21T15:06",
  "deadline": "2027-03-04",
  "weeks": [
   {
@@ -743,7 +743,7 @@
    "name": "Anthony Edwards",
    "team": "MIN",
    "pos": "PG/SG",
-   "z": 10.79,
+   "z": 10.78,
    "tag": "core",
    "cells": [
     "",
@@ -808,7 +808,7 @@
    "name": "Bam Adebayo",
    "team": "MIA",
    "pos": "PF/C",
-   "z": 7.94,
+   "z": 7.96,
    "tag": "core",
    "cells": [
     "",
@@ -1003,7 +1003,7 @@
    "name": "Ausar Thompson",
    "team": "DET",
    "pos": "SG/SF/PF",
-   "z": 2.03,
+   "z": 2.02,
    "tag": "core",
    "cells": [
     "",
@@ -1068,7 +1068,7 @@
    "name": "Domantas Sabonis",
    "team": "SAC",
    "pos": "PF/C",
-   "z": 1.24,
+   "z": 1.31,
    "tag": "hold",
    "cells": [
     "",
@@ -1133,7 +1133,7 @@
    "name": "Trey Murphy III",
    "team": "BKN",
    "pos": "SG/SF",
-   "z": 1.14,
+   "z": 1.12,
    "tag": "hold",
    "cells": [
     "S",
@@ -1588,7 +1588,7 @@
    "name": "Jaren Jackson Jr.",
    "team": "UTA",
    "pos": "PF/C",
-   "z": -6.18,
+   "z": -6.17,
    "tag": "hold",
    "cells": [
     "",
@@ -2135,10 +2135,10 @@
     0,
     2
    ],
-   "gain": 11.1,
+   "gain": 11.0,
    "tq": "OKC",
    "posq": "C",
-   "zq": -1.34,
+   "zq": -1.35,
    "wq": [
     3,
     4,
@@ -2197,7 +2197,7 @@
    ],
    "zg": [
     -2.17,
-    -6.18
+    -6.17
    ],
    "tg": [
     "CHI",
@@ -2225,37 +2225,37 @@
   {
    "kind": "2for1",
    "give": [
-    "Norman Powell",
+    "Immanuel Quickley",
     "Naz Reid"
    ],
-   "get": "Damian Lillard",
-   "owner": "Luka & Bums Co.",
-   "starts": 10,
+   "get": "Ivica Zubac",
+   "owner": "Extra chromosome strength",
+   "starts": 8,
    "streams": [
     7,
-    7,
-    4
+    5,
+    3
    ],
    "dw": [
-    5,
-    3,
-    2
+    4,
+    0,
+    4
    ],
-   "gain": 12.5,
-   "tq": "POR",
-   "posq": "PG",
-   "zq": -0.63,
+   "gain": 10.2,
+   "tq": "IND",
+   "posq": "C",
+   "zq": 0.7,
    "wq": [
     4,
     3,
     4
    ],
    "zg": [
-    -2.12,
+    -0.62,
     -2.51
    ],
    "tg": [
-    "CHI",
+    "TOR",
     "CHA"
    ],
    "tags": [
@@ -2263,17 +2263,17 @@
     "trade"
    ],
    "plus": [
-    "FT%",
+    "FG%",
+    "DD",
+    "REB"
+   ],
+   "minus": [
     "AST",
     "3PM"
    ],
-   "minus": [
-    "REB",
-    "3P%"
-   ],
    "hs": null,
    "hsg": [
-    "img/5506.webp",
+    "img/6417.webp",
     "img/6253.webp"
    ]
   }
