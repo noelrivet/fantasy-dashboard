@@ -349,7 +349,7 @@ header#top{position:relative}header#top .teamname,header#top>.sub{padding-right:
 <ellipse cx="24" cy="59" rx="4.5" ry="2.2" fill="#6b4c3b"/><ellipse cx="36" cy="59" rx="4.5" ry="2.2" fill="#6b4c3b"/></g></svg></div>
     <h1 class="teamname">The Truth.</h1>
     <p class="sub" hidden><span class="updated" id="upd" data-draw="meta"></span><span data-draw="wk" hidden></span> Eurobums League · <span id="src">stats from ESPN, rosters and matchup totals from Yahoo</span> · "2 wks" = last 14 days</p>
-    <p class="lede" data-only="home"><span class="ll">Best add right now: <b data-draw="topadd">—</b></span><span class="ll">MVP on rival roster: <b data-draw="toptrade">—</b></span></p>
+    <p class="lede" data-only="home"><span class="ll">Best add right now: <b data-draw="topadd">—</b></span><span class="ll">Best trade target: <b data-draw="toptrade">—</b></span></p>
 
   </header>
   <nav class="tabs" id="tabs" aria-label="Pages">
@@ -445,7 +445,7 @@ header#top{position:relative}header#top .teamname,header#top>.sub{padding-right:
     <div class="sechead">
       <div>
         <h2>Best waiver pickups</h2>
-        <p class="sub">#1 = best add for your roster right now (players who are out aren't ranked). ✅ free agent, add today · ⏳ on waivers, claim before the date shown. 🔁 shows two drop options: the one that adds the most value and the one that keeps the most games. "Usable games" only counts nights you have an open lineup spot for him.</p>
+        <p class="sub">Ranked every hour by category wins added this week, next week and for the rest of the season. ✅ free agent, add today · ⏳ on waivers, claim before the date shown. 🔁 is the drop that costs you least.</p>
       </div>
       <div class="controls">
         <label>Sort <select class="dash-select" id="fa-sort" aria-label="Sort pickups">
@@ -576,8 +576,8 @@ header#top{position:relative}header#top .teamname,header#top>.sub{padding-right:
   <section id="trades" data-embeddable>
     <div class="sechead">
       <div>
-        <h2>Rising players on rival rosters</h2>
-        <p class="sub">Production jumped over the last 2 weeks. "Buy low" means their owner may still value them at their season numbers. 💱 is a starting offer from your cold or low-value players; your trade thread is working out full packages.</p>
+        <h2>Trades worth offering</h2>
+        <p class="sub">Offers that raise your typical week and do not hurt the other team on paper, best for you first. "Buy low" means he has been below his season form lately. 💱 is what to offer; load it in the trade tester to adjust it. Your Core players are never offered.</p>
       </div>
       <div class="controls">
         <label><input type="checkbox" id="tr-cheap"> Buy-low only</label>
@@ -640,7 +640,7 @@ window.ttHead = (url, name, small) => {
   img.className = 'head' + (small ? ' sm' : '');
   img.alt = name;
   img.loading = 'lazy';
-  if (typeof url === 'string' && (url.startsWith('img/'))) img.src = url;
+  if (typeof url === 'string' && (url.startsWith('img/') || url.startsWith('https://a.espncdn.com/'))) { img.src = url; img.onerror = () => { img.onerror = null; img.removeAttribute('src'); img.alt = ''; }; }
   return img;
 };
 window.ttHealth = { 'Healthy': ['ok', '✅ Healthy'], 'Out': ['bad', '⛔ Out'], 'Day-to-day': ['warn', '🩹 Day-to-day'], 'Recent issue': ['warn', '⚠️ Recent issue'], 'Multi-year concern': ['bad', '🗓️ Multi-year concern'], 'Missed time': ['muted', '🩹 Missed time'], 'Unknown': ['muted', '❔ Unknown'] };
@@ -720,9 +720,10 @@ dash.draw('board', (el) => {
   for (const m of d.moves) item(c, 'Add ' + m.add + ', drop ' + m.drop, m.add_status + '. This week ' + sg(m.exp_gain) + ', next week ' + sg(m.next_gain) + ', rest of season ' + sg(m.later_gain), sg(m.total_gain));
   if (!d.moves.length) item(c, 'No pickup is worth a move right now.');
   c = card('🩹 Who to drop when players return');
-  for (const k of d.crunch) item(c, k.label + ': ' + k.player + ' is due back, drop ' + k.drop, (k.cost < 0.05 ? k.drop + ' is no better than the waiver wire' : 'Costs about ' + k.cost.toFixed(1) + ' category wins') + (k.alt ? '. Next option: ' + k.alt : '') + '.');
+  for (const k of d.crunch) item(c, k.label + ': ' + k.player + (k.label === 'Now' ? ' can come off IL, drop ' : ' is due back, drop ') + k.drop, (k.cost < 0.05 ? k.drop + ' is no better than the waiver wire' : 'Costs about ' + k.cost.toFixed(1) + ' category wins') + (k.alt ? '. Next option: ' + k.alt : '') + '.');
   if (!d.crunch.length) item(c, 'Nobody has to go in the next two weeks.');
-  else item(c, '', 'Based on your roster today and ' + d.crunch[0].size + ' active spots. If a pickup already used one of these drops, go to the next option.');
+  else item(c, '', 'Assumes you made the moves above and have ' + d.crunch[0].size + ' active spots. If you skip a move, drop that move\'s player first instead.');
+  if (d.il_open && (d.stash || []).length) { const x = d.stash[0]; item(c, 'Stash on IL: ' + x.player + ' (' + x.team + ', ' + x.pos + '), due back around ' + x.back, 'You have ' + d.il_open + ' open IL spot' + (d.il_open > 1 ? 's' : '') + ', so this costs an add but no drop. Better than ' + x.beats + ' of your healthy players per game.' + (d.stash.length > 1 ? ' Also: ' + d.stash.slice(1).map((q) => q.player + ' (' + q.back + ')').join(', ') + '.' : '')); }
   c = card('📋 Lineups to set');
   for (const n of d.nights) item(c, n.label + ': ' + (n.sit.length ? 'sit ' + n.sit.join(', ') : 'start all ' + n.start.length + ' who play'), n.open ? n.open + ' of 10 spots are empty' : 'Start ' + n.start.join(', '));
   c = card('🏆 Path to the title');
@@ -743,8 +744,8 @@ dash.draw('topadd', (el) => {
 dash.draw('toptrade', (el) => {
   const d = dash.data('trade_targets');
   if (d.status !== 'ok' || !d.data.length) { el.textContent = '—'; return; }
-  const best = d.data.slice().sort((a, b) => b.trend - a.trend)[0];
-  el.textContent = best.player + ' (' + best.owner + ')';
+  const best = d.data[0];
+  el.textContent = best.player + ' for ' + best.offer;
 });
 
 dash.draw('fa-cards', (el) => {
@@ -758,7 +759,7 @@ dash.draw('fa-cards', (el) => {
   const hasPos = (r, p) => String(r.pos || '').split('/').includes(p);
   for (const sel of document.querySelectorAll('#fa-pos')) for (const o of sel.options) o.textContent = o.value ? o.value + ' (' + rows.filter((r) => hasPos(r, o.value)).length + ')' : 'All (' + rows.length + ')';
   if (st.faPos) rows = rows.filter((r) => hasPos(r, st.faPos));
-  const usable = (r) => Math.max((r.usable_change_this_week || 0) + (r.usable_change_next_week || 0), (r.games_drop_this_week || 0) + (r.games_drop_next_week || 0));
+  const usable = (r) => (r.open_games_this_week || 0) + (r.open_games_next_week || 0);
   if (st.faSort === 'trend') rows.sort((a, b) => b.trend - a.trend);
   else if (st.faSort === 'games') rows.sort((a, b) => usable(b) - usable(a) || (a.add_rank ?? 99) - (b.add_rank ?? 99));
   else rows.sort((a, b) => (a.add_rank ?? 99) - (b.add_rank ?? 99));
@@ -776,11 +777,11 @@ dash.draw('fa-cards', (el) => {
     nm.appendChild(rb);
     nm.appendChild(window.ttMark(window.ttEl('span', 'name', r.player), 'waivers', 'player', r.player));
     main.appendChild(nm);
-    main.appendChild(window.ttEl('div', 'meta', r.nba + ' · ' + r.pos + ' · ' + r.rostered + ' rostered'));
+    main.appendChild(window.ttEl('div', 'meta', r.nba + ' · ' + r.pos + (r.rostered ? ' · ' + r.rostered + ' rostered' : '')));
     const bd = window.ttEl('div', 'badges');
     const onW = /^Waivers/.test(r.availability || '');
     const wb = window.ttEl('span', 'pill ' + (onW ? 'warn' : 'ok'));
-    wb.appendChild(window.ttMark(window.ttEl('span', null, onW ? '⏳ Waivers · clears ' + r.availability.replace('Waivers ', '') : '✅ Free agent'), 'waivers', 'availability', r.player));
+    wb.appendChild(window.ttMark(window.ttEl('span', null, onW ? '⏳ Waivers · ' + r.availability.replace('Waivers ', '').replace(/[()]/g, '') : '✅ Free agent'), 'waivers', 'availability', r.player));
     bd.appendChild(wb);
     bd.appendChild(window.ttHealthPill('waivers', r));
     bd.appendChild(window.ttMark(window.ttEl('span', 'pill ' + (verdictClass[r.verdict] || 'watch'), r.verdict), 'waivers', 'verdict', r.player));
@@ -808,10 +809,10 @@ dash.draw('fa-cards', (el) => {
     const optA = window.ttEl('div', 'opt');
     optA.appendChild(window.ttEl('span', 'k', '🔁 Best for value'));
     const a1 = window.ttEl('span'); a1.appendChild(document.createTextNode('Drop ')); a1.appendChild(window.ttMark(window.ttEl('span', 'dropname', r.drop_player), 'waivers', 'drop_player', r.player)); optA.appendChild(a1);
-    optA.appendChild(window.ttEl('span', 'k', 'Usable games'));
-    const a2 = window.ttEl('span'); a2.appendChild(gchg('waivers', 'usable_change_this_week', r.player, r.usable_change_this_week)); a2.appendChild(document.createTextNode(' this week, ')); a2.appendChild(gchg('waivers', 'usable_change_next_week', r.player, r.usable_change_next_week)); a2.appendChild(document.createTextNode(' next week')); optA.appendChild(a2);
+    optA.appendChild(window.ttEl('span', 'k', 'Wins added'));
+    const a2 = window.ttEl('span', null, window.ttSigned(r.gain_this ?? 0) + ' this week, ' + window.ttSigned(r.gain_next ?? 0) + ' next week, ' + window.ttSigned(r.gain_later ?? 0) + ' later'); optA.appendChild(a2);
     optA.appendChild(window.ttEl('span', 'k', 'Value'));
-    const a3 = window.ttEl('span'); a3.appendChild(window.ttMark(window.ttEl('span', 'num up', window.ttSigned(r.fit_gain)), 'waivers', 'fit_gain', r.player)); optA.appendChild(a3);
+    const a3 = window.ttEl('span'); a3.appendChild(window.ttMark(window.ttEl('span', 'num ' + (r.fit_gain >= 0 ? 'up' : 'down'), window.ttSigned(r.fit_gain)), 'waivers', 'fit_gain', r.player)); optA.appendChild(a3);
     sw.appendChild(optA);
     if (r.games_drop && r.games_drop !== r.drop_player) {
       const optB = window.ttEl('div', 'opt');

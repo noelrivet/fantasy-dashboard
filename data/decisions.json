@@ -1,14 +1,25 @@
 {
 "crunch": [
 {
+"player": "Trey Murphy III",
+"date": "2026-12-23",
+"label": "Wed Dec 23",
+"healthy": 16,
+"size": 15,
+"drop": "Cameron Johnson",
+"cost": 0.0,
+"alt": "Jared McCain",
+"alt_cost": 0.0
+},
+{
 "player": "Anthony Edwards",
 "date": "2026-12-28",
 "label": "Mon Dec 28",
 "healthy": 17,
 "size": 15,
-"drop": "Jalen Green",
+"drop": "Jared McCain",
 "cost": 0.0,
-"alt": "Cameron Johnson",
+"alt": "Rui Hachimura",
 "alt_cost": 0.0
 },
 {
@@ -17,9 +28,9 @@
 "label": "Tue Dec 29",
 "healthy": 18,
 "size": 15,
-"drop": "Cameron Johnson",
+"drop": "Rui Hachimura",
 "cost": 0.0,
-"alt": "Jared McCain",
+"alt": "Grayson Allen",
 "alt_cost": 0.0
 }
 ],
@@ -73,17 +84,28 @@
 "open": 7
 }
 ],
+"stash": [
+{
+"player": "De'Aaron Fox",
+"team": "SAS",
+"pos": "PG",
+"back": "Jan 6",
+"value": -4.5,
+"beats": 2
+}
+],
+"il_open": 2,
 "moves": [
 {
 "plan": "Plan A: only drops untagged players",
 "step": 1,
 "add": "Grayson Allen",
 "drop": "De'Andre Hunter",
-"add_status": "Waiver claim, plays from Wed Dec 23",
-"exp_gain": 0.03,
-"next_gain": 0.11,
-"later_gain": 1.27,
-"total_gain": 1.41,
+"add_status": "Free agent, plays from Tue Dec 22",
+"exp_gain": 0.02,
+"next_gain": -0.1,
+"later_gain": 1.03,
+"total_gain": 0.95,
 "games_gain": 0.0,
 "helps": "3PM +6%, STL +7%",
 "team": "CHA",
@@ -92,46 +114,31 @@
 {
 "plan": "Plan A: only drops untagged players",
 "step": 2,
-"add": "Daniel Gafford",
+"add": "Rui Hachimura",
 "drop": "Jalen Green",
-"add_status": "Waiver claim, plays from Wed Dec 23",
-"exp_gain": -0.1,
-"next_gain": 0.0,
-"later_gain": 0.44,
-"total_gain": 0.34,
-"games_gain": -1.0,
-"helps": "FG% +10%, BLK +12%, TO +4%",
-"team": "DAL",
-"pos": "C"
-},
-{
-"plan": "Plan A: only drops untagged players",
-"step": 3,
-"add": "John Collins",
-"drop": "Cameron Johnson",
 "add_status": "Free agent, plays from Tue Dec 22",
-"exp_gain": 0.28,
-"next_gain": 0.0,
+"exp_gain": 0.1,
+"next_gain": 0.26,
 "later_gain": 0.0,
-"total_gain": 0.28,
+"total_gain": 0.36,
 "games_gain": 0.0,
-"helps": "MIN +5%, FGM +5%, 3PM +4%, PTS +5%, REB +4%, BLK +4%",
-"team": "DET",
-"pos": "PF/C"
+"helps": "REB +5%",
+"team": "DEN",
+"pos": "SF/PF"
 }
 ],
 "adds_left": 13,
 "later_weeks": 9,
-"season_exp": 8.5,
+"season_exp": 8.4,
 "league": [
 {
 "team": "LaOne Seed",
-"exp": 8.7,
+"exp": 8.9,
 "me": false
 },
 {
 "team": "The Truth.",
-"exp": 8.5,
+"exp": 8.4,
 "me": true
 },
 {
@@ -151,7 +158,7 @@
 },
 {
 "team": "Extra chromosome strength",
-"exp": 7.6,
+"exp": 7.5,
 "me": false
 },
 {
@@ -172,7 +179,7 @@
 },
 {
 "cat": "FGM",
-"p": 54
+"p": 53
 },
 {
 "cat": "FG%",
@@ -188,11 +195,11 @@
 },
 {
 "cat": "3PM",
-"p": 52
+"p": 53
 },
 {
 "cat": "3P%",
-"p": 51
+"p": 52
 },
 {
 "cat": "PTS",
@@ -200,19 +207,19 @@
 },
 {
 "cat": "REB",
-"p": 72
+"p": 69
 },
 {
 "cat": "AST",
-"p": 33
+"p": 31
 },
 {
 "cat": "STL",
-"p": 67
+"p": 65
 },
 {
 "cat": "BLK",
-"p": 41
+"p": 39
 },
 {
 "cat": "TO",
@@ -220,7 +227,7 @@
 },
 {
 "cat": "DD",
-"p": 67
+"p": 66
 },
 {
 "cat": "TD",
@@ -228,8 +235,8 @@
 }
 ],
 "odds": {
-"playoffs": 87,
-"bye": 19,
+"playoffs": 85,
+"bye": 16,
 "title": 9
 }
 }
