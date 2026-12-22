@@ -34,8 +34,8 @@
 "tier": "Fair deal",
 "offer": "AJ Dybantsa + Trey Murphy III",
 "my_gain": 1.0,
-"their_gain": 0.1,
-"note": "Worth about +1.0 category wins to you over the rest of the season and +0.1 to them. Scoring 19.5 over 2 weeks (season 22.0).",
+"their_gain": 0.0,
+"note": "Worth about +1.0 category wins to you over the rest of the season and +0.0 to them. Scoring 19.5 over 2 weeks (season 22.0).",
 "next_game": "Wed Dec 23 @ PHX",
 "games_left_week": 3,
 "games_next_week": 3
@@ -116,8 +116,8 @@
 "tier": "Fair deal",
 "offer": "Immanuel Quickley + Trey Murphy III",
 "my_gain": 0.8,
-"their_gain": 0.3,
-"note": "Worth about +0.8 category wins to you over the rest of the season and +0.3 to them. Shooting 75% lately vs 67% for the season, which tends to cool off.",
+"their_gain": 0.4,
+"note": "Worth about +0.8 category wins to you over the rest of the season and +0.4 to them. Shooting 75% lately vs 67% for the season, which tends to cool off.",
 "next_game": "Wed Dec 23 vs DEN",
 "games_left_week": 3,
 "games_next_week": 4
