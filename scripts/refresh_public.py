@@ -10,10 +10,11 @@ next-week preview and playoff odds, and patches schedule/injury fields in the pl
 Usage: python3 scripts/refresh_public.py [--fixtures DIR] [--now 2026-12-17T10:00]
 Reads/writes only files under the repo; never touches Yahoo.
 """
-import argparse, concurrent.futures as cf, datetime as dt, json, math, os, random, re, sys, urllib.request
+import argparse, collections, concurrent.futures as cf, datetime as dt, json, math, os, random, re, sys, urllib.request
 from zoneinfo import ZoneInfo
 
 import decisions as D
+from tables import Tables
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'data')
@@ -34,6 +35,8 @@ PCT_SPREAD = 1.2  # shooting percentages swing a bit more than coin-flip maths s
 # recent games (about half); per-minute production is mostly luck over two weeks, so it barely moves (about 15%).
 # scripts/backtest.py compares this with a flat blend: clearly better for players whose minutes jumped, level for the rest.
 K_MIN, K_RATE = 6.5, 35.0
+# Between near-equal swaps, drop the less valuable player: each point of value given up counts this much against the drop.
+DROP_RISK = 0.04
 ROSTER_SIZE = 15  # active roster (10 starters + 5 bench); IL is extra. state/league.json "roster_size" overrides it
 ZERO = {f: 0.0 for f in F}
 
@@ -187,7 +190,7 @@ def fetch_gamelog(fx, aid, today):
     cut = (dt.date.fromisoformat(today) - dt.timedelta(14)).isoformat()
     recent = [g for d, g in games if d >= cut]
     season, l14 = average([g for _, g in games]), average(recent) if recent else None
-    return dict(stats=forecast(season, l14, len(recent)), gp=len(games), gp14=len(recent), season=season, l14=l14)
+    return dict(stats=forecast(season, l14, len(recent)), gp=len(games), gp14=len(recent), season=season, l14=l14, last=max(d for d, _ in games))
 
 
 def fetch_box(fx, event_id):
@@ -267,7 +270,7 @@ class Model:
         ok = [n for n in names if self.P[n]['inj'] != 'O' or (self.P[n].get('ret') and ds >= self.P[n]['ret'])]
         if len(ok) <= self.size:
             return names
-        ok.sort(key=lambda n: (-self.P[n].get('guard', 0), -self.P[n]['z']))
+        ok.sort(key=lambda n: (self.P[n].get('cut', 0) > 0, -self.P[n].get('guard', 0), -self.P[n]['z']))
         cut = set(ok[self.size:])
         return [n for n in names if n not in cut]
 
@@ -525,6 +528,7 @@ def main():
             if i:
                 p['inj'] = i['code']
                 p['comment'] = i['comment']
+                p['due'] = (i.get('ret') or '')[:10] or None
                 if i['code'] == 'O':
                     r = i.get('ret')
                     p['ret'] = (r[:10] if r else None) or p.get('ret')
@@ -644,6 +648,29 @@ def main():
             costs[y] = max(0.0, -later_gain([m for m in ME if m != y]))
         return costs[y]
 
+    # --- players who have to go anyway when others return: pick the drops that cost least, and project with those,
+    #     so a pickup is never credited for a drop you would make without it
+    over = len([n for n in ME if P[n]['inj'] != 'O' or (P[n].get('ret') and P[n]['ret'] <= horizon_end)]) - M.size
+
+    def worth(roster):
+        tot = sum(q['p'] for q in ev(M.proj(roster, rem)[0], th, cu, ct)) + later_gain(roster)
+        return tot + (sum(q['p'] for q in ev(M.proj(roster, nxt_days)[0], n9, ZERO, ZERO)) if nxt_wk else 0)
+    for k in range(over):
+        gone_ = [n for n in ME if P[n].get('cut')]
+        opts = [n for n in ME if not P[n].get('cut') and P[n]['inj'] != 'O' and P[n]['guard'] < 2]
+        opts = [n for n in opts if P[n]['guard'] == 0] or opts
+        if not opts:
+            break
+        y = max(opts, key=lambda y: worth([n for n in ME if n not in gone_ and n != y]) - DROP_RISK * P[y]['z'])
+        P[y]['cut'] = k + 1
+    us, gu, pu = M.proj(ME, rem)
+    B = ev(us, th, cu, ct)
+    E = sum(r['p'] for r in B)
+    if nxt_wk:
+        u9, g9, _ = M.proj(ME, nxt_days)
+        B9 = ev(u9, n9, ZERO, ZERO)
+        preview = [dict(category=r['cat'], proj_you=r['you'], proj_opp=r['opp'], win_pct=round(100 * r['p']), projection=status(r['p'])) for r in B9]
+
     # --- move plans: each step is the add/drop worth the most over this week, next week and the rest of the season
     left = max(0, st['move_limit'] - moves_used)
     E9 = sum(q['p'] for q in B9) if B9 else 0.0
@@ -668,11 +695,12 @@ def main():
                     if B9:
                         now_['next'] = sum(q['p'] for q in ev(M.proj(r2, nxt_days, s2, g2)[0], n9, ZERO, ZERO))
                     tot = sum(now_[q] - prev[q] for q in ('this', 'next', 'later'))
-                    if best is None or tot > best[0]:
-                        best = (tot, x, y, r2, s2, g2, g, now_)
+                    rank = tot - DROP_RISK * P[y]['z']
+                    if best is None or rank > best[-1]:
+                        best = (tot, x, y, r2, s2, g2, g, now_, rank)
             if best is None or best[0] < 0.1:
                 break
-            tot, x, y, r, stt, gone, g, now_ = best
+            tot, x, y, r, stt, gone, g, now_, _ = best
             e2, pe = now_['ev'], prev['ev']
             steps.append(dict(add=x, drop=y, start=stt[x], gain=round(now_['this'] - prev['this'], 2), next=round(now_['next'] - prev['next'], 2),
                               later=round(now_['later'] - prev['later'], 2), total=round(tot, 2), games=round(g - gu, 1),
@@ -757,11 +785,16 @@ def main():
                         playing=', '.join(sorted(last_name(n) for n in pl))))
 
     # --- roster crunch: who has to go when injured players come off IL
-    healthy = [n for n in ME if P[n]['inj'] != 'O']
-    order = sorted(ME, key=lambda n: (P[n]['guard'], P[n]['z']))
+    plan_a = [m for m in moves if m['plan'] == moves[0]['plan']]
+    after = [n for n in ME if n not in {m['drop'] for m in plan_a}] + [m['add'] for m in plan_a]
+    healthy = [n for n in after if P[n]['inj'] != 'O']
+    order = sorted(after, key=lambda n: (P[n].get('cut') or 99, P[n]['guard'], P[n]['z']))
     crunch, cut = [], []
-    back = sorted([n for n in ME if P[n]['inj'] == 'O' and P[n].get('ret') and P[n]['ret'] <= horizon_end], key=lambda n: P[n]['ret'])
-    count = len(healthy)
+    in_il = set(st.get('il') or [])  # who sits in an IL slot on Yahoo, when the league refresh has read it
+    due = {n: P[n]['ret'] for n in ME if P[n]['inj'] == 'O' and P[n].get('ret') and P[n]['ret'] <= horizon_end}
+    due.update({n: max(today, P[n].get('due') or today) for n in healthy if n in in_il})  # no longer Out but not activated yet
+    back = sorted(due, key=due.get)
+    count = len([n for n in healthy if n not in in_il])
     for n in back:
         count += 1
         if count - len(cut) <= M.size:
@@ -770,7 +803,7 @@ def main():
         if not opts:
             break
         cut.append(opts[0])
-        crunch.append(dict(player=n, date=P[n]['ret'], label=label(P[n]['ret']), healthy=count, size=M.size, drop=opts[0], cost=round(cost(opts[0]), 2),
+        crunch.append(dict(player=n, date=due[n], label='Now' if due[n] <= today else label(due[n]), healthy=count, size=M.size, drop=opts[0], cost=round(cost(opts[0]), 2),
                            alt=opts[1] if len(opts) > 1 else None, alt_cost=round(cost(opts[1]), 2) if len(opts) > 1 else None))
 
     # --- alerts
@@ -941,12 +974,42 @@ def main():
         L = M.lineup(ME, ds)
         up = [n for n in M.active(ME, ds) if M.avail(n, ds, {}) > 0]
         nights.append(dict(date=ds, label=label(ds), start=L, sit=sorted([n for n in up if n not in L], key=lambda n: -P[n]['z']), open=10 - len(L)))
+    # injured free agents can go straight to an open IL spot, so stashing one costs an add but no drop
+    il_open = max(0, st.get('il_size', 5) - len([n for n in ME if n in in_il or P[n]['inj'] == 'O']))
+    stash = [dict(player=n, team=P[n]['team'], pos=P[n]['pos'], back=label(P[n]['ret'], '%b {d}'), value=round(P[n]['z'], 1), beats=drop_to)
+             for n in sorted([n for n in FA if P[n]['inj'] == 'O' and P[n].get('ret') and P[n]['ret'] <= weeks_end(st, cur_wk)], key=lambda n: -P[n]['z'])
+             for drop_to in [sum(1 for y in healthy if P[y]['z'] < P[n]['z'])] if drop_to >= 2 and P[n]['ret'] > (now.date() + dt.timedelta(3)).isoformat()][:3]
     cats_ = SEA.by_cat(me)
     save('decisions', dict(
-        crunch=crunch, nights=nights, moves=[dict(m) for m in moves if m['plan'] == moves[0]['plan']], adds_left=left, later_weeks=later,
+        crunch=crunch, nights=nights, stash=stash, il_open=il_open, moves=plan_a, adds_left=left, later_weeks=later,
         season_exp=round(sea0, 1), league=sorted([dict(team=t, exp=round(SEA.exp(t), 1), me=t == me) for t in SEA.teams], key=lambda q: -q['exp']),
         cats=[dict(cat=c, p=round(100 * v)) for (c, _), v in zip(CATS, cats_)],
         odds=dict(playoffs=round(made[me]), bye=round(sim['bye'][me]), title=round(sim['title'][me]))))
+
+    # --- pickup, roster and trade tables, rebuilt from the model
+    best_for = {}
+    for i, x in enumerate(adds):
+        for j, y in enumerate(ME):
+            if P[y]['guard'] or P[y]['inj'] == 'O':
+                continue
+            q = pairs['%d-%d' % (i, j)]
+            g = [q[k]['exp'] - weeks_out[k]['exp'] if k in weeks_out else 0.0 for k in ('this', 'next')]
+            tot = sum(g) + q['later']
+            if x not in best_for or tot - DROP_RISK * P[y]['z'] > best_for[x][0] - DROP_RISK * P[best_for[x][1]]['z']:
+                best_for[x] = (tot, y, g[0], g[1], q['later'])
+    tm_gp = collections.Counter()
+    for p in P.values():
+        if p.get('gl') and p['gl']['last'] >= (now.date() - dt.timedelta(30)).isoformat():
+            tm_gp[p['team']] = max(tm_gp[p['team']], p['gl']['gp'])
+    old = [q for t in ('waivers', 'my_roster', 'trade_targets') for q in (load(t) or [])]
+    TB = Tables(P, M, SEA, me, KEYS, lambda q: D.z_vec(q, zs, PCT), old, st.get('rostered') or {}, tm_gp)
+    if best_for:
+        waits = {x: ('Free agent, can play from %s.' if not P[x]['owner'].startswith('W') else 'On waivers, can play from %s.') % label(add_start(x)) if P[x]['inj'] != 'O'
+                 else 'Listed Out, due back around %s.' % label(P[x]['ret'], '%b {d}') for x in best_for}
+        light = {x for x in best_for if any(n['open'] and P[x]['team'] in S[n['date']] for n in nights[:1])}
+        save('waivers', TB.pickups(best_for, waits, light))
+    save('my_roster', TB.roster(cost, crunch, {n: label(d, '%b {d}') for n, d in due.items() if P[n]['inj'] == 'O'}))
+    save('trade_targets', TB.trades(later))
 
     # --- patch player tables (schedule + injury fields)
     LU = {d: M.lineup(ME, d) for d in days(max(today, cur_wk['start']), horizon_end)}
@@ -998,23 +1061,6 @@ def main():
             r['open_games_next_week'] = sum(1 for d, x in out if d > cur_wk['end'] and x.endswith('open'))
             if r['player'] in P and P[r['player']]['owner'] not in ('FA',) and not P[r['player']]['owner'].startswith('W'):
                 r['availability'] = 'Rostered'
-        # rank by what the pickup is worth with its best drop, in category wins from now to the end of the season
-        best_for = {}
-        for i, x in enumerate(adds):
-            for j, y in enumerate(ME):
-                if P[y]['guard']:
-                    continue
-                q = pairs['%d-%d' % (i, j)]
-                tot = q['later'] + sum(q[k]['exp'] - weeks_out[k]['exp'] for k in weeks_out)
-                if x not in best_for or tot > best_for[x][0]:
-                    best_for[x] = (tot, y)
-        ranked = sorted([r for r in w if r['player'] in best_for and r.get('availability') != 'Rostered'], key=lambda r: -best_for[r['player']][0])
-        if ranked:
-            for r in w:
-                r['add_rank'] = None
-            for i, r in enumerate(ranked):
-                tot, y = best_for[r['player']]
-                r.update(add_rank=i + 1, total_gain=round(tot, 2), drop_player=y, fit_gain=round(P[r['player']]['z'] - P[y]['z'], 1))
         save('waivers', w)
     for name in ('my_roster', 'trade_targets'):
         t = load(name)

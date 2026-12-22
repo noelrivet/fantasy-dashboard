@@ -1,23 +1,23 @@
 [
 {
-"level": "Plan",
-"text": "Anthony Edwards is expected back around Dec 28. You will be over 15 active players, so Jalen Green is the drop that costs least."
-},
-{
-"level": "Plan",
-"text": "Joel Embiid is expected back around Dec 29. You will be over 15 active players, so Cameron Johnson is the drop that costs least."
-},
-{
 "level": "Watch",
 "text": "Trey Murphy III is day-to-day. Check his status before his next game."
 },
 {
+"level": "Plan",
+"text": "Joel Embiid is expected back around Dec 29. You will be over 15 active players, so Rui Hachimura is the drop that costs least."
+},
+{
+"level": "Plan",
+"text": "Anthony Edwards is expected back around Dec 28. You will be over 15 active players, so Jared McCain is the drop that costs least."
+},
+{
 "level": "Gap",
 "text": "Tue Dec 22: 5 of 10 lineup spots are empty.",
-"changes": "MIN:5|FGM:4|FG%:-2|FTM:2|3PM:15|3P%:2|PTS:6|REB:-5|STL:5|BLK:-6|TO:4|DD:-2",
-"exp_gain": 0.3,
-"alt_changes": "MIN:4|FGM:4|FG%:-5|FT%:2|3PM:13|PTS:5|REB:-4|AST:2|STL:9|BLK:-6|TO:4",
-"alt_exp_gain": 0.27,
+"changes": "MIN:9|FGM:3|FG%:-2|FTM:2|3PM:17|3P%:2|PTS:7|REB:-7|STL:5|BLK:-6|TO:4|DD:-2",
+"exp_gain": 0.34,
+"alt_changes": "MIN:7|FGM:3|FG%:-5|FTM:2|FT%:2|3PM:14|PTS:6|REB:-6|STL:8|BLK:-6|TO:3",
+"alt_exp_gain": 0.31,
 "add": "Duncan Robinson (DET)",
 "drop": "Matas Buzelis",
 "drop_alt": "De'Andre Hunter",
@@ -26,14 +26,14 @@
 {
 "level": "Gap",
 "text": "Fri Dec 25: 7 of 10 lineup spots are empty.",
-"changes": "MIN:3|FGM:6|3PM:5|PTS:4|REB:5|STL:2|BLK:6|TO:-3",
-"exp_gain": 0.29,
+"changes": "MIN:-2|FGM:2|FT%:2|3PM:5|PTS:3|STL:2|BLK:6|TO:-3",
+"exp_gain": 0.15,
 "alt_changes": "",
 "alt_exp_gain": 0,
-"add": "Rui Hachimura (DEN, waiver)",
+"add": "Bones Hyland (MIN)",
 "drop": "De'Andre Hunter",
 "drop_alt": "",
-"others": "Bones Hyland (MIN), Quentin Grimes (LAL, waiver)"
+"others": "Rui Hachimura (DEN), Quentin Grimes (LAL)"
 },
 {
 "level": "Info",
