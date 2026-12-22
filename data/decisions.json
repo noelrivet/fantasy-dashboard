@@ -111,9 +111,9 @@
 "drop": "De'Andre Hunter",
 "add_status": "Free agent, plays from Tue Dec 22",
 "exp_gain": 0.02,
-"next_gain": -0.1,
+"next_gain": -0.12,
 "later_gain": 1.24,
-"total_gain": 1.16,
+"total_gain": 1.14,
 "games_gain": 0.0,
 "helps": "3PM +6%, STL +7%",
 "team": "CHA",
@@ -126,9 +126,9 @@
 "drop": "Jalen Green",
 "add_status": "Free agent, plays from Tue Dec 22",
 "exp_gain": 0.1,
-"next_gain": 0.26,
+"next_gain": 0.27,
 "later_gain": 0.0,
-"total_gain": 0.36,
+"total_gain": 0.37,
 "games_gain": 0.0,
 "helps": "REB +5%",
 "team": "DEN",
@@ -187,7 +187,7 @@
 },
 {
 "cat": "FGM",
-"p": 53
+"p": 54
 },
 {
 "cat": "FG%",
@@ -203,7 +203,7 @@
 },
 {
 "cat": "3PM",
-"p": 52
+"p": 53
 },
 {
 "cat": "3P%",
@@ -243,8 +243,8 @@
 }
 ],
 "odds": {
-"playoffs": 85,
-"bye": 16,
+"playoffs": 84,
+"bye": 15,
 "title": 9
 }
 }

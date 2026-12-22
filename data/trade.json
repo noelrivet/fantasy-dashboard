@@ -6388,7 +6388,7 @@
 "o": "Growling Carpetbaggers",
 "t": "SAS",
 "pos": "SG/SF",
-"inj": "DTD",
+"inj": "",
 "ret": null,
 "start": null,
 "s": [
@@ -6446,8 +6446,8 @@
 "o": "Growling Carpetbaggers",
 "t": "GSW",
 "pos": "PF/C",
-"inj": "DTD",
-"ret": null,
+"inj": "O",
+"ret": "2026-12-23",
 "start": null,
 "s": [
 26.588,
@@ -8189,7 +8189,7 @@
 "o": "Kobe wagyu w/ side of curry",
 "t": "SAS",
 "pos": "C",
-"inj": "DTD",
+"inj": "",
 "ret": null,
 "start": null,
 "s": [
@@ -8305,8 +8305,8 @@
 "o": "Retirement Home",
 "t": "GSW",
 "pos": "PG",
-"inj": "DTD",
-"ret": null,
+"inj": "O",
+"ret": "2026-12-23",
 "start": null,
 "s": [
 29.41,
