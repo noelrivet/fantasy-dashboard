@@ -7,7 +7,7 @@
 "availability": "Waivers (clears Dec 22)",
 "injury": "",
 "rostered": "",
-"games_next7": 0,
+"games_next7": 3,
 "fit_score": 4.1,
 "trend": null,
 "min_season": null,
@@ -38,7 +38,13 @@
 "gp_2024_25": null,
 "multi_year": false,
 "usable_change_this_week": 0,
-"usable_change_next_week": 0
+"usable_change_next_week": 0,
+"next_game": "Tue Dec 22 @ GSW",
+"games_left_week": 3,
+"games_next_week": 3,
+"game_days": "Tue 22:open|Wed 23:full|Sat 26:full|Tue 29:full|Fri 1:open|Sat 2:full",
+"open_games_this_week": 1,
+"open_games_next_week": 1
 },
 {
 "rank": 2,
@@ -48,7 +54,7 @@
 "availability": "Waivers (clears Dec 22)",
 "injury": "",
 "rostered": "",
-"games_next7": 0,
+"games_next7": 4,
 "fit_score": -1.4,
 "trend": null,
 "min_season": null,
@@ -79,7 +85,13 @@
 "gp_2024_25": null,
 "multi_year": false,
 "usable_change_this_week": 0,
-"usable_change_next_week": 0
+"usable_change_next_week": 0,
+"next_game": "Wed Dec 23 vs CHA",
+"games_left_week": 3,
+"games_next_week": 4,
+"game_days": "Wed 23:full|Sat 26:full|Sun 27:full|Tue 29:full|Thu 31:full|Fri 1:open|Sun 3:full",
+"open_games_this_week": 0,
+"open_games_next_week": 1
 },
 {
 "rank": 3,
@@ -89,7 +101,7 @@
 "availability": "Free agent",
 "injury": "",
 "rostered": "",
-"games_next7": 0,
+"games_next7": 4,
 "fit_score": -2.43,
 "trend": null,
 "min_season": null,
@@ -120,7 +132,13 @@
 "gp_2024_25": null,
 "multi_year": false,
 "usable_change_this_week": 0,
-"usable_change_next_week": 0
+"usable_change_next_week": 0,
+"next_game": "Tue Dec 22 @ OKC",
+"games_left_week": 4,
+"games_next_week": 3,
+"game_days": "Tue 22:open|Wed 23:full|Sat 26:full|Sun 27:full|Wed 30:open|Fri 1:open|Sun 3:full",
+"open_games_this_week": 1,
+"open_games_next_week": 2
 },
 {
 "rank": 4,
@@ -130,7 +148,7 @@
 "availability": "Waivers (clears Dec 22)",
 "injury": "",
 "rostered": "",
-"games_next7": 0,
+"games_next7": 4,
 "fit_score": -2.35,
 "trend": null,
 "min_season": null,
@@ -161,7 +179,13 @@
 "gp_2024_25": null,
 "multi_year": false,
 "usable_change_this_week": 0,
-"usable_change_next_week": 0
+"usable_change_next_week": 0,
+"next_game": "Wed Dec 23 @ LAL",
+"games_left_week": 3,
+"games_next_week": 4,
+"game_days": "Wed 23:full|Fri 25:open|Sun 27:full|Mon 28:open|Thu 31:full|Sat 2:full|Sun 3:full",
+"open_games_this_week": 1,
+"open_games_next_week": 1
 },
 {
 "rank": 5,
@@ -171,7 +195,7 @@
 "availability": "Free agent",
 "injury": "O",
 "rostered": "",
-"games_next7": 0,
+"games_next7": 3,
 "fit_score": -0.67,
 "trend": null,
 "min_season": null,
@@ -202,7 +226,13 @@
 "gp_2024_25": null,
 "multi_year": false,
 "usable_change_this_week": 0,
-"usable_change_next_week": 0
+"usable_change_next_week": 0,
+"next_game": "Wed Dec 23 vs IND",
+"games_left_week": 2,
+"games_next_week": 4,
+"game_days": "Wed 23:full|Sat 26:full|Mon 28:open|Wed 30:open|Thu 31:full|Sat 2:full",
+"open_games_this_week": 0,
+"open_games_next_week": 2
 },
 {
 "rank": 6,
@@ -212,7 +242,7 @@
 "availability": "Free agent",
 "injury": "O",
 "rostered": "",
-"games_next7": 0,
+"games_next7": 4,
 "fit_score": -0.7,
 "trend": null,
 "min_season": null,
@@ -243,7 +273,13 @@
 "gp_2024_25": null,
 "multi_year": false,
 "usable_change_this_week": 0,
-"usable_change_next_week": 0
+"usable_change_next_week": 0,
+"next_game": "Wed Dec 23 @ MIL",
+"games_left_week": 3,
+"games_next_week": 4,
+"game_days": "Wed 23:full|Fri 25:open|Sun 27:full|Mon 28:open|Thu 31:full|Sat 2:full|Sun 3:full",
+"open_games_this_week": 1,
+"open_games_next_week": 1
 },
 {
 "rank": 7,
@@ -253,7 +289,7 @@
 "availability": "Free agent",
 "injury": "",
 "rostered": "",
-"games_next7": 0,
+"games_next7": 4,
 "fit_score": -3.27,
 "trend": null,
 "min_season": null,
@@ -284,7 +320,13 @@
 "gp_2024_25": null,
 "multi_year": false,
 "usable_change_this_week": 0,
-"usable_change_next_week": 0
+"usable_change_next_week": 0,
+"next_game": "Wed Dec 23 vs SAS",
+"games_left_week": 3,
+"games_next_week": 3,
+"game_days": "Wed 23:full|Sat 26:full|Sun 27:full|Tue 29:full|Thu 31:full|Sat 2:full",
+"open_games_this_week": 0,
+"open_games_next_week": 0
 },
 {
 "rank": 8,
@@ -294,7 +336,7 @@
 "availability": "Free agent",
 "injury": "",
 "rostered": "",
-"games_next7": 0,
+"games_next7": 4,
 "fit_score": -11.37,
 "trend": null,
 "min_season": 20.3,
@@ -325,7 +367,13 @@
 "gp_2024_25": null,
 "multi_year": false,
 "usable_change_this_week": 0,
-"usable_change_next_week": 0
+"usable_change_next_week": 0,
+"next_game": "Tue Dec 22 vs DET",
+"games_left_week": 4,
+"games_next_week": 4,
+"game_days": "Tue 22:open|Wed 23:full|Fri 25:open|Sun 27:full|Tue 29:full|Thu 31:full|Sat 2:full|Sun 3:full",
+"open_games_this_week": 2,
+"open_games_next_week": 0
 },
 {
 "rank": 9,
@@ -335,7 +383,7 @@
 "availability": "Waivers (clears Dec 22)",
 "injury": "",
 "rostered": "",
-"games_next7": 0,
+"games_next7": 4,
 "fit_score": -3.82,
 "trend": null,
 "min_season": null,
@@ -366,7 +414,13 @@
 "gp_2024_25": null,
 "multi_year": false,
 "usable_change_this_week": 0,
-"usable_change_next_week": 0
+"usable_change_next_week": 0,
+"next_game": "Wed Dec 23 vs DEN",
+"games_left_week": 3,
+"games_next_week": 4,
+"game_days": "Wed 23:full|Fri 25:open|Sun 27:full|Tue 29:full|Thu 31:full|Sat 2:full|Sun 3:full",
+"open_games_this_week": 1,
+"open_games_next_week": 0
 },
 {
 "rank": 10,
@@ -376,7 +430,7 @@
 "availability": "Free agent",
 "injury": "",
 "rostered": "",
-"games_next7": 0,
+"games_next7": 4,
 "fit_score": -7.01,
 "trend": null,
 "min_season": null,
@@ -407,6 +461,12 @@
 "gp_2024_25": null,
 "multi_year": false,
 "usable_change_this_week": 0,
-"usable_change_next_week": 0
+"usable_change_next_week": 0,
+"next_game": "Tue Dec 22 @ OKC",
+"games_left_week": 4,
+"games_next_week": 3,
+"game_days": "Tue 22:open|Wed 23:full|Sat 26:full|Sun 27:full|Wed 30:open|Fri 1:open|Sun 3:full",
+"open_games_this_week": 1,
+"open_games_next_week": 2
 }
 ]

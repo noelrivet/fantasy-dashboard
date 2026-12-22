@@ -30,11 +30,11 @@
 "Cameron Johnson",
 "De'Andre Hunter"
 ],
-"base_exp": 8.82,
+"base_exp": 8.78,
 "plan_exp": 9.6,
 "base_games": 47.0,
 "plan_games": 50.0,
-"adds": 3,
+"adds": 4,
 "swing": [
 "FGM",
 "FG%",
@@ -57,7 +57,7 @@
 },
 {
 "cat": "FGM",
-"now": 50,
+"now": 49,
 "plan": 66
 },
 {
@@ -68,11 +68,11 @@
 {
 "cat": "FTM",
 "now": 72,
-"plan": 83
+"plan": 82
 },
 {
 "cat": "FT%",
-"now": 52,
+"now": 53,
 "plan": 53
 },
 {
@@ -87,13 +87,13 @@
 },
 {
 "cat": "PTS",
-"now": 57,
+"now": 56,
 "plan": 77
 },
 {
 "cat": "REB",
-"now": 89,
-"plan": 92
+"now": 88,
+"plan": 93
 },
 {
 "cat": "AST",
@@ -103,21 +103,21 @@
 {
 "cat": "STL",
 "now": 46,
-"plan": 54
+"plan": 53
 },
 {
 "cat": "BLK",
-"now": 72,
-"plan": 73
+"now": 70,
+"plan": 72
 },
 {
 "cat": "TO",
-"now": 59,
+"now": 60,
 "plan": 51
 },
 {
 "cat": "DD",
-"now": 68,
+"now": 67,
 "plan": 68
 },
 {
@@ -240,7 +240,7 @@
 {
 "add": "Duncan Robinson",
 "team": "DET",
-"gain": 0.31
+"gain": 0.32
 },
 {
 "add": "John Collins",
@@ -468,6 +468,55 @@
 "gain": 0.16
 }
 ]
+},
+{
+"add": "Rui Hachimura",
+"team": "DEN",
+"pos": "SF/PF",
+"opp_tonight": "@ GSW",
+"waiver": true,
+"clears": "Dec 22",
+"games_left": 2,
+"drop": "Bennett Stirtz",
+"drop_is_streamer": true,
+"drop_loses": [
+"Fri",
+"Sun"
+],
+"fills": false,
+"gain": 0.03,
+"games_added": 0.0,
+"helps": [
+[
+"REB",
+2
+]
+],
+"hurts": [],
+"line": {
+"pts": 12.5,
+"reb": 6.9,
+"ast": 0.9,
+"st": 0.7,
+"blk": 0.3,
+"tpm": 2.1,
+"ftm": 1.1,
+"dd": 0.17,
+"fg": 0.44,
+"tp": 0.416
+},
+"alts": [
+{
+"add": "Baylor Scheierman",
+"team": "BOS",
+"gain": 0.01
+},
+{
+"add": "Jake LaRavia",
+"team": "LAL",
+"gain": -0.01
+}
+]
 }
 ],
 "note": "",
@@ -547,8 +596,8 @@
 "De'Andre Hunter",
 "Jaren Jackson Jr."
 ],
-"base_exp": 8.82,
-"plan_exp": 9.78,
+"base_exp": 8.78,
+"plan_exp": 9.75,
 "base_games": 47.0,
 "plan_games": 51.0,
 "adds": 4,
@@ -574,8 +623,8 @@
 },
 {
 "cat": "FGM",
-"now": 50,
-"plan": 70
+"now": 49,
+"plan": 69
 },
 {
 "cat": "FG%",
@@ -585,12 +634,12 @@
 {
 "cat": "FTM",
 "now": 72,
-"plan": 82
+"plan": 81
 },
 {
 "cat": "FT%",
-"now": 52,
-"plan": 53
+"now": 53,
+"plan": 54
 },
 {
 "cat": "3PM",
@@ -604,13 +653,13 @@
 },
 {
 "cat": "PTS",
-"now": 57,
-"plan": 81
+"now": 56,
+"plan": 80
 },
 {
 "cat": "REB",
-"now": 89,
-"plan": 95
+"now": 88,
+"plan": 94
 },
 {
 "cat": "AST",
@@ -620,22 +669,22 @@
 {
 "cat": "STL",
 "now": 46,
-"plan": 51
+"plan": 52
 },
 {
 "cat": "BLK",
-"now": 72,
-"plan": 75
+"now": 70,
+"plan": 74
 },
 {
 "cat": "TO",
-"now": 59,
-"plan": 48
+"now": 60,
+"plan": 49
 },
 {
 "cat": "DD",
-"now": 68,
-"plan": 69
+"now": 67,
+"plan": 68
 },
 {
 "cat": "TD",
@@ -757,7 +806,7 @@
 {
 "add": "Duncan Robinson",
 "team": "DET",
-"gain": 0.31
+"gain": 0.32
 },
 {
 "add": "John Collins",
@@ -782,7 +831,7 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.21,
+"gain": 0.22,
 "games_added": 1.0,
 "helps": [
 [
@@ -1006,7 +1055,7 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.24,
+"gain": 0.25,
 "games_added": 1.0,
 "helps": [
 [

@@ -1,15 +1,15 @@
 [
 {
 "category": "MIN",
-"proj_you": 1851.6,
-"proj_opp": 1565.5,
+"proj_you": 1848.8,
+"proj_opp": 1567.8,
 "win_pct": 100,
 "projection": "Likely win"
 },
 {
 "category": "FGM",
-"proj_you": 372.0,
-"proj_opp": 296.7,
+"proj_you": 371.3,
+"proj_opp": 296.5,
 "win_pct": 99,
 "projection": "Likely win"
 },
@@ -22,84 +22,84 @@
 },
 {
 "category": "FTM",
-"proj_you": 206.7,
-"proj_opp": 167.3,
-"win_pct": 95,
+"proj_you": 206.3,
+"proj_opp": 164.9,
+"win_pct": 96,
 "projection": "Likely win"
 },
 {
 "category": "FT%",
 "proj_you": 0.813,
-"proj_opp": 0.823,
-"win_pct": 43,
-"projection": "Lean loss"
+"proj_opp": 0.819,
+"win_pct": 46,
+"projection": "Toss-up"
 },
 {
 "category": "3PM",
 "proj_you": 120.6,
 "proj_opp": 92.4,
-"win_pct": 96,
+"win_pct": 95,
 "projection": "Likely win"
 },
 {
 "category": "3P%",
 "proj_you": 0.371,
-"proj_opp": 0.358,
-"win_pct": 58,
+"proj_opp": 0.356,
+"win_pct": 59,
 "projection": "Lean win"
 },
 {
 "category": "PTS",
-"proj_you": 1071.2,
-"proj_opp": 853.0,
+"proj_you": 1069.5,
+"proj_opp": 850.3,
 "win_pct": 100,
 "projection": "Likely win"
 },
 {
 "category": "REB",
-"proj_you": 345.2,
-"proj_opp": 326.0,
-"win_pct": 70,
+"proj_you": 343.6,
+"proj_opp": 326.3,
+"win_pct": 68,
 "projection": "Lean win"
 },
 {
 "category": "AST",
-"proj_you": 207.8,
-"proj_opp": 203.6,
-"win_pct": 57,
+"proj_you": 207.7,
+"proj_opp": 204.5,
+"win_pct": 55,
 "projection": "Lean win"
 },
 {
 "category": "STL",
-"proj_you": 66.0,
-"proj_opp": 47.9,
-"win_pct": 94,
+"proj_you": 66.2,
+"proj_opp": 47.0,
+"win_pct": 95,
 "projection": "Likely win"
 },
 {
 "category": "BLK",
-"proj_you": 34.7,
-"proj_opp": 47.6,
-"win_pct": 10,
+"proj_you": 34.4,
+"proj_opp": 47.5,
+"win_pct": 9,
 "projection": "Likely loss"
 },
 {
 "category": "TO",
-"proj_you": 132.3,
-"proj_opp": 118.5,
-"win_pct": 22,
+"proj_you": 131.6,
+"proj_opp": 119.8,
+"win_pct": 26,
 "projection": "Likely loss"
 },
 {
 "category": "DD",
-"proj_you": 12.0,
-"proj_opp": 12.3,
-"win_pct": 48,
+"proj_you": 11.7,
+"proj_opp": 12.1,
+"win_pct": 47,
 "projection": "Toss-up"
 },
 {
 "category": "TD",
-"proj_you": 0.8,
+"proj_you": 0.7,
 "proj_opp": 0.4,
 "win_pct": 62,
 "projection": "Lean win"

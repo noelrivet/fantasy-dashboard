@@ -5,7 +5,7 @@
 "add": "Bennett Stirtz",
 "drop": "Jalen Green",
 "add_status": "Free agent, plays from Tue Dec 22",
-"exp_gain": 0.27,
+"exp_gain": 0.28,
 "games_gain": 1.0,
 "helps": "3PM +9%, 3P% +4%, BLK +4%",
 "team": "OKC",
@@ -19,7 +19,7 @@
 "add_status": "Free agent, plays from Tue Dec 22",
 "exp_gain": 0.23,
 "games_gain": 2.0,
-"helps": "FGM +4%, 3PM +8%, PTS +5%",
+"helps": "FGM +4%, 3PM +8%, PTS +5%, REB +3%",
 "team": "DET",
 "pos": "PF/C"
 },
