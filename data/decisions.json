@@ -59,8 +59,8 @@
 "Trey Murphy III",
 "Domantas Sabonis",
 "Immanuel Quickley",
-"Naz Reid",
 "Norman Powell",
+"Naz Reid",
 "De'Andre Hunter"
 ],
 "sit": [
@@ -89,31 +89,31 @@
 "plan": "Plan A: only drops untagged players",
 "step": 1,
 "add": "Grayson Allen",
-"drop": "Jalen Green",
+"drop": "De'Andre Hunter",
 "add_status": "Waiver claim, plays from Wed Dec 23",
-"exp_gain": -0.14,
-"next_gain": 0.11,
-"later_gain": 1.11,
-"total_gain": 1.08,
-"games_gain": -1.0,
-"helps": "3P% +3%",
+"exp_gain": 0.06,
+"next_gain": 0.12,
+"later_gain": 1.13,
+"total_gain": 1.3,
+"games_gain": 0.0,
+"helps": "FT% +3%, 3PM +5%, STL +7%",
 "team": "CHA",
 "pos": "SG/SF"
 },
 {
 "plan": "Plan A: only drops untagged players",
 "step": 2,
-"add": "Quentin Grimes",
-"drop": "De'Andre Hunter",
+"add": "Rui Hachimura",
+"drop": "Jalen Green",
 "add_status": "Waiver claim, plays from Wed Dec 23",
-"exp_gain": 0.28,
-"next_gain": 0.0,
-"later_gain": 0.2,
-"total_gain": 0.48,
+"exp_gain": 0.07,
+"next_gain": 0.26,
+"later_gain": 0.0,
+"total_gain": 0.34,
 "games_gain": 0.0,
-"helps": "MIN +5%, FGM +4%, FTM +5%, 3PM +4%, PTS +5%, STL +3%",
-"team": "LAL",
-"pos": "SG/SF"
+"helps": "REB +5%",
+"team": "DEN",
+"pos": "SF/PF"
 },
 {
 "plan": "Plan A: only drops untagged players",
@@ -133,7 +133,7 @@
 ],
 "adds_left": 13,
 "later_weeks": 9,
-"season_exp": 8.5,
+"season_exp": 8.6,
 "league": [
 {
 "team": "LaOne Seed",
@@ -142,17 +142,17 @@
 },
 {
 "team": "The Truth.",
-"exp": 8.5,
+"exp": 8.6,
 "me": true
 },
 {
-"team": "Retirement Home",
-"exp": 8.3,
+"team": "Kobe wagyu w/ side of curry",
+"exp": 8.2,
 "me": false
 },
 {
-"team": "Kobe wagyu w/ side of curry",
-"exp": 8.0,
+"team": "Retirement Home",
+"exp": 8.2,
 "me": false
 },
 {
@@ -172,30 +172,30 @@
 },
 {
 "team": "Growling Carpetbaggers",
-"exp": 6.1,
+"exp": 6.0,
 "me": false
 }
 ],
 "cats": [
 {
 "cat": "MIN",
-"p": 69
+"p": 70
 },
 {
 "cat": "FGM",
-"p": 58
+"p": 59
 },
 {
 "cat": "FG%",
-"p": 31
+"p": 32
 },
 {
 "cat": "FTM",
-"p": 72
+"p": 75
 },
 {
 "cat": "FT%",
-"p": 51
+"p": 50
 },
 {
 "cat": "3PM",
@@ -207,27 +207,27 @@
 },
 {
 "cat": "PTS",
-"p": 62
+"p": 64
 },
 {
 "cat": "REB",
-"p": 80
+"p": 82
 },
 {
 "cat": "AST",
-"p": 35
+"p": 37
 },
 {
 "cat": "STL",
-"p": 72
+"p": 71
 },
 {
 "cat": "BLK",
-"p": 39
+"p": 40
 },
 {
 "cat": "TO",
-"p": 36
+"p": 35
 },
 {
 "cat": "DD",
@@ -235,12 +235,12 @@
 },
 {
 "cat": "TD",
-"p": 63
+"p": 64
 }
 ],
 "odds": {
 "playoffs": 85,
-"bye": 17,
-"title": 9
+"bye": 18,
+"title": 10
 }
 }

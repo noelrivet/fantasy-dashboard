@@ -16,7 +16,7 @@
 "text": "Tue Dec 22: 5 of 10 lineup spots are empty.",
 "changes": "MIN:2|FG%:-3|FT%:3|3PM:12|PTS:2|REB:-7|STL:2|BLK:-9|TO:6",
 "exp_gain": 0.09,
-"alt_changes": "FGM:-2|FG%:-4|FT%:4|3PM:9|REB:-9|STL:6|BLK:-7|TO:6",
+"alt_changes": "FGM:-2|FG%:-3|FT%:4|3PM:9|REB:-9|STL:6|BLK:-7|TO:6",
 "alt_exp_gain": 0.02,
 "add": "Duncan Robinson (DET)",
 "drop": "Jaren Jackson Jr.",
@@ -33,7 +33,7 @@
 "add": "Quentin Grimes (LAL, waiver)",
 "drop": "Jaren Jackson Jr.",
 "drop_alt": "De'Andre Hunter",
-"others": "Rui Hachimura (DEN, waiver), Derrick Jones Jr. (DEN, waiver)"
+"others": "Rui Hachimura (DEN, waiver), Tobias Harris (SAS)"
 },
 {
 "level": "Info",

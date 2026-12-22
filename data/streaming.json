@@ -50,7 +50,7 @@
 "nba_games": 5,
 "your_starters": 3,
 "open_slots": 7,
-"best_streamers": "Quentin Grimes (LAL, waiver), Rui Hachimura (DEN, waiver), Derrick Jones Jr. (DEN, waiver)",
+"best_streamers": "Quentin Grimes (LAL, waiver), Rui Hachimura (DEN, waiver), Tobias Harris (SAS)",
 "verdict": "Stream",
 "best_drop": "Jaren Jackson Jr.",
 "drop_note": "or De'Andre Hunter to keep your tagged players",
@@ -132,11 +132,11 @@
 "nba_games": 6,
 "your_starters": 7,
 "open_slots": 3,
-"best_streamers": "Duncan Robinson (DET), Daniel Gafford (DAL, waiver), Isaiah Joe (DET)",
+"best_streamers": "Daniel Gafford (DAL, waiver), Duncan Robinson (DET), Isaiah Joe (DET)",
 "verdict": "Stream",
 "best_drop": "Matas Buzelis",
 "drop_note": "or De'Andre Hunter to keep your tagged players",
-"add": "Duncan Robinson"
+"add": "Daniel Gafford"
 },
 {
 "date": "2027-01-02",

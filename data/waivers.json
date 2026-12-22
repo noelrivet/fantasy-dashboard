@@ -25,7 +25,7 @@
 "hurts": "MIN, FT%, AST",
 "verdict": "Claim",
 "note": "Best player available by a wide margin (rank ~27 of 224 on recent form). Big minutes in Dallas: FG%, blocks, rebounds and steals. Waiver clears Dec 22. Doesn't help much this week (Wed and Sat are already full) but he's a keeper.",
-"add_rank": 10,
+"add_rank": 9,
 "drop_player": "De'Andre Hunter",
 "fit_gain": 0.4,
 "headshot": "",
@@ -45,7 +45,7 @@
 "game_days": "Tue 22:open|Wed 23:full|Sat 26:full|Tue 29:full|Fri 1:open|Sat 2:full",
 "open_games_this_week": 1,
 "open_games_next_week": 1,
-"total_gain": -0.27
+"total_gain": -0.06
 },
 {
 "rank": 2,
@@ -73,7 +73,7 @@
 "hurts": "FTM, STL, AST",
 "verdict": "Claim",
 "note": "Threes at a good percentage with few turnovers. Clears Dec 22. A straight upgrade on Cameron Johnson.",
-"add_rank": 9,
+"add_rank": 10,
 "drop_player": "De'Andre Hunter",
 "fit_gain": -1.6,
 "headshot": "",
@@ -93,7 +93,7 @@
 "game_days": "Wed 23:full|Sat 26:full|Sun 27:full|Tue 29:full|Thu 31:open|Fri 1:open|Sun 3:open",
 "open_games_this_week": 0,
 "open_games_next_week": 3,
-"total_gain": -0.07
+"total_gain": -0.08
 },
 {
 "rank": 3,
@@ -189,7 +189,7 @@
 "game_days": "Wed 23:full|Fri 25:open|Sun 27:full|Mon 28:open|Thu 31:open|Sat 2:full|Sun 3:open",
 "open_games_this_week": 1,
 "open_games_next_week": 3,
-"total_gain": 0.62
+"total_gain": 0.61
 },
 {
 "rank": 5,
@@ -285,7 +285,7 @@
 "game_days": "Wed 23:full|Fri 25:open|Sun 27:full|Mon 28:open|Thu 31:open|Sat 2:full|Sun 3:open",
 "open_games_this_week": 1,
 "open_games_next_week": 3,
-"total_gain": 0.54
+"total_gain": 0.53
 },
 {
 "rank": 7,
@@ -315,7 +315,7 @@
 "note": "Threes and double-doubles in short minutes for Brooklyn.",
 "add_rank": 8,
 "drop_player": "De'Andre Hunter",
-"fit_gain": -2.7,
+"fit_gain": -2.8,
 "headshot": "",
 "injury_flag": "Healthy",
 "injury_summary": "",
@@ -381,7 +381,7 @@
 "game_days": "Tue 22:open|Wed 23:full|Fri 25:open|Sun 27:full|Tue 29:open|Thu 31:open|Sat 2:full|Sun 3:open",
 "open_games_this_week": 2,
 "open_games_next_week": 3,
-"total_gain": 0.81
+"total_gain": 0.62
 },
 {
 "rank": 9,
@@ -429,7 +429,7 @@
 "game_days": "Wed 23:full|Fri 25:open|Sun 27:full|Tue 29:full|Thu 31:open|Sat 2:full|Sun 3:open",
 "open_games_this_week": 1,
 "open_games_next_week": 2,
-"total_gain": 0.82
+"total_gain": 1.13
 },
 {
 "rank": 10,
