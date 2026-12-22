@@ -18,7 +18,7 @@
 "playoff_odds": 93,
 "title_odds": 11,
 "bye_odds": 30,
-"avg_finish": 3.8,
+"avg_finish": 3.7,
 "you": ""
 },
 {
@@ -26,10 +26,10 @@
 "team": "Luka & Bums Co.",
 "record": "57-53-10",
 "pct": 0.517,
-"playoff_odds": 80,
-"title_odds": 7,
-"bye_odds": 12,
-"avg_finish": 4.8,
+"playoff_odds": 74,
+"title_odds": 6,
+"bye_odds": 8,
+"avg_finish": 5.1,
 "you": ""
 },
 {
@@ -37,10 +37,10 @@
 "team": "Retirement Home",
 "record": "57-58-5",
 "pct": 0.496,
-"playoff_odds": 87,
+"playoff_odds": 86,
 "title_odds": 8,
-"bye_odds": 19,
-"avg_finish": 4.3,
+"bye_odds": 17,
+"avg_finish": 4.4,
 "you": ""
 },
 {
@@ -48,10 +48,10 @@
 "team": "Kobe wagyu w/ side of curry",
 "record": "56-57-7",
 "pct": 0.496,
-"playoff_odds": 86,
+"playoff_odds": 88,
 "title_odds": 8,
-"bye_odds": 16,
-"avg_finish": 4.4,
+"bye_odds": 18,
+"avg_finish": 4.3,
 "you": ""
 },
 {
@@ -59,7 +59,7 @@
 "team": "Panathinaikos B.C.",
 "record": "56-58-6",
 "pct": 0.492,
-"playoff_odds": 70,
+"playoff_odds": 72,
 "title_odds": 4,
 "bye_odds": 8,
 "avg_finish": 5.2,
@@ -70,10 +70,10 @@
 "team": "The Truth.",
 "record": "56-62-2",
 "pct": 0.475,
-"playoff_odds": 84,
-"title_odds": 9,
-"bye_odds": 16,
-"avg_finish": 4.5,
+"playoff_odds": 87,
+"title_odds": 10,
+"bye_odds": 19,
+"avg_finish": 4.3,
 "you": "Yes"
 },
 {

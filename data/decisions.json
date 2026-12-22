@@ -91,12 +91,12 @@
 "add": "Grayson Allen",
 "drop": "De'Andre Hunter",
 "add_status": "Waiver claim, plays from Wed Dec 23",
-"exp_gain": 0.05,
+"exp_gain": 0.03,
 "next_gain": 0.11,
-"later_gain": 1.11,
-"total_gain": 1.27,
+"later_gain": 1.14,
+"total_gain": 1.28,
 "games_gain": 0.0,
-"helps": "FT% +3%, 3PM +5%, STL +6%",
+"helps": "3PM +5%, STL +7%",
 "team": "CHA",
 "pos": "SG/SF"
 },
@@ -107,11 +107,11 @@
 "drop": "Jalen Green",
 "add_status": "Waiver claim, plays from Wed Dec 23",
 "exp_gain": 0.08,
-"next_gain": 0.26,
+"next_gain": 0.27,
 "later_gain": 0.0,
 "total_gain": 0.34,
 "games_gain": 0.0,
-"helps": "REB +5%",
+"helps": "REB +4%",
 "team": "DEN",
 "pos": "SF/PF"
 },
@@ -121,12 +121,12 @@
 "add": "John Collins",
 "drop": "Cameron Johnson",
 "add_status": "Free agent, plays from Tue Dec 22",
-"exp_gain": 0.26,
+"exp_gain": 0.24,
 "next_gain": 0.0,
 "later_gain": 0.0,
-"total_gain": 0.26,
+"total_gain": 0.24,
 "games_gain": 1.0,
-"helps": "MIN +4%, FGM +4%, 3PM +3%, PTS +4%, REB +4%, BLK +4%",
+"helps": "MIN +4%, FGM +5%, 3PM +3%, PTS +4%, BLK +4%",
 "team": "DET",
 "pos": "PF/C"
 }
@@ -152,7 +152,7 @@
 },
 {
 "team": "Retirement Home",
-"exp": 8.1,
+"exp": 8.0,
 "me": false
 },
 {
@@ -179,7 +179,7 @@
 "cats": [
 {
 "cat": "MIN",
-"p": 66
+"p": 67
 },
 {
 "cat": "FGM",
@@ -195,7 +195,7 @@
 },
 {
 "cat": "FT%",
-"p": 54
+"p": 53
 },
 {
 "cat": "3PM",
@@ -203,7 +203,7 @@
 },
 {
 "cat": "3P%",
-"p": 47
+"p": 48
 },
 {
 "cat": "PTS",
@@ -215,11 +215,11 @@
 },
 {
 "cat": "AST",
-"p": 35
+"p": 34
 },
 {
 "cat": "STL",
-"p": 63
+"p": 65
 },
 {
 "cat": "BLK",
@@ -231,7 +231,7 @@
 },
 {
 "cat": "DD",
-"p": 69
+"p": 70
 },
 {
 "cat": "TD",
@@ -239,8 +239,8 @@
 }
 ],
 "odds": {
-"playoffs": 84,
-"bye": 16,
-"title": 9
+"playoffs": 87,
+"bye": 19,
+"title": 10
 }
 }

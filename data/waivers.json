@@ -45,7 +45,7 @@
 "game_days": "Tue 22:open|Wed 23:full|Sat 26:full|Tue 29:full|Fri 1:open|Sat 2:full",
 "open_games_this_week": 1,
 "open_games_next_week": 1,
-"total_gain": 0.05
+"total_gain": 0.13
 },
 {
 "rank": 2,
@@ -141,7 +141,7 @@
 "game_days": "Tue 22:open|Wed 23:full|Sat 26:full|Sun 27:full|Wed 30:open|Fri 1:open|Sun 3:open",
 "open_games_this_week": 1,
 "open_games_next_week": 3,
-"total_gain": 0.34
+"total_gain": 0.29
 },
 {
 "rank": 4,
@@ -169,9 +169,9 @@
 "hurts": "AST, MIN, FTM",
 "verdict": "Watch",
 "note": "Your Dec 18 add, now on waivers (clears Dec 22). FG%, 3P% and steals, little volume.",
-"add_rank": 3,
+"add_rank": 2,
 "drop_player": "De'Andre Hunter",
-"fit_gain": -3.3,
+"fit_gain": -3.2,
 "headshot": "",
 "injury_flag": "Healthy",
 "injury_summary": "",
@@ -189,7 +189,7 @@
 "game_days": "Wed 23:full|Fri 25:open|Sun 27:full|Mon 28:open|Thu 31:open|Sat 2:full|Sun 3:open",
 "open_games_this_week": 1,
 "open_games_next_week": 3,
-"total_gain": 0.66
+"total_gain": 0.68
 },
 {
 "rank": 5,
@@ -217,7 +217,7 @@
 "hurts": "STL, BLK, AST",
 "verdict": "Stash",
 "note": "Scoring and efficient shooting when healthy, but listed out. Only worth it if you have a spare IL spot.",
-"add_rank": 7,
+"add_rank": 5,
 "drop_player": "De'Andre Hunter",
 "fit_gain": -0.6,
 "headshot": "",
@@ -237,7 +237,7 @@
 "game_days": "Wed 23:full|Sat 26:full|Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:full",
 "open_games_this_week": 0,
 "open_games_next_week": 3,
-"total_gain": 0.28
+"total_gain": 0.48
 },
 {
 "rank": 6,
@@ -265,7 +265,7 @@
 "hurts": "MIN, FTM, REB",
 "verdict": "Stash",
 "note": "Hot shooting before getting hurt. Listed out.",
-"add_rank": 4,
+"add_rank": 3,
 "drop_player": "De'Andre Hunter",
 "fit_gain": -1.0,
 "headshot": "",
@@ -285,7 +285,7 @@
 "game_days": "Wed 23:full|Fri 25:open|Sun 27:full|Mon 28:open|Thu 31:open|Sat 2:full|Sun 3:open",
 "open_games_this_week": 1,
 "open_games_next_week": 3,
-"total_gain": 0.58
+"total_gain": 0.56
 },
 {
 "rank": 7,
@@ -333,7 +333,7 @@
 "game_days": "Wed 23:full|Sat 26:full|Sun 27:full|Tue 29:full|Thu 31:open|Sat 2:full",
 "open_games_this_week": 0,
 "open_games_next_week": 1,
-"total_gain": 0.2
+"total_gain": 0.17
 },
 {
 "rank": 8,
@@ -361,7 +361,7 @@
 "hurts": "MIN, FGM, PTS",
 "verdict": "Add now",
 "note": "Pure streamer: OKC plays Tue and Fri, your two lightest days this week. Little value beyond the extra games.",
-"add_rank": 2,
+"add_rank": 1,
 "drop_player": "De'Andre Hunter",
 "fit_gain": -4.3,
 "headshot": "",
@@ -381,7 +381,7 @@
 "game_days": "Tue 22:open|Wed 23:full|Fri 25:open|Sun 27:full|Tue 29:open|Thu 31:open|Sat 2:full|Sun 3:open",
 "open_games_this_week": 2,
 "open_games_next_week": 3,
-"total_gain": 0.85
+"total_gain": 0.82
 },
 {
 "rank": 9,
@@ -409,9 +409,9 @@
 "hurts": "REB, STL",
 "verdict": "Watch",
 "note": "Clears Dec 22. Lakers play Fri, an open day for you. Streamer only.",
-"add_rank": 1,
+"add_rank": 7,
 "drop_player": "De'Andre Hunter",
-"fit_gain": -0.1,
+"fit_gain": -1.4,
 "headshot": "",
 "injury_flag": "Healthy",
 "injury_summary": "",
@@ -429,7 +429,7 @@
 "game_days": "Wed 23:full|Fri 25:open|Sun 27:full|Tue 29:full|Thu 31:open|Sat 2:full|Sun 3:open",
 "open_games_this_week": 1,
 "open_games_next_week": 2,
-"total_gain": 1.12
+"total_gain": 0.18
 },
 {
 "rank": 10,
@@ -457,7 +457,7 @@
 "hurts": "MIN, AST, PTS",
 "verdict": "Watch",
 "note": "Free agent. Points and threes from a big, but minutes are down in Detroit.",
-"add_rank": 5,
+"add_rank": 4,
 "drop_player": "De'Andre Hunter",
 "fit_gain": -2.7,
 "headshot": "",
@@ -477,6 +477,6 @@
 "game_days": "Tue 22:open|Wed 23:full|Sat 26:full|Sun 27:full|Wed 30:open|Fri 1:open|Sun 3:open",
 "open_games_this_week": 1,
 "open_games_next_week": 3,
-"total_gain": 0.51
+"total_gain": 0.5
 }
 ]
