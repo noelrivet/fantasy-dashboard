@@ -1,7 +1,7 @@
 {
-"eff": "2026-12-23",
-"eff_label": "Wed Dec 23",
-"fa_start": "2026-12-21",
+"eff": "2026-12-24",
+"eff_label": "Thu Dec 24",
+"fa_start": "2026-12-22",
 "me": "The Truth.",
 "teams": [
 "Panathinaikos B.C.",
@@ -797,7 +797,7 @@
 "o": "LaOne Seed",
 "t": "NOP",
 "pos": "SG/SF/PF",
-"inj": "DTD",
+"inj": "",
 "ret": null,
 "start": null,
 "s": [
@@ -8546,8 +8546,8 @@
 "o": "Retirement Home",
 "t": "MEM",
 "pos": "PF/C",
-"inj": "O",
-"ret": "2026-12-21",
+"inj": "",
+"ret": null,
 "start": null,
 "s": [
 30.75,
