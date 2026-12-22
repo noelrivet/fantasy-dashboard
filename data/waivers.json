@@ -39,13 +39,13 @@
 "multi_year": false,
 "usable_change_this_week": 0,
 "usable_change_next_week": 0,
-"next_game": "Tue Dec 22 @ GSW",
+"next_game": "Tonight @ GSW",
 "games_left_week": 3,
 "games_next_week": 3,
 "game_days": "Tue 22:open|Wed 23:full|Sat 26:full|Tue 29:full|Fri 1:open|Sat 2:full",
 "open_games_this_week": 1,
 "open_games_next_week": 1,
-"total_gain": -0.06
+"total_gain": 0.05
 },
 {
 "rank": 2,
@@ -55,7 +55,7 @@
 "availability": "Waivers (clears Dec 22)",
 "injury": "",
 "rostered": "",
-"games_next7": 4,
+"games_next7": 3,
 "fit_score": -1.4,
 "trend": null,
 "min_season": null,
@@ -93,7 +93,7 @@
 "game_days": "Wed 23:full|Sat 26:full|Sun 27:full|Tue 29:full|Thu 31:open|Fri 1:open|Sun 3:open",
 "open_games_this_week": 0,
 "open_games_next_week": 3,
-"total_gain": -0.08
+"total_gain": -0.03
 },
 {
 "rank": 3,
@@ -135,13 +135,13 @@
 "multi_year": false,
 "usable_change_this_week": 0,
 "usable_change_next_week": 0,
-"next_game": "Tue Dec 22 @ OKC",
+"next_game": "Tonight @ OKC",
 "games_left_week": 4,
 "games_next_week": 3,
 "game_days": "Tue 22:open|Wed 23:full|Sat 26:full|Sun 27:full|Wed 30:open|Fri 1:open|Sun 3:open",
 "open_games_this_week": 1,
 "open_games_next_week": 3,
-"total_gain": 0.29
+"total_gain": 0.34
 },
 {
 "rank": 4,
@@ -189,7 +189,7 @@
 "game_days": "Wed 23:full|Fri 25:open|Sun 27:full|Mon 28:open|Thu 31:open|Sat 2:full|Sun 3:open",
 "open_games_this_week": 1,
 "open_games_next_week": 3,
-"total_gain": 0.61
+"total_gain": 0.66
 },
 {
 "rank": 5,
@@ -237,7 +237,7 @@
 "game_days": "Wed 23:full|Sat 26:full|Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:full",
 "open_games_this_week": 0,
 "open_games_next_week": 3,
-"total_gain": 0.2
+"total_gain": 0.28
 },
 {
 "rank": 6,
@@ -285,7 +285,7 @@
 "game_days": "Wed 23:full|Fri 25:open|Sun 27:full|Mon 28:open|Thu 31:open|Sat 2:full|Sun 3:open",
 "open_games_this_week": 1,
 "open_games_next_week": 3,
-"total_gain": 0.53
+"total_gain": 0.58
 },
 {
 "rank": 7,
@@ -295,7 +295,7 @@
 "availability": "Free agent",
 "injury": "",
 "rostered": "",
-"games_next7": 4,
+"games_next7": 3,
 "fit_score": -3.27,
 "trend": null,
 "min_season": null,
@@ -315,7 +315,7 @@
 "note": "Threes and double-doubles in short minutes for Brooklyn.",
 "add_rank": 8,
 "drop_player": "De'Andre Hunter",
-"fit_gain": -2.8,
+"fit_gain": -3.4,
 "headshot": "",
 "injury_flag": "Healthy",
 "injury_summary": "",
@@ -333,7 +333,7 @@
 "game_days": "Wed 23:full|Sat 26:full|Sun 27:full|Tue 29:full|Thu 31:open|Sat 2:full",
 "open_games_this_week": 0,
 "open_games_next_week": 1,
-"total_gain": 0.17
+"total_gain": 0.2
 },
 {
 "rank": 8,
@@ -363,7 +363,7 @@
 "note": "Pure streamer: OKC plays Tue and Fri, your two lightest days this week. Little value beyond the extra games.",
 "add_rank": 2,
 "drop_player": "De'Andre Hunter",
-"fit_gain": -4.2,
+"fit_gain": -4.3,
 "headshot": "",
 "injury_flag": "Healthy",
 "injury_summary": "",
@@ -375,13 +375,13 @@
 "multi_year": false,
 "usable_change_this_week": 0,
 "usable_change_next_week": 0,
-"next_game": "Tue Dec 22 vs DET",
+"next_game": "Tonight vs DET",
 "games_left_week": 4,
 "games_next_week": 4,
 "game_days": "Tue 22:open|Wed 23:full|Fri 25:open|Sun 27:full|Tue 29:open|Thu 31:open|Sat 2:full|Sun 3:open",
 "open_games_this_week": 2,
 "open_games_next_week": 3,
-"total_gain": 0.62
+"total_gain": 0.85
 },
 {
 "rank": 9,
@@ -391,7 +391,7 @@
 "availability": "Waivers (clears Dec 22)",
 "injury": "",
 "rostered": "",
-"games_next7": 4,
+"games_next7": 3,
 "fit_score": -3.82,
 "trend": null,
 "min_season": null,
@@ -429,7 +429,7 @@
 "game_days": "Wed 23:full|Fri 25:open|Sun 27:full|Tue 29:full|Thu 31:open|Sat 2:full|Sun 3:open",
 "open_games_this_week": 1,
 "open_games_next_week": 2,
-"total_gain": 1.13
+"total_gain": 1.12
 },
 {
 "rank": 10,
@@ -459,7 +459,7 @@
 "note": "Free agent. Points and threes from a big, but minutes are down in Detroit.",
 "add_rank": 5,
 "drop_player": "De'Andre Hunter",
-"fit_gain": -2.6,
+"fit_gain": -2.7,
 "headshot": "",
 "injury_flag": "Healthy",
 "injury_summary": "",
@@ -471,12 +471,12 @@
 "multi_year": false,
 "usable_change_this_week": 0,
 "usable_change_next_week": 0,
-"next_game": "Tue Dec 22 @ OKC",
+"next_game": "Tonight @ OKC",
 "games_left_week": 4,
 "games_next_week": 3,
 "game_days": "Tue 22:open|Wed 23:full|Sat 26:full|Sun 27:full|Wed 30:open|Fri 1:open|Sun 3:open",
 "open_games_this_week": 1,
 "open_games_next_week": 3,
-"total_gain": 0.46
+"total_gain": 0.51
 }
 ]

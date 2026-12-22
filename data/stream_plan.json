@@ -1,7 +1,7 @@
 {
 "week": 9,
 "opp": "Luka & Bums Co.",
-"today": "2026-12-21",
+"today": "2026-12-22",
 "moves_used": 2,
 "move_limit": 15,
 "adds_left": 13,
@@ -30,8 +30,8 @@
 "Cameron Johnson",
 "De'Andre Hunter"
 ],
-"base_exp": 7.94,
-"plan_exp": 8.82,
+"base_exp": 7.91,
+"plan_exp": 8.75,
 "base_games": 47.0,
 "plan_games": 50.0,
 "adds": 4,
@@ -54,32 +54,32 @@
 {
 "cat": "MIN",
 "now": 81,
-"plan": 91
+"plan": 90
 },
 {
 "cat": "FGM",
 "now": 45,
-"plan": 57
+"plan": 56
 },
 {
 "cat": "FG%",
-"now": 31,
-"plan": 31
+"now": 33,
+"plan": 34
 },
 {
 "cat": "FTM",
-"now": 59,
+"now": 61,
 "plan": 68
 },
 {
 "cat": "FT%",
-"now": 54,
+"now": 55,
 "plan": 58
 },
 {
 "cat": "3PM",
-"now": 52,
-"plan": 68
+"now": 50,
+"plan": 62
 },
 {
 "cat": "3P%",
@@ -88,12 +88,12 @@
 },
 {
 "cat": "PTS",
-"now": 50,
-"plan": 63
+"now": 49,
+"plan": 61
 },
 {
 "cat": "REB",
-"now": 72,
+"now": 71,
 "plan": 80
 },
 {
@@ -104,22 +104,22 @@
 {
 "cat": "STL",
 "now": 48,
-"plan": 63
+"plan": 60
 },
 {
 "cat": "BLK",
-"now": 54,
-"plan": 57
+"now": 52,
+"plan": 60
 },
 {
 "cat": "TO",
-"now": 64,
+"now": 66,
 "plan": 51
 },
 {
 "cat": "DD",
 "now": 65,
-"plan": 70
+"plan": 69
 },
 {
 "cat": "TD",
@@ -131,7 +131,7 @@
 {
 "date": "2026-12-21",
 "label": "Mon 21",
-"today": true,
+"today": false,
 "nba_games": 10,
 "teams": [
 "BKN",
@@ -164,7 +164,7 @@
 {
 "date": "2026-12-22",
 "label": "Tue 22",
-"today": false,
+"today": true,
 "nba_games": 3,
 "teams": [
 "DAL",
@@ -178,10 +178,10 @@
 "open": 5,
 "picks": [
 {
-"add": "Isaiah Joe",
-"team": "DET",
-"pos": "SG/SF",
-"opp_tonight": "@ OKC",
+"add": "Bennett Stirtz",
+"team": "OKC",
+"pos": "PG",
+"opp_tonight": "vs DET",
 "waiver": false,
 "clears": null,
 "games_left": 4,
@@ -192,8 +192,8 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.31,
-"games_added": 1.0,
+"gain": 0.41,
+"games_added": 2.0,
 "helps": [
 [
 "MIN",
@@ -201,86 +201,65 @@
 ],
 [
 "FGM",
-4
-],
-[
-"FTM",
-4
+5
 ],
 [
 "FT%",
-3
+4
 ],
 [
 "3PM",
-4
+8
+],
+[
+"3P%",
+2
 ],
 [
 "PTS",
 5
 ],
 [
-"REB",
-3
-],
-[
 "AST",
-3
-],
-[
-"STL",
-8
-],
-[
-"BLK",
 2
 ],
 [
-"DD",
-3
+"STL",
+6
+],
+[
+"BLK",
+5
 ]
 ],
-"hurts": [
-[
-"FG%",
--4
-],
-[
-"3P%",
--3
-],
-[
-"TO",
--4
-]
-],
+"hurts": [],
 "line": {
-"pts": 14.1,
-"reb": 2.7,
-"ast": 3.3,
-"st": 1.4,
-"blk": 0.2,
-"tpm": 2.8,
-"ftm": 2.5,
-"dd": 0.06,
-"fg": 0.403,
-"tp": 0.359
+"pts": 9.8,
+"reb": 2.1,
+"ast": 1.8,
+"st": 0.9,
+"blk": 0.1,
+"tpm": 2.2,
+"ftm": 0.8,
+"dd": 0.0,
+"fg": 0.465,
+"tp": 0.441
 },
 "alts": [
 {
-"add": "Duncan Robinson",
+"add": "Isaiah Joe",
 "team": "DET",
-"gain": 0.31
+"gain": 0.32
 },
 {
-"add": "John Collins",
+"add": "Duncan Robinson",
 "team": "DET",
-"gain": 0.27
+"gain": 0.3
 }
 ]
 },
 {
-"add": "Duncan Robinson",
+"add": "Isaiah Joe",
 "team": "DET",
 "pos": "SG/SF",
 "opp_tonight": "@ OKC",
@@ -303,62 +282,37 @@
 2
 ],
 [
-"FT%",
-2
-],
-[
 "3PM",
-11
-],
-[
-"3P%",
 3
 ],
 [
 "PTS",
 2
-],
-[
-"TO",
-6
 ]
 ],
-"hurts": [
-[
-"REB",
--9
-],
-[
-"BLK",
--6
-],
-[
-"DD",
--2
-]
-],
+"hurts": [],
 "line": {
-"pts": 15.4,
-"reb": 2.1,
-"ast": 2.5,
-"st": 1.0,
+"pts": 14.1,
+"reb": 2.7,
+"ast": 3.3,
+"st": 1.4,
 "blk": 0.2,
-"tpm": 3.3,
-"ftm": 2.8,
-"dd": 0.0,
-"fg": 0.418,
-"tp": 0.39
+"tpm": 2.8,
+"ftm": 2.5,
+"dd": 0.06,
+"fg": 0.403,
+"tp": 0.359
 },
 "alts": [
 {
-"add": "John Collins",
+"add": "Duncan Robinson",
 "team": "DET",
-"gain": 0.05
+"gain": 0.06
 },
 {
-"add": "Ja'Kobe Walter",
-"team": "TOR",
-"gain": 0.02
+"add": "John Collins",
+"team": "DET",
+"gain": 0.06
 }
 ]
 }
@@ -438,8 +392,8 @@
 "PHI",
 "SAS"
 ],
-"starters": 2,
-"open": 8,
+"starters": 3,
+"open": 7,
 "picks": [
 {
 "add": "Quentin Grimes",
@@ -449,14 +403,14 @@
 "waiver": true,
 "clears": "Dec 22",
 "games_left": 2,
-"drop": "Duncan Robinson",
+"drop": "Isaiah Joe",
 "drop_is_streamer": true,
 "drop_loses": [
 "Sat",
 "Sun"
 ],
 "fills": true,
-"gain": 0.26,
+"gain": 0.25,
 "games_added": 1.0,
 "helps": [
 [
@@ -468,34 +422,34 @@
 4
 ],
 [
-"FG%",
-2
-],
-[
 "FTM",
 4
 ],
 [
+"3PM",
+3
+],
+[
+"3P%",
+2
+],
+[
 "PTS",
-4
+5
 ],
 [
 "REB",
-6
+3
 ],
 [
 "AST",
 2
-],
-[
-"BLK",
-7
 ]
 ],
 "hurts": [
 [
 "TO",
--9
+-6
 ]
 ],
 "line": {
@@ -514,12 +468,12 @@
 {
 "add": "Rui Hachimura",
 "team": "DEN",
-"gain": 0.26
+"gain": 0.24
 },
 {
 "add": "Tobias Harris",
 "team": "SAS",
-"gain": 0.25
+"gain": 0.24
 }
 ]
 },
@@ -531,53 +485,41 @@
 "waiver": false,
 "clears": null,
 "games_left": 2,
-"drop": "Isaiah Joe",
+"drop": "Bennett Stirtz",
 "drop_is_streamer": true,
 "drop_loses": [
-"Sat",
+"Fri",
 "Sun"
 ],
-"fills": true,
-"gain": 0.23,
-"games_added": 1.0,
+"fills": false,
+"gain": 0.09,
+"games_added": 0.0,
 "helps": [
 [
-"MIN",
-2
-],
-[
 "FGM",
-4
-],
-[
-"FG%",
-2
-],
-[
-"3P%",
-2
-],
-[
-"PTS",
 2
 ],
 [
 "REB",
-7
-],
-[
-"STL",
 6
 ],
 [
+"STL",
+5
+],
+[
 "DD",
-4
+5
 ]
 ],
 "hurts": [
 [
+"3PM",
+-3
+],
+[
 "TO",
--6
+-7
 ]
 ],
 "line": {
@@ -596,12 +538,12 @@
 {
 "add": "Rui Hachimura",
 "team": "DEN",
-"gain": 0.23
+"gain": 0.09
 },
 {
-"add": "Derrick Jones Jr.",
-"team": "DEN",
-"gain": 0.17
+"add": "Baylor Scheierman",
+"team": "BOS",
+"gain": 0.03
 }
 ]
 }
@@ -683,8 +625,8 @@
 "De'Andre Hunter",
 "Jalen Green"
 ],
-"base_exp": 7.94,
-"plan_exp": 8.93,
+"base_exp": 7.91,
+"plan_exp": 8.94,
 "base_games": 47.0,
 "plan_games": 51.0,
 "adds": 5,
@@ -707,47 +649,47 @@
 {
 "cat": "MIN",
 "now": 81,
-"plan": 93
+"plan": 92
 },
 {
 "cat": "FGM",
 "now": 45,
-"plan": 61
+"plan": 60
 },
 {
 "cat": "FG%",
-"now": 31,
-"plan": 32
+"now": 33,
+"plan": 34
 },
 {
 "cat": "FTM",
-"now": 59,
-"plan": 68
+"now": 61,
+"plan": 69
 },
 {
 "cat": "FT%",
-"now": 54,
-"plan": 55
+"now": 55,
+"plan": 57
 },
 {
 "cat": "3PM",
-"now": 52,
-"plan": 63
+"now": 50,
+"plan": 64
 },
 {
 "cat": "3P%",
 "now": 47,
-"plan": 49
+"plan": 50
 },
 {
 "cat": "PTS",
-"now": 50,
-"plan": 65
+"now": 49,
+"plan": 64
 },
 {
 "cat": "REB",
-"now": 72,
-"plan": 86
+"now": 71,
+"plan": 83
 },
 {
 "cat": "AST",
@@ -757,22 +699,22 @@
 {
 "cat": "STL",
 "now": 48,
-"plan": 65
+"plan": 63
 },
 {
 "cat": "BLK",
-"now": 54,
-"plan": 61
+"now": 52,
+"plan": 63
 },
 {
 "cat": "TO",
-"now": 64,
-"plan": 47
+"now": 66,
+"plan": 50
 },
 {
 "cat": "DD",
 "now": 65,
-"plan": 72
+"plan": 69
 },
 {
 "cat": "TD",
@@ -784,7 +726,7 @@
 {
 "date": "2026-12-21",
 "label": "Mon 21",
-"today": true,
+"today": false,
 "nba_games": 10,
 "teams": [
 "BKN",
@@ -817,7 +759,7 @@
 {
 "date": "2026-12-22",
 "label": "Tue 22",
-"today": false,
+"today": true,
 "nba_games": 3,
 "teams": [
 "DAL",
@@ -831,10 +773,10 @@
 "open": 5,
 "picks": [
 {
-"add": "Isaiah Joe",
-"team": "DET",
-"pos": "SG/SF",
-"opp_tonight": "@ OKC",
+"add": "Bennett Stirtz",
+"team": "OKC",
+"pos": "PG",
+"opp_tonight": "vs DET",
 "waiver": false,
 "clears": null,
 "games_left": 4,
@@ -845,8 +787,8 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.31,
-"games_added": 1.0,
+"gain": 0.41,
+"games_added": 2.0,
 "helps": [
 [
 "MIN",
@@ -854,81 +796,60 @@
 ],
 [
 "FGM",
-4
-],
-[
-"FTM",
-4
+5
 ],
 [
 "FT%",
-3
+4
 ],
 [
 "3PM",
-4
+8
+],
+[
+"3P%",
+2
 ],
 [
 "PTS",
 5
 ],
 [
-"REB",
-3
-],
-[
 "AST",
-3
-],
-[
-"STL",
-8
-],
-[
-"BLK",
 2
 ],
 [
-"DD",
-3
+"STL",
+6
+],
+[
+"BLK",
+5
 ]
 ],
-"hurts": [
-[
-"FG%",
--4
-],
-[
-"3P%",
--3
-],
-[
-"TO",
--4
-]
-],
+"hurts": [],
 "line": {
-"pts": 14.1,
-"reb": 2.7,
-"ast": 3.3,
-"st": 1.4,
-"blk": 0.2,
-"tpm": 2.8,
-"ftm": 2.5,
-"dd": 0.06,
-"fg": 0.403,
-"tp": 0.359
+"pts": 9.8,
+"reb": 2.1,
+"ast": 1.8,
+"st": 0.9,
+"blk": 0.1,
+"tpm": 2.2,
+"ftm": 0.8,
+"dd": 0.0,
+"fg": 0.465,
+"tp": 0.441
 },
 "alts": [
 {
-"add": "Duncan Robinson",
+"add": "Isaiah Joe",
 "team": "DET",
-"gain": 0.31
+"gain": 0.32
 },
 {
-"add": "John Collins",
+"add": "Duncan Robinson",
 "team": "DET",
-"gain": 0.27
+"gain": 0.3
 }
 ]
 },
@@ -999,22 +920,22 @@
 },
 "alts": [
 {
-"add": "Bennett Stirtz",
-"team": "OKC",
-"gain": 0.21
-},
-{
 "add": "Jamison Battle",
 "team": "TOR",
 "gain": 0.21
+},
+{
+"add": "Kevin Huerter",
+"team": "DET",
+"gain": 0.2
 }
 ]
 },
 {
-"add": "Bennett Stirtz",
-"team": "OKC",
-"pos": "PG",
-"opp_tonight": "vs DET",
+"add": "Isaiah Joe",
+"team": "DET",
+"pos": "SG/SF",
+"opp_tonight": "@ OKC",
 "waiver": false,
 "clears": null,
 "games_left": 4,
@@ -1026,52 +947,40 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.17,
-"games_added": 1.0,
+"gain": 0.09,
+"games_added": 0.0,
 "helps": [
 [
-"MIN",
-2
-],
-[
-"FGM",
+"FTM",
 2
 ],
 [
 "3PM",
-5
-],
-[
-"3P%",
-4
+3
 ],
 [
 "PTS",
-2
-],
-[
-"TO",
 2
 ]
 ],
 "hurts": [],
 "line": {
-"pts": 9.8,
-"reb": 2.1,
-"ast": 1.8,
-"st": 0.9,
-"blk": 0.1,
-"tpm": 2.2,
-"ftm": 0.8,
-"dd": 0.0,
-"fg": 0.465,
-"tp": 0.441
+"pts": 14.1,
+"reb": 2.7,
+"ast": 3.3,
+"st": 1.4,
+"blk": 0.2,
+"tpm": 2.8,
+"ftm": 2.5,
+"dd": 0.06,
+"fg": 0.403,
+"tp": 0.359
 },
 "alts": [
 {
 "add": "Duncan Robinson",
 "team": "DET",
-"gain": 0.09
+"gain": 0.06
 },
 {
 "add": "John Collins",
@@ -1174,12 +1083,12 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.23,
+"gain": 0.24,
 "games_added": 1.0,
 "helps": [
 [
 "MIN",
-3
+4
 ],
 [
 "FGM",
@@ -1230,14 +1139,14 @@
 },
 "alts": [
 {
-"add": "Rui Hachimura",
-"team": "DEN",
-"gain": 0.22
-},
-{
 "add": "Tobias Harris",
 "team": "SAS",
-"gain": 0.22
+"gain": 0.23
+},
+{
+"add": "Rui Hachimura",
+"team": "DEN",
+"gain": 0.23
 }
 ]
 },
@@ -1249,13 +1158,14 @@
 "waiver": false,
 "clears": null,
 "games_left": 2,
-"drop": "Zaccharie Risacher",
+"drop": "Bennett Stirtz",
 "drop_is_streamer": true,
 "drop_loses": [
-"Sat"
+"Fri",
+"Sun"
 ],
 "fills": false,
-"gain": 0.07,
+"gain": 0.08,
 "games_added": 0.0,
 "helps": [
 [
@@ -1264,7 +1174,7 @@
 ],
 [
 "REB",
-5
+6
 ],
 [
 "STL",
@@ -1272,7 +1182,7 @@
 ],
 [
 "DD",
-4
+5
 ]
 ],
 "hurts": [
@@ -1301,12 +1211,12 @@
 {
 "add": "Rui Hachimura",
 "team": "DEN",
-"gain": 0.07
+"gain": 0.08
 },
 {
 "add": "Charles Bassey",
 "team": "GSW",
-"gain": 0.04
+"gain": 0.05
 }
 ]
 }

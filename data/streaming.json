@@ -1,16 +1,5 @@
 [
 {
-"date": "2026-12-21",
-"week": "this",
-"nba_games": 10,
-"your_starters": 9,
-"open_slots": 1,
-"best_streamers": "",
-"verdict": "Small gap",
-"best_drop": "",
-"drop_note": ""
-},
-{
 "date": "2026-12-22",
 "week": "this",
 "nba_games": 3,
@@ -84,11 +73,11 @@
 "nba_games": 4,
 "your_starters": 2,
 "open_slots": 8,
-"best_streamers": "Jakob Poeltl (TOR), Rui Hachimura (DEN, waiver), Sam Merrill (CLE)",
+"best_streamers": "Rui Hachimura (DEN, waiver), Jakob Poeltl (TOR), Sam Merrill (CLE)",
 "verdict": "Stream",
 "best_drop": "Matas Buzelis",
 "drop_note": "or Jared McCain to keep your tagged players",
-"add": "Jakob Poeltl"
+"add": "Rui Hachimura"
 },
 {
 "date": "2026-12-29",
@@ -108,7 +97,7 @@
 "nba_games": 6,
 "your_starters": 7,
 "open_slots": 3,
-"best_streamers": "Duncan Robinson (DET), Isaiah Joe (DET), Jakob Poeltl (TOR)",
+"best_streamers": "Duncan Robinson (DET), Isaiah Joe (DET), Tari Eason (HOU, waiver)",
 "verdict": "Stream",
 "best_drop": "Matas Buzelis",
 "drop_note": "or De'Andre Hunter to keep your tagged players",
@@ -132,11 +121,11 @@
 "nba_games": 6,
 "your_starters": 7,
 "open_slots": 3,
-"best_streamers": "Daniel Gafford (DAL, waiver), Duncan Robinson (DET), Isaiah Joe (DET)",
+"best_streamers": "Duncan Robinson (DET), Daniel Gafford (DAL, waiver), Isaiah Joe (DET)",
 "verdict": "Stream",
 "best_drop": "Matas Buzelis",
 "drop_note": "or De'Andre Hunter to keep your tagged players",
-"add": "Daniel Gafford"
+"add": "Duncan Robinson"
 },
 {
 "date": "2027-01-02",
