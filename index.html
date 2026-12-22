@@ -297,7 +297,7 @@ header{margin-bottom:-16px!important}.tabs{margin-bottom:-16px!important;padding
 </style></head><body>
 <script>
 (() => {
-  const sets = ['waivers','trade_targets','my_roster','calendar','matchup','moves','streaming','next_week','playoffs','alerts','week_summary','meta','swaps','trade','stream_plan'];
+  const sets = ['waivers','trade_targets','my_roster','calendar','matchup','moves','streaming','next_week','playoffs','alerts','week_summary','meta','swaps','trade','stream_plan','decisions'];
   const store = {}; const fns = {};
   for (const s of sets) store[s] = { status: 'loading', data: null };
   const run = (name) => { const f = fns[name]; if (!f) return; for (const el of document.querySelectorAll('[data-draw="' + name + '"]')) { try { f(el); } catch (e) { console.error(name, e); } } };
@@ -357,15 +357,18 @@ header#top{position:relative}header#top .teamname,header#top>.sub{padding-right:
   </nav>
 
 <div class="tB" data-draw="today" aria-label="Today"></div>
+  <section id="board" data-embeddable>
+    <h2>Decision board</h2>
+    <p class="sub">What to do next, worth the most first. Gains are extra category wins over this week, next week and the rest of the season. Make the moves in Yahoo.</p>
+    <div class="db" data-draw="board" data-source="decisions"></div>
+<style>.db{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:8px}@media(max-width:760px){.db{grid-template-columns:minmax(0,1fr)}}.db .pcard{font-size:13.5px;line-height:1.45}.db .it{padding:7px 0;border-top:1px solid var(--color-border-line)}.db .ph+.it{border-top:0}.db .it b.g{color:var(--color-ok);float:right;margin-left:10px;font-variant-numeric:tabular-nums}.db small{display:block;font-size:12px;color:var(--color-fg-muted)}.db .od{display:flex;gap:22px;margin:2px 0 6px}.db .od b{display:block;font-size:21px;font-variant-numeric:tabular-nums}.db .od span{font-size:12px;color:var(--color-fg-muted)}</style>
+  </section>
   <div class="topgrid">
   <section id="glance" data-embeddable>
     <h2>This week at a glance</h2>
     <p class="sub" id="wk-glance">vs LaOne Seed (1st), Dec 14–20 · now 2–12–1. Each bar leans toward whoever is likely to win that category by Sunday.</p>
     <div class="sb dash-skeleton" data-draw="glance" data-source="matchup"></div>
-    <div class="holes holes-below" data-only="home"><span>Your holes:</span>
-      <span class="chip hole">FG%</span><span class="chip hole">3PM</span><span class="chip hole">3P%</span><span class="chip hole">AST</span><span class="chip hole">BLK</span><span class="chip hole">PTS</span>
-      <span>Already strong:</span><span class="chip good">REB</span><span class="chip good">DD</span><span class="chip good">STL</span>
-    </div>
+    <div class="holes holes-below" data-only="home" data-draw="holes" data-source="decisions"></div>
     <p class="meta" style="margin:8px 0 0"><a href="#matchup">Full matchup and move plans ↓</a></p>
     <div class="ahead"><div class="pcard" data-draw="lineupbars" data-source="streaming"></div><div class="pcard" data-draw="addsdots" data-source="week_summary"></div></div>
     <div class="ahead" style="margin-top:var(--cds-gap-lg)"><div class="pcard mini" data-draw="nextmini" data-source="week_summary"></div><div class="pcard mini" data-draw="playmini" data-source="playoffs"></div></div>
@@ -467,7 +470,6 @@ header#top{position:relative}header#top .teamname,header#top>.sub{padding-right:
   <section id="calendar" data-embeddable>
     <h2>Open-slot calendar</h2>
     <p class="sub">Your 10 starting spots each night, if you keep the current roster. Green = filled, empty = open spot (a pickup playing that night adds a usable game), orange = players with a game who have to sit on your bench.</p>
-    <div class="callout">Anthony Edwards is expected back around Dec 21. When he comes off IL you'll need a second roster spot, so plan on two drops.</div>
     <div class="tblwrap">
       <table data-source="calendar" data-row-key="date">
         <thead><tr>
@@ -486,7 +488,7 @@ header#top{position:relative}header#top .teamname,header#top>.sub{padding-right:
 
   <section id="matchup" data-embeddable>
     <h2 id="wk-h2">This week vs LaOne Seed: projected final</h2>
-    <p class="sub"><span id="wk-sub">Week 8 (Dec 14–20), you trail 2–12–1.</span> Each lineup is simulated night by night from tonight to Sunday, using a 50/50 blend of season and last-2-week stats, a 10-spot position limit, and nobody listed Out. Win chance is how often you'd take that category given normal game-to-game swings.</p>
+    <p class="sub"><span id="wk-sub">Week 8 (Dec 14–20), you trail 2–12–1.</span> Each lineup is simulated night by night from tonight to Sunday, using season averages tilted about a quarter toward the last 2 weeks, a 10-spot position limit, a 15-man active roster, and nobody listed Out. Win chance is how often you'd take that category given normal game-to-game swings.</p>
     <div class="tiles" data-draw="wk-tiles" data-source="week_summary"></div>
     <div class="tblwrap">
       <table data-source="matchup" data-row-key="category">
@@ -504,7 +506,7 @@ header#top{position:relative}header#top .teamname,header#top>.sub{padding-right:
       </table>
     </div>
     <h2 style="margin-top:var(--cds-gap-lg)">Moves that help win losing categories</h2>
-    <p class="sub">Found by testing every free agent against every non-core player on your roster in the projection above, then adding the next best move on top. Flagg, Bane, Adebayo, Embiid, Ausar and Edwards are never dropped. Moves that add less than a small gain are left out. Gains are in expected categories won.</p>
+    <p class="sub">Found by testing every free agent against every non-core player on your roster in the projection above, then adding the next best move on top. Flagg, Bane, Adebayo, Embiid, Ausar and Edwards are never dropped. Plan A also protects everyone you tagged Hold or Trade. Gains are expected category wins over this week, next week and the rest of the season, so dropping a good player for a one-night streamer counts against the move.</p>
     <div class="plans dash-skeleton" data-draw="plans" data-source="moves"></div>
     <p class="note" id="wk-bottom" style="margin-top:var(--cds-gap-sm)">Bottom line: PTS, FGM, AST, STL and 3PM are out of reach this week because LaOne Seed's lineup is bigger. Your swing categories are BLK, REB, FTM and DD; hold FT% and TO. I can't make moves for you; these are suggestions to make in Yahoo.</p>
   </section>
@@ -554,7 +556,7 @@ header#top{position:relative}header#top .teamname,header#top>.sub{padding-right:
 
   <section id="playoffs" data-embeddable>
     <h2>Standings and playoff odds</h2>
-    <p class="sub">Top 6 of 8 make the playoffs (weeks 20–22). Odds come from 20,000 simulated finishes: this week and next use the projections above, later weeks use each team's category win rate so far. Treat them as rough.</p>
+    <p class="sub">Top 6 of 8 make the playoffs (weeks 20–22). Odds come from 20,000 simulated finishes: this week and next use the projections above, later weeks mix each team's record with its current roster. Assumes the top 2 seeds get a bye. Treat them as rough.</p>
     <div class="tblwrap">
       <table data-source="playoffs" data-row-key="team">
         <thead><tr>
@@ -563,6 +565,7 @@ header#top{position:relative}header#top .teamname,header#top>.sub{padding-right:
           <th class="r" data-field="record">W-L-T</th>
           <th class="r" data-field="pct">Pct</th>
           <th data-field="playoff_odds">Playoff odds</th>
+          <th class="r" data-field="title_odds">Title</th>
           <th class="r" data-field="avg_finish">Avg finish</th>
         </tr></thead>
         <tbody data-draw="po-body" class="dash-skeleton"></tbody>
@@ -606,7 +609,7 @@ header#top{position:relative}header#top .teamname,header#top>.sub{padding-right:
   <details>
     <summary>How the numbers work</summary>
     <p>Fit: each player's per-game stats are compared with the 143 players rostered in your league (FG% and 3P% are weighted by attempts). Your holes count about 1.5x and your strengths about 0.6x. The blend is last 2 weeks 45%, season 30%, last week 25%. A fit of 0 is an average rostered player. Trend is how much the last 1–2 weeks beat the season.</p>
-    <p>Usable games: for each night, your lineup (PG, SG, G, SF, PF, F, C, C, Util, Util) is filled from players with a game, matching positions. A pickup only adds a game on nights when a spot would otherwise be empty. "This week" is Thu Dec 17–Sun Dec 20 (adds take effect tomorrow); "next week" is Mon Dec 21–Sun Dec 27. Players are assumed healthy unless listed out.</p>
+    <p>Usable games: for each night, your lineup (PG, SG, G, SF, PF, F, C, C, Util, Util) is filled from players with a game, matching positions. A pickup only adds a game on nights when a spot would otherwise be empty. Players are assumed healthy unless listed out.</p>
     <p>Health: games missed compares team games with games played (ESPN game logs). Multi-year concern means 25+ games missed in each of the last two seasons. Body parts come from recent ESPN injury reports, which only go back a couple of months, so older injuries won't be listed.</p>
     <p>Headshots from Yahoo Sports. Ask Claude in the project to refresh this page; stats, injuries and schedules refresh every hour from ESPN, and rosters and matchup totals refresh each morning from Yahoo. Nothing here changes your Yahoo team.</p>
   </details>
@@ -694,15 +697,44 @@ dash.draw('today', (el) => {
   const tonight = r.data.filter((p) => /^Tonight/.test(p.next_game || '') && p.injury_flag !== 'Out').length;
   items.push(['--g', tonight + ' play tonight']);
   for (const p of out.slice(0, 2)) { const m = (p.injury_summary || '').match(/back ~([A-Z][a-z]{2} \d+)/); items.push(['--r', last(p.player) + ' out' + (m ? ' (~' + m[1] + ')' : '')]); }
-  if (w.status === 'ok') { const b = w.data.filter((x) => x.add_rank != null).sort((a, c) => a.add_rank - c.add_rank)[0]; if (b) items.push(['--g', 'Add ' + last(b.player) + (b.drop_player ? ', drop ' + last(b.drop_player) : '')]); }
+  if (w.status === 'ok') { const mv = ((dash.data('decisions').data || {}).moves || [])[0]; const b = mv ? { player: mv.add, drop_player: mv.drop } : w.data.filter((x) => x.add_rank != null).sort((a, c) => a.add_rank - c.add_rank)[0]; if (b) items.push(['--g', 'Add ' + last(b.player) + (b.drop_player ? ', drop ' + last(b.drop_player) : '')]); }
   const watch = r.data.filter((p) => p.injury_flag === 'Recent issue' && p.days_since_missed != null && p.days_since_missed <= 7).sort((a, c) => c.games_missed - a.games_missed)[0];
   if (watch) items.push(['--y', 'Watch ' + last(watch.player)]);
   el.textContent = '';
   for (const [c, t] of items) { const i = document.createElement('i'); i.style.background = 'var(' + c + ')'; el.appendChild(i); el.appendChild(document.createTextNode(t)); }
 });
+dash.draw('holes', (el) => {
+  const d = dash.data('decisions').data; el.textContent = ''; if (!d) return;
+  const by = d.cats.slice().sort((a, b) => a.p - b.p), chip = (c, x) => el.appendChild(window.ttEl('span', 'chip ' + c, x.cat));
+  el.appendChild(window.ttEl('span', null, 'Your holes:')); by.filter((x) => x.p < 48).forEach((x) => chip('hole', x));
+  el.appendChild(window.ttEl('span', null, 'Already strong:')); by.filter((x) => x.p >= 60).reverse().forEach((x) => chip('good', x));
+});
+dash.draw('board', (el) => {
+  const D = dash.data('decisions'), d = D.data, E = (t, c, x) => { const e = window.ttEl(t, c); if (x != null) e.textContent = x; return e; };
+  el.textContent = '';
+  if (!d) { el.appendChild(E('div', 'meta', D.status === 'loading' ? 'Loading…' : 'Not available yet.')); return; }
+  const sg = (x) => (x >= 0.05 ? '+' : x <= -0.05 ? '−' : '±') + Math.abs(x).toFixed(1);
+  const card = (t) => { const c = E('div', 'pcard'); c.appendChild(E('div', 'ph', t)); el.appendChild(c); return c; };
+  const item = (c, main, sub, gain) => { const i = E('div', 'it'); if (gain) i.appendChild(E('b', 'g', gain)); i.appendChild(E('span', null, main)); if (sub) i.appendChild(E('small', null, sub)); c.appendChild(i); };
+  let c = card('➕ Best moves');
+  for (const m of d.moves) item(c, 'Add ' + m.add + ', drop ' + m.drop, m.add_status + '. This week ' + sg(m.exp_gain) + ', next week ' + sg(m.next_gain) + ', rest of season ' + sg(m.later_gain), sg(m.total_gain));
+  if (!d.moves.length) item(c, 'No pickup is worth a move right now.');
+  c = card('🩹 Who to drop when players return');
+  for (const k of d.crunch) item(c, k.label + ': ' + k.player + ' is due back, drop ' + k.drop, (k.cost < 0.05 ? k.drop + ' is no better than the waiver wire' : 'Costs about ' + k.cost.toFixed(1) + ' category wins') + (k.alt ? '. Next option: ' + k.alt : '') + '.');
+  if (!d.crunch.length) item(c, 'Nobody has to go in the next two weeks.');
+  else item(c, '', 'Based on your roster today and ' + d.crunch[0].size + ' active spots. If a pickup already used one of these drops, go to the next option.');
+  c = card('📋 Lineups to set');
+  for (const n of d.nights) item(c, n.label + ': ' + (n.sit.length ? 'sit ' + n.sit.join(', ') : 'start all ' + n.start.length + ' who play'), n.open ? n.open + ' of 10 spots are empty' : 'Start ' + n.start.join(', '));
+  c = card('🏆 Path to the title');
+  const od = E('div', 'od'); for (const [k, v] of [['Playoffs', d.odds.playoffs], ['Top-2 bye', d.odds.bye], ['Title', d.odds.title]]) { const b = E('div'); b.appendChild(E('b', null, v + '%')); b.appendChild(E('span', null, k)); od.appendChild(b); } c.appendChild(od);
+  const rk = d.league.findIndex((t) => t.me) + 1, by = d.cats.slice().sort((a, b) => a.p - b.p), nm = (a) => a.map((x) => x.cat + ' ' + x.p + '%').join(', ');
+  item(c, 'Healthy, your roster ranks ' + rk + ' of ' + d.league.length + ' (' + d.season_exp + ' of 15 categories in a typical week).', 'Trade for: ' + nm(by.slice(0, 4)) + '. Can spare: ' + nm(by.slice(-3).reverse()) + '. Numbers are your chance to win each one.');
+});
 dash.draw('topadd', (el) => {
   const d = dash.data('waivers');
   if (d.status !== 'ok') { el.textContent = '—'; return; }
+  const top = ((dash.data('decisions').data || {}).moves || [])[0];
+  if (top) { el.textContent = top.add + ' (drop ' + top.drop + ')'; return; }
   const best = d.data.filter((r) => r.add_rank != null).sort((a, b) => a.add_rank - b.add_rank)[0];
   el.textContent = best ? best.player : '—';
   if (best) window.ttMark(el, 'waivers', 'player', best.player);
@@ -1013,7 +1045,7 @@ dash.draw('plans', (el) => {
       st.appendChild(window.ttEl('span', 'k meta', 'Move ' + s.step));
       const l = window.ttEl('span'); l.appendChild(document.createTextNode('Add ')); l.appendChild(window.ttEl('b', null, s.add)); l.appendChild(document.createTextNode(' (' + s.team + ', ' + s.pos + '), drop ')); l.appendChild(window.ttEl('span', 'dropname', s.drop)); st.appendChild(l);
       st.appendChild(window.ttEl('span', 'meta', 'When')); st.appendChild(window.ttEl('span', null, s.add_status));
-      st.appendChild(window.ttEl('span', 'meta', 'Gain')); const g = window.ttEl('span'); g.appendChild(window.ttEl('span', 'num up', ttSigned(s.exp_gain, 2) + ' cats')); g.appendChild(document.createTextNode(' · ' + ttSigned(s.games_gain, 0) + ' games total')); st.appendChild(g);
+      st.appendChild(window.ttEl('span', 'meta', 'Gain')); const g = window.ttEl('span'); g.appendChild(window.ttEl('span', 'num up', ttSigned(s.total_gain ?? s.exp_gain, 2) + ' cats')); g.appendChild(document.createTextNode(s.total_gain == null ? ' · ' : ' (this week ' + ttSigned(s.exp_gain, 2) + ', next ' + ttSigned(s.next_gain, 2) + ', later ' + ttSigned(s.later_gain, 2) + ') · ' + ttSigned(s.games_gain, 0) + ' games total')); st.appendChild(g);
       st.appendChild(window.ttEl('span', 'meta', 'Helps')); st.appendChild(window.ttEl('span', null, s.helps));
       c.appendChild(st);
     }
@@ -1030,7 +1062,7 @@ dash.draw('st-body', (el) => {
   const vp = { Stream: 'pill warn', Full: 'pill ok', 'Small gap': 'pill muted', 'No NBA games': 'pill muted' };
   let prevWk = null;
   el.replaceChildren(...d.data.map((r) => {
-    const wk = r.date >= '2026-12-21' ? 9 : 8;
+    const wk = r.week || '';
     const tr = window.ttEl('tr', prevWk && prevWk !== wk ? 'wkbreak' : null); prevWk = wk; tr.setAttribute('data-key', window.ttEnc(r.date));
     tr.appendChild(window.ttEl('td', null, day(r.date)));
     tr.appendChild(window.ttEl('td', 'r', String(r.nba_games)));
@@ -1081,7 +1113,7 @@ dash.draw('po-body', (el) => {
     tr.appendChild(window.ttEl('td', null, r.team + (r.you === 'Yes' ? ' (you)' : '')));
     tr.appendChild(window.ttEl('td', 'r', r.record));
     tr.appendChild(window.ttEl('td', 'r', r.pct.toFixed(3)));
-    const td = window.ttEl('td'); td.appendChild(meter(r.playoff_odds)); tr.appendChild(window.ttMark(td, 'playoffs', 'playoff_odds', r.team, 'team'));
+    const td = window.ttEl('td'); td.appendChild(meter(r.playoff_odds)); tr.appendChild(window.ttMark(td, 'playoffs', 'playoff_odds', r.team, 'team')); tr.appendChild(window.ttEl('td', 'r num', r.title_odds == null ? '–' : r.title_odds + '%'));
     tr.appendChild(window.ttEl('td', 'r', ttNum(r.avg_finish)));
     return tr;
   }));
@@ -1213,7 +1245,8 @@ dash.draw('wk', () => {
     hd.appendChild(tog); el.appendChild(hd);
     const pick = E('div', 'swpick');
     const gain = (ai, di, wk) => { const q = (sw.pairs[ai + '-' + di] || {})[wk]; return q ? q.exp - sw.weeks[wk].exp : null; };
-    const bestDrop = (ai, wk) => { let b = null; sw.drops.forEach((d, j) => { if (d.core) return; const g = gain(ai, j, wk); if (g != null && (b == null || g > b[1])) b = [j, g]; }); return b; };
+    const total = (ai, di) => { const q = sw.pairs[ai + '-' + di]; if (!q) return null; let t = q.later || 0; for (const k of ['this', 'next']) if (sw.weeks[k] && q[k]) t += q[k].exp - sw.weeks[k].exp; return t; };
+    const bestDrop = (ai) => { let b = null; sw.drops.forEach((d, j) => { if (d.core) return; const g = total(ai, j); if (g != null && (b == null || g > b[1])) b = [j, g]; }); return b; };
     const sgn = (x) => (x >= 0.05 ? '+' : x <= -0.05 ? '−' : '±') + Math.abs(x).toFixed(1);
     const tags = (p) => { const t = []; if (p.inj === 'O') t.push(['o', 'OUT']); else if (p.inj) t.push(['q', 'DTD']); if (p.w) t.push(['w', 'WAIVERS']); if (p.core) t.push(['c', 'CORE']); return t; };
     const mk = (key, k, list, cur, on) => {
@@ -1228,7 +1261,7 @@ dash.draw('wk', () => {
         sb.appendChild(inp); l.appendChild(sb);
         const rows = [];
         const isAdd = key === 'add';
-        const vals = isAdd ? list.map((p, i) => { const b = bestDrop(i, st.week); return b ? b[1] : -9; }) : list.map((p, i) => gain(st.a, i, st.week));
+        const vals = isAdd ? list.map((p, i) => { const b = bestDrop(i, st.week); return b ? b[1] : -9; }) : list.map((p, i) => total(st.a, i));
         let order = list.map((p, i) => i);
         if ((st.sort || 'value') === 'value') order.sort((x, y) => (vals[y] ?? -9) - (vals[x] ?? -9)); else order.sort((x, y) => list[x].n.localeCompare(list[y].n));
         const so = E('div', 'ddsort'); so.appendChild(E('span', null, 'Sort'));
@@ -1286,6 +1319,7 @@ dash.draw('wk', () => {
     sum.appendChild(E('span', null, 'categories ' + (st.week === 'this' ? 'this week' : 'next week') + ' vs ' + W.opp + ' (' + W.exp.toFixed(1) + ' → ' + pr.exp.toFixed(1) + ') · ' + (Math.abs(dg) < 0.05 ? 'same ' + Math.round(W.g) + ' games' : (dg > 0 ? '+' : '−') + Math.abs(dg).toFixed(dg % 1 ? 1 : 0) + ' games')));
     const ow = st.week === 'this' ? 'next' : 'this', oq = (sw.pairs[st.a + '-' + st.d] || {})[ow];
     if (oq && sw.weeks[ow]) { const od = oq.exp - sw.weeks[ow].exp; sum.appendChild(E('span', 'oth ' + (od >= 0.05 ? 'up' : od <= -0.05 ? 'dn' : ''), (ow === 'next' ? 'Next week ' : 'This week ') + sgn(od))); }
+    const lt = ((sw.pairs[st.a + '-' + st.d] || {}).later) || 0, all = total(st.a, st.d); sum.appendChild(E('span', 'oth ' + (lt >= 0.05 ? 'up' : lt <= -0.05 ? 'dn' : ''), 'Rest of season ' + sgn(lt)));
     el.appendChild(sum);
     const Ap = sw.adds[st.a], Dq = sw.drops[st.d], wt = [];
     if (Dq.core) wt.push(['🔒', 'Core player', Dq.n + ' is one of your keepers']);
@@ -1298,7 +1332,7 @@ dash.draw('wk', () => {
     if (st.week === 'this' && sw.adds_left <= 2) wt.push(['🧮', 'Low on adds', 'only ' + sw.adds_left + ' left this week']);
     if (wt.length) { const wr = E('div', 'warns'); for (const [ic, t, tip] of wt) { const c = E('span', 'warn', ic + ' ' + t); c.title = tip; wr.appendChild(c); } el.appendChild(wr); }
     const bd = bestDrop(st.a, st.week);
-    if (bd && bd[0] !== st.d && bd[1] > dx + 0.005) { const bb = E('button', 'bestdrop', '★ Best drop ' + (st.week === 'this' ? 'this week' : 'next week') + ': ' + sw.drops[bd[0]].n + ' (' + sgn(bd[1]) + ')'); bb.type = 'button'; bb.onclick = () => { st.d = bd[0]; dash.draw('swap'); }; el.appendChild(bb); }
+    if (bd && bd[0] !== st.d && bd[1] > all + 0.005) { const bb = E('button', 'bestdrop', '★ Best drop through the season: ' + sw.drops[bd[0]].n + ' (' + sgn(bd[1]) + ')'); bb.type = 'button'; bb.onclick = () => { st.d = bd[0]; dash.draw('swap'); }; el.appendChild(bb); }
     else if (bd && bd[0] === st.d) el.appendChild(E('div', 'bestdrop on', '★ This is the best drop for ' + sw.adds[st.a].n + ' (non-core players)'));
     const ch = sw.cats.map((c, i) => ({ c, a: W.base[i], b: pr.p[i], d: pr.p[i] - W.base[i] }));
     const up = ch.filter((x) => x.d >= 2).sort((x, y) => y.d - x.d).slice(0, 3), dn = ch.filter((x) => x.d <= -2).sort((x, y) => x.d - y.d).slice(0, 3);
@@ -1456,10 +1490,10 @@ dash.draw('wk', () => {
 </script>
 <script>
 (() => {
-  const PAGES = { home: ['topgrid', 'streamplan'], pickups: ['pickups', 'streaming', 'calendar'], swap: ['swaptest'], matchup: ['matchup', 'nextweek'], league: ['tradetest', 'playoffs', 'trades'], team: ['roster'] };
+  const PAGES = { home: ['board', 'topgrid', 'streamplan'], pickups: ['pickups', 'streaming', 'calendar'], swap: ['swaptest'], matchup: ['matchup', 'nextweek'], league: ['tradetest', 'playoffs', 'trades'], team: ['roster'] };
   const HASH = { home: 'home', 'pickups-page': 'pickups', 'swap-page': 'swap', 'matchup-page': 'matchup', league: 'league', team: 'team' };
   const secPage = {}; for (const [p, ids] of Object.entries(PAGES)) for (const id of ids) secPage[id] = p;
-  secPage.glance = secPage.alerts = 'home';
+  secPage.glance = secPage.alerts = secPage.board = 'home';
   const blocks = () => [document.querySelector('.topgrid'), ...[...document.querySelectorAll('.tt > section')]];
   const show = () => {
     const h = location.hash.slice(1) || 'home';
@@ -1490,21 +1524,24 @@ dash.draw('wk', () => {
     const aug = (i, seen) => { for (let j = 0; j < SL.length; j++) { if (pl[i].has(SL[j]) && !seen[j]) { seen[j] = true; if (owner[j] < 0 || aug(owner[j], seen)) { owner[j] = i; return true; } } } return false; };
     let c = 0; for (let i = 0; i < pl.length; i++) if (aug(i, new Array(SL.length).fill(false))) c++; return c; };
   const s = (n, f) => P[n].s[FI[f]];
-  const val = (n) => s(n, 'pts') + 1.2 * s(n, 'reb') + 1.5 * s(n, 'ast') + 3 * s(n, 'st') + 3 * s(n, 'blk') + s(n, 'tpm') - s(n, 'to');
+  const val = (n) => P[n].z;
+  // same 15-man limit as the hourly projection: when an injured player returns, the least valuable healthy one goes
+  const active = (names, ds) => { const ok = names.filter((n) => P[n].inj !== 'O' || (P[n].ret && ds >= P[n].ret)), size = T.size || 15; if (ok.length <= size) return names;
+    const gd = (n) => P[n].o === T.me ? P[n].guard || 0 : 0; const cut = new Set(ok.sort((a, b) => gd(b) - gd(a) || val(b) - val(a)).slice(size)); return names.filter((n) => !cut.has(n)); };
   const avail = (n, ds, start) => { const p = P[n]; if (!(T.sched[ds] || []).includes(p.t)) return 0;
     const st0 = (start && start[n]) || p.start || '0000'; if (ds < st0) return 0;
     if (p.inj === 'O') return p.ret && ds >= p.ret ? 1 : 0; return ['Q', 'GTD', 'DTD'].includes(p.inj) ? 0.75 : 1; };
   const lineup = (names, ok) => { const c = names.filter(ok).sort((a, b) => val(b) - val(a)); const ch = [], el = [];
     for (const n of c) { el.push(eligOf(P[n].pos)); if (matchN(el) === ch.length + 1) ch.push(n); else el.pop(); if (ch.length === 10) break; } return ch; };
   const proj = (rosterOn, days, start) => { const tot = Object.fromEntries(F.map((f) => [f, 0])); let g = 0;
-    for (const ds of days) { const names = rosterOn(ds); for (const n of lineup(names, (m) => avail(m, ds, start) > 0)) { const w = avail(n, ds, start); g += w; for (const f of F) tot[f] += w * s(n, f); } }
+    for (const ds of days) { const names = active(rosterOn(ds), ds); for (const n of lineup(names, (m) => avail(m, ds, start) > 0)) { const w = avail(n, ds, start); g += w; for (const f of F) tot[f] += w * s(n, f); } }
     return [tot, g]; };
   const ev = (us, th, cu, ct) => T.cats.map((lab) => { const k = KEY[lab];
     if (PCT[k]) { const [m, a] = PCT[k]; const Mu = cu[m] + us[m], Au = cu[a] + us[a], Mt = ct[m] + th[m], At = ct[a] + th[a];
       const pu = Au ? Mu / Au : 0, pt = At ? Mt / At : 0;
-      const sd = Math.sqrt((Au ? pu * (1 - pu) * us[a] / Au ** 2 : 0) + (At ? pt * (1 - pt) * th[a] / At ** 2 : 0)) * 1.6 + 1e-6;
+      const sd = Math.sqrt((Au ? pu * (1 - pu) * us[a] / Au ** 2 : 0) + (At ? pt * (1 - pt) * th[a] / At ** 2 : 0)) * (T.pct_spread || 1.2) + 1e-6;
       return sd > 1e-3 ? Phi((pu - pt) / sd) : (pu === pt ? 0.5 : +(pu > pt)); }
-    const fu = cu[k] + us[k], ft = ct[k] + th[k], sd = Math.sqrt(DISP[k] * (us[k] + th[k])) + 1e-6, d = k === 'to' ? ft - fu : fu - ft;
+    const fu = cu[k] + us[k], ft = ct[k] + th[k], sd = Math.sqrt((T.disp || DISP)[k] * (us[k] + th[k])) + 1e-6, d = k === 'to' ? ft - fu : fu - ft;
     return sd > 1e-3 ? Phi(d / sd) : (d === 0 ? 0.5 : +(d > 0)); });
 
   const roster = (team) => Object.keys(P).filter((n) => P[n].o === team);

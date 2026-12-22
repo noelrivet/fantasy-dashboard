@@ -1,0 +1,246 @@
+{
+"crunch": [
+{
+"player": "Trey Murphy III",
+"date": "2026-12-23",
+"label": "Wed Dec 23",
+"healthy": 16,
+"size": 15,
+"drop": "Jalen Green",
+"cost": 0.0,
+"alt": "Cameron Johnson",
+"alt_cost": 0.0
+},
+{
+"player": "Anthony Edwards",
+"date": "2026-12-28",
+"label": "Mon Dec 28",
+"healthy": 17,
+"size": 15,
+"drop": "Cameron Johnson",
+"cost": 0.0,
+"alt": "Jared McCain",
+"alt_cost": 0.0
+},
+{
+"player": "Joel Embiid",
+"date": "2026-12-29",
+"label": "Tue Dec 29",
+"healthy": 18,
+"size": 15,
+"drop": "Jared McCain",
+"cost": 0.0,
+"alt": "De'Andre Hunter",
+"alt_cost": 0.0
+}
+],
+"nights": [
+{
+"date": "2026-12-22",
+"label": "Tue Dec 22",
+"start": [
+"Cooper Flagg",
+"Ausar Thompson",
+"Immanuel Quickley",
+"AJ Dybantsa",
+"Jared McCain"
+],
+"sit": [],
+"open": 5
+},
+{
+"date": "2026-12-23",
+"label": "Wed Dec 23",
+"start": [
+"Cooper Flagg",
+"Bam Adebayo",
+"Desmond Bane",
+"Ausar Thompson",
+"Trey Murphy III",
+"Domantas Sabonis",
+"Immanuel Quickley",
+"Naz Reid",
+"De'Andre Hunter",
+"Norman Powell"
+],
+"sit": [
+"AJ Dybantsa",
+"Matas Buzelis",
+"Jared McCain",
+"Cameron Johnson",
+"Jaren Jackson Jr."
+],
+"open": 0
+},
+{
+"date": "2026-12-25",
+"label": "Fri Dec 25",
+"start": [
+"Bam Adebayo",
+"Jared McCain",
+"Cameron Johnson"
+],
+"sit": [],
+"open": 7
+}
+],
+"moves": [
+{
+"plan": "Plan A: only drops untagged players",
+"step": 1,
+"add": "Grayson Allen",
+"drop": "Jalen Green",
+"add_status": "Waiver claim, plays from Wed Dec 23",
+"exp_gain": -0.16,
+"next_gain": 0.11,
+"later_gain": 1.11,
+"total_gain": 1.06,
+"games_gain": -1.0,
+"helps": "3P% +4%",
+"team": "CHA",
+"pos": "SG/SF"
+},
+{
+"plan": "Plan A: only drops untagged players",
+"step": 2,
+"add": "Quentin Grimes",
+"drop": "De'Andre Hunter",
+"add_status": "Waiver claim, plays from Wed Dec 23",
+"exp_gain": 0.3,
+"next_gain": 0.0,
+"later_gain": 0.2,
+"total_gain": 0.5,
+"games_gain": 0.0,
+"helps": "MIN +4%, FGM +5%, FTM +7%, 3PM +5%, PTS +7%, STL +5%",
+"team": "LAL",
+"pos": "SG/SF"
+},
+{
+"plan": "Plan A: only drops untagged players",
+"step": 3,
+"add": "John Collins",
+"drop": "Cameron Johnson",
+"add_status": "Free agent, plays from Tue Dec 22",
+"exp_gain": 0.26,
+"next_gain": 0.0,
+"later_gain": 0.0,
+"total_gain": 0.26,
+"games_gain": 1.0,
+"helps": "MIN +4%, FGM +4%, 3PM +3%, PTS +4%, REB +5%, BLK +4%",
+"team": "DET",
+"pos": "PF/C"
+}
+],
+"adds_left": 13,
+"later_weeks": 9,
+"season_exp": 8.5,
+"league": [
+{
+"team": "LaOne Seed",
+"exp": 8.8,
+"me": false
+},
+{
+"team": "The Truth.",
+"exp": 8.5,
+"me": true
+},
+{
+"team": "Retirement Home",
+"exp": 8.3,
+"me": false
+},
+{
+"team": "Kobe wagyu w/ side of curry",
+"exp": 8.0,
+"me": false
+},
+{
+"team": "Panathinaikos B.C.",
+"exp": 7.6,
+"me": false
+},
+{
+"team": "Extra chromosome strength",
+"exp": 7.4,
+"me": false
+},
+{
+"team": "Luka & Bums Co.",
+"exp": 7.4,
+"me": false
+},
+{
+"team": "Growling Carpetbaggers",
+"exp": 6.1,
+"me": false
+}
+],
+"cats": [
+{
+"cat": "MIN",
+"p": 70
+},
+{
+"cat": "FGM",
+"p": 57
+},
+{
+"cat": "FG%",
+"p": 31
+},
+{
+"cat": "FTM",
+"p": 72
+},
+{
+"cat": "FT%",
+"p": 50
+},
+{
+"cat": "3PM",
+"p": 55
+},
+{
+"cat": "3P%",
+"p": 46
+},
+{
+"cat": "PTS",
+"p": 62
+},
+{
+"cat": "REB",
+"p": 81
+},
+{
+"cat": "AST",
+"p": 35
+},
+{
+"cat": "STL",
+"p": 71
+},
+{
+"cat": "BLK",
+"p": 40
+},
+{
+"cat": "TO",
+"p": 36
+},
+{
+"cat": "DD",
+"p": 73
+},
+{
+"cat": "TD",
+"p": 63
+}
+],
+"odds": {
+"playoffs": 84,
+"bye": 16,
+"title": 9
+}
+}
