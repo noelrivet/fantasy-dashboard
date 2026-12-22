@@ -2,37 +2,37 @@
 {
 "plan": "Suggested next moves",
 "step": 1,
-"add": "Jared McCain",
-"drop": "Scoot Henderson",
+"add": "Bennett Stirtz",
+"drop": "Jalen Green",
 "add_status": "Free agent, plays from Tue Dec 22",
-"exp_gain": 0.71,
+"exp_gain": 0.27,
 "games_gain": 1.0,
-"helps": "MIN +20%, FGM +12%, FG% +5%, FTM +4%, 3PM +10%, 3P% +4%, PTS +13%",
+"helps": "3PM +9%, 3P% +4%, BLK +4%",
 "team": "OKC",
-"pos": "PG/SG"
+"pos": "PG"
 },
 {
 "plan": "Suggested next moves",
 "step": 2,
-"add": "Charles Bassey",
-"drop": "Derrick Jones Jr.",
+"add": "John Collins",
+"drop": "Jaren Jackson Jr.",
 "add_status": "Free agent, plays from Tue Dec 22",
-"exp_gain": 0.26,
+"exp_gain": 0.23,
 "games_gain": 2.0,
-"helps": "MIN +3%, FGM +6%, FG% +3%, FTM +3%, PTS +4%, REB +10%, BLK +4%, DD +5%",
-"team": "GSW",
-"pos": "C"
+"helps": "FGM +4%, 3PM +8%, PTS +5%",
+"team": "DET",
+"pos": "PF/C"
 },
 {
 "plan": "Suggested next moves",
 "step": 3,
-"add": "Quentin Grimes",
-"drop": "Jaren Jackson Jr.",
+"add": "Duncan Robinson",
+"drop": "Trey Murphy III",
 "add_status": "Free agent, plays from Tue Dec 22",
-"exp_gain": 0.14,
-"games_gain": 2.0,
-"helps": "MIN +10%, FTM +3%, 3PM +7%",
-"team": "LAL",
+"exp_gain": 0.12,
+"games_gain": 3.0,
+"helps": "FGM +4%, 3PM +6%, PTS +5%, BLK +3%",
+"team": "DET",
 "pos": "SG/SF"
 }
 ]

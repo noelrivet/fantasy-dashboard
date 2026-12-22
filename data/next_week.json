@@ -1,1 +1,107 @@
-[]
+[
+{
+"category": "MIN",
+"proj_you": 1851.6,
+"proj_opp": 1565.5,
+"win_pct": 100,
+"projection": "Likely win"
+},
+{
+"category": "FGM",
+"proj_you": 372.0,
+"proj_opp": 296.7,
+"win_pct": 99,
+"projection": "Likely win"
+},
+{
+"category": "FG%",
+"proj_you": 0.46,
+"proj_opp": 0.457,
+"win_pct": 53,
+"projection": "Toss-up"
+},
+{
+"category": "FTM",
+"proj_you": 206.7,
+"proj_opp": 167.3,
+"win_pct": 95,
+"projection": "Likely win"
+},
+{
+"category": "FT%",
+"proj_you": 0.813,
+"proj_opp": 0.823,
+"win_pct": 43,
+"projection": "Lean loss"
+},
+{
+"category": "3PM",
+"proj_you": 120.6,
+"proj_opp": 92.4,
+"win_pct": 96,
+"projection": "Likely win"
+},
+{
+"category": "3P%",
+"proj_you": 0.371,
+"proj_opp": 0.358,
+"win_pct": 58,
+"projection": "Lean win"
+},
+{
+"category": "PTS",
+"proj_you": 1071.2,
+"proj_opp": 853.0,
+"win_pct": 100,
+"projection": "Likely win"
+},
+{
+"category": "REB",
+"proj_you": 345.2,
+"proj_opp": 326.0,
+"win_pct": 70,
+"projection": "Lean win"
+},
+{
+"category": "AST",
+"proj_you": 207.8,
+"proj_opp": 203.6,
+"win_pct": 57,
+"projection": "Lean win"
+},
+{
+"category": "STL",
+"proj_you": 66.0,
+"proj_opp": 47.9,
+"win_pct": 94,
+"projection": "Likely win"
+},
+{
+"category": "BLK",
+"proj_you": 34.7,
+"proj_opp": 47.6,
+"win_pct": 10,
+"projection": "Likely loss"
+},
+{
+"category": "TO",
+"proj_you": 132.3,
+"proj_opp": 118.5,
+"win_pct": 22,
+"projection": "Likely loss"
+},
+{
+"category": "DD",
+"proj_you": 12.0,
+"proj_opp": 12.3,
+"win_pct": 48,
+"projection": "Toss-up"
+},
+{
+"category": "TD",
+"proj_you": 0.8,
+"proj_opp": 0.4,
+"win_pct": 62,
+"projection": "Lean win"
+}
+]

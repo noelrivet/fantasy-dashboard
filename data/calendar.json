@@ -4,33 +4,33 @@
 "day": "Mon Dec 21",
 "week": "This week",
 "nba_games": 10,
-"players_with_games": 11,
+"players_with_games": 12,
 "starters": 10,
 "open_slots": 0,
-"benched_with_game": 1,
-"playing": "Adebayo, Bane, Buzelis, Edwards, Embiid, Henderson, Jones, Murphy, Powell, Reid, Sabonis"
+"benched_with_game": 2,
+"playing": "Adebayo, Bane, Buzelis, Edwards, Embiid, Green, Hunter, Johnson, Murphy, Powell, Reid, Sabonis"
 },
 {
 "date": "2026-12-22",
 "day": "Tue Dec 22",
 "week": "This week",
 "nba_games": 3,
-"players_with_games": 4,
-"starters": 4,
-"open_slots": 6,
+"players_with_games": 5,
+"starters": 5,
+"open_slots": 5,
 "benched_with_game": 0,
-"playing": "Dybantsa, Flagg, Quickley, Thompson"
+"playing": "Dybantsa, Flagg, McCain, Quickley, Thompson"
 },
 {
 "date": "2026-12-23",
 "day": "Wed Dec 23",
 "week": "This week",
 "nba_games": 15,
-"players_with_games": 16,
+"players_with_games": 18,
 "starters": 10,
 "open_slots": 0,
-"benched_with_game": 6,
-"playing": "Adebayo, Bane, Buzelis, Dybantsa, Edwards, Embiid, Flagg, Henderson, Jackson, Jones, Murphy, Powell, Quickley, Reid, Sabonis, Thompson"
+"benched_with_game": 8,
+"playing": "Adebayo, Bane, Buzelis, Dybantsa, Edwards, Embiid, Flagg, Green, Hunter, Jackson, Johnson, McCain, Murphy, Powell, Quickley, Reid, Sabonis, Thompson"
 },
 {
 "date": "2026-12-24",
@@ -48,32 +48,109 @@
 "day": "Fri Dec 25",
 "week": "This week",
 "nba_games": 5,
-"players_with_games": 3,
-"starters": 3,
-"open_slots": 7,
+"players_with_games": 5,
+"starters": 5,
+"open_slots": 5,
 "benched_with_game": 0,
-"playing": "Adebayo, Edwards, Embiid"
+"playing": "Adebayo, Edwards, Embiid, Johnson, McCain"
 },
 {
 "date": "2026-12-26",
 "day": "Sat Dec 26",
 "week": "This week",
 "nba_games": 8,
-"players_with_games": 12,
+"players_with_games": 11,
 "starters": 10,
 "open_slots": 0,
-"benched_with_game": 2,
-"playing": "Bane, Buzelis, Dybantsa, Flagg, Henderson, Jackson, Jones, Murphy, Powell, Quickley, Reid, Thompson"
+"benched_with_game": 1,
+"playing": "Bane, Buzelis, Dybantsa, Flagg, Green, Jackson, Murphy, Powell, Quickley, Reid, Thompson"
 },
 {
 "date": "2026-12-27",
 "day": "Sun Dec 27",
 "week": "This week",
 "nba_games": 12,
-"players_with_games": 12,
+"players_with_games": 13,
 "starters": 10,
 "open_slots": 0,
-"benched_with_game": 2,
-"playing": "Adebayo, Bane, Dybantsa, Edwards, Embiid, Henderson, Jackson, Jones, Murphy, Reid, Sabonis, Thompson"
+"benched_with_game": 3,
+"playing": "Adebayo, Bane, Dybantsa, Edwards, Embiid, Hunter, Jackson, Johnson, McCain, Murphy, Reid, Sabonis, Thompson"
+},
+{
+"date": "2026-12-28",
+"day": "Mon Dec 28",
+"week": "Next week",
+"nba_games": 4,
+"players_with_games": 4,
+"starters": 4,
+"open_slots": 6,
+"benched_with_game": 0,
+"playing": "Edwards, Green, Johnson, Quickley"
+},
+{
+"date": "2026-12-29",
+"day": "Tue Dec 29",
+"week": "Next week",
+"nba_games": 9,
+"players_with_games": 11,
+"starters": 10,
+"open_slots": 0,
+"benched_with_game": 1,
+"playing": "Adebayo, Bane, Buzelis, Embiid, Flagg, Hunter, McCain, Murphy, Powell, Reid, Sabonis"
+},
+{
+"date": "2026-12-30",
+"day": "Wed Dec 30",
+"week": "Next week",
+"nba_games": 6,
+"players_with_games": 8,
+"starters": 8,
+"open_slots": 2,
+"benched_with_game": 0,
+"playing": "Buzelis, Dybantsa, Embiid, Green, Jackson, Powell, Quickley, Thompson"
+},
+{
+"date": "2026-12-31",
+"day": "Thu Dec 31",
+"week": "Next week",
+"nba_games": 9,
+"players_with_games": 10,
+"starters": 10,
+"open_slots": 0,
+"benched_with_game": 0,
+"playing": "Adebayo, Bane, Edwards, Green, Hunter, Johnson, McCain, Murphy, Reid, Sabonis"
+},
+{
+"date": "2027-01-01",
+"day": "Fri Jan 1",
+"week": "Next week",
+"nba_games": 6,
+"players_with_games": 7,
+"starters": 7,
+"open_slots": 3,
+"benched_with_game": 0,
+"playing": "Bane, Dybantsa, Embiid, Flagg, Jackson, Quickley, Thompson"
+},
+{
+"date": "2027-01-02",
+"day": "Sat Jan 2",
+"week": "Next week",
+"nba_games": 10,
+"players_with_games": 13,
+"starters": 10,
+"open_slots": 0,
+"benched_with_game": 3,
+"playing": "Adebayo, Buzelis, Edwards, Flagg, Green, Hunter, Jackson, Johnson, McCain, Murphy, Powell, Reid, Sabonis"
+},
+{
+"date": "2027-01-03",
+"day": "Sun Jan 3",
+"week": "Next week",
+"nba_games": 8,
+"players_with_games": 10,
+"starters": 10,
+"open_slots": 0,
+"benched_with_game": 0,
+"playing": "Bane, Dybantsa, Edwards, Hunter, Johnson, McCain, Quickley, Reid, Sabonis, Thompson"
 }
 ]

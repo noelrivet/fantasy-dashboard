@@ -1,11 +1,11 @@
 [
 {
-"level": "High",
-"text": "Anthony Edwards is listed Out (Edwards (knee) has been ruled out for Monday's game against the Suns.). He is taking a roster spot without playing."
+"level": "Plan",
+"text": "Anthony Edwards is expected back around Dec 28. Clear a roster spot before next week starts."
 },
 {
-"level": "High",
-"text": "Joel Embiid is listed Out. He is taking a roster spot without playing."
+"level": "Plan",
+"text": "Joel Embiid is expected back around Dec 29. Clear a roster spot before next week starts."
 },
 {
 "level": "Plan",
@@ -13,27 +13,27 @@
 },
 {
 "level": "Gap",
-"text": "Tue Dec 22: 6 of 10 lineup spots are empty.",
-"changes": "FGM:-2|FG%:3|FTM:-6|3PM:-3|PTS:-3|REB:3|STL:-4|TO:2|DD:2",
-"exp_gain": -0.08,
+"text": "Tue Dec 22: 5 of 10 lineup spots are empty.",
+"changes": "MIN:2|FGM:2|FG%:2|FTM:-2|REB:3|DD:2",
+"exp_gain": 0.15,
 "alt_changes": "",
 "alt_exp_gain": 0,
-"add": "Jakob Poeltl (TOR, waiver)",
+"add": "Jakob Poeltl (TOR)",
 "drop": "Jaren Jackson Jr.",
 "drop_alt": "",
-"others": "Jared McCain (OKC), Isaiah Joe (DET)"
+"others": "Duncan Robinson (DET), Isaiah Joe (DET)"
 },
 {
 "level": "Gap",
-"text": "Fri Dec 25: 9 of 10 lineup spots are empty.",
-"changes": "MIN:7|FTM:10|FT%:3|3PM:4|PTS:4|BLK:-2|TO:-5",
-"exp_gain": 0.2,
+"text": "Fri Dec 25: 7 of 10 lineup spots are empty.",
+"changes": "FGM:-2|FG%:2|FTM:4|FT%:3|3PM:8|3P%:4|STL:-6|TO:-3",
+"exp_gain": 0.14,
 "alt_changes": "",
 "alt_exp_gain": 0,
-"add": "Quentin Grimes (LAL)",
-"drop": "Derrick Jones Jr.",
+"add": "Quentin Grimes (LAL, waiver)",
+"drop": "Jalen Green",
 "drop_alt": "",
-"others": "Jonathan Kuminga (MIN), Jared McCain (OKC)"
+"others": "Neemias Queta (BOS), Rui Hachimura (DEN, waiver)"
 },
 {
 "level": "Info",

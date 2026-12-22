@@ -30,7 +30,7 @@
 "fit_gain": 14.18,
 "next_game": "Wed Dec 23 @ MIL",
 "games_left_week": 3,
-"games_next_week": 0,
+"games_next_week": 4,
 "usable_change_this_week": -2,
 "usable_change_next_week": 1,
 "headshot": "img/6568.webp",
@@ -46,9 +46,9 @@
 "games_drop_this_week": -1,
 "games_drop_next_week": 1,
 "games_drop_fit_gain": 11.18,
-"game_days": "Wed 23:full|Fri 25:open|Sun 27:full",
+"game_days": "Wed 23:full|Fri 25:open|Sun 27:full|Mon 28:open|Thu 31:full|Sat 2:full|Sun 3:full",
 "open_games_this_week": 1,
-"open_games_next_week": 0
+"open_games_next_week": 1
 },
 {
 "rank": 2,
@@ -81,7 +81,7 @@
 "fit_gain": 12.21,
 "next_game": "Wed Dec 23 @ BKN",
 "games_left_week": 3,
-"games_next_week": 0,
+"games_next_week": 4,
 "usable_change_this_week": -1,
 "usable_change_next_week": 1,
 "headshot": "img/5767.webp",
@@ -97,9 +97,9 @@
 "games_drop_this_week": 0,
 "games_drop_next_week": 1,
 "games_drop_fit_gain": 9.21,
-"game_days": "Wed 23:full|Fri 25:open|Sun 27:full",
+"game_days": "Wed 23:full|Fri 25:open|Sun 27:full|Tue 29:full|Thu 31:full|Fri 1:open|Sun 3:full",
 "open_games_this_week": 1,
-"open_games_next_week": 0
+"open_games_next_week": 1
 },
 {
 "rank": 4,
@@ -132,7 +132,7 @@
 "fit_gain": 6.94,
 "next_game": "Wed Dec 23 vs SAS",
 "games_left_week": 3,
-"games_next_week": 0,
+"games_next_week": 3,
 "usable_change_this_week": -1,
 "usable_change_next_week": -2,
 "headshot": "img/10456.webp",
@@ -148,7 +148,7 @@
 "games_drop_this_week": 0,
 "games_drop_next_week": 0,
 "games_drop_fit_gain": 7.81,
-"game_days": "Wed 23:full|Sat 26:full|Sun 27:full",
+"game_days": "Wed 23:full|Sat 26:full|Sun 27:full|Tue 29:full|Thu 31:full|Sat 2:full",
 "open_games_this_week": 0,
 "open_games_next_week": 0
 },
@@ -183,7 +183,7 @@
 "fit_gain": 6.83,
 "next_game": "Wed Dec 23 vs IND",
 "games_left_week": 2,
-"games_next_week": 0,
+"games_next_week": 4,
 "usable_change_this_week": -1,
 "usable_change_next_week": -1,
 "headshot": "img/6751.webp",
@@ -199,16 +199,16 @@
 "games_drop_this_week": 0,
 "games_drop_next_week": 0,
 "games_drop_fit_gain": 3.83,
-"game_days": "Wed 23:full|Sat 26:full",
+"game_days": "Wed 23:full|Sat 26:full|Mon 28:open|Wed 30:open|Thu 31:full|Sat 2:full",
 "open_games_this_week": 0,
-"open_games_next_week": 0
+"open_games_next_week": 2
 },
 {
 "rank": 7,
 "player": "Jared McCain",
 "nba": "OKC",
 "pos": "PG/SG",
-"availability": "Free agent",
+"availability": "Rostered",
 "injury": "",
 "rostered": "43%",
 "games_next7": 4,
@@ -234,7 +234,7 @@
 "fit_gain": 6.55,
 "next_game": "Tue Dec 22 vs DET",
 "games_left_week": 4,
-"games_next_week": 0,
+"games_next_week": 4,
 "usable_change_this_week": -1,
 "usable_change_next_week": 1,
 "headshot": "img/10276.webp",
@@ -250,7 +250,7 @@
 "games_drop_this_week": 0,
 "games_drop_next_week": 1,
 "games_drop_fit_gain": 5.97,
-"game_days": "Tue 22:open|Wed 23:full|Fri 25:open|Sun 27:full",
+"game_days": "Tue 22:open|Wed 23:full|Fri 25:open|Sun 27:full|Tue 29:full|Thu 31:full|Sat 2:full|Sun 3:full",
 "open_games_this_week": 2,
 "open_games_next_week": 0
 },
@@ -285,7 +285,7 @@
 "fit_gain": 5.18,
 "next_game": "Wed Dec 23 @ NYK",
 "games_left_week": 3,
-"games_next_week": 0,
+"games_next_week": 3,
 "usable_change_this_week": -1,
 "usable_change_next_week": -2,
 "headshot": "img/6170.webp",
@@ -301,16 +301,16 @@
 "games_drop_this_week": 0,
 "games_drop_next_week": -1,
 "games_drop_fit_gain": 6.05,
-"game_days": "Wed 23:full|Sat 26:full|Sun 27:full",
+"game_days": "Wed 23:full|Sat 26:full|Sun 27:full|Wed 30:open|Fri 1:open|Sat 2:full",
 "open_games_this_week": 0,
-"open_games_next_week": 0
+"open_games_next_week": 2
 },
 {
 "rank": 11,
 "player": "Brice Sensabaugh",
 "nba": "UTA",
 "pos": "SG/SF/PF",
-"availability": "Free agent",
+"availability": "Rostered",
 "injury": "",
 "rostered": "23%",
 "games_next7": 3,
@@ -336,7 +336,7 @@
 "fit_gain": 4.36,
 "next_game": "Wed Dec 23 @ NYK",
 "games_left_week": 3,
-"games_next_week": 0,
+"games_next_week": 3,
 "usable_change_this_week": -1,
 "usable_change_next_week": -2,
 "headshot": "img/10122.webp",
@@ -352,9 +352,9 @@
 "games_drop_this_week": 0,
 "games_drop_next_week": -1,
 "games_drop_fit_gain": 2.12,
-"game_days": "Wed 23:full|Sat 26:full|Sun 27:full",
+"game_days": "Wed 23:full|Sat 26:full|Sun 27:full|Wed 30:open|Fri 1:open|Sat 2:full",
 "open_games_this_week": 0,
-"open_games_next_week": 0
+"open_games_next_week": 2
 },
 {
 "rank": 12,
@@ -387,7 +387,7 @@
 "fit_gain": 4.25,
 "next_game": "Wed Dec 23 vs POR",
 "games_left_week": 2,
-"games_next_week": 0,
+"games_next_week": 4,
 "usable_change_this_week": -1,
 "usable_change_next_week": -1,
 "headshot": "img/10277.webp",
@@ -403,9 +403,9 @@
 "games_drop_this_week": 0,
 "games_drop_next_week": 0,
 "games_drop_fit_gain": 2.01,
-"game_days": "Wed 23:full|Fri 25:open",
+"game_days": "Wed 23:full|Fri 25:open|Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:full",
 "open_games_this_week": 1,
-"open_games_next_week": 0
+"open_games_next_week": 3
 },
 {
 "rank": 14,
@@ -438,7 +438,7 @@
 "fit_gain": 3.77,
 "next_game": "Wed Dec 23 @ PHI",
 "games_left_week": 2,
-"games_next_week": 0,
+"games_next_week": 4,
 "usable_change_this_week": -1,
 "usable_change_next_week": -2,
 "headshot": "img/6707.webp",
@@ -454,9 +454,9 @@
 "games_drop_this_week": 0,
 "games_drop_next_week": -1,
 "games_drop_fit_gain": 1.53,
-"game_days": "Wed 23:full|Sun 27:full",
+"game_days": "Wed 23:full|Sun 27:full|Tue 29:full|Wed 30:open|Fri 1:open|Sun 3:full",
 "open_games_this_week": 0,
-"open_games_next_week": 0
+"open_games_next_week": 2
 },
 {
 "rank": 15,
@@ -489,7 +489,7 @@
 "fit_gain": 3.71,
 "next_game": "Wed Dec 23 vs CHI",
 "games_left_week": 3,
-"games_next_week": 0,
+"games_next_week": 3,
 "usable_change_this_week": -1,
 "usable_change_next_week": -1,
 "headshot": "img/10622.webp",
@@ -505,7 +505,7 @@
 "games_drop_this_week": 0,
 "games_drop_next_week": 1,
 "games_drop_fit_gain": 0.71,
-"game_days": "Wed 23:full|Fri 25:open|Sun 27:full",
+"game_days": "Wed 23:full|Fri 25:open|Sun 27:full|Tue 29:full|Thu 31:full|Sat 2:full",
 "open_games_this_week": 1,
 "open_games_next_week": 0
 }
