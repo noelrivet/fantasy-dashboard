@@ -2057,7 +2057,7 @@
 "o": "Extra chromosome strength",
 "t": "MEM",
 "pos": "SG/SF",
-"inj": "",
+"inj": "DTD",
 "ret": null,
 "start": null,
 "s": [
@@ -7146,7 +7146,7 @@
 "t": "MIL",
 "pos": "SG/SF/PF",
 "inj": "O",
-"ret": "2026-12-23",
+"ret": "2026-12-27",
 "start": null,
 "s": [
 28.6,

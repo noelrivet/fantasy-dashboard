@@ -5,7 +5,7 @@
 "record": "81-35-4",
 "pct": 0.692,
 "playoff_odds": 100,
-"title_odds": 53,
+"title_odds": 54,
 "bye_odds": 100,
 "avg_finish": 1.0,
 "you": ""
@@ -15,10 +15,10 @@
 "team": "Extra chromosome strength",
 "record": "64-54-2",
 "pct": 0.542,
-"playoff_odds": 94,
-"title_odds": 11,
-"bye_odds": 34,
-"avg_finish": 3.6,
+"playoff_odds": 93,
+"title_odds": 10,
+"bye_odds": 32,
+"avg_finish": 3.7,
 "you": ""
 },
 {
@@ -39,8 +39,8 @@
 "pct": 0.496,
 "playoff_odds": 85,
 "title_odds": 8,
-"bye_odds": 15,
-"avg_finish": 4.5,
+"bye_odds": 16,
+"avg_finish": 4.4,
 "you": ""
 },
 {
@@ -59,10 +59,10 @@
 "team": "Panathinaikos B.C.",
 "record": "56-58-6",
 "pct": 0.492,
-"playoff_odds": 68,
+"playoff_odds": 67,
 "title_odds": 3,
 "bye_odds": 6,
-"avg_finish": 5.3,
+"avg_finish": 5.4,
 "you": ""
 },
 {
@@ -70,9 +70,9 @@
 "team": "The Truth.",
 "record": "56-62-2",
 "pct": 0.475,
-"playoff_odds": 84,
+"playoff_odds": 85,
 "title_odds": 9,
-"bye_odds": 15,
+"bye_odds": 16,
 "avg_finish": 4.5,
 "you": "Yes"
 },
