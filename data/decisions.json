@@ -86,6 +86,14 @@
 ],
 "stash": [
 {
+"player": "Jalen Smith",
+"team": "CHI",
+"pos": "PF/C",
+"back": "Dec 26",
+"value": -3.2,
+"beats": 3
+},
+{
 "player": "De'Aaron Fox",
 "team": "SAS",
 "pos": "PG",
@@ -104,8 +112,8 @@
 "add_status": "Free agent, plays from Tue Dec 22",
 "exp_gain": 0.02,
 "next_gain": -0.1,
-"later_gain": 1.03,
-"total_gain": 0.95,
+"later_gain": 1.24,
+"total_gain": 1.16,
 "games_gain": 0.0,
 "helps": "3PM +6%, STL +7%",
 "team": "CHA",
@@ -187,7 +195,7 @@
 },
 {
 "cat": "FTM",
-"p": 76
+"p": 75
 },
 {
 "cat": "FT%",
@@ -195,11 +203,11 @@
 },
 {
 "cat": "3PM",
-"p": 53
+"p": 52
 },
 {
 "cat": "3P%",
-"p": 52
+"p": 51
 },
 {
 "cat": "PTS",
@@ -207,11 +215,11 @@
 },
 {
 "cat": "REB",
-"p": 70
+"p": 71
 },
 {
 "cat": "AST",
-"p": 32
+"p": 31
 },
 {
 "cat": "STL",
@@ -219,7 +227,7 @@
 },
 {
 "cat": "BLK",
-"p": 39
+"p": 40
 },
 {
 "cat": "TO",
@@ -227,7 +235,7 @@
 },
 {
 "cat": "DD",
-"p": 66
+"p": 67
 },
 {
 "cat": "TD",
