@@ -237,7 +237,7 @@
 "game_days": "Wed 23:full|Sat 26:full|Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:full",
 "open_games_this_week": 0,
 "open_games_next_week": 3,
-"total_gain": 0.21
+"total_gain": 0.2
 },
 {
 "rank": 6,
@@ -315,7 +315,7 @@
 "note": "Threes and double-doubles in short minutes for Brooklyn.",
 "add_rank": 8,
 "drop_player": "De'Andre Hunter",
-"fit_gain": -2.6,
+"fit_gain": -2.7,
 "headshot": "",
 "injury_flag": "Healthy",
 "injury_summary": "",
@@ -429,7 +429,7 @@
 "game_days": "Wed 23:full|Fri 25:open|Sun 27:full|Tue 29:full|Thu 31:open|Sat 2:full|Sun 3:open",
 "open_games_this_week": 1,
 "open_games_next_week": 2,
-"total_gain": 0.84
+"total_gain": 0.82
 },
 {
 "rank": 10,
@@ -477,6 +477,6 @@
 "game_days": "Tue 22:open|Wed 23:full|Sat 26:full|Sun 27:full|Wed 30:open|Fri 1:open|Sun 3:open",
 "open_games_this_week": 1,
 "open_games_next_week": 3,
-"total_gain": 0.47
+"total_gain": 0.46
 }
 ]

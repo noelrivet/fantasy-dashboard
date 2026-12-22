@@ -12,7 +12,7 @@
   "2027-04-01",
   "2027-04-03"
  ],
- "generated": "2026-12-22T02:54",
+ "generated": "2026-12-22T03:06",
  "deadline": "2027-03-04",
  "weeks": [
   {
@@ -677,7 +677,7 @@
    "name": "Cooper Flagg",
    "team": "DAL",
    "pos": "SG/SF/PF",
-   "z": 15.94,
+   "z": 15.97,
    "tag": "core",
    "cells": [
     "S",
@@ -742,7 +742,7 @@
    "name": "Anthony Edwards",
    "team": "MIN",
    "pos": "PG/SG",
-   "z": 11.59,
+   "z": 11.62,
    "tag": "core",
    "cells": [
     "",
@@ -807,7 +807,7 @@
    "name": "Bam Adebayo",
    "team": "MIA",
    "pos": "PF/C",
-   "z": 7.19,
+   "z": 7.23,
    "tag": "core",
    "cells": [
     "",
@@ -937,7 +937,7 @@
    "name": "Joel Embiid",
    "team": "PHI",
    "pos": "C",
-   "z": 4.36,
+   "z": 4.38,
    "tag": "core",
    "cells": [
     "S",
@@ -1002,7 +1002,7 @@
    "name": "Ausar Thompson",
    "team": "DET",
    "pos": "SG/SF/PF",
-   "z": 2.71,
+   "z": 2.73,
    "tag": "core",
    "cells": [
     "",
@@ -1067,7 +1067,7 @@
    "name": "Trey Murphy III",
    "team": "BKN",
    "pos": "SG/SF",
-   "z": 1.36,
+   "z": 1.37,
    "tag": "hold",
    "cells": [
     "S",
@@ -1132,7 +1132,7 @@
    "name": "Domantas Sabonis",
    "team": "SAC",
    "pos": "PF/C",
-   "z": 1.16,
+   "z": 1.18,
    "tag": "hold",
    "cells": [
     "",
@@ -1197,7 +1197,7 @@
    "name": "Immanuel Quickley",
    "team": "TOR",
    "pos": "PG/SG",
-   "z": 0.48,
+   "z": 0.49,
    "tag": "hold",
    "cells": [
     "S",
@@ -1262,7 +1262,7 @@
    "name": "Naz Reid",
    "team": "CHA",
    "pos": "PF/C",
-   "z": -1.99,
+   "z": -1.96,
    "tag": "trade",
    "cells": [
     "",
@@ -1327,7 +1327,7 @@
    "name": "Norman Powell",
    "team": "CHI",
    "pos": "SG/SF",
-   "z": -2.08,
+   "z": -2.06,
    "tag": "hold",
    "cells": [
     "S",
@@ -1392,7 +1392,7 @@
    "name": "De'Andre Hunter",
    "team": "SAC",
    "pos": "SF/PF",
-   "z": -2.08,
+   "z": -2.06,
    "tag": "",
    "cells": [
     "",
@@ -1457,7 +1457,7 @@
    "name": "AJ Dybantsa",
    "team": "WAS",
    "pos": "SF",
-   "z": -2.3,
+   "z": -2.27,
    "tag": "trade",
    "cells": [
     "",
@@ -1522,7 +1522,7 @@
    "name": "Matas Buzelis",
    "team": "CHI",
    "pos": "SF/PF",
-   "z": -2.67,
+   "z": -2.66,
    "tag": "trade",
    "cells": [
     "S",
@@ -1587,7 +1587,7 @@
    "name": "Jared McCain",
    "team": "OKC",
    "pos": "PG/SG",
-   "z": -3.84,
+   "z": -3.82,
    "tag": "",
    "cells": [
     "",
@@ -2092,14 +2092,14 @@
    "gain": 2.9,
    "tq": "ORL",
    "posq": "PG/SG/SF",
-   "zq": -3.08,
+   "zq": -3.07,
    "wq": [
     4,
     4,
     3
    ],
    "zg": [
-    -2.67
+    -2.66
    ],
    "tg": [
     "CHI"
@@ -2124,46 +2124,46 @@
   {
    "kind": "1for1",
    "give": [
-    "Norman Powell"
+    "AJ Dybantsa"
    ],
-   "get": "Coby White",
-   "owner": "Extra chromosome strength",
-   "starts": 1,
+   "get": "Aday Mara",
+   "owner": "Panathinaikos B.C.",
+   "starts": 2,
    "dw": [
     0,
     0,
-    1
+    2
    ],
-   "gain": 12.2,
-   "tq": "CHA",
-   "posq": "PG/SG",
-   "zq": -1.18,
+   "gain": 0.0,
+   "tq": "OKC",
+   "posq": "C",
+   "zq": -2.79,
    "wq": [
     3,
     4,
-    4
+    3
    ],
    "zg": [
-    -2.08
+    -2.27
    ],
    "tg": [
-    "CHI"
+    "WAS"
    ],
    "tags": [
-    "hold"
+    "trade"
    ],
    "plus": [
-    "FT%",
-    "AST",
-    "3PM"
+    "FG%",
+    "BLK",
+    "3P%"
    ],
    "minus": [
-    "TO",
-    "FG%"
+    "FT%",
+    "STL"
    ],
    "hs": null,
    "hsg": [
-    "img/5506.webp"
+    "img/10599.webp"
    ]
   },
   {
@@ -2185,18 +2185,18 @@
     2,
     5
    ],
-   "gain": 19.3,
+   "gain": 19.5,
    "tq": "ORL",
    "posq": "SF/PF",
-   "zq": 2.77,
+   "zq": 2.8,
    "wq": [
     4,
     4,
     3
    ],
    "zg": [
-    1.36,
-    -2.67
+    1.37,
+    -2.66
    ],
    "tg": [
     "BKN",
@@ -2240,18 +2240,18 @@
     2,
     5
    ],
-   "gain": 13.7,
+   "gain": 13.5,
    "tq": "IND",
    "posq": "C",
-   "zq": -0.95,
+   "zq": -0.93,
    "wq": [
     4,
     3,
     4
    ],
    "zg": [
-    -2.08,
-    -2.3
+    -2.06,
+    -2.27
    ],
    "tg": [
     "CHI",
@@ -2262,8 +2262,8 @@
     "trade"
    ],
    "plus": [
-    "FG%",
     "DD",
+    "FG%",
     "REB"
    ],
    "minus": [

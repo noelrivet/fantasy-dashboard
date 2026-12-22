@@ -30,8 +30,8 @@
 "Cameron Johnson",
 "De'Andre Hunter"
 ],
-"base_exp": 7.76,
-"plan_exp": 8.59,
+"base_exp": 7.93,
+"plan_exp": 8.75,
 "base_games": 47.0,
 "plan_games": 50.0,
 "adds": 4,
@@ -53,53 +53,53 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 80,
+"now": 81,
 "plan": 92
 },
 {
 "cat": "FGM",
-"now": 46,
-"plan": 60
+"now": 47,
+"plan": 61
 },
 {
 "cat": "FG%",
-"now": 31,
-"plan": 29
+"now": 33,
+"plan": 31
 },
 {
 "cat": "FTM",
-"now": 55,
-"plan": 64
+"now": 56,
+"plan": 65
 },
 {
 "cat": "FT%",
-"now": 51,
-"plan": 51
+"now": 55,
+"plan": 55
 },
 {
 "cat": "3PM",
-"now": 50,
-"plan": 63
+"now": 52,
+"plan": 65
 },
 {
 "cat": "3P%",
-"now": 44,
-"plan": 46
+"now": 46,
+"plan": 48
 },
 {
 "cat": "PTS",
-"now": 49,
-"plan": 63
+"now": 50,
+"plan": 64
 },
 {
 "cat": "REB",
-"now": 70,
-"plan": 82
+"now": 72,
+"plan": 83
 },
 {
 "cat": "AST",
 "now": 7,
-"plan": 11
+"plan": 12
 },
 {
 "cat": "STL",
@@ -108,18 +108,18 @@
 },
 {
 "cat": "BLK",
-"now": 51,
-"plan": 55
+"now": 53,
+"plan": 57
 },
 {
 "cat": "TO",
-"now": 64,
-"plan": 53
+"now": 63,
+"plan": 52
 },
 {
 "cat": "DD",
-"now": 64,
-"plan": 68
+"now": 66,
+"plan": 70
 },
 {
 "cat": "TD",
@@ -496,7 +496,7 @@
 "Sun"
 ],
 "fills": false,
-"gain": 0.09,
+"gain": 0.08,
 "games_added": 0.0,
 "helps": [
 [
@@ -629,8 +629,8 @@
 "De'Andre Hunter",
 "Jalen Green"
 ],
-"base_exp": 7.76,
-"plan_exp": 8.78,
+"base_exp": 7.93,
+"plan_exp": 8.93,
 "base_games": 47.0,
 "plan_games": 51.0,
 "adds": 5,
@@ -652,48 +652,48 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 80,
+"now": 81,
 "plan": 94
 },
 {
 "cat": "FGM",
-"now": 46,
+"now": 47,
 "plan": 64
 },
 {
 "cat": "FG%",
-"now": 31,
-"plan": 30
+"now": 33,
+"plan": 31
 },
 {
 "cat": "FTM",
-"now": 55,
-"plan": 65
-},
-{
-"cat": "FT%",
-"now": 51,
-"plan": 50
-},
-{
-"cat": "3PM",
-"now": 50,
-"plan": 65
-},
-{
-"cat": "3P%",
-"now": 44,
-"plan": 46
-},
-{
-"cat": "PTS",
-"now": 49,
+"now": 56,
 "plan": 66
 },
 {
+"cat": "FT%",
+"now": 55,
+"plan": 54
+},
+{
+"cat": "3PM",
+"now": 52,
+"plan": 67
+},
+{
+"cat": "3P%",
+"now": 46,
+"plan": 48
+},
+{
+"cat": "PTS",
+"now": 50,
+"plan": 67
+},
+{
 "cat": "REB",
-"now": 70,
-"plan": 84
+"now": 72,
+"plan": 85
 },
 {
 "cat": "AST",
@@ -707,18 +707,18 @@
 },
 {
 "cat": "BLK",
-"now": 51,
-"plan": 58
+"now": 53,
+"plan": 60
 },
 {
 "cat": "TO",
-"now": 64,
-"plan": 52
+"now": 63,
+"plan": 50
 },
 {
 "cat": "DD",
-"now": 64,
-"plan": 68
+"now": 66,
+"plan": 70
 },
 {
 "cat": "TD",
@@ -956,7 +956,7 @@
 "helps": [
 [
 "FTM",
-3
+2
 ],
 [
 "3PM",
@@ -1087,12 +1087,12 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.24,
+"gain": 0.23,
 "games_added": 1.0,
 "helps": [
 [
 "MIN",
-4
+3
 ],
 [
 "FGM",
@@ -1169,7 +1169,7 @@
 "Sun"
 ],
 "fills": false,
-"gain": 0.08,
+"gain": 0.07,
 "games_added": 0.0,
 "helps": [
 [
@@ -1215,7 +1215,7 @@
 {
 "add": "Charles Bassey",
 "team": "GSW",
-"gain": 0.05
+"gain": 0.04
 },
 {
 "add": "Tobias Harris",

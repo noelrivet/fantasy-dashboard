@@ -60,8 +60,8 @@
 "Domantas Sabonis",
 "Immanuel Quickley",
 "Naz Reid",
-"De'Andre Hunter",
-"Norman Powell"
+"Norman Powell",
+"De'Andre Hunter"
 ],
 "sit": [
 "AJ Dybantsa",
@@ -91,12 +91,12 @@
 "add": "Grayson Allen",
 "drop": "Jalen Green",
 "add_status": "Waiver claim, plays from Wed Dec 23",
-"exp_gain": -0.16,
+"exp_gain": -0.14,
 "next_gain": 0.11,
 "later_gain": 1.11,
-"total_gain": 1.06,
+"total_gain": 1.08,
 "games_gain": -1.0,
-"helps": "3P% +4%",
+"helps": "3P% +3%",
 "team": "CHA",
 "pos": "SG/SF"
 },
@@ -106,12 +106,12 @@
 "add": "Quentin Grimes",
 "drop": "De'Andre Hunter",
 "add_status": "Waiver claim, plays from Wed Dec 23",
-"exp_gain": 0.3,
+"exp_gain": 0.28,
 "next_gain": 0.0,
 "later_gain": 0.2,
-"total_gain": 0.5,
+"total_gain": 0.48,
 "games_gain": 0.0,
-"helps": "MIN +4%, FGM +5%, FTM +7%, 3PM +5%, PTS +7%, STL +5%",
+"helps": "MIN +5%, FGM +4%, FTM +5%, 3PM +4%, PTS +5%, STL +3%",
 "team": "LAL",
 "pos": "SG/SF"
 },
@@ -126,7 +126,7 @@
 "later_gain": 0.0,
 "total_gain": 0.26,
 "games_gain": 1.0,
-"helps": "MIN +4%, FGM +4%, 3PM +3%, PTS +4%, REB +5%, BLK +4%",
+"helps": "MIN +4%, FGM +4%, 3PM +3%, PTS +4%, REB +4%, BLK +4%",
 "team": "DET",
 "pos": "PF/C"
 }
@@ -167,7 +167,7 @@
 },
 {
 "team": "Luka & Bums Co.",
-"exp": 7.4,
+"exp": 7.3,
 "me": false
 },
 {
@@ -179,11 +179,11 @@
 "cats": [
 {
 "cat": "MIN",
-"p": 70
+"p": 69
 },
 {
 "cat": "FGM",
-"p": 57
+"p": 58
 },
 {
 "cat": "FG%",
@@ -195,7 +195,7 @@
 },
 {
 "cat": "FT%",
-"p": 50
+"p": 51
 },
 {
 "cat": "3PM",
@@ -211,7 +211,7 @@
 },
 {
 "cat": "REB",
-"p": 81
+"p": 80
 },
 {
 "cat": "AST",
@@ -219,11 +219,11 @@
 },
 {
 "cat": "STL",
-"p": 71
+"p": 72
 },
 {
 "cat": "BLK",
-"p": 40
+"p": 39
 },
 {
 "cat": "TO",
@@ -239,8 +239,8 @@
 }
 ],
 "odds": {
-"playoffs": 84,
-"bye": 16,
+"playoffs": 85,
+"bye": 17,
 "title": 9
 }
 }
