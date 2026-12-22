@@ -13,6 +13,8 @@ Reads/writes only files under the repo; never touches Yahoo.
 import argparse, concurrent.futures as cf, datetime as dt, json, math, os, random, re, sys, urllib.request
 from zoneinfo import ZoneInfo
 
+import decisions as D
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'data')
 ET = ZoneInfo('America/New_York')
@@ -24,7 +26,15 @@ SLOTS = ['PG', 'SG', 'G', 'SF', 'PF', 'F', 'C', 'C', 'Util', 'Util']
 CATS = [('MIN', 'min'), ('FGM', 'fgm'), ('FG%', 'fg'), ('FTM', 'ftm'), ('FT%', 'ft'), ('3PM', 'tpm'), ('3P%', 'tp'), ('PTS', 'pts'),
         ('REB', 'reb'), ('AST', 'ast'), ('STL', 'st'), ('BLK', 'blk'), ('TO', 'to'), ('DD', 'dd'), ('TD', 'td')]
 PCT = {'fg': ('fgm', 'fga'), 'ft': ('ftm', 'fta'), 'tp': ('tpm', 'tpa')}
-DISP = dict(min=2, fgm=1.5, ftm=1.5, tpm=1.3, pts=3, reb=2, ast=1.5, st=1.2, blk=1.2, to=1.3, dd=1, td=1)
+# Weekly spread per category (squared miss / projected total), measured with scripts/backtest.py on this season's game logs:
+# random healthy 13-man teams, projected a week ahead, compared with what they actually did. Includes surprise absences.
+DISP = dict(min=8.7, fgm=3.0, ftm=3.3, tpm=2.1, pts=8.3, reb=2.9, ast=2.8, st=1.5, blk=1.35, to=1.5, dd=0.8, td=1.4)
+PCT_SPREAD = 1.2  # shooting percentages swing a bit more than coin-flip maths says (same backtest)
+# Recent form (last 14 days) counts games14 / (games14 + K). Minutes move quickly when a role changes, so they lean on
+# recent games (about half); per-minute production is mostly luck over two weeks, so it barely moves (about 15%).
+# scripts/backtest.py compares this with a flat blend: clearly better for players whose minutes jumped, level for the rest.
+K_MIN, K_RATE = 6.5, 35.0
+ROSTER_SIZE = 15  # active roster (10 starters + 5 bench); IL is extra. state/league.json "roster_size" overrides it
 ZERO = {f: 0.0 for f in F}
 
 
@@ -139,7 +149,8 @@ def fetch_injuries(fx):
     return out
 
 
-def fetch_gamelog(fx, aid, today):
+def fetch_games(fx, aid):
+    """-> [(date, stat dict)] for the regular season ESPN returns."""
     gl = fx.get(GAMELOG.format(aid))
     names = gl.get('labels') or []
     dates = {k: et_date(v['gameDate']) for k, v in (gl.get('events') or {}).items() if v.get('gameDate')}
@@ -151,14 +162,32 @@ def fetch_gamelog(fx, aid, today):
             for e in cat.get('events', []):
                 g = stat_line(names, e.get('stats', []))
                 games.append((dates.get(e.get('eventId'), ''), g))
+    return games
+
+
+def average(gs):
+    return {f: sum(g[f] for g in gs) / len(gs) for f in F}
+
+
+def forecast(season, l14, n14):
+    """Expected per-game line: blended per-minute rates times blended minutes."""
+    if not l14 or not season['min'] or not l14['min']:
+        return season
+    wm, wr = n14 / (n14 + K_MIN), n14 / (n14 + K_RATE)
+    mins = (1 - wm) * season['min'] + wm * l14['min']
+    out = {f: mins * ((1 - wr) * season[f] / season['min'] + wr * l14[f] / l14['min']) for f in F}
+    out['min'] = mins
+    return out
+
+
+def fetch_gamelog(fx, aid, today):
+    games = fetch_games(fx, aid)
     if not games:
         return None
     cut = (dt.date.fromisoformat(today) - dt.timedelta(14)).isoformat()
     recent = [g for d, g in games if d >= cut]
-    avg = lambda gs: {f: sum(g[f] for g in gs) / len(gs) for f in F}
-    season = avg([g for _, g in games])
-    blend = {f: 0.5 * season[f] + 0.5 * avg(recent)[f] for f in F} if len(recent) >= 2 else season
-    return dict(stats=blend, gp=len(games), gp14=len(recent), season=season, l14=avg(recent) if recent else None)
+    season, l14 = average([g for _, g in games]), average(recent) if recent else None
+    return dict(stats=forecast(season, l14, len(recent)), gp=len(games), gp14=len(recent), season=season, l14=l14)
 
 
 def fetch_box(fx, event_id):
@@ -200,17 +229,47 @@ def match(players):
     return sum(aug(i, [False] * len(SLOTS)) for i in range(len(players)))
 
 
+def fill_slots(elig_sets, limit=len(SLOTS)):
+    """Walk players in order, seating each one if the lineup can be rearranged to fit him. -> indexes seated"""
+    owner, seated = [-1] * len(SLOTS), []
+
+    def aug(i, seen):
+        for j, s in enumerate(SLOTS):
+            if s in elig_sets[i] and not seen[j]:
+                seen[j] = True
+                if owner[j] < 0 or aug(owner[j], seen):
+                    owner[j] = i
+                    return True
+        return False
+    for i in range(len(elig_sets)):
+        if len(seated) == limit:
+            break
+        if aug(i, [False] * len(SLOTS)):
+            seated.append(i)
+    return seated
+
+
 def Phi(z):
     return 0.5 * (1 + math.erf(z / 2 ** 0.5))
 
 
 class Model:
-    def __init__(self, P, S):
-        self.P, self.S = P, S
+    def __init__(self, P, S, size=15):
+        self.P, self.S, self.size = P, S, size
 
     def val(self, n):
-        p = self.P[n]['s']
-        return p['pts'] + 1.2 * p['reb'] + 1.5 * p['ast'] + 3 * p['st'] + 3 * p['blk'] + p['tpm'] - p['to']
+        """Who starts first: value across the league's 15 categories (set in main), not a points-league formula."""
+        return self.P[n]['z']
+
+    def active(self, names, ds):
+        """Players who can sit on the active roster that day. Out players wait on IL; when someone returns and more than
+        `size` are healthy, the least valuable one (rest of season, tagged players last) has to go."""
+        ok = [n for n in names if self.P[n]['inj'] != 'O' or (self.P[n].get('ret') and ds >= self.P[n]['ret'])]
+        if len(ok) <= self.size:
+            return names
+        ok.sort(key=lambda n: (-self.P[n].get('guard', 0), -self.P[n]['z']))
+        cut = set(ok[self.size:])
+        return [n for n in names if n not in cut]
 
     def avail(self, n, ds, start):
         p = self.P[n]
@@ -222,21 +281,17 @@ class Model:
             return 1.0 if p.get('ret') and ds >= p['ret'] else 0
         return 0.75 if p['inj'] in ('Q', 'GTD', 'DTD') else 1.0
 
-    def lineup(self, names, ds, start={}, pool_filter=None):
-        cand = [n for n in names if self.avail(n, ds, start) > 0 and (pool_filter is None or n in pool_filter)]
+    def lineup(self, names, ds, start={}):
+        cand = [n for n in self.active(names, ds) if self.avail(n, ds, start) > 0]
         cand.sort(key=lambda n: -self.val(n))
-        ch = []
-        for n in cand:
-            if match([elig(self.P[m]['pos']) for m in ch + [n]]) == len(ch) + 1:
-                ch.append(n)
-            if len(ch) == 10:
-                break
-        return ch
+        return [cand[i] for i in fill_slots([elig(self.P[n]['pos']) for n in cand])]
 
-    def proj(self, names, dlist, start={}):
+    def proj(self, names, dlist, start={}, until={}):
+        """until: {dropped player: first day he is gone}, so he still counts on days before the swap takes effect."""
         tot, g, per = dict(ZERO), 0.0, {}
         for ds in dlist:
-            L = self.lineup(names, ds, start)
+            here = [n for n in names if ds >= start.get(n, '')] + [y for y, d in until.items() if ds < d]
+            L = self.lineup(here, ds, start)
             per[ds] = L
             for n in L:
                 w = self.avail(n, ds, start)
@@ -253,7 +308,7 @@ def ev(us, th, cu, ct):
             m, a = PCT[k]
             Mu, Au, Mt, At = cu[m] + us[m], cu[a] + us[a], ct[m] + th[m], ct[a] + th[a]
             pu, pt = (Mu / Au if Au else 0), (Mt / At if At else 0)
-            sd = math.sqrt((pu * (1 - pu) * us[a] / Au ** 2 if Au else 0) + (pt * (1 - pt) * th[a] / At ** 2 if At else 0)) * 1.6 + 1e-6
+            sd = math.sqrt((pu * (1 - pu) * us[a] / Au ** 2 if Au else 0) + (pt * (1 - pt) * th[a] / At ** 2 if At else 0)) * PCT_SPREAD + 1e-6
             out.append(dict(cat=lab, you=round(pu, 3), opp=round(pt, 3),
                             now_you=round(cu[m] / cu[a], 3) if cu[a] else None, now_opp=round(ct[m] / ct[a], 3) if ct[a] else None,
                             p=Phi((pu - pt) / sd) if sd > 1e-3 else (0.5 if pu == pt else float(pu > pt))))
@@ -293,7 +348,7 @@ def advice(p):
     return 'Hold' if p >= 0.7 else 'Punt' if p <= 0.12 else 'Chase'
 
 
-def stream_plan(M, S, ME, FA, rem, opp_tot, cu, ct, base_ev, CORE, TRADE, add_start, left, today, fa_start, spots):
+def stream_plan(M, S, ME, FA, rem, opp_tot, cu, ct, base_ev, CORE, TRADE, add_start, left, today, fa_start, spots, cost):
     """Day-by-day streaming plan for the rest of the week: for each night with an open lineup spot, the free agent
     (and which churnable player to drop) that most raises expected categories won. Churnable = `spots` (roster spots
     Noel is willing to stream with) plus anyone the plan itself adds."""
@@ -315,7 +370,8 @@ def stream_plan(M, S, ME, FA, rem, opp_tot, cu, ct, base_ev, CORE, TRADE, add_st
                 for f in F:
                     tot[f] += w * P[n]['s'][f]
         e = ev(tot, opp_tot, cu, ct)
-        return sum(q['p'] for q in e), e, g, per
+        # giving up one of your own players also costs whatever he was worth after this week
+        return sum(q['p'] for q in e) - sum(cost(y) for _, _, y in moves if y in ME), e, g, per
 
     plan = []
     E0, ev0, g0, per = score([])
@@ -392,7 +448,7 @@ def last_name(n):
 
 
 # ---------------------------------------------------------------- main
-def league_matchups(st, cur_wk, nxt_wk):
+def league_matchups(st, cur_wk, nxt_wk, totals):
     """Every team's opponent (and current totals, when read) this week and next, from the league scoreboard in state.
 
     state/league.json may hold league_matchups = {"<week num>": {"pairs": [[team, team], ...], "totals": {team: {stat: n}}}}.
@@ -406,8 +462,13 @@ def league_matchups(st, cur_wk, nxt_wk):
         opp = {}
         for a, b in m.get('pairs', []):
             opp[a], opp[b] = b, a
-        out[key] = dict(opp=opp, totals=m.get('totals', {}) if key == 'this' else {})
+        out[key] = dict(opp=opp, totals=totals if key == 'this' else {})
     return out
+
+
+def weeks_end(st, wk):
+    """Sunday of the last regular-season week."""
+    return (dt.date.fromisoformat(wk['end']) + dt.timedelta(7 * max(0, st['last_week'] - wk['num']))).isoformat()
 
 
 def main():
@@ -472,13 +533,23 @@ def main():
                 p['ret'] = None
     print('game logs from ESPN: %d of %d players; injuries %s' % (logs_ok, len(P), 'ok' if inj_ok else 'from snapshot'))
 
-    M = Model(P, S)
+    M = Model(P, S, st.get('roster_size', ROSTER_SIZE))
     ME = [n for n, p in P.items() if p['owner'] == me]
     OP = [n for n, p in P.items() if p['owner'] == cur_wk['opp']]
     NX = [n for n, p in P.items() if nxt_wk and p['owner'] == nxt_wk['opp']]
     rostered = {me, cur_wk['opp']} | ({nxt_wk['opp']} if nxt_wk else set())
     FA = [n for n, p in P.items() if p['owner'] not in rostered and (p['owner'] == 'FA' or p['owner'].startswith('W'))]
-    CORE, TRADE = set(st['core']), set(st['trade'])
+    # Roster tags page (data/tags.json) wins over the older core/trade lists in state
+    tags = load('tags') or {}
+    CORE = {n for n in ME if tags.get(n, 'core' if n in st['core'] else '') == 'core'}
+    TRADE = {n for n in ME if tags.get(n, 'trade' if n in st['trade'] else '') == 'trade'}
+    HOLD = {n for n in ME if tags.get(n) in ('hold', 'inj')}
+    pool = [n for n, p in P.items() if p['owner'] in st.get('teams', [])] or list(P)
+    zs = D.z_scale(P, pool, CATS, PCT)
+    for n, p in P.items():
+        p['zc'] = D.z_vec(p['s'], zs, PCT)
+        p['z'] = sum(p['zc'])
+        p['guard'] = 2 if n in CORE else 1 if n in TRADE | HOLD else 0
 
     # --- which days are finished (all games final)
     def done(ds):
@@ -489,10 +560,16 @@ def main():
     # --- current matchup totals: snapshot + estimated box scores for finished days since the snapshot
     if cur_wk['start'] > st['totals_through']:
         cu, ct, est_from = dict(ZERO), dict(ZERO), cur_wk['start']
-        moves_used = 0
+        # adds made on Monday before the snapshot already count toward this week
+        snap_day = dt.datetime.fromisoformat(st['snapshot_at']).astimezone(ET).date().isoformat()
+        moves_used = st['moves_used'] if snap_day >= cur_wk['start'] else 0
     else:
         cu, ct, est_from = dict(st['cur_us']), dict(st['cur_th']), (dt.date.fromisoformat(st['totals_through']) + dt.timedelta(1)).isoformat()
         moves_used = st['moves_used']
+    tm_raw = ((st.get('league_matchups') or {}).get(str(cur_wk['num'])) or {}).get('totals') or {}
+    fresh_week = cur_wk['start'] > st['totals_through']
+    team_tot = {t: dict(ZERO) if fresh_week else dict(ZERO, **tm_raw[t]) for t in st.get('teams', []) if fresh_week or t in tm_raw}
+    team_tot[me], team_tot[cur_wk['opp']] = cu, ct
     est_days = []
     box_ok = True
     for ds in [d for d in days(est_from, cur_wk['end']) if done(d)]:
@@ -508,17 +585,12 @@ def main():
             box_ok = False
             break
         est_days.append(ds)
-        for names, tot in ((ME, cu), (OP, ct)):
+        for team, tot in team_tot.items():
+            names = [n for n, p in P.items() if p['owner'] == team]
             played = [n for n in names if P[n]['espn'] in box and box[P[n]['espn']]['min'] > 0]
             # assume the manager started the best lineup among players who played
             L = sorted(played, key=lambda n: -M.val(n))
-            ch = []
-            for n in L:
-                if match([elig(P[m]['pos']) for m in ch + [n]]) == len(ch) + 1:
-                    ch.append(n)
-                if len(ch) == 10:
-                    break
-            for n in ch:
+            for n in [L[i] for i in fill_slots([elig(P[n]['pos']) for n in L])]:
                 for f in F:
                     tot[f] += box[P[n]['espn']][f]
     through = est_days[-1] if est_days else (st['totals_through'] if cur_wk['start'] <= st['totals_through'] else None)
@@ -543,11 +615,42 @@ def main():
     B = ev(us, th, cu, ct)
     E = sum(r['p'] for r in B)
 
-    # --- greedy move plans (respecting the weekly add limit)
+    # --- next week preview
+    if nxt_wk:
+        u9, g9, _ = M.proj(ME, nxt_days)
+        n9, h9, _ = M.proj(NX, nxt_days)
+        B9 = ev(u9, n9, ZERO, ZERO)
+        preview = [dict(category=r['cat'], proj_you=r['you'], proj_opp=r['opp'], win_pct=round(100 * r['p']), projection=status(r['p'])) for r in B9]
+    else:
+        B9, preview = None, None
+
+    # --- what a roster is worth after next week, and what it costs to give a player up
+    later = max(0, st['last_week'] - cur_wk['num'] - (1 if nxt_wk else 0))
+    try:
+        import playoff_plan
+        PO = playoff_plan.load_schedule(fetch=False)
+    except Exception as e:  # noqa: BLE001
+        print('playoff schedule unavailable:', e)
+        PO = {}
+    SEA = D.Season(P, S, elig, fill_slots, ev, F, st.get('teams') or [me, cur_wk['opp']], FA, nxt_days or rem, PO, weeks_end(st, cur_wk), today, M.size)
+    sea0 = SEA.exp(me)
+
+    def later_gain(roster):
+        return later * (SEA.exp(me, roster) - sea0)
+    costs = {}
+
+    def cost(y):
+        if y not in costs:
+            costs[y] = max(0.0, -later_gain([m for m in ME if m != y]))
+        return costs[y]
+
+    # --- move plans: each step is the add/drop worth the most over this week, next week and the rest of the season
     left = max(0, st['move_limit'] - moves_used)
+    E9 = sum(q['p'] for q in B9) if B9 else 0.0
 
     def greedy(allowed, k):
-        r, stt, steps, prev, prevev = list(ME), {}, [], E, B
+        r, stt, gone, steps = list(ME), {}, {}, []
+        prev = dict(this=E, next=E9, later=0.0, ev=B)
         for _ in range(k):
             best = None
             for x in FA:
@@ -557,22 +660,27 @@ def main():
                     if y not in allowed or y in stt:
                         continue
                     r2 = [m for m in r if m != y] + [x]
-                    s2 = dict(stt)
-                    s2[x] = add_start(x)
-                    t, g, _ = M.proj(r2, rem, s2)
+                    s2, g2 = dict(stt), dict(gone)
+                    s2[x] = g2[y] = add_start(x)
+                    t, g, _ = M.proj(r2, rem, s2, g2)
                     e2 = ev(t, th, cu, ct)
-                    e = sum(q['p'] for q in e2)
-                    if best is None or e > best[0]:
-                        best = (e, x, y, r2, s2, g, e2)
-            if best is None or best[0] - prev < 0.02:
+                    now_ = dict(this=sum(q['p'] for q in e2), next=0.0, later=later_gain(r2), ev=e2)
+                    if B9:
+                        now_['next'] = sum(q['p'] for q in ev(M.proj(r2, nxt_days, s2, g2)[0], n9, ZERO, ZERO))
+                    tot = sum(now_[q] - prev[q] for q in ('this', 'next', 'later'))
+                    if best is None or tot > best[0]:
+                        best = (tot, x, y, r2, s2, g2, g, now_)
+            if best is None or best[0] < 0.1:
                 break
-            e, x, y, r, stt, g, e2 = best
-            steps.append(dict(add=x, drop=y, start=stt[x], gain=round(e - prev, 2), games=round(g - gu, 1),
-                              cats=[(e2[j]['cat'], e2[j]['p'] - prevev[j]['p']) for j in range(15) if e2[j]['p'] - prevev[j]['p'] > 0.03]))
-            prev, prevev = e, e2
-        return steps, prevev, prev, (M.proj(r, rem, stt)[1] if steps else gu)
+            tot, x, y, r, stt, gone, g, now_ = best
+            e2, pe = now_['ev'], prev['ev']
+            steps.append(dict(add=x, drop=y, start=stt[x], gain=round(now_['this'] - prev['this'], 2), next=round(now_['next'] - prev['next'], 2),
+                              later=round(now_['later'] - prev['later'], 2), total=round(tot, 2), games=round(g - gu, 1),
+                              cats=[(e2[j]['cat'], e2[j]['p'] - pe[j]['p']) for j in range(15) if e2[j]['p'] - pe[j]['p'] > 0.03]))
+            prev = now_
+        return steps, prev['ev'], prev['this'], (M.proj(r, rem, stt, gone)[1] if steps else gu)
     plans = {}
-    for lab, allowed in (('safe', set(ME) - CORE - TRADE), ('any', set(ME) - CORE)):
+    for lab, allowed in (('safe', set(ME) - CORE - TRADE - HOLD), ('any', set(ME) - CORE)):
         steps, e2, e, g = greedy(allowed, min(3, left))
         plans[lab] = dict(steps=steps, ev=e2, exp=e, games=g)
     matchup = []
@@ -582,23 +690,14 @@ def main():
                             win_pct_plan_any=round(100 * plans['any']['ev'][i]['p']), projection=status(r['p']), advice=advice(r['p'])))
     same = [(s['add'], s['drop']) for s in plans['safe']['steps']] == [(s['add'], s['drop']) for s in plans['any']['steps']]
     moves = []
-    for lab, title in ((('safe', 'Suggested next moves'),) if same else (('safe', 'Plan A: keeps your trade pieces'), ('any', 'Plan B: best overall'))):
+    for lab, title in ((('safe', 'Suggested next moves'),) if same else (('safe', 'Plan A: only drops untagged players'), ('any', 'Plan B: best overall'))):
         for i, s in enumerate(plans[lab]['steps']):
             w = P[s['add']]['owner'].startswith('W')
             moves.append(dict(plan=title, step=i + 1, add=s['add'], drop=s['drop'],
                               add_status=('Waiver claim, plays from %s' % label(s['start'])) if w else ('Free agent, plays from %s' % label(s['start'])),
-                              exp_gain=s['gain'], games_gain=s['games'],
+                              exp_gain=s['gain'], next_gain=s['next'], later_gain=s['later'], total_gain=s['total'], games_gain=s['games'],
                               helps=', '.join('%s +%d%%' % (c, round(100 * d)) for c, d in s['cats']) or 'Small boost to many categories',
                               team=P[s['add']]['team'], pos=P[s['add']]['pos']))
-
-    # --- next week preview
-    if nxt_wk:
-        u9, g9, _ = M.proj(ME, nxt_days)
-        n9, h9, _ = M.proj(NX, nxt_days)
-        B9 = ev(u9, n9, ZERO, ZERO)
-        preview = [dict(category=r['cat'], proj_you=r['you'], proj_opp=r['opp'], win_pct=round(100 * r['p']), projection=status(r['p'])) for r in B9]
-    else:
-        B9, preview = None, None
 
     # --- streaming planner + best drop per streamer
     def deltas(x, y, ds):
@@ -623,10 +722,10 @@ def main():
                 continue
             r = [m for m in ME if m != y] + [x]
             t, _, _ = M.proj(r, dl, {x: ds})
-            res.append((sum(q['p'] for q in ev(t, opp, c1, c2)), y))
+            res.append((sum(q['p'] for q in ev(t, opp, c1, c2)) - cost(y), y))
         res.sort(reverse=True)
         best = res[0][1]
-        safe = next((y for _, y in res if y not in TRADE), best)
+        safe = next((y for _, y in res if P[y]['guard'] == 0), best)
         return best, safe
     stream = []
     s_days = [d for d in days(max(today, cur_wk['start']), horizon_end) if not done(d)]
@@ -636,14 +735,14 @@ def main():
         cands = [x for x in FA if P[x]['inj'] != 'O' and P[x]['team'] in S.get(ds, {}) and add_start(x) <= ds
                  and match([elig(P[m]['pos']) for m in L + [x]]) == len(L) + 1]
         cands.sort(key=lambda n: -M.val(n))
-        row = dict(date=ds, nba_games=len(S.get(ds, {})) // 2, your_starters=len(L), open_slots=open_,
+        row = dict(date=ds, week='this' if ds <= cur_wk['end'] else 'next', nba_games=len(S.get(ds, {})) // 2, your_starters=len(L), open_slots=open_,
                    best_streamers=', '.join('%s (%s%s)' % (c, P[c]['team'], ', waiver' if P[c]['owner'].startswith('W') else '') for c in cands[:3]) if open_ > 0 else '',
                    verdict='No NBA games' if not S.get(ds) else 'Full' if open_ == 0 else ('Stream' if open_ >= 3 else 'Small gap'),
                    best_drop='', drop_note='')
         if row['best_streamers'] and (ds <= cur_wk['end'] or B9):
             x = cands[0]
             y, y2 = best_drop(x, ds)
-            row.update(add=x, best_drop=y, drop_note='' if y == y2 else 'or %s to keep your trade pieces' % y2)
+            row.update(add=x, best_drop=y, drop_note='' if y == y2 else 'or %s to keep your tagged players' % y2)
         if row['verdict'] == 'Stream' and not row['best_streamers']:
             row['verdict'] = 'No streamers'
         stream.append(row)
@@ -657,14 +756,31 @@ def main():
                         players_with_games=len(pl), starters=used, open_slots=10 - used, benched_with_game=len(pl) - used,
                         playing=', '.join(sorted(last_name(n) for n in pl))))
 
+    # --- roster crunch: who has to go when injured players come off IL
+    healthy = [n for n in ME if P[n]['inj'] != 'O']
+    order = sorted(ME, key=lambda n: (P[n]['guard'], P[n]['z']))
+    crunch, cut = [], []
+    back = sorted([n for n in ME if P[n]['inj'] == 'O' and P[n].get('ret') and P[n]['ret'] <= horizon_end], key=lambda n: P[n]['ret'])
+    count = len(healthy)
+    for n in back:
+        count += 1
+        if count - len(cut) <= M.size:
+            continue
+        opts = [y for y in order if y not in cut and y not in back and P[y]['inj'] != 'O' and P[y]['guard'] < 2][:2]
+        if not opts:
+            break
+        cut.append(opts[0])
+        crunch.append(dict(player=n, date=P[n]['ret'], label=label(P[n]['ret']), healthy=count, size=M.size, drop=opts[0], cost=round(cost(opts[0]), 2),
+                           alt=opts[1] if len(opts) > 1 else None, alt_cost=round(cost(opts[1]), 2) if len(opts) > 1 else None))
+
     # --- alerts
-    alerts = []
+    alerts, squeeze = [], {c['player']: c['drop'] for c in crunch}
     for n in ME:
         p = P[n]
         if p['inj'] == 'O':
             if p.get('ret') and p['ret'] <= horizon_end:
                 alerts.append(dict(level='Plan', text='%s is expected back around %s.%s' % (n, label(p['ret'], '%b {d}'),
-                              ' Clear a roster spot before next week starts.' if nxt_wk and p['ret'] >= nxt_wk['start'] else '')))
+                              ' You will be over %d active players, so %s is the drop that costs least.' % (M.size, squeeze[n]) if n in squeeze else '')))
             else:
                 alerts.append(dict(level='High', text='%s is listed Out%s. He is taking a roster spot without playing.' % (n, (' (' + p['comment'] + ')') if p['comment'] and len(p['comment']) < 90 else '')))
         elif p['inj'] in ('Q', 'GTD', 'DTD'):
@@ -678,7 +794,7 @@ def main():
         elif s['verdict'] == 'Stream' and s.get('add'):
             parts = s['best_streamers'].split('), ')
             parts = [q if q.endswith(')') else q + ')' for q in parts]
-            alt = s['drop_note'].replace('or ', '').replace(' to keep your trade pieces', '') if s['drop_note'] else ''
+            alt = s['drop_note'].replace('or ', '').replace(' to keep your tagged players', '') if s['drop_note'] else ''
             dm, em = deltas(s['add'], s['best_drop'], s['date'])
             da, ea = deltas(s['add'], alt, s['date']) if alt else ('', 0)
             alerts.append(dict(level='Gap', text='%s: %d of 10 lineup spots are empty.' % (dl, s['open_slots']), changes=dm, exp_gain=em,
@@ -686,50 +802,56 @@ def main():
     alerts.append(dict(level='Info', text='Moves this week: %d of %d used%s.' % (moves_used, st['move_limit'],
                        (' (' + st['moves_note'] + ')') if moves_used and st.get('moves_note') else '')))
 
-    # --- playoff odds
+    # --- playoff, bye and title odds
     teams = st['standings']
     pct = {t: (w + 0.5 * tt) / (w + l + tt) for t, w, l, tt in teams}
-    rng = random.Random(7)
-    N = 20000
-    made = {t[0]: 0 for t in teams}
-    seedsum = {t[0]: 0 for t in teams}
-    later = max(0, st['last_week'] - cur_wk['num'] - 1)
+    names = [t[0] for t in teams]
+    KEYS = [k for _, k in CATS]
 
     def pair(a, b):
-        return pct[a] * (1 - pct[b]) / (pct[a] * (1 - pct[b]) + pct[b] * (1 - pct[a]))
-    names = [t[0] for t in teams]
-    for _ in range(N):
-        W = {t: w + 0.5 * tt for t, w, l, tt in teams}
-        k = sum(1 for r in B if rng.random() < r['p'])
-        W[me] += k
-        W[cur_wk['opp']] += 15 - k
-        others = [t for t in names if t not in (me, cur_wk['opp'])]
-        rng.shuffle(others)
-        for a, b in zip(others[::2], others[1::2]):
-            pa = pair(a, b)
-            k = sum(1 for _ in range(15) if rng.random() < pa)
-            W[a] += k
-            W[b] += 15 - k
-        for wk in range(later):
-            ts = names[:]
-            rng.shuffle(ts)
-            if wk == 0 and nxt_wk:
-                ts = [me, nxt_wk['opp']] + [t for t in ts if t not in (me, nxt_wk['opp'])]
-            for a, b in zip(ts[::2], ts[1::2]):
-                if wk == 0 and nxt_wk and a == me and B9:
-                    k = sum(1 for r in B9 if rng.random() < r['p'])
-                else:
-                    pa = pair(a, b)
-                    k = sum(1 for _ in range(15) if rng.random() < pa)
-                W[a] += k
-                W[b] += 15 - k
-        order = sorted(W, key=lambda t: -W[t] - rng.random() * 1e-3)
-        for i, t in enumerate(order):
-            if i < st['playoff_spots']:
-                made[t] += 1
-            seedsum[t] += i + 1
-    playoffs = [dict(rank=i + 1, team=t, record='%d-%d-%d' % (w, l, tt), pct=round(pct[t], 3), playoff_odds=round(100 * made[t] / N),
-                     avg_finish=round(seedsum[t] / N, 1), you='Yes' if t == me else '') for i, (t, w, l, tt) in enumerate(teams)]
+        return pct[a] * (1 - pct[b]) / max(1e-9, pct[a] * (1 - pct[b]) + pct[b] * (1 - pct[a]))
+
+    def dist(ps):
+        return D.win_dist(ps, KEYS)
+
+    def vs(ta, tb):
+        return [q['p'] for q in ev(ta, tb, ZERO, ZERO)]
+    members = {t: [n for n, p in P.items() if p['owner'] == t] for t in names}
+
+    def week_pairs(wk, dl, base):
+        """Real pairings where the league scoreboard has been read; yours always."""
+        got = [tuple(q) for q in (((st.get('league_matchups') or {}).get(str(wk['num'])) or {}).get('pairs') or [])]
+        if not any(set(q) == {me, wk['opp']} for q in got):
+            rest = [t for t in names if t not in (me, wk['opp'])]
+            got = [(me, wk['opp'])] + list(zip(rest[::2], rest[1::2]))
+        out = []
+        for x, y in got:
+            if not base or (x in base and y in base):
+                q = ev(M.proj(members[x], dl)[0], M.proj(members[y], dl)[0], base[x] if base else ZERO, base[y] if base else ZERO)
+                ps = [c['p'] for c in q]
+            else:
+                ps = [pair(x, y)] * len(KEYS)
+            out.append((x, y, dist(ps)))
+        return out
+    # later weeks: half this season's record, half what the current rosters project to when healthy
+    typical = {}
+    po_tot = [{t: SEA.totals(SEA.best(members[t]), w) for t in names} for w in SEA.po_days if w]
+    playoff = [{} for _ in range(3)]
+    for x in names:
+        for y in names:
+            if x == y:
+                continue
+            rec = dist([pair(x, y)] * len(KEYS))
+            mix = lambda ps: [(u + v) / 2 for u, v in zip(rec, dist(ps))]
+            typical[x, y] = mix(vs(SEA.base[x], SEA.base[y]))
+            for i in range(3):
+                playoff[i][x, y] = mix(vs(po_tot[i][x], po_tot[i][y])) if i < len(po_tot) else typical[x, y]
+    sim = D.simulate(teams, me, week_pairs(cur_wk, rem, team_tot), week_pairs(nxt_wk, nxt_days, None) if nxt_wk else [],
+                     typical, playoff, later, st['playoff_spots'])
+    made = sim['made']
+    playoffs = [dict(rank=i + 1, team=t, record='%d-%d-%d' % (w, l, tt), pct=round(pct[t], 3), playoff_odds=round(made[t]),
+                     title_odds=round(sim['title'][t]), bye_odds=round(sim['bye'][t]),
+                     avg_finish=round(sim['finish'][t], 1), you='Yes' if t == me else '') for i, (t, w, l, tt) in enumerate(teams)]
     srt = sorted(teams, key=lambda x: -pct[x[0]])
     sixth = srt[st['playoff_spots'] - 1]
     mine = next(t for t in teams if t[0] == me)
@@ -739,7 +861,7 @@ def main():
                    now=record_now(cu, ct), games_you=round(gu, 1), games_opp=round(gt, 1), exp_now=round(E, 1),
                    exp_safe=round(plans['safe']['exp'], 1), exp_any=round(plans['any']['exp'], 1),
                    games_safe=round(plans['safe']['games'], 1), games_any=round(plans['any']['games'], 1), moves_used=moves_used, move_limit=st['move_limit'],
-                   playoff_odds=round(100 * made[me] / N), sixth=sixth[0], sixth_gap=round((sixth[1] + .5 * sixth[3]) - (mine[1] + .5 * mine[3]), 1),
+                   playoff_odds=round(made[me]), title_odds=round(sim['title'][me]), bye_odds=round(sim['bye'][me]), sixth=sixth[0], sixth_gap=round((sixth[1] + .5 * sixth[3]) - (mine[1] + .5 * mine[3]), 1),
                    weeks_left=st['last_week'] - cur_wk['num'] + 1)
     if nxt_wk:
         e0, e1 = dt.date.fromisoformat(nxt_wk['start']), dt.date.fromisoformat(nxt_wk['end'])
@@ -752,7 +874,7 @@ def main():
     def swap_eval(x, y, dl, opp, c1, c2):
         r = [m for m in ME if m != y] + [x]
         stt = {x: add_start(x)}
-        t, g, per = M.proj(r, dl, stt)
+        t, g, per = M.proj(r, dl, stt, {y: stt[x]})
         e2 = ev(t, opp, c1, c2)
         dd = []
         for d in dl:
@@ -771,6 +893,7 @@ def main():
             e = {'this': swap_eval(x, y, rem, th, cu, ct)}
             if B9:
                 e['next'] = swap_eval(x, y, nxt_days, n9, ZERO, ZERO)
+            e['later'] = round(later_gain([m for m in ME if m != y] + [x]), 2)
             pairs['%d-%d' % (i, j)] = e
     best = moves[0] if moves else None
     def hot(n):
@@ -797,32 +920,8 @@ def main():
     if st.get('teams'):
         eff = max(fa_start, (dt.date.fromisoformat(fa_start) + dt.timedelta(2)).isoformat())  # Yahoo's default 2-day review
         R = [n for n, p in P.items() if p['owner'] in st['teams']]
-        # per-game value in z-scores across rostered players (percentages weighted by attempts)
-        zc = []
-        for _, k in CATS:
-            if k in PCT:
-                m, a = PCT[k]
-                lg = sum(P[n]['s'][m] for n in R) / max(1e-9, sum(P[n]['s'][a] for n in R))
-                vals = [P[n]['s'][m] - lg * P[n]['s'][a] for n in R]
-            else:
-                vals = [P[n]['s'][k] for n in R]
-            mu = sum(vals) / len(vals)
-            sd = (sum((v - mu) ** 2 for v in vals) / len(vals)) ** 0.5 or 1
-            zc.append((k, lg if k in PCT else None, mu, sd))
-
-        def zcat(n):
-            q, out = P[n]['s'], []
-            for k, lg, mu, sd in zc:
-                if k in PCT:
-                    m, a = PCT[k]
-                    v = q[m] - lg * q[a]
-                else:
-                    v = q[k]
-                out.append(round((-1 if k == 'to' else 1) * (v - mu) / sd, 2))
-            return out
-
-        def zval(n):
-            return round(sum(zcat(n)), 2)
+        zcat = lambda n: [round(v, 2) for v in P[n]['zc']]
+        zval = lambda n: round(P[n]['z'], 2)
         fills = [x for x in adds if not P[x]['owner'].startswith('W')][:6]
         dlist = sorted(set(rem) | set(nxt_days))
         trade = dict(
@@ -830,11 +929,24 @@ def main():
             fields=F, cats=[c for c, _ in CATS], slots=SLOTS, adds_left=left, fills=fills,
             standings={t: '%d-%d-%d' % (w, l, tt) for t, w, l, tt in st['standings']},
             weeks=[dict(key='this', opp=cur_wk['opp'], days=rem, cu=cu, ct=ct)] + ([dict(key='next', opp=nxt_wk['opp'], days=nxt_days, cu=ZERO, ct=ZERO)] if nxt_wk else []),
-            matchups=league_matchups(st, cur_wk, nxt_wk),
+            matchups=league_matchups(st, cur_wk, nxt_wk, team_tot), size=M.size, disp=DISP, pct_spread=PCT_SPREAD,
             sched={d: sorted(S.get(d, {})) for d in dlist},
             players={n: dict(o=P[n]['owner'] if n in R else 'FA', t=P[n]['team'], pos=P[n]['pos'], inj=P[n]['inj'], ret=P[n].get('ret'), start=P[n].get('start'),
-                             s=[round(P[n]['s'][f], 3) for f in F], z=zval(n), zc=zcat(n), gp=(P[n].get('gl') or {}).get('gp'), hot=hot(n), ps=pstats(n))
+                             s=[round(P[n]['s'][f], 3) for f in F], z=zval(n), zc=zcat(n), guard=P[n]['guard'], gp=(P[n].get('gl') or {}).get('gp'), hot=hot(n), ps=pstats(n))
                      for n in R + fills})
+
+    # --- decision board: the few things worth acting on, most valuable first
+    nights = []
+    for ds in [d for d in days(max(today, cur_wk['start']), horizon_end) if S.get(d) and not done(d) and d >= fa_start][:3]:
+        L = M.lineup(ME, ds)
+        up = [n for n in M.active(ME, ds) if M.avail(n, ds, {}) > 0]
+        nights.append(dict(date=ds, label=label(ds), start=L, sit=sorted([n for n in up if n not in L], key=lambda n: -P[n]['z']), open=10 - len(L)))
+    cats_ = SEA.by_cat(me)
+    save('decisions', dict(
+        crunch=crunch, nights=nights, moves=[dict(m) for m in moves if m['plan'] == moves[0]['plan']], adds_left=left, later_weeks=later,
+        season_exp=round(sea0, 1), league=sorted([dict(team=t, exp=round(SEA.exp(t), 1), me=t == me) for t in SEA.teams], key=lambda q: -q['exp']),
+        cats=[dict(cat=c, p=round(100 * v)) for (c, _), v in zip(CATS, cats_)],
+        odds=dict(playoffs=round(made[me]), bye=round(sim['bye'][me]), title=round(sim['title'][me]))))
 
     # --- patch player tables (schedule + injury fields)
     LU = {d: M.lineup(ME, d) for d in days(max(today, cur_wk['start']), horizon_end)}
@@ -886,6 +998,23 @@ def main():
             r['open_games_next_week'] = sum(1 for d, x in out if d > cur_wk['end'] and x.endswith('open'))
             if r['player'] in P and P[r['player']]['owner'] not in ('FA',) and not P[r['player']]['owner'].startswith('W'):
                 r['availability'] = 'Rostered'
+        # rank by what the pickup is worth with its best drop, in category wins from now to the end of the season
+        best_for = {}
+        for i, x in enumerate(adds):
+            for j, y in enumerate(ME):
+                if P[y]['guard']:
+                    continue
+                q = pairs['%d-%d' % (i, j)]
+                tot = q['later'] + sum(q[k]['exp'] - weeks_out[k]['exp'] for k in weeks_out)
+                if x not in best_for or tot > best_for[x][0]:
+                    best_for[x] = (tot, y)
+        ranked = sorted([r for r in w if r['player'] in best_for and r.get('availability') != 'Rostered'], key=lambda r: -best_for[r['player']][0])
+        if ranked:
+            for r in w:
+                r['add_rank'] = None
+            for i, r in enumerate(ranked):
+                tot, y = best_for[r['player']]
+                r.update(add_rank=i + 1, total_gain=round(tot, 2), drop_player=y, fit_gain=round(P[r['player']]['z'] - P[y]['z'], 1))
         save('waivers', w)
     for name in ('my_roster', 'trade_targets'):
         t = load(name)
@@ -911,14 +1040,14 @@ def main():
                        if P[n]['inj'] == 'O' and P[n].get('ret') and P[n]['ret'] <= horizon_end],
               next_light=[dict(label=label(d, '%a %b {d}'), games=len(S.get(d, {})) // 2) for d in nxt_days if 0 < len(S.get(d, {})) // 2 <= 5])
     # churnable spots: state 'stream' (safe) plus 'stream_bold' (extra); fallback = this week's adds, then lowest value
-    free = sorted([n for n in ME if n not in CORE and n not in TRADE and P[n]['inj'] != 'O'], key=M.val)
+    free = sorted([n for n in ME if P[n]['guard'] == 0 and P[n]['inj'] != 'O'], key=lambda n: P[n]['z'])
     safe = [n for n in st.get('stream') or [] if n in free]
     if not safe:
         safe = [n for n in free if n in (st.get('moves_note') or '')][:2]
         safe += [n for n in free if n not in safe][:2 - len(safe)]
     extra = [n for n in st.get('stream_bold') or [] if n in free and n not in safe] or [n for n in free if n not in safe][:1]
     for key, spots in (('safe', safe), ('bold', safe + extra)):
-        sp[key] = stream_plan(M, S, ME, FA, rem, th, cu, ct, B, CORE, TRADE, add_start, left, today, fa_start, spots)
+        sp[key] = stream_plan(M, S, ME, FA, rem, th, cu, ct, B, CORE, TRADE, add_start, left, today, fa_start, spots, cost)
     save('swaps', swaps)
     save('stream_plan', sp)
     if trade:
