@@ -1,6 +1,7 @@
 [
 {
 "date": "2026-12-21",
+"week": "this",
 "nba_games": 10,
 "your_starters": 9,
 "open_slots": 1,
@@ -11,17 +12,19 @@
 },
 {
 "date": "2026-12-22",
+"week": "this",
 "nba_games": 3,
 "your_starters": 5,
 "open_slots": 5,
-"best_streamers": "Jakob Poeltl (TOR), Duncan Robinson (DET), Isaiah Joe (DET)",
+"best_streamers": "Duncan Robinson (DET), Isaiah Joe (DET), Jakob Poeltl (TOR)",
 "verdict": "Stream",
 "best_drop": "Jaren Jackson Jr.",
-"drop_note": "",
-"add": "Jakob Poeltl"
+"drop_note": "or De'Andre Hunter to keep your tagged players",
+"add": "Duncan Robinson"
 },
 {
 "date": "2026-12-23",
+"week": "this",
 "nba_games": 15,
 "your_starters": 10,
 "open_slots": 0,
@@ -32,6 +35,7 @@
 },
 {
 "date": "2026-12-24",
+"week": "this",
 "nba_games": 0,
 "your_starters": 0,
 "open_slots": 10,
@@ -42,17 +46,19 @@
 },
 {
 "date": "2026-12-25",
+"week": "this",
 "nba_games": 5,
 "your_starters": 3,
 "open_slots": 7,
-"best_streamers": "Quentin Grimes (LAL, waiver), Neemias Queta (BOS), Rui Hachimura (DEN, waiver)",
+"best_streamers": "Quentin Grimes (LAL, waiver), Rui Hachimura (DEN, waiver), Derrick Jones Jr. (DEN, waiver)",
 "verdict": "Stream",
-"best_drop": "Jalen Green",
-"drop_note": "",
+"best_drop": "Jaren Jackson Jr.",
+"drop_note": "or De'Andre Hunter to keep your tagged players",
 "add": "Quentin Grimes"
 },
 {
 "date": "2026-12-26",
+"week": "this",
 "nba_games": 8,
 "your_starters": 10,
 "open_slots": 0,
@@ -63,6 +69,7 @@
 },
 {
 "date": "2026-12-27",
+"week": "this",
 "nba_games": 12,
 "your_starters": 10,
 "open_slots": 0,
@@ -73,59 +80,67 @@
 },
 {
 "date": "2026-12-28",
+"week": "next",
 "nba_games": 4,
-"your_starters": 4,
-"open_slots": 6,
-"best_streamers": "Jakob Poeltl (TOR), Neemias Queta (BOS), Rui Hachimura (DEN, waiver)",
+"your_starters": 2,
+"open_slots": 8,
+"best_streamers": "Jakob Poeltl (TOR), Rui Hachimura (DEN, waiver), Sam Merrill (CLE)",
 "verdict": "Stream",
-"best_drop": "Norman Powell",
-"drop_note": "",
+"best_drop": "Matas Buzelis",
+"drop_note": "or Jared McCain to keep your tagged players",
 "add": "Jakob Poeltl"
 },
 {
 "date": "2026-12-29",
+"week": "next",
 "nba_games": 9,
-"your_starters": 10,
-"open_slots": 0,
-"best_streamers": "",
-"verdict": "Full",
-"best_drop": "",
-"drop_note": ""
+"your_starters": 9,
+"open_slots": 1,
+"best_streamers": "Brayden Burries (MIL), Bennett Stirtz (OKC), Tre Jones (CHI)",
+"verdict": "Small gap",
+"best_drop": "Matas Buzelis",
+"drop_note": "or De'Andre Hunter to keep your tagged players",
+"add": "Brayden Burries"
 },
 {
 "date": "2026-12-30",
-"nba_games": 6,
-"your_starters": 8,
-"open_slots": 2,
-"best_streamers": "Jusuf Nurkić (UTA, waiver), Tari Eason (HOU, waiver), Jakob Poeltl (TOR)",
-"verdict": "Small gap",
-"best_drop": "Norman Powell",
-"drop_note": "",
-"add": "Jusuf Nurkić"
-},
-{
-"date": "2026-12-31",
-"nba_games": 9,
-"your_starters": 10,
-"open_slots": 0,
-"best_streamers": "",
-"verdict": "Full",
-"best_drop": "",
-"drop_note": ""
-},
-{
-"date": "2027-01-01",
+"week": "next",
 "nba_games": 6,
 "your_starters": 7,
 "open_slots": 3,
-"best_streamers": "Daniel Gafford (DAL, waiver), Brayden Burries (MIL), Jusuf Nurkić (UTA, waiver)",
+"best_streamers": "Duncan Robinson (DET), Isaiah Joe (DET), Jakob Poeltl (TOR)",
 "verdict": "Stream",
-"best_drop": "Norman Powell",
-"drop_note": "",
-"add": "Daniel Gafford"
+"best_drop": "Matas Buzelis",
+"drop_note": "or De'Andre Hunter to keep your tagged players",
+"add": "Duncan Robinson"
+},
+{
+"date": "2026-12-31",
+"week": "next",
+"nba_games": 9,
+"your_starters": 7,
+"open_slots": 3,
+"best_streamers": "Grayson Allen (CHA, waiver), Quentin Grimes (LAL, waiver), Rui Hachimura (DEN, waiver)",
+"verdict": "Stream",
+"best_drop": "Matas Buzelis",
+"drop_note": "or De'Andre Hunter to keep your tagged players",
+"add": "Grayson Allen"
+},
+{
+"date": "2027-01-01",
+"week": "next",
+"nba_games": 6,
+"your_starters": 7,
+"open_slots": 3,
+"best_streamers": "Duncan Robinson (DET), Daniel Gafford (DAL, waiver), Isaiah Joe (DET)",
+"verdict": "Stream",
+"best_drop": "Matas Buzelis",
+"drop_note": "or De'Andre Hunter to keep your tagged players",
+"add": "Duncan Robinson"
 },
 {
 "date": "2027-01-02",
+"week": "next",
 "nba_games": 10,
 "your_starters": 10,
 "open_slots": 0,
@@ -136,12 +151,14 @@
 },
 {
 "date": "2027-01-03",
+"week": "next",
 "nba_games": 8,
-"your_starters": 10,
-"open_slots": 0,
-"best_streamers": "",
-"verdict": "Full",
-"best_drop": "",
-"drop_note": ""
+"your_starters": 8,
+"open_slots": 2,
+"best_streamers": "Grayson Allen (CHA, waiver), Duncan Robinson (DET), Quentin Grimes (LAL, waiver)",
+"verdict": "Small gap",
+"best_drop": "Matas Buzelis",
+"drop_note": "or De'Andre Hunter to keep your tagged players",
+"add": "Grayson Allen"
 }
 ]

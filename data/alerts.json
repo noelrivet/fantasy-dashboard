@@ -1,42 +1,42 @@
 [
 {
 "level": "Plan",
-"text": "Anthony Edwards is expected back around Dec 28. Clear a roster spot before next week starts."
+"text": "Anthony Edwards is expected back around Dec 28. You will be over 15 active players, so Cameron Johnson is the drop that costs least."
 },
 {
 "level": "Plan",
-"text": "Joel Embiid is expected back around Dec 29. Clear a roster spot before next week starts."
+"text": "Joel Embiid is expected back around Dec 29. You will be over 15 active players, so Jared McCain is the drop that costs least."
 },
 {
 "level": "Plan",
-"text": "Trey Murphy III is expected back around Dec 23."
+"text": "Trey Murphy III is expected back around Dec 23. You will be over 15 active players, so Jalen Green is the drop that costs least."
 },
 {
 "level": "Gap",
 "text": "Tue Dec 22: 5 of 10 lineup spots are empty.",
-"changes": "MIN:2|FGM:3|FG%:2|FTM:-2|REB:3|DD:2",
-"exp_gain": 0.15,
-"alt_changes": "",
-"alt_exp_gain": 0,
-"add": "Jakob Poeltl (TOR)",
+"changes": "MIN:3|FGM:-2|FG%:-3|FT%:3|3PM:11|3P%:2|REB:-5|BLK:-9|TO:7",
+"exp_gain": 0.07,
+"alt_changes": "FGM:-2|FG%:-4|FT%:4|3PM:9|REB:-9|STL:6|BLK:-7|TO:6",
+"alt_exp_gain": 0.01,
+"add": "Duncan Robinson (DET)",
 "drop": "Jaren Jackson Jr.",
-"drop_alt": "",
-"others": "Duncan Robinson (DET), Isaiah Joe (DET)"
+"drop_alt": "De'Andre Hunter",
+"others": "Isaiah Joe (DET), Jakob Poeltl (TOR)"
 },
 {
 "level": "Gap",
 "text": "Fri Dec 25: 7 of 10 lineup spots are empty.",
-"changes": "FGM:-2|FG%:2|FTM:4|FT%:3|3PM:8|3P%:4|STL:-6|TO:-3",
-"exp_gain": 0.14,
-"alt_changes": "",
-"alt_exp_gain": 0,
+"changes": "MIN:3|FTM:3|3PM:3|3P%:2|STL:-2|BLK:-3|TO:-2",
+"exp_gain": 0.06,
+"alt_changes": "FTM:2|FT%:2|3PM:-2|3P%:-2|AST:2|STL:2|TO:-3|DD:2",
+"alt_exp_gain": 0.01,
 "add": "Quentin Grimes (LAL, waiver)",
-"drop": "Jalen Green",
-"drop_alt": "",
-"others": "Neemias Queta (BOS), Rui Hachimura (DEN, waiver)"
+"drop": "Jaren Jackson Jr.",
+"drop_alt": "De'Andre Hunter",
+"others": "Rui Hachimura (DEN, waiver), Derrick Jones Jr. (DEN, waiver)"
 },
 {
 "level": "Info",
-"text": "Moves this week: 0 of 15 used."
+"text": "Moves this week: 2 of 15 used (De'Andre Hunter Dec 21, Cameron Johnson Dec 21)."
 }
 ]
