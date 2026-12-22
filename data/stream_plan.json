@@ -13,10 +13,6 @@
 {
 "player": "Joel Embiid",
 "label": "Tue Dec 29"
-},
-{
-"player": "Trey Murphy III",
-"label": "Wed Dec 23"
 }
 ],
 "next_light": [
@@ -30,10 +26,10 @@
 "Cameron Johnson",
 "De'Andre Hunter"
 ],
-"base_exp": 9.43,
-"plan_exp": 10.17,
-"base_games": 38.0,
-"plan_games": 41.0,
+"base_exp": 9.39,
+"plan_exp": 10.14,
+"base_games": 37.2,
+"plan_games": 40.2,
 "adds": 4,
 "swing": [
 "FGM",
@@ -54,16 +50,16 @@
 {
 "cat": "FGM",
 "now": 46,
-"plan": 59
+"plan": 60
 },
 {
 "cat": "FG%",
-"now": 45,
-"plan": 48
+"now": 44,
+"plan": 47
 },
 {
 "cat": "FTM",
-"now": 90,
+"now": 89,
 "plan": 91
 },
 {
@@ -73,13 +69,13 @@
 },
 {
 "cat": "3PM",
-"now": 63,
-"plan": 73
+"now": 64,
+"plan": 74
 },
 {
 "cat": "3P%",
-"now": 79,
-"plan": 82
+"now": 80,
+"plan": 83
 },
 {
 "cat": "PTS",
@@ -88,28 +84,28 @@
 },
 {
 "cat": "REB",
-"now": 85,
+"now": 84,
 "plan": 93
 },
 {
 "cat": "AST",
-"now": 4,
+"now": 5,
 "plan": 5
 },
 {
 "cat": "STL",
-"now": 52,
-"plan": 59
-},
-{
-"cat": "BLK",
-"now": 39,
+"now": 50,
 "plan": 57
 },
 {
+"cat": "BLK",
+"now": 38,
+"plan": 56
+},
+{
 "cat": "TO",
-"now": 59,
-"plan": 51
+"now": 58,
+"plan": 49
 },
 {
 "cat": "DD",
@@ -154,7 +150,7 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.39,
+"gain": 0.4,
 "games_added": 2.0,
 "helps": [
 [
@@ -163,7 +159,7 @@
 ],
 [
 "FGM",
-5
+6
 ],
 [
 "FT%",
@@ -208,7 +204,7 @@
 {
 "add": "Isaiah Joe",
 "team": "DET",
-"gain": 0.28
+"gain": 0.29
 }
 ]
 },
@@ -382,7 +378,7 @@
 ],
 [
 "FGM",
-6
+7
 ],
 [
 "3PM",
@@ -432,7 +428,7 @@
 {
 "add": "Tobias Harris",
 "team": "SAS",
-"gain": 0.2
+"gain": 0.21
 }
 ]
 },
@@ -584,11 +580,11 @@
 "De'Andre Hunter",
 "Jalen Green"
 ],
-"base_exp": 9.43,
-"plan_exp": 10.35,
-"base_games": 38.0,
-"plan_games": 42.0,
-"adds": 5,
+"base_exp": 9.39,
+"plan_exp": 10.14,
+"base_games": 37.2,
+"plan_games": 40.2,
+"adds": 4,
 "swing": [
 "FGM",
 "FG%",
@@ -603,21 +599,21 @@
 {
 "cat": "MIN",
 "now": 85,
-"plan": 95
+"plan": 93
 },
 {
 "cat": "FGM",
 "now": 46,
-"plan": 64
+"plan": 60
 },
 {
 "cat": "FG%",
-"now": 45,
-"plan": 48
+"now": 44,
+"plan": 47
 },
 {
 "cat": "FTM",
-"now": 90,
+"now": 89,
 "plan": 91
 },
 {
@@ -627,42 +623,42 @@
 },
 {
 "cat": "3PM",
-"now": 63,
-"plan": 75
+"now": 64,
+"plan": 74
 },
 {
 "cat": "3P%",
-"now": 79,
-"plan": 82
+"now": 80,
+"plan": 83
 },
 {
 "cat": "PTS",
 "now": 63,
-"plan": 77
+"plan": 74
 },
 {
 "cat": "REB",
-"now": 85,
-"plan": 94
+"now": 84,
+"plan": 93
 },
 {
 "cat": "AST",
-"now": 4,
+"now": 5,
 "plan": 5
 },
 {
 "cat": "STL",
-"now": 52,
-"plan": 62
+"now": 50,
+"plan": 57
 },
 {
 "cat": "BLK",
-"now": 39,
-"plan": 60
+"now": 38,
+"plan": 56
 },
 {
 "cat": "TO",
-"now": 59,
+"now": 58,
 "plan": 49
 },
 {
@@ -708,7 +704,7 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.39,
+"gain": 0.4,
 "games_added": 2.0,
 "helps": [
 [
@@ -717,7 +713,7 @@
 ],
 [
 "FGM",
-5
+6
 ],
 [
 "FT%",
@@ -762,85 +758,7 @@
 {
 "add": "Isaiah Joe",
 "team": "DET",
-"gain": 0.28
-}
-]
-},
-{
-"add": "Zaccharie Risacher",
-"team": "DAL",
-"pos": "SF/PF",
-"opp_tonight": "@ GSW",
-"waiver": false,
-"clears": null,
-"games_left": 3,
-"drop": "Jalen Green",
-"drop_is_streamer": false,
-"drop_loses": [
-"Wed",
-"Sat"
-],
-"fills": true,
-"gain": 0.21,
-"games_added": 1.0,
-"helps": [
-[
-"MIN",
-3
-],
-[
-"FGM",
-4
-],
-[
-"3PM",
-2
-],
-[
-"PTS",
-3
-],
-[
-"REB",
-2
-],
-[
-"STL",
-3
-],
-[
-"BLK",
-4
-]
-],
-"hurts": [
-[
-"TO",
--2
-]
-],
-"line": {
-"pts": 9.7,
-"reb": 4.2,
-"ast": 1.1,
-"st": 1.0,
-"blk": 0.7,
-"tpm": 1.1,
-"ftm": 0.7,
-"dd": 0.0,
-"fg": 0.505,
-"tp": 0.313
-},
-"alts": [
-{
-"add": "Kevin Huerter",
-"team": "DET",
-"gain": 0.19
-},
-{
-"add": "Jamison Battle",
-"team": "TOR",
-"gain": 0.19
+"gain": 0.29
 }
 ]
 },
@@ -902,7 +820,7 @@
 {
 "add": "Isaiah Joe",
 "team": "DET",
-"gain": 0.06
+"gain": 0.07
 },
 {
 "add": "Duncan Robinson",
@@ -913,7 +831,7 @@
 }
 ],
 "note": "",
-"open_after": 2
+"open_after": 3
 },
 {
 "date": "2026-12-23",
@@ -1005,16 +923,16 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.2,
+"gain": 0.22,
 "games_added": 1.0,
 "helps": [
 [
 "MIN",
-2
+3
 ],
 [
 "FGM",
-6
+7
 ],
 [
 "3PM",
@@ -1026,7 +944,7 @@
 ],
 [
 "REB",
-2
+3
 ],
 [
 "STL",
@@ -1059,12 +977,12 @@
 {
 "add": "Derrick Jones Jr.",
 "team": "DEN",
-"gain": 0.2
+"gain": 0.21
 },
 {
 "add": "Tobias Harris",
 "team": "SAS",
-"gain": 0.19
+"gain": 0.21
 }
 ]
 },
@@ -1076,14 +994,13 @@
 "waiver": true,
 "clears": "Dec 22",
 "games_left": 2,
-"drop": "Bennett Stirtz",
-"drop_is_streamer": true,
+"drop": "Jalen Green",
+"drop_is_streamer": false,
 "drop_loses": [
-"Fri",
-"Sun"
+"Sat"
 ],
 "fills": false,
-"gain": 0.05,
+"gain": 0.06,
 "games_added": 0.0,
 "helps": [
 [
@@ -1129,12 +1046,12 @@
 {
 "add": "Tobias Harris",
 "team": "SAS",
-"gain": 0.04
+"gain": 0.05
 },
 {
-"add": "Charles Bassey",
-"team": "GSW",
-"gain": 0.03
+"add": "Quentin Grimes",
+"team": "LAL",
+"gain": 0.02
 }
 ]
 }

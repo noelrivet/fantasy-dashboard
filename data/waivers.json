@@ -25,7 +25,7 @@
 "hurts": "MIN, FT%, AST",
 "verdict": "Claim",
 "note": "Best player available by a wide margin (rank ~27 of 224 on recent form). Big minutes in Dallas: FG%, blocks, rebounds and steals. Waiver clears Dec 22. Doesn't help much this week (Wed and Sat are already full) but he's a keeper.",
-"add_rank": 9,
+"add_rank": 4,
 "drop_player": "De'Andre Hunter",
 "fit_gain": 0.4,
 "headshot": "",
@@ -45,7 +45,7 @@
 "game_days": "Tue 22:open|Wed 23:full|Sat 26:full|Tue 29:full|Fri 1:open|Sat 2:full",
 "open_games_this_week": 1,
 "open_games_next_week": 1,
-"total_gain": 0.13
+"total_gain": 0.43
 },
 {
 "rank": 2,
@@ -93,7 +93,7 @@
 "game_days": "Wed 23:full|Sat 26:full|Sun 27:full|Tue 29:full|Thu 31:open|Fri 1:open|Sun 3:open",
 "open_games_this_week": 0,
 "open_games_next_week": 3,
-"total_gain": -0.03
+"total_gain": -0.02
 },
 {
 "rank": 3,
@@ -121,7 +121,7 @@
 "hurts": "REB, FGM, MIN",
 "verdict": "Add now",
 "note": "Free agent now. Threes and steals off the bench. Plays tonight (Tue), when only 5 of your players have games.",
-"add_rank": 6,
+"add_rank": 5,
 "drop_player": "De'Andre Hunter",
 "fit_gain": -0.8,
 "headshot": "",
@@ -141,7 +141,7 @@
 "game_days": "Tue 22:open|Wed 23:full|Sat 26:full|Sun 27:full|Wed 30:open|Fri 1:open|Sun 3:open",
 "open_games_this_week": 1,
 "open_games_next_week": 3,
-"total_gain": 0.29
+"total_gain": 0.3
 },
 {
 "rank": 4,
@@ -189,7 +189,7 @@
 "game_days": "Wed 23:full|Fri 25:open|Sun 27:full|Mon 28:open|Thu 31:open|Sat 2:full|Sun 3:open",
 "open_games_this_week": 1,
 "open_games_next_week": 3,
-"total_gain": 0.68
+"total_gain": 0.67
 },
 {
 "rank": 5,
@@ -197,7 +197,7 @@
 "nba": "PHX",
 "pos": "SF/PF",
 "availability": "Free agent",
-"injury": "O",
+"injury": "Q",
 "rostered": "",
 "games_next7": 3,
 "fit_score": -0.67,
@@ -217,12 +217,12 @@
 "hurts": "STL, BLK, AST",
 "verdict": "Stash",
 "note": "Scoring and efficient shooting when healthy, but listed out. Only worth it if you have a spare IL spot.",
-"add_rank": 5,
+"add_rank": 9,
 "drop_player": "De'Andre Hunter",
 "fit_gain": -0.6,
 "headshot": "",
-"injury_flag": "Out",
-"injury_summary": "",
+"injury_flag": "Day-to-day",
+"injury_summary": "Brooks (knee) has been ruled out for Monday's game at Minnesota.",
 "games_missed": null,
 "days_since_missed": null,
 "early_exit": "",
@@ -237,7 +237,7 @@
 "game_days": "Wed 23:full|Sat 26:full|Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:full",
 "open_games_this_week": 0,
 "open_games_next_week": 3,
-"total_gain": 0.48
+"total_gain": -0.01
 },
 {
 "rank": 6,
@@ -245,7 +245,7 @@
 "nba": "MIN",
 "pos": "PG/SG",
 "availability": "Free agent",
-"injury": "O",
+"injury": "Q",
 "rostered": "",
 "games_next7": 4,
 "fit_score": -0.7,
@@ -265,12 +265,12 @@
 "hurts": "MIN, FTM, REB",
 "verdict": "Stash",
 "note": "Hot shooting before getting hurt. Listed out.",
-"add_rank": 3,
+"add_rank": 8,
 "drop_player": "De'Andre Hunter",
 "fit_gain": -1.0,
 "headshot": "",
-"injury_flag": "Out",
-"injury_summary": "",
+"injury_flag": "Day-to-day",
+"injury_summary": "Hyland (ankle) has been ruled out for Monday's game against the Suns.",
 "games_missed": null,
 "days_since_missed": null,
 "early_exit": "",
@@ -285,7 +285,7 @@
 "game_days": "Wed 23:full|Fri 25:open|Sun 27:full|Mon 28:open|Thu 31:open|Sat 2:full|Sun 3:open",
 "open_games_this_week": 1,
 "open_games_next_week": 3,
-"total_gain": 0.56
+"total_gain": 0.15
 },
 {
 "rank": 7,
@@ -313,7 +313,7 @@
 "hurts": "MIN, FTM, FGM",
 "verdict": "Speculative",
 "note": "Threes and double-doubles in short minutes for Brooklyn.",
-"add_rank": 8,
+"add_rank": 7,
 "drop_player": "De'Andre Hunter",
 "fit_gain": -3.4,
 "headshot": "",
@@ -333,7 +333,7 @@
 "game_days": "Wed 23:full|Sat 26:full|Sun 27:full|Tue 29:full|Thu 31:open|Sat 2:full",
 "open_games_this_week": 0,
 "open_games_next_week": 1,
-"total_gain": 0.17
+"total_gain": 0.16
 },
 {
 "rank": 8,
@@ -381,7 +381,7 @@
 "game_days": "Tue 22:open|Wed 23:full|Fri 25:open|Sun 27:full|Tue 29:open|Thu 31:open|Sat 2:full|Sun 3:open",
 "open_games_this_week": 2,
 "open_games_next_week": 3,
-"total_gain": 0.82
+"total_gain": 0.81
 },
 {
 "rank": 9,
@@ -409,7 +409,7 @@
 "hurts": "REB, STL",
 "verdict": "Watch",
 "note": "Clears Dec 22. Lakers play Fri, an open day for you. Streamer only.",
-"add_rank": 7,
+"add_rank": 6,
 "drop_player": "De'Andre Hunter",
 "fit_gain": -1.4,
 "headshot": "",
@@ -429,7 +429,7 @@
 "game_days": "Wed 23:full|Fri 25:open|Sun 27:full|Tue 29:full|Thu 31:open|Sat 2:full|Sun 3:open",
 "open_games_this_week": 1,
 "open_games_next_week": 2,
-"total_gain": 0.18
+"total_gain": 0.19
 },
 {
 "rank": 10,
@@ -457,7 +457,7 @@
 "hurts": "MIN, AST, PTS",
 "verdict": "Watch",
 "note": "Free agent. Points and threes from a big, but minutes are down in Detroit.",
-"add_rank": 4,
+"add_rank": 3,
 "drop_player": "De'Andre Hunter",
 "fit_gain": -2.7,
 "headshot": "",
@@ -477,6 +477,6 @@
 "game_days": "Tue 22:open|Wed 23:full|Sat 26:full|Sun 27:full|Wed 30:open|Fri 1:open|Sun 3:open",
 "open_games_this_week": 1,
 "open_games_next_week": 3,
-"total_gain": 0.5
+"total_gain": 0.49
 }
 ]

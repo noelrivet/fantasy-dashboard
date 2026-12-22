@@ -1,25 +1,14 @@
 {
 "crunch": [
 {
-"player": "Trey Murphy III",
-"date": "2026-12-23",
-"label": "Wed Dec 23",
-"healthy": 16,
-"size": 15,
-"drop": "Jalen Green",
-"cost": 0.0,
-"alt": "Cameron Johnson",
-"alt_cost": 0.0
-},
-{
 "player": "Anthony Edwards",
 "date": "2026-12-28",
 "label": "Mon Dec 28",
 "healthy": 17,
 "size": 15,
-"drop": "Cameron Johnson",
+"drop": "Jalen Green",
 "cost": 0.0,
-"alt": "Jared McCain",
+"alt": "Cameron Johnson",
 "alt_cost": 0.0
 },
 {
@@ -28,9 +17,9 @@
 "label": "Tue Dec 29",
 "healthy": 18,
 "size": 15,
-"drop": "Jared McCain",
+"drop": "Cameron Johnson",
 "cost": 0.0,
-"alt": "De'Andre Hunter",
+"alt": "Jared McCain",
 "alt_cost": 0.0
 }
 ],
@@ -93,27 +82,27 @@
 "add_status": "Waiver claim, plays from Wed Dec 23",
 "exp_gain": 0.03,
 "next_gain": 0.11,
-"later_gain": 1.14,
-"total_gain": 1.28,
+"later_gain": 1.27,
+"total_gain": 1.41,
 "games_gain": 0.0,
-"helps": "3PM +5%, STL +7%",
+"helps": "3PM +6%, STL +7%",
 "team": "CHA",
 "pos": "SG/SF"
 },
 {
 "plan": "Plan A: only drops untagged players",
 "step": 2,
-"add": "Rui Hachimura",
+"add": "Daniel Gafford",
 "drop": "Jalen Green",
 "add_status": "Waiver claim, plays from Wed Dec 23",
-"exp_gain": 0.08,
-"next_gain": 0.27,
-"later_gain": 0.0,
+"exp_gain": -0.1,
+"next_gain": 0.0,
+"later_gain": 0.44,
 "total_gain": 0.34,
-"games_gain": 0.0,
-"helps": "REB +4%",
-"team": "DEN",
-"pos": "SF/PF"
+"games_gain": -1.0,
+"helps": "FG% +10%, BLK +12%, TO +4%",
+"team": "DAL",
+"pos": "C"
 },
 {
 "plan": "Plan A: only drops untagged players",
@@ -121,19 +110,19 @@
 "add": "John Collins",
 "drop": "Cameron Johnson",
 "add_status": "Free agent, plays from Tue Dec 22",
-"exp_gain": 0.24,
+"exp_gain": 0.28,
 "next_gain": 0.0,
 "later_gain": 0.0,
-"total_gain": 0.24,
-"games_gain": 1.0,
-"helps": "MIN +4%, FGM +5%, 3PM +3%, PTS +4%, BLK +4%",
+"total_gain": 0.28,
+"games_gain": 0.0,
+"helps": "MIN +5%, FGM +5%, 3PM +4%, PTS +5%, REB +4%, BLK +4%",
 "team": "DET",
 "pos": "PF/C"
 }
 ],
 "adds_left": 13,
 "later_weeks": 9,
-"season_exp": 8.6,
+"season_exp": 8.5,
 "league": [
 {
 "team": "LaOne Seed",
@@ -142,17 +131,17 @@
 },
 {
 "team": "The Truth.",
-"exp": 8.6,
+"exp": 8.5,
 "me": true
 },
 {
 "team": "Kobe wagyu w/ side of curry",
-"exp": 8.2,
+"exp": 8.3,
 "me": false
 },
 {
 "team": "Retirement Home",
-"exp": 8.0,
+"exp": 7.9,
 "me": false
 },
 {
@@ -167,71 +156,71 @@
 },
 {
 "team": "Luka & Bums Co.",
-"exp": 7.3,
+"exp": 7.2,
 "me": false
 },
 {
 "team": "Growling Carpetbaggers",
-"exp": 5.9,
+"exp": 5.8,
 "me": false
 }
 ],
 "cats": [
 {
 "cat": "MIN",
-"p": 67
-},
-{
-"cat": "FGM",
-"p": 57
-},
-{
-"cat": "FG%",
-"p": 33
-},
-{
-"cat": "FTM",
-"p": 77
-},
-{
-"cat": "FT%",
-"p": 53
-},
-{
-"cat": "3PM",
-"p": 56
-},
-{
-"cat": "3P%",
-"p": 48
-},
-{
-"cat": "PTS",
 "p": 63
 },
 {
+"cat": "FGM",
+"p": 54
+},
+{
+"cat": "FG%",
+"p": 41
+},
+{
+"cat": "FTM",
+"p": 76
+},
+{
+"cat": "FT%",
+"p": 56
+},
+{
+"cat": "3PM",
+"p": 52
+},
+{
+"cat": "3P%",
+"p": 51
+},
+{
+"cat": "PTS",
+"p": 60
+},
+{
 "cat": "REB",
-"p": 78
+"p": 72
 },
 {
 "cat": "AST",
-"p": 34
+"p": 33
 },
 {
 "cat": "STL",
-"p": 65
+"p": 67
 },
 {
 "cat": "BLK",
-"p": 43
+"p": 41
 },
 {
 "cat": "TO",
-"p": 37
+"p": 44
 },
 {
 "cat": "DD",
-"p": 70
+"p": 67
 },
 {
 "cat": "TD",
@@ -241,6 +230,6 @@
 "odds": {
 "playoffs": 87,
 "bye": 19,
-"title": 10
+"title": 9
 }
 }
