@@ -682,6 +682,12 @@ for (const el of document.querySelectorAll('#fa-healthy')) el.addEventListener('
 for (const el of document.querySelectorAll('#tr-cheap')) el.addEventListener('change', () => { window.ttState.trCheap = el.checked; dash.draw('trade-cards'); });
 
 const verdictClass = { 'Add now': 'add', 'Claim': 'add', 'Stash': 'risk', 'Watch': 'watch', 'Speculative': 'risk' };
+// when Yahoo rosters were last read, e.g. "Yahoo checked Tue 9:32 AM PT" (the hourly job can't see other teams' adds)
+window.ttRead = () => {
+  const m = (dash.data('meta').data || [])[0]; if (!m || !m.league_as_of) return '';
+  const old = (Date.now() - Date.parse(m.league_as_of_iso)) / 3.6e6 > 3;
+  return (old ? '⚠️ ' : '') + 'Yahoo checked ' + m.league_as_of.replace(/ [A-Z][a-z]{2} \d+,/, old ? '$&' : '');
+};
 function failBox(el, msg) { el.replaceChildren(window.ttEl('p', 'empty', msg)); }
 function failRow(el, msg, cols) { const tr = window.ttEl('tr'); const td = window.ttEl('td', 'empty', msg); td.colSpan = cols; tr.appendChild(td); el.replaceChildren(tr); }
 function gchg(src, field, player, v) {
@@ -717,13 +723,13 @@ dash.draw('board', (el) => {
   const card = (t) => { const c = E('div', 'pcard'); c.appendChild(E('div', 'ph', t)); el.appendChild(c); return c; };
   const item = (c, main, sub, gain) => { const i = E('div', 'it'); if (gain) i.appendChild(E('b', 'g', gain)); i.appendChild(E('span', null, main)); if (sub) i.appendChild(E('small', null, sub)); c.appendChild(i); };
   let c = card('➕ Best moves');
-  for (const m of d.moves) item(c, 'Add ' + m.add + ', drop ' + m.drop, m.add_status + '. This week ' + sg(m.exp_gain) + ', next week ' + sg(m.next_gain) + ', rest of season ' + sg(m.later_gain), sg(m.total_gain));
+  for (const m of d.moves) item(c, 'Add ' + m.add + ', drop ' + m.drop, m.add_status + '. ' + ttRead() + '. This week ' + sg(m.exp_gain) + ', next week ' + sg(m.next_gain) + ', rest of season ' + sg(m.later_gain), sg(m.total_gain));
   if (!d.moves.length) item(c, 'No pickup is worth a move right now.');
   c = card('🩹 Who to drop when players return');
   for (const k of d.crunch) item(c, k.label + ': ' + k.player + (k.label === 'Now' ? ' can come off IL, drop ' : ' is due back, drop ') + k.drop, (k.cost < 0.05 ? k.drop + ' is no better than the waiver wire' : 'Costs about ' + k.cost.toFixed(1) + ' category wins') + (k.alt ? '. Next option: ' + k.alt : '') + '.');
   if (!d.crunch.length) item(c, 'Nobody has to go in the next two weeks.');
   else item(c, '', 'Assumes you made the moves above and have ' + d.crunch[0].size + ' active spots. If you skip a move, drop that move\'s player first instead.');
-  if (d.il_open && (d.stash || []).length) { const x = d.stash[0]; item(c, 'Stash on IL: ' + x.player + ' (' + x.team + ', ' + x.pos + '), due back around ' + x.back, 'You have ' + d.il_open + ' open IL spot' + (d.il_open > 1 ? 's' : '') + ', so this costs an add but no drop. Better than ' + x.beats + ' of your healthy players per game.' + (d.stash.length > 1 ? ' Also: ' + d.stash.slice(1).map((q) => q.player + ' (' + q.back + ')').join(', ') + '.' : '')); }
+  if (d.il_open && (d.stash || []).length) { const x = d.stash[0]; item(c, 'Stash on IL: ' + x.player + ' (' + x.team + ', ' + x.pos + '), due back around ' + x.back, 'You have ' + d.il_open + ' open IL spot' + (d.il_open > 1 ? 's' : '') + ', so this costs an add but no drop. Better than ' + x.beats + ' of your healthy players per game. ' + ttRead() + '.' + (d.stash.length > 1 ? ' Also: ' + d.stash.slice(1).map((q) => q.player + ' (' + q.back + ')').join(', ') + '.' : '')); }
   c = card('📋 Lineups to set');
   for (const n of d.nights) item(c, n.label + ': ' + (n.sit.length ? 'sit ' + n.sit.join(', ') : 'start all ' + n.start.length + ' who play'), n.open ? n.open + ' of 10 spots are empty' : 'Start ' + n.start.join(', '));
   c = card('🏆 Path to the title');
@@ -735,7 +741,7 @@ dash.draw('topadd', (el) => {
   const d = dash.data('waivers');
   if (d.status !== 'ok') { el.textContent = '—'; return; }
   const top = ((dash.data('decisions').data || {}).moves || [])[0];
-  if (top) { el.textContent = top.add + ' (drop ' + top.drop + ')'; return; }
+  if (top) { el.textContent = top.add + ' (drop ' + top.drop + ')'; el.title = ttRead(); return; }
   const best = d.data.filter((r) => r.add_rank != null).sort((a, b) => a.add_rank - b.add_rank)[0];
   el.textContent = best ? best.player : '—';
   if (best) window.ttMark(el, 'waivers', 'player', best.player);
@@ -782,7 +788,7 @@ dash.draw('fa-cards', (el) => {
     const onW = /^Waivers/.test(r.availability || '');
     const wb = window.ttEl('span', 'pill ' + (onW ? 'warn' : 'ok'));
     wb.appendChild(window.ttMark(window.ttEl('span', null, onW ? '⏳ Waivers · ' + r.availability.replace('Waivers ', '').replace(/[()]/g, '') : '✅ Free agent'), 'waivers', 'availability', r.player));
-    bd.appendChild(wb);
+    bd.appendChild(wb); bd.appendChild(window.ttEl('span', 'meta', ttRead()));
     bd.appendChild(window.ttHealthPill('waivers', r));
     bd.appendChild(window.ttMark(window.ttEl('span', 'pill ' + (verdictClass[r.verdict] || 'watch'), r.verdict), 'waivers', 'verdict', r.player));
     main.appendChild(bd);
@@ -936,7 +942,7 @@ dash.draw('top3', (el) => {
     const onW = /^Waivers/.test(r.availability || '');
     p.appendChild(window.ttEl('span', 'pill ' + (onW ? 'warn' : 'ok'), onW ? '⏳ ' + r.availability.replace('Waivers ', '') : '✅ FA'));
     wrap.appendChild(p);
-    const sub = window.ttEl('div', 'meta', (r.pts_l14 != null ? r.pts_l14.toFixed(1) + ' pts last 2 wks' : '') + (r.drop_player ? ' · drop ' + r.drop_player : ''));
+    const sub = window.ttEl('div', 'meta', (r.pts_l14 != null ? r.pts_l14.toFixed(1) + ' pts last 2 wks' : '') + (r.drop_player ? ' · drop ' + r.drop_player : '') + ' · ' + ttRead());
     sub.style.marginLeft = '38px'; wrap.appendChild(sub);
     const gd = window.ttGameDays(r); gd.style.marginLeft = '38px'; gd.style.marginTop = '2px'; wrap.appendChild(gd);
     return wrap;
@@ -1045,7 +1051,7 @@ dash.draw('plans', (el) => {
       const st = window.ttEl('div', 'step');
       st.appendChild(window.ttEl('span', 'k meta', 'Move ' + s.step));
       const l = window.ttEl('span'); l.appendChild(document.createTextNode('Add ')); l.appendChild(window.ttEl('b', null, s.add)); l.appendChild(document.createTextNode(' (' + s.team + ', ' + s.pos + '), drop ')); l.appendChild(window.ttEl('span', 'dropname', s.drop)); st.appendChild(l);
-      st.appendChild(window.ttEl('span', 'meta', 'When')); st.appendChild(window.ttEl('span', null, s.add_status));
+      st.appendChild(window.ttEl('span', 'meta', 'When')); st.appendChild(window.ttEl('span', null, s.add_status + ' · ' + ttRead()));
       st.appendChild(window.ttEl('span', 'meta', 'Gain')); const g = window.ttEl('span'); g.appendChild(window.ttEl('span', 'num up', ttSigned(s.total_gain ?? s.exp_gain, 2) + ' cats')); g.appendChild(document.createTextNode(s.total_gain == null ? ' · ' : ' (this week ' + ttSigned(s.exp_gain, 2) + ', next ' + ttSigned(s.next_gain, 2) + ', later ' + ttSigned(s.later_gain, 2) + ') · ' + ttSigned(s.games_gain, 0) + ' games total')); st.appendChild(g);
       st.appendChild(window.ttEl('span', 'meta', 'Helps')); st.appendChild(window.ttEl('span', null, s.helps));
       c.appendChild(st);
@@ -1197,11 +1203,12 @@ dash.draw('meta', () => {
     const statH = m.updated_iso ? (Date.now() - Date.parse(m.updated_iso)) / 3.6e6 : 0;
     const ago = h => h >= 48 ? Math.floor(h / 24) + ' days' : Math.round(h) + ' hours';
     const msgs = [];
-    if (statH > 3) msgs.push('⚠️ Stats were last published ' + m.updated + ' (' + ago(statH) + ' ago). The hourly auto-update or the site publish is failing; check the Actions tab on GitHub.');
-    if (m.stale || ageH > 26) msgs.push('⚠️ Yahoo rosters, free agents and matchup totals were last read ' + m.league_as_of + ' (' + ago(ageH) + ' ago). The morning Yahoo refresh was probably skipped, for example because your computer was off.' + (statH > 3 ? '' : ' Stats, injuries and schedules are still current from ESPN.') + (m.stale ? ' This week isn\'t in the saved league data yet, so projections are paused.' : ''));
+    if (statH > 3) msgs.push('⚠️ Stats were last published ' + m.updated + ' (' + ago(statH) + ' ago). The hourly auto-update or the site publish is failing; reload this page, and if this stays, check the Actions tab on GitHub.');
+    if (m.stale || ageH > 3) msgs.push('⚠️ Yahoo rosters, free agents and matchup totals were last read ' + m.league_as_of + ' (' + ago(ageH) + ' ago). Other teams may have added suggested players since, so check in Yahoo before you drop anyone.' + (ageH > 26 ? ' The morning Yahoo refresh was probably skipped, for example because your computer was off.' : '') + (statH > 3 ? '' : ' Stats, injuries and schedules are still current from ESPN.') + (m.stale ? ' This week isn\'t in the saved league data yet, so projections are paused.' : ''));
     if (msgs.length) { if (!sb) { sb = document.createElement('div'); sb.id = 'stalebar'; sb.className = 'stalebar'; const t = document.getElementById('tabs'); if (t) t.before(sb); }
       sb.textContent = msgs.join(' '); }
     else if (sb) sb.remove(); }
+  if (!window.metaTimer) window.metaTimer = setInterval(() => dash.draw('meta'), 6e5); // a page left open still ages
   if (s) s.textContent = 'stats, injuries and schedule from ESPN · rosters, free agents and matchup totals from Yahoo as of ' + m.league_as_of + (m.est_days && m.est_days.length ? ' plus box scores through ' + m.through : '') + (m.stale ? ' · needs a Yahoo refresh for this week' : '');
 });
 </script>
@@ -1450,7 +1457,7 @@ dash.draw('wk', () => {
       else if (d.note === 'small') q('Skip.', ' Best option, ' + d.best_small.add + ', adds only +' + d.best_small.gain.toFixed(2) + ' categories.');
       for (const p of d.picks) {
         const pk = E('div', 'pk'), who = E('div', 'who'); who.appendChild(av(p.add));
-        const nm = E('div', 'nm', p.add); nm.appendChild(E('small', null, p.team + ' · ' + p.pos + ' · ' + p.opp_tonight + ' · ' + p.games_left + (p.games_left === 1 ? ' game' : ' games') + ' left')); who.appendChild(nm);
+        const nm = E('div', 'nm', p.add); nm.appendChild(E('small', null, p.team + ' · ' + p.pos + ' · ' + p.opp_tonight + ' · ' + p.games_left + (p.games_left === 1 ? ' game' : ' games') + ' left · ' + ttRead())); who.appendChild(nm);
         const gn = E('div', 'gn', '+' + p.gain.toFixed(2)); gn.appendChild(E('small', null, 'categories')); who.appendChild(gn); pk.appendChild(who);
         const mv = E('div', 'mv'); mv.appendChild(E('span', 'a', p.waiver ? '⏳ Claim (clears ' + p.clears + ')' : '➕ Add ' + (d.today ? 'today' : d.label.split(' ')[0] + ' morning')));
         mv.appendChild(E('span', 'd', '➖ ' + short(p.drop) + (p.drop_is_streamer ? ' (earlier streamer)' : ''))); pk.appendChild(mv);
