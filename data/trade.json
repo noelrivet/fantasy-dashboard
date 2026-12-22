@@ -1001,8 +1001,8 @@
 "o": "Panathinaikos B.C.",
 "t": "CHA",
 "pos": "PF/C",
-"inj": "",
-"ret": null,
+"inj": "O",
+"ret": "2026-12-26",
 "start": null,
 "s": [
 28.326,
@@ -3757,7 +3757,7 @@
 "o": "The Truth.",
 "t": "BKN",
 "pos": "SG/SF",
-"inj": "DTD",
+"inj": "",
 "ret": null,
 "start": null,
 "s": [
@@ -4047,7 +4047,7 @@
 "o": "Luka & Bums Co.",
 "t": "BKN",
 "pos": "PG",
-"inj": "DTD",
+"inj": "",
 "ret": null,
 "start": null,
 "s": [
@@ -8537,8 +8537,8 @@
 "o": "Retirement Home",
 "t": "PHI",
 "pos": "SF/PF",
-"inj": "",
-"ret": null,
+"inj": "O",
+"ret": "2026-12-25",
 "start": null,
 "s": [
 33.013,
@@ -9295,7 +9295,7 @@
 "t": "CHI",
 "pos": "PF",
 "inj": "O",
-"ret": "2027-01-02",
+"ret": "2026-12-23",
 "start": null,
 "s": [
 30.7,

@@ -2,8 +2,8 @@
 "crunch": [
 {
 "player": "Trey Murphy III",
-"date": "2026-12-23",
-"label": "Wed Dec 23",
+"date": "2026-12-22",
+"label": "Now",
 "healthy": 16,
 "size": 15,
 "drop": "Cameron Johnson",
@@ -111,9 +111,9 @@
 "drop": "De'Andre Hunter",
 "add_status": "Free agent, plays from Tue Dec 22",
 "exp_gain": 0.02,
-"next_gain": -0.12,
+"next_gain": -0.11,
 "later_gain": 1.24,
-"total_gain": 1.14,
+"total_gain": 1.15,
 "games_gain": 0.0,
 "helps": "3PM +6%, STL +7%",
 "team": "CHA",
@@ -128,7 +128,7 @@
 "exp_gain": 0.1,
 "next_gain": 0.27,
 "later_gain": 0.0,
-"total_gain": 0.37,
+"total_gain": 0.36,
 "games_gain": 0.0,
 "helps": "REB +5%",
 "team": "DEN",
@@ -161,7 +161,7 @@
 },
 {
 "team": "Panathinaikos B.C.",
-"exp": 7.7,
+"exp": 7.6,
 "me": false
 },
 {
@@ -187,7 +187,7 @@
 },
 {
 "cat": "FGM",
-"p": 54
+"p": 53
 },
 {
 "cat": "FG%",
@@ -203,7 +203,7 @@
 },
 {
 "cat": "3PM",
-"p": 53
+"p": 52
 },
 {
 "cat": "3P%",
@@ -231,7 +231,7 @@
 },
 {
 "cat": "TO",
-"p": 44
+"p": 45
 },
 {
 "cat": "DD",

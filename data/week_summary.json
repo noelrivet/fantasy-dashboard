@@ -4,13 +4,13 @@
 "week": 9,
 "dates": "Dec 21–27",
 "now": "8–6–1",
-"games_you": 37.2,
-"games_opp": 36.2,
-"exp_now": 8.4,
-"exp_safe": 8.5,
+"games_you": 38.0,
+"games_opp": 37.0,
+"exp_now": 8.5,
+"exp_safe": 8.6,
 "exp_any": 9.1,
-"games_safe": 37.2,
-"games_any": 39.2,
+"games_safe": 38.0,
+"games_any": 40.0,
 "moves_used": 2,
 "move_limit": 15,
 "playoff_odds": 84,
@@ -21,8 +21,8 @@
 "weeks_left": 11,
 "next_opp": "Kobe wagyu w/ side of curry",
 "next_dates": "Dec 28 – Jan 3",
-"next_games_you": 50.2,
+"next_games_you": 51.0,
 "next_games_opp": 51.0,
-"next_exp": 7.9
+"next_exp": 8.2
 }
 ]
