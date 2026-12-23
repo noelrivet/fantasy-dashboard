@@ -26,10 +26,10 @@
 "Cameron Johnson",
 "De'Andre Hunter"
 ],
-"base_exp": 8.46,
-"plan_exp": 8.82,
-"base_games": 38.0,
-"plan_games": 39.0,
+"base_exp": 8.36,
+"plan_exp": 8.74,
+"base_games": 37.5,
+"plan_games": 38.5,
 "adds": 2,
 "swing": [
 "MIN",
@@ -46,53 +46,53 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 61,
-"plan": 70
+"now": 57,
+"plan": 66
 },
 {
 "cat": "FGM",
-"now": 29,
-"plan": 36
+"now": 28,
+"plan": 35
 },
 {
 "cat": "FG%",
-"now": 45,
+"now": 44,
 "plan": 44
 },
 {
 "cat": "FTM",
-"now": 84,
+"now": 85,
 "plan": 86
 },
 {
 "cat": "FT%",
-"now": 87,
-"plan": 84
+"now": 88,
+"plan": 85
 },
 {
 "cat": "3PM",
-"now": 54,
+"now": 55,
 "plan": 59
 },
 {
 "cat": "3P%",
 "now": 82,
-"plan": 84
+"plan": 83
 },
 {
 "cat": "PTS",
 "now": 46,
-"plan": 53
+"plan": 52
 },
 {
 "cat": "REB",
-"now": 72,
-"plan": 82
+"now": 66,
+"plan": 77
 },
 {
 "cat": "AST",
 "now": 3,
-"plan": 4
+"plan": 3
 },
 {
 "cat": "STL",
@@ -106,13 +106,13 @@
 },
 {
 "cat": "TO",
-"now": 63,
-"plan": 57
+"now": 66,
+"plan": 60
 },
 {
 "cat": "DD",
-"now": 78,
-"plan": 80
+"now": 75,
+"plan": 77
 },
 {
 "cat": "TD",
@@ -229,7 +229,7 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.3,
+"gain": 0.32,
 "games_added": 1.0,
 "helps": [
 [
@@ -250,7 +250,7 @@
 ],
 [
 "REB",
-6
+7
 ],
 [
 "STL",
@@ -279,12 +279,12 @@
 {
 "add": "Jonathan Kuminga",
 "team": "MIN",
-"gain": 0.27
+"gain": 0.28
 },
 {
-"add": "Derrick Jones Jr.",
-"team": "DEN",
-"gain": 0.26
+"add": "Tobias Harris",
+"team": "SAS",
+"gain": 0.27
 }
 ]
 },
@@ -303,7 +303,7 @@
 "Sun"
 ],
 "fills": false,
-"gain": 0.06,
+"gain": 0.07,
 "games_added": 0.0,
 "helps": [
 [
@@ -320,7 +320,7 @@
 ],
 [
 "REB",
-3
+4
 ],
 [
 "BLK",
@@ -330,7 +330,7 @@
 "hurts": [
 [
 "FT%",
--4
+-3
 ],
 [
 "STL",
@@ -355,14 +355,14 @@
 },
 "alts": [
 {
-"add": "Derrick Jones Jr.",
-"team": "DEN",
+"add": "Tobias Harris",
+"team": "SAS",
 "gain": 0.05
 },
 {
-"add": "Tobias Harris",
-"team": "SAS",
-"gain": 0.04
+"add": "Derrick Jones Jr.",
+"team": "DEN",
+"gain": 0.05
 }
 ]
 }
@@ -444,10 +444,10 @@
 "De'Andre Hunter",
 "Jalen Green"
 ],
-"base_exp": 8.46,
-"plan_exp": 8.82,
-"base_games": 38.0,
-"plan_games": 39.0,
+"base_exp": 8.36,
+"plan_exp": 8.74,
+"base_games": 37.5,
+"plan_games": 38.5,
 "adds": 2,
 "swing": [
 "MIN",
@@ -464,53 +464,53 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 61,
-"plan": 70
+"now": 57,
+"plan": 66
 },
 {
 "cat": "FGM",
-"now": 29,
-"plan": 36
+"now": 28,
+"plan": 35
 },
 {
 "cat": "FG%",
-"now": 45,
+"now": 44,
 "plan": 44
 },
 {
 "cat": "FTM",
-"now": 84,
+"now": 85,
 "plan": 86
 },
 {
 "cat": "FT%",
-"now": 87,
-"plan": 84
+"now": 88,
+"plan": 85
 },
 {
 "cat": "3PM",
-"now": 54,
+"now": 55,
 "plan": 59
 },
 {
 "cat": "3P%",
 "now": 82,
-"plan": 84
+"plan": 83
 },
 {
 "cat": "PTS",
 "now": 46,
-"plan": 53
+"plan": 52
 },
 {
 "cat": "REB",
-"now": 72,
-"plan": 82
+"now": 66,
+"plan": 77
 },
 {
 "cat": "AST",
 "now": 3,
-"plan": 4
+"plan": 3
 },
 {
 "cat": "STL",
@@ -524,13 +524,13 @@
 },
 {
 "cat": "TO",
-"now": 63,
-"plan": 57
+"now": 66,
+"plan": 60
 },
 {
 "cat": "DD",
-"now": 78,
-"plan": 80
+"now": 75,
+"plan": 77
 },
 {
 "cat": "TD",
@@ -647,7 +647,7 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.3,
+"gain": 0.32,
 "games_added": 1.0,
 "helps": [
 [
@@ -668,7 +668,7 @@
 ],
 [
 "REB",
-6
+7
 ],
 [
 "STL",
@@ -697,12 +697,12 @@
 {
 "add": "Jonathan Kuminga",
 "team": "MIN",
-"gain": 0.27
+"gain": 0.28
 },
 {
-"add": "Derrick Jones Jr.",
-"team": "DEN",
-"gain": 0.26
+"add": "Tobias Harris",
+"team": "SAS",
+"gain": 0.27
 }
 ]
 },
@@ -721,7 +721,7 @@
 "Sun"
 ],
 "fills": false,
-"gain": 0.06,
+"gain": 0.07,
 "games_added": 0.0,
 "helps": [
 [
@@ -738,7 +738,7 @@
 ],
 [
 "REB",
-3
+4
 ],
 [
 "BLK",
@@ -748,7 +748,7 @@
 "hurts": [
 [
 "FT%",
--4
+-3
 ],
 [
 "STL",
@@ -773,14 +773,14 @@
 },
 "alts": [
 {
-"add": "Derrick Jones Jr.",
-"team": "DEN",
+"add": "Tobias Harris",
+"team": "SAS",
 "gain": 0.05
 },
 {
-"add": "Tobias Harris",
-"team": "SAS",
-"gain": 0.04
+"add": "Derrick Jones Jr.",
+"team": "DEN",
+"gain": 0.05
 }
 ]
 }

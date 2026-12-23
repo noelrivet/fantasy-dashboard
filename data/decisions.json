@@ -43,12 +43,12 @@
 "Bam Adebayo",
 "Desmond Bane",
 "Ausar Thompson",
+"Immanuel Quickley",
 "Trey Murphy III",
 "Domantas Sabonis",
-"Immanuel Quickley",
 "Norman Powell",
-"De'Andre Hunter",
-"AJ Dybantsa"
+"AJ Dybantsa",
+"De'Andre Hunter"
 ],
 "sit": [
 "Matas Buzelis",
@@ -77,8 +77,8 @@
 "Cooper Flagg",
 "Desmond Bane",
 "Ausar Thompson",
-"Trey Murphy III",
 "Immanuel Quickley",
+"Trey Murphy III",
 "Norman Powell",
 "AJ Dybantsa",
 "Matas Buzelis",
@@ -123,10 +123,10 @@
 "add": "Grayson Allen",
 "drop": "De'Andre Hunter",
 "add_status": "Free agent, plays from Wed Dec 23",
-"exp_gain": 0.02,
+"exp_gain": 0.01,
 "next_gain": -0.11,
-"later_gain": 1.07,
-"total_gain": 0.98,
+"later_gain": 1.01,
+"total_gain": 0.91,
 "games_gain": 0.0,
 "helps": "3PM +6%, STL +7%",
 "team": "CHA",
@@ -138,19 +138,19 @@
 "add": "Rui Hachimura",
 "drop": "Jalen Green",
 "add_status": "Free agent, plays from Wed Dec 23",
-"exp_gain": 0.1,
-"next_gain": 0.27,
+"exp_gain": 0.11,
+"next_gain": 0.26,
 "later_gain": 0.0,
-"total_gain": 0.36,
+"total_gain": 0.37,
 "games_gain": 0.0,
-"helps": "REB +5%",
+"helps": "REB +6%",
 "team": "DEN",
 "pos": "SF/PF"
 }
 ],
 "adds_left": 13,
 "later_weeks": 9,
-"season_exp": 8.5,
+"season_exp": 8.6,
 "league": [
 {
 "team": "LaOne Seed",
@@ -159,7 +159,7 @@
 },
 {
 "team": "The Truth.",
-"exp": 8.5,
+"exp": 8.6,
 "me": true
 },
 {
@@ -179,7 +179,7 @@
 },
 {
 "team": "Extra chromosome strength",
-"exp": 7.4,
+"exp": 7.5,
 "me": false
 },
 {
@@ -200,19 +200,19 @@
 },
 {
 "cat": "FGM",
-"p": 57
+"p": 58
 },
 {
 "cat": "FG%",
-"p": 37
+"p": 36
 },
 {
 "cat": "FTM",
-"p": 76
+"p": 78
 },
 {
 "cat": "FT%",
-"p": 53
+"p": 55
 },
 {
 "cat": "3PM",
@@ -220,11 +220,11 @@
 },
 {
 "cat": "3P%",
-"p": 47
+"p": 46
 },
 {
 "cat": "PTS",
-"p": 63
+"p": 64
 },
 {
 "cat": "REB",
@@ -244,11 +244,11 @@
 },
 {
 "cat": "TO",
-"p": 39
+"p": 38
 },
 {
 "cat": "DD",
-"p": 71
+"p": 70
 },
 {
 "cat": "TD",
@@ -257,7 +257,7 @@
 ],
 "odds": {
 "playoffs": 85,
-"bye": 17,
-"title": 9
+"bye": 16,
+"title": 10
 }
 }
