@@ -209,7 +209,7 @@
 },
 {
 "cat": "TO",
-"p": 47
+"p": 46
 },
 {
 "cat": "DD",
@@ -221,8 +221,8 @@
 }
 ],
 "odds": {
-"playoffs": 85,
+"playoffs": 84,
 "bye": 16,
-"title": 9
+"title": 10
 }
 }
