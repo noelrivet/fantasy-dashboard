@@ -2793,7 +2793,7 @@
 "o": "LaOne Seed",
 "t": "IND",
 "pos": "SF/PF",
-"inj": "",
+"inj": "DTD",
 "ret": null,
 "start": null,
 "s": [
@@ -7311,7 +7311,7 @@
 "t": "MIL",
 "pos": "PG/SG",
 "inj": "O",
-"ret": "2026-12-23",
+"ret": "2026-12-27",
 "start": null,
 "s": [
 31.476,
