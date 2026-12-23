@@ -23,7 +23,7 @@
 "note": "Helps STL, FTM and AST, hurts TO and 3P%. Scoring 32.4 over 2 weeks (season 26.6). Shooting 54% lately vs 49% for the season, which tends to cool off.",
 "games_left_week": 2,
 "games_next_week": 3,
-"next_game": "Wed Dec 23 @ SAC"
+"next_game": "Tonight @ SAC"
 },
 {
 "player": "Anthony Edwards",
@@ -49,14 +49,14 @@
 "note": "Expected back around Dec 28. Helps FGM, PTS and 3PM, hurts TO.",
 "games_left_week": 3,
 "games_next_week": 4,
-"next_game": "Wed Dec 23 @ MIL"
+"next_game": "Tonight @ MIL"
 },
 {
 "player": "Bam Adebayo",
 "nba": "MIA",
 "early_exit": "",
 "days_since_missed": null,
-"games_next7": 3,
+"games_next7": 4,
 "headshot": "img/5827.webp",
 "injury_flag": "Healthy",
 "injury_summary": "Not on the ESPN injury report.",
@@ -64,8 +64,8 @@
 "gp_2024_25": 80,
 "multi_year": false,
 "games_missed": 0,
-"fit_season": 5.9,
-"fit_l14": 8.4,
+"fit_season": 6.0,
+"fit_l14": 8.5,
 "trend": 2.4,
 "pts_season": 20.1,
 "pts_l14": 23.3,
@@ -75,14 +75,14 @@
 "note": "Helps FTM, REB and STL, hurts FT% and 3PM. Scoring 23.3 over 2 weeks (season 20.1).",
 "games_left_week": 3,
 "games_next_week": 3,
-"next_game": "Wed Dec 23 vs CHI"
+"next_game": "Tonight vs CHI"
 },
 {
 "player": "Desmond Bane",
 "nba": "ORL",
 "early_exit": "",
 "days_since_missed": null,
-"games_next7": 3,
+"games_next7": 4,
 "headshot": "img/6422.webp",
 "injury_flag": "Healthy",
 "injury_summary": "Not on the ESPN injury report.",
@@ -91,7 +91,7 @@
 "multi_year": false,
 "games_missed": 0,
 "fit_season": 4.0,
-"fit_l14": 9.0,
+"fit_l14": 8.9,
 "trend": 4.6,
 "pts_season": 19.2,
 "pts_l14": 20.4,
@@ -101,14 +101,14 @@
 "note": "Helps 3P%, 3PM and MIN, hurts REB and DD. Steady: 33 minutes and 20.4 points a game.",
 "games_left_week": 3,
 "games_next_week": 4,
-"next_game": "Wed Dec 23 vs CHA"
+"next_game": "Tonight vs CHA"
 },
 {
 "player": "Joel Embiid",
 "nba": "PHI",
 "early_exit": "",
 "days_since_missed": null,
-"games_next7": 3,
+"games_next7": 4,
 "headshot": "img/5294.webp",
 "injury_flag": "Out",
 "injury_summary": "Embiid will be re-evaluated in one week due to a left ankle sprain/bone bruise, Kris Rhim of ESPN reports.",
@@ -127,14 +127,14 @@
 "note": "Expected back around Dec 29. Helps FTM, FT% and DD, hurts 3P% and 3PM.",
 "games_left_week": 3,
 "games_next_week": 3,
-"next_game": "Wed Dec 23 vs HOU"
+"next_game": "Tonight vs HOU"
 },
 {
 "player": "Ausar Thompson",
 "nba": "DET",
 "early_exit": "",
 "days_since_missed": null,
-"games_next7": 4,
+"games_next7": 3,
 "headshot": "img/10096.webp",
 "injury_flag": "Healthy",
 "injury_summary": "Not on the ESPN injury report.",
@@ -153,14 +153,14 @@
 "note": "Helps TD, DD and REB, hurts 3PM and PTS. Steady: 30 minutes and 12.4 points a game.",
 "games_left_week": 3,
 "games_next_week": 3,
-"next_game": "Wed Dec 23 @ ATL"
+"next_game": "Tonight @ ATL"
 },
 {
 "player": "Immanuel Quickley",
 "nba": "TOR",
 "early_exit": "",
 "days_since_missed": null,
-"games_next7": 4,
+"games_next7": 3,
 "headshot": "img/6417.webp",
 "injury_flag": "Healthy",
 "injury_summary": "Not on the ESPN injury report.",
@@ -179,14 +179,14 @@
 "note": "Helps AST, FT% and TD, hurts FG% and BLK. Steady: 33 minutes and 20.3 points a game.",
 "games_left_week": 2,
 "games_next_week": 4,
-"next_game": "Wed Dec 23 @ MEM"
+"next_game": "Tonight @ MEM"
 },
 {
 "player": "Trey Murphy III",
 "nba": "BKN",
 "early_exit": "",
 "days_since_missed": null,
-"games_next7": 3,
+"games_next7": 4,
 "headshot": "img/6559.webp",
 "injury_flag": "Healthy",
 "injury_summary": "Not on the ESPN injury report.",
@@ -205,14 +205,14 @@
 "note": "Helps 3PM, STL and MIN, hurts DD and BLK. Steady: 34 minutes and 17.6 points a game.",
 "games_left_week": 3,
 "games_next_week": 3,
-"next_game": "Wed Dec 23 vs SAS"
+"next_game": "Tonight vs SAS"
 },
 {
 "player": "Domantas Sabonis",
 "nba": "SAC",
 "early_exit": "",
 "days_since_missed": null,
-"games_next7": 2,
+"games_next7": 3,
 "headshot": "img/5642.webp",
 "injury_flag": "Day-to-day",
 "injury_summary": "Sabonis (thigh) is listed as questionable for Wednesday's game against Dallas.",
@@ -231,14 +231,14 @@
 "note": "Helps REB, DD and FG%, hurts 3PM and STL. Minutes down to 27 a game (season 31).",
 "games_left_week": 2,
 "games_next_week": 4,
-"next_game": "Wed Dec 23 vs DAL"
+"next_game": "Tonight vs DAL"
 },
 {
 "player": "Norman Powell",
 "nba": "CHI",
 "early_exit": "",
 "days_since_missed": null,
-"games_next7": 2,
+"games_next7": 3,
 "headshot": "img/5506.webp",
 "injury_flag": "Healthy",
 "injury_summary": "Not on the ESPN injury report.",
@@ -257,14 +257,14 @@
 "note": "Helps FTM, PTS and 3PM, hurts REB and BLK. Steady: 30 minutes and 23.7 points a game.",
 "games_left_week": 2,
 "games_next_week": 3,
-"next_game": "Wed Dec 23 @ MIA"
+"next_game": "Tonight @ MIA"
 },
 {
 "player": "AJ Dybantsa",
 "nba": "WAS",
 "early_exit": "",
 "days_since_missed": null,
-"games_next7": 4,
+"games_next7": 3,
 "headshot": "img/10599.webp",
 "injury_flag": "Healthy",
 "injury_summary": "Not on the ESPN injury report.",
@@ -283,14 +283,14 @@
 "note": "Helps MIN, REB and DD, hurts FG% and 3P%. Steady: 35 minutes and 16.1 points a game.",
 "games_left_week": 3,
 "games_next_week": 3,
-"next_game": "Wed Dec 23 vs CLE"
+"next_game": "Tonight vs CLE"
 },
 {
 "player": "De'Andre Hunter",
 "nba": "SAC",
 "early_exit": "",
 "days_since_missed": null,
-"games_next7": 2,
+"games_next7": 3,
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4065732.png",
 "injury_flag": "Healthy",
 "injury_summary": "Not on the ESPN injury report.",
@@ -309,14 +309,14 @@
 "note": "Helps 3P%, MIN and TO, hurts STL and AST. Shooting 53% lately vs 46% for the season, which tends to cool off.",
 "games_left_week": 2,
 "games_next_week": 4,
-"next_game": "Wed Dec 23 vs DAL"
+"next_game": "Tonight vs DAL"
 },
 {
 "player": "Matas Buzelis",
 "nba": "CHI",
 "early_exit": "",
 "days_since_missed": null,
-"games_next7": 2,
+"games_next7": 3,
 "headshot": "img/10265.webp",
 "injury_flag": "Healthy",
 "injury_summary": "Not on the ESPN injury report.",
@@ -335,14 +335,14 @@
 "note": "Helps BLK, FT% and 3P%, hurts STL and AST. Steady: 28 minutes and 14.9 points a game.",
 "games_left_week": 2,
 "games_next_week": 3,
-"next_game": "Wed Dec 23 @ MIA"
+"next_game": "Tonight @ MIA"
 },
 {
 "player": "Naz Reid",
 "nba": "CHA",
 "early_exit": "",
 "days_since_missed": null,
-"games_next7": 3,
+"games_next7": 4,
 "headshot": "img/6253.webp",
 "injury_flag": "Healthy",
 "injury_summary": "Not on the ESPN injury report.",
@@ -361,7 +361,7 @@
 "note": "You tagged him to keep, but he rates below the best free agents right now. Helps REB, MIN and DD, hurts FG% and TO. Scoring 14.3 over 2 weeks (season 17.0).",
 "games_left_week": 3,
 "games_next_week": 4,
-"next_game": "Wed Dec 23 @ ORL"
+"next_game": "Tonight @ ORL"
 },
 {
 "player": "Jared McCain",
@@ -377,7 +377,7 @@
 "multi_year": false,
 "games_missed": 0,
 "fit_season": -5.6,
-"fit_l14": 1.6,
+"fit_l14": 1.5,
 "trend": 6.8,
 "pts_season": 15.3,
 "pts_l14": 19.3,
@@ -387,7 +387,7 @@
 "note": "No. 2 to go when you need a roster spot. Helps TO and 3PM, hurts REB and AST. Scoring 19.3 over 2 weeks (season 15.3). Shooting 53% lately vs 44% for the season, which tends to cool off.",
 "games_left_week": 3,
 "games_next_week": 4,
-"next_game": "Wed Dec 23 @ NOP"
+"next_game": "Tonight @ NOP"
 },
 {
 "player": "Cameron Johnson",
@@ -413,7 +413,7 @@
 "note": "No. 1 to go when you need a roster spot. Helps TO and STL, hurts REB and FTM. Minutes down to 24 a game (season 28).",
 "games_left_week": 3,
 "games_next_week": 4,
-"next_game": "Wed Dec 23 @ LAL"
+"next_game": "Tonight @ LAL"
 },
 {
 "player": "Jalen Green",
@@ -439,7 +439,7 @@
 "note": "Hurts 3P% and FG% without a clear strength. Steady: 31 minutes and 15.6 points a game.",
 "games_left_week": 2,
 "games_next_week": 4,
-"next_game": "Wed Dec 23 vs OKC"
+"next_game": "Tonight vs OKC"
 },
 {
 "player": "Jaren Jackson Jr.",
@@ -465,6 +465,6 @@
 "note": "You tagged him to keep, but he rates below the best free agents right now. Helps BLK, hurts MIN and AST. Minutes down to 18 a game (season 22).",
 "games_left_week": 3,
 "games_next_week": 3,
-"next_game": "Wed Dec 23 @ NYK"
+"next_game": "Tonight @ NYK"
 }
 ]

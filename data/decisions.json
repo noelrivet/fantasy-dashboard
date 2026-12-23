@@ -2,7 +2,7 @@
 "crunch": [
 {
 "player": "Trey Murphy III",
-"date": "2026-12-22",
+"date": "2026-12-23",
 "label": "Now",
 "healthy": 16,
 "size": 15,
@@ -91,27 +91,11 @@
 ],
 "stash": [
 {
-"player": "Dillon Brooks",
-"team": "PHX",
-"pos": "SF/PF",
-"back": "Dec 26",
-"value": -2.6,
-"beats": 4
-},
-{
-"player": "Jalen Smith",
-"team": "CHI",
-"pos": "PF/C",
-"back": "Dec 26",
-"value": -3.2,
-"beats": 3
-},
-{
 "player": "De'Aaron Fox",
 "team": "SAS",
 "pos": "PG",
 "back": "Jan 6",
-"value": -4.5,
+"value": -4.9,
 "beats": 2
 }
 ],
@@ -126,7 +110,7 @@
 "exp_gain": 0.02,
 "next_gain": -0.11,
 "later_gain": 1.23,
-"total_gain": 1.14,
+"total_gain": 1.13,
 "games_gain": 0.0,
 "helps": "3PM +6%, STL +7%",
 "team": "CHA",
@@ -168,12 +152,12 @@
 "me": false
 },
 {
-"team": "Retirement Home",
-"exp": 7.8,
+"team": "Panathinaikos B.C.",
+"exp": 7.7,
 "me": false
 },
 {
-"team": "Panathinaikos B.C.",
+"team": "Retirement Home",
 "exp": 7.7,
 "me": false
 },
@@ -184,12 +168,12 @@
 },
 {
 "team": "Luka & Bums Co.",
-"exp": 7.1,
+"exp": 7.2,
 "me": false
 },
 {
 "team": "Growling Carpetbaggers",
-"exp": 6.0,
+"exp": 5.9,
 "me": false
 }
 ],
@@ -200,11 +184,11 @@
 },
 {
 "cat": "FGM",
-"p": 55
+"p": 53
 },
 {
 "cat": "FG%",
-"p": 39
+"p": 38
 },
 {
 "cat": "FTM",
@@ -216,11 +200,11 @@
 },
 {
 "cat": "3PM",
-"p": 56
+"p": 58
 },
 {
 "cat": "3P%",
-"p": 51
+"p": 52
 },
 {
 "cat": "PTS",
@@ -232,15 +216,15 @@
 },
 {
 "cat": "AST",
-"p": 33
+"p": 32
 },
 {
 "cat": "STL",
-"p": 65
+"p": 66
 },
 {
 "cat": "BLK",
-"p": 36
+"p": 37
 },
 {
 "cat": "TO",
@@ -248,7 +232,7 @@
 },
 {
 "cat": "DD",
-"p": 64
+"p": 65
 },
 {
 "cat": "TD",

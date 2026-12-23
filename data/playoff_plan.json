@@ -12,7 +12,7 @@
   "2027-04-01",
   "2027-04-03"
  ],
- "generated": "2026-12-23T04:08",
+ "generated": "2026-12-23T05:07",
  "deadline": "2027-03-04",
  "weeks": [
   {
@@ -677,7 +677,7 @@
    "name": "Cooper Flagg",
    "team": "DAL",
    "pos": "SG/SF/PF",
-   "z": 16.08,
+   "z": 16.1,
    "tag": "core",
    "cells": [
     "S",
@@ -807,7 +807,7 @@
    "name": "Bam Adebayo",
    "team": "MIA",
    "pos": "PF/C",
-   "z": 6.88,
+   "z": 6.89,
    "tag": "core",
    "cells": [
     "",
@@ -872,7 +872,7 @@
    "name": "Desmond Bane",
    "team": "ORL",
    "pos": "SG/SF",
-   "z": 4.67,
+   "z": 4.66,
    "tag": "core",
    "cells": [
     "S",
@@ -937,7 +937,7 @@
    "name": "Joel Embiid",
    "team": "PHI",
    "pos": "C",
-   "z": 4.49,
+   "z": 4.51,
    "tag": "core",
    "cells": [
     "S",
@@ -1002,7 +1002,7 @@
    "name": "Ausar Thompson",
    "team": "DET",
    "pos": "SG/SF/PF",
-   "z": 3.34,
+   "z": 3.35,
    "tag": "core",
    "cells": [
     "",
@@ -1132,7 +1132,7 @@
    "name": "Trey Murphy III",
    "team": "BKN",
    "pos": "SG/SF",
-   "z": 1.65,
+   "z": 1.66,
    "tag": "hold",
    "cells": [
     "S",
@@ -1197,7 +1197,7 @@
    "name": "Domantas Sabonis",
    "team": "SAC",
    "pos": "PF/C",
-   "z": 1.26,
+   "z": 1.27,
    "tag": "hold",
    "cells": [
     "",
@@ -1262,7 +1262,7 @@
    "name": "Norman Powell",
    "team": "CHI",
    "pos": "SG/SF",
-   "z": -0.35,
+   "z": -0.34,
    "tag": "hold",
    "cells": [
     "S",
@@ -1327,7 +1327,7 @@
    "name": "AJ Dybantsa",
    "team": "WAS",
    "pos": "SF",
-   "z": -1.94,
+   "z": -1.93,
    "tag": "trade",
    "cells": [
     "",
@@ -1457,7 +1457,7 @@
    "name": "Matas Buzelis",
    "team": "CHI",
    "pos": "SF/PF",
-   "z": -2.21,
+   "z": -2.2,
    "tag": "trade",
    "cells": [
     "S",
@@ -1522,7 +1522,7 @@
    "name": "Naz Reid",
    "team": "CHA",
    "pos": "PF/C",
-   "z": -2.45,
+   "z": -2.44,
    "tag": "trade",
    "cells": [
     "",
@@ -2089,17 +2089,17 @@
     -1,
     2
    ],
-   "gain": 12.9,
+   "gain": 13.0,
    "tq": "IND",
    "posq": "C",
-   "zq": -1.52,
+   "zq": -1.51,
    "wq": [
     4,
     3,
     4
    ],
    "zg": [
-    -2.21
+    -2.2
    ],
    "tg": [
     "CHI"
@@ -2137,14 +2137,14 @@
    "gain": 3.1,
    "tq": "OKC",
    "posq": "C",
-   "zq": -2.21,
+   "zq": -2.2,
    "wq": [
     3,
     4,
     3
    ],
    "zg": [
-    -1.94
+    -1.93
    ],
    "tg": [
     "WAS"
@@ -2185,7 +2185,7 @@
     3,
     2
    ],
-   "gain": 14.8,
+   "gain": 14.6,
    "tq": "PHX",
    "posq": "PF",
    "zq": 0.78,
@@ -2195,8 +2195,8 @@
     4
    ],
    "zg": [
-    -0.35,
-    -2.45
+    -0.34,
+    -2.44
    ],
    "tg": [
     "CHI",
@@ -2240,18 +2240,18 @@
     2,
     5
    ],
-   "gain": 14.3,
+   "gain": 14.2,
    "tq": "ORL",
    "posq": "SF/PF",
-   "zq": 2.93,
+   "zq": 2.94,
    "wq": [
     4,
     4,
     3
    ],
    "zg": [
-    1.65,
-    -2.21
+    1.66,
+    -2.2
    ],
    "tg": [
     "BKN",
