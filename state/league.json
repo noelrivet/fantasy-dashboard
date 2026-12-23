@@ -1,5 +1,5 @@
 {
- "snapshot_at": "2026-12-23T07:05:00-07:00",
+ "snapshot_at": "2026-12-23T08:26:00-07:00",
  "totals_through": "2026-12-22",
  "me": "The Truth.",
  "weeks": [
@@ -2107,31 +2107,6 @@
    }
   },
   {
-   "name": "Jamison Battle",
-   "team": "TOR",
-   "pos": "SF/PF",
-   "inj": "",
-   "owner": "Panathinaikos B.C.",
-   "espn": "4431893",
-   "stats": {
-    "min": 20.3,
-    "fgm": 3.4,
-    "fga": 7.1,
-    "ftm": 0.8,
-    "fta": 1.0,
-    "tpm": 2.1,
-    "tpa": 5.0,
-    "pts": 9.8,
-    "reb": 3.1,
-    "ast": 0.5,
-    "st": 0.5,
-    "blk": 0.0,
-    "to": 0.5,
-    "dd": 0.0,
-    "td": 0.0
-   }
-  },
-  {
    "name": "Zaccharie Risacher",
    "team": "DAL",
    "pos": "SF/PF",
@@ -3607,6 +3582,56 @@
    }
   },
   {
+   "name": "Paul Reed",
+   "team": "DET",
+   "pos": "PF/C",
+   "inj": "",
+   "owner": "W (Dec 25)",
+   "espn": "4278562",
+   "stats": {
+    "min": 24.74,
+    "fgm": 4.52,
+    "fga": 8.26,
+    "ftm": 1.61,
+    "fta": 2.26,
+    "tpm": 0.35,
+    "tpa": 0.83,
+    "pts": 11.0,
+    "reb": 6.83,
+    "ast": 2.04,
+    "st": 1.35,
+    "blk": 0.87,
+    "to": 1.39,
+    "dd": 0.09,
+    "td": 0.0
+   }
+  },
+  {
+   "name": "Jamison Battle",
+   "team": "TOR",
+   "pos": "SF/PF",
+   "inj": "",
+   "owner": "W (Dec 25)",
+   "espn": "4431893",
+   "stats": {
+    "min": 20.3,
+    "fgm": 3.4,
+    "fga": 7.1,
+    "ftm": 0.8,
+    "fta": 1.0,
+    "tpm": 2.1,
+    "tpa": 5.0,
+    "pts": 9.8,
+    "reb": 3.1,
+    "ast": 0.5,
+    "st": 0.5,
+    "blk": 0.0,
+    "to": 0.5,
+    "dd": 0.0,
+    "td": 0.0
+   }
+  },
+  {
    "name": "Stephon Castle",
    "team": "SAS",
    "pos": "PG/SG/SF",
@@ -4028,31 +4053,6 @@
     "blk": 0.3,
     "to": 1.4,
     "dd": 0.0,
-    "td": 0.0
-   }
-  },
-  {
-   "name": "Paul Reed",
-   "team": "DET",
-   "pos": "PF/C",
-   "inj": "",
-   "owner": "Panathinaikos B.C.",
-   "espn": "4278562",
-   "stats": {
-    "min": 24.74,
-    "fgm": 4.52,
-    "fga": 8.26,
-    "ftm": 1.61,
-    "fta": 2.26,
-    "tpm": 0.35,
-    "tpa": 0.83,
-    "pts": 11.0,
-    "reb": 6.83,
-    "ast": 2.04,
-    "st": 1.35,
-    "blk": 0.87,
-    "to": 1.39,
-    "dd": 0.09,
     "td": 0.0
    }
   },
