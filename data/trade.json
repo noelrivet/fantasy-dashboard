@@ -4560,7 +4560,7 @@
 "o": "Panathinaikos B.C.",
 "t": "BKN",
 "pos": "C",
-"inj": "DTD",
+"inj": "",
 "ret": null,
 "start": null,
 "s": [
@@ -9054,7 +9054,7 @@
 "t": "CHI",
 "pos": "PF",
 "inj": "O",
-"ret": "2026-12-23",
+"ret": "2026-12-26",
 "start": null,
 "s": [
 30.7,

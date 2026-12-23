@@ -17,8 +17,8 @@
 "pct": 0.542,
 "playoff_odds": 94,
 "title_odds": 12,
-"bye_odds": 36,
-"avg_finish": 3.5,
+"bye_odds": 35,
+"avg_finish": 3.6,
 "you": ""
 },
 {
@@ -27,7 +27,7 @@
 "record": "57-53-10",
 "pct": 0.517,
 "playoff_odds": 79,
-"title_odds": 7,
+"title_odds": 6,
 "bye_odds": 11,
 "avg_finish": 4.8,
 "you": ""
@@ -37,10 +37,10 @@
 "team": "Retirement Home",
 "record": "57-58-5",
 "pct": 0.496,
-"playoff_odds": 80,
-"title_odds": 7,
+"playoff_odds": 79,
+"title_odds": 6,
 "bye_odds": 11,
-"avg_finish": 4.8,
+"avg_finish": 4.9,
 "you": ""
 },
 {
@@ -59,9 +59,9 @@
 "team": "Panathinaikos B.C.",
 "record": "56-58-6",
 "pct": 0.492,
-"playoff_odds": 75,
+"playoff_odds": 77,
 "title_odds": 4,
-"bye_odds": 9,
+"bye_odds": 10,
 "avg_finish": 5.0,
 "you": ""
 },
