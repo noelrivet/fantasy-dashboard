@@ -1224,8 +1224,8 @@
 "o": "LaOne Seed",
 "t": "WAS",
 "pos": "PF/C",
-"inj": "DTD",
-"ret": null,
+"inj": "O",
+"ret": "2026-12-26",
 "start": null,
 "s": [
 34.32,
@@ -9346,7 +9346,7 @@
 "o": "FA",
 "t": "HOU",
 "pos": "SG/SF/PF",
-"inj": "DTD",
+"inj": "",
 "ret": null,
 "start": null,
 "s": [

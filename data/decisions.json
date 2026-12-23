@@ -119,7 +119,7 @@
 "league": [
 {
 "team": "LaOne Seed",
-"exp": 8.8,
+"exp": 8.7,
 "me": false
 },
 {
@@ -134,7 +134,7 @@
 },
 {
 "team": "Panathinaikos B.C.",
-"exp": 7.7,
+"exp": 7.8,
 "me": false
 },
 {
@@ -193,7 +193,7 @@
 },
 {
 "cat": "REB",
-"p": 66
+"p": 67
 },
 {
 "cat": "AST",
@@ -222,7 +222,7 @@
 ],
 "odds": {
 "playoffs": 86,
-"bye": 18,
+"bye": 19,
 "title": 10
 }
 }
