@@ -5,11 +5,10 @@
 "nba_games": 3,
 "your_starters": 5,
 "open_slots": 5,
-"best_streamers": "Duncan Robinson (DET), Isaiah Joe (DET), Paul Reed (DET)",
-"verdict": "Stream",
-"best_drop": "Matas Buzelis",
-"drop_note": "or De'Andre Hunter to keep your tagged players",
-"add": "Duncan Robinson"
+"best_streamers": "",
+"verdict": "No streamers",
+"best_drop": "",
+"drop_note": ""
 },
 {
 "date": "2026-12-23",
@@ -73,11 +72,11 @@
 "nba_games": 4,
 "your_starters": 2,
 "open_slots": 8,
-"best_streamers": "Dillon Brooks (PHX), Bones Hyland (MIN), Rui Hachimura (DEN)",
+"best_streamers": "Bones Hyland (MIN), Rui Hachimura (DEN), Jonathan Kuminga (MIN, waiver)",
 "verdict": "Stream",
 "best_drop": "Jaren Jackson Jr.",
 "drop_note": "or Jared McCain to keep your tagged players",
-"add": "Dillon Brooks"
+"add": "Bones Hyland"
 },
 {
 "date": "2026-12-29",
@@ -96,7 +95,7 @@
 "nba_games": 6,
 "your_starters": 7,
 "open_slots": 3,
-"best_streamers": "Duncan Robinson (DET), Dillon Brooks (PHX), Isaiah Joe (DET)",
+"best_streamers": "Duncan Robinson (DET), Isaiah Joe (DET), Tari Eason (HOU, waiver)",
 "verdict": "Stream",
 "best_drop": "Matas Buzelis",
 "drop_note": "or De'Andre Hunter to keep your tagged players",
@@ -108,7 +107,7 @@
 "nba_games": 9,
 "your_starters": 7,
 "open_slots": 3,
-"best_streamers": "Grayson Allen (CHA), Dillon Brooks (PHX), Anthony Black (ORL, waiver)",
+"best_streamers": "Grayson Allen (CHA), Anthony Black (ORL, waiver), Bones Hyland (MIN)",
 "verdict": "Stream",
 "best_drop": "Matas Buzelis",
 "drop_note": "or De'Andre Hunter to keep your tagged players",

@@ -36,19 +36,6 @@
 ],
 "nights": [
 {
-"date": "2026-12-22",
-"label": "Tue Dec 22",
-"start": [
-"Cooper Flagg",
-"Ausar Thompson",
-"Immanuel Quickley",
-"AJ Dybantsa",
-"Jared McCain"
-],
-"sit": [],
-"open": 5
-},
-{
 "date": "2026-12-23",
 "label": "Wed Dec 23",
 "start": [
@@ -82,9 +69,35 @@
 ],
 "sit": [],
 "open": 7
+},
+{
+"date": "2026-12-26",
+"label": "Sat Dec 26",
+"start": [
+"Cooper Flagg",
+"Desmond Bane",
+"Ausar Thompson",
+"Trey Murphy III",
+"Immanuel Quickley",
+"Norman Powell",
+"AJ Dybantsa",
+"Matas Buzelis",
+"Naz Reid",
+"Jaren Jackson Jr."
+],
+"sit": [],
+"open": 0
 }
 ],
 "stash": [
+{
+"player": "Dillon Brooks",
+"team": "PHX",
+"pos": "SF/PF",
+"back": "Dec 26",
+"value": -2.5,
+"beats": 4
+},
 {
 "player": "Jalen Smith",
 "team": "CHI",
@@ -109,11 +122,11 @@
 "step": 1,
 "add": "Grayson Allen",
 "drop": "De'Andre Hunter",
-"add_status": "Free agent, plays from Tue Dec 22",
+"add_status": "Free agent, plays from Wed Dec 23",
 "exp_gain": 0.02,
 "next_gain": -0.11,
-"later_gain": 1.24,
-"total_gain": 1.15,
+"later_gain": 1.07,
+"total_gain": 0.98,
 "games_gain": 0.0,
 "helps": "3PM +6%, STL +7%",
 "team": "CHA",
@@ -124,7 +137,7 @@
 "step": 2,
 "add": "Rui Hachimura",
 "drop": "Jalen Green",
-"add_status": "Free agent, plays from Tue Dec 22",
+"add_status": "Free agent, plays from Wed Dec 23",
 "exp_gain": 0.1,
 "next_gain": 0.27,
 "later_gain": 0.0,
@@ -137,7 +150,7 @@
 ],
 "adds_left": 13,
 "later_weeks": 9,
-"season_exp": 8.4,
+"season_exp": 8.5,
 "league": [
 {
 "team": "LaOne Seed",
@@ -146,7 +159,7 @@
 },
 {
 "team": "The Truth.",
-"exp": 8.4,
+"exp": 8.5,
 "me": true
 },
 {
@@ -171,7 +184,7 @@
 },
 {
 "team": "Luka & Bums Co.",
-"exp": 7.2,
+"exp": 7.3,
 "me": false
 },
 {
@@ -183,23 +196,23 @@
 "cats": [
 {
 "cat": "MIN",
-"p": 63
+"p": 67
 },
 {
 "cat": "FGM",
-"p": 53
+"p": 57
 },
 {
 "cat": "FG%",
-"p": 41
+"p": 37
 },
 {
 "cat": "FTM",
-"p": 75
+"p": 76
 },
 {
 "cat": "FT%",
-"p": 56
+"p": 53
 },
 {
 "cat": "3PM",
@@ -207,35 +220,35 @@
 },
 {
 "cat": "3P%",
-"p": 51
+"p": 47
 },
 {
 "cat": "PTS",
-"p": 60
+"p": 63
 },
 {
 "cat": "REB",
-"p": 71
+"p": 79
 },
 {
 "cat": "AST",
-"p": 31
+"p": 30
 },
 {
 "cat": "STL",
-"p": 65
+"p": 62
 },
 {
 "cat": "BLK",
-"p": 40
+"p": 43
 },
 {
 "cat": "TO",
-"p": 45
+"p": 39
 },
 {
 "cat": "DD",
-"p": 67
+"p": 71
 },
 {
 "cat": "TD",
@@ -244,7 +257,7 @@
 ],
 "odds": {
 "playoffs": 85,
-"bye": 16,
+"bye": 17,
 "title": 9
 }
 }
