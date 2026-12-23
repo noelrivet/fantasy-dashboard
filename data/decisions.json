@@ -90,8 +90,8 @@
 "add_status": "Free agent, plays from Wed Dec 23",
 "exp_gain": 0.01,
 "next_gain": -0.11,
-"later_gain": 0.9,
-"total_gain": 0.8,
+"later_gain": 0.87,
+"total_gain": 0.77,
 "games_gain": 0.0,
 "helps": "REB +4%",
 "team": "CHA",
@@ -115,7 +115,7 @@
 ],
 "adds_left": 12,
 "later_weeks": 9,
-"season_exp": 8.5,
+"season_exp": 8.6,
 "league": [
 {
 "team": "LaOne Seed",
@@ -124,7 +124,7 @@
 },
 {
 "team": "The Truth.",
-"exp": 8.5,
+"exp": 8.6,
 "me": true
 },
 {
@@ -154,34 +154,34 @@
 },
 {
 "team": "Growling Carpetbaggers",
-"exp": 6.1,
+"exp": 6.0,
 "me": false
 }
 ],
 "cats": [
 {
 "cat": "MIN",
-"p": 67
+"p": 66
 },
 {
 "cat": "FGM",
-"p": 53
+"p": 52
 },
 {
 "cat": "FG%",
-"p": 31
+"p": 32
 },
 {
 "cat": "FTM",
-"p": 80
+"p": 79
 },
 {
 "cat": "FT%",
-"p": 60
+"p": 59
 },
 {
 "cat": "3PM",
-"p": 68
+"p": 66
 },
 {
 "cat": "3P%",
@@ -189,35 +189,35 @@
 },
 {
 "cat": "PTS",
-"p": 64
+"p": 63
 },
 {
 "cat": "REB",
-"p": 62
-},
-{
-"cat": "AST",
-"p": 25
-},
-{
-"cat": "STL",
-"p": 61
-},
-{
-"cat": "BLK",
-"p": 34
-},
-{
-"cat": "TO",
-"p": 49
-},
-{
-"cat": "DD",
 "p": 66
 },
 {
-"cat": "TD",
+"cat": "AST",
+"p": 28
+},
+{
+"cat": "STL",
 "p": 62
+},
+{
+"cat": "BLK",
+"p": 35
+},
+{
+"cat": "TO",
+"p": 47
+},
+{
+"cat": "DD",
+"p": 67
+},
+{
+"cat": "TD",
+"p": 64
 }
 ],
 "odds": {
