@@ -12,7 +12,7 @@
   "2027-04-01",
   "2027-04-03"
  ],
- "generated": "2026-12-23T13:20",
+ "generated": "2026-12-23T15:00",
  "deadline": "2027-03-04",
  "weeks": [
   {
@@ -162,9 +162,9 @@
    "dow": "We",
    "dn": 17,
    "nba": 8,
-   "playing": 9,
-   "start": 9,
-   "empty": 1,
+   "playing": 8,
+   "start": 8,
+   "empty": 2,
    "sit": []
   },
   {
@@ -192,9 +192,9 @@
    "dow": "Th",
    "dn": 18,
    "nba": 9,
-   "playing": 8,
-   "start": 8,
-   "empty": 2,
+   "playing": 9,
+   "start": 9,
+   "empty": 1,
    "sit": []
   },
   {
@@ -296,10 +296,12 @@
    "dow": "Mo",
    "dn": 22,
    "nba": 8,
-   "playing": 10,
+   "playing": 11,
    "start": 10,
    "empty": 0,
-   "sit": []
+   "sit": [
+    "Matas Buzelis"
+   ]
   },
   {
    "teams": [
@@ -320,9 +322,9 @@
    "dow": "Tu",
    "dn": 23,
    "nba": 6,
-   "playing": 5,
-   "start": 5,
-   "empty": 5,
+   "playing": 4,
+   "start": 4,
+   "empty": 6,
    "sit": []
   },
   {
@@ -358,8 +360,8 @@
    "start": 10,
    "empty": 0,
    "sit": [
-    "Naz Reid",
-    "Jared McCain"
+    "Matas Buzelis",
+    "Naz Reid"
    ]
   },
   {
@@ -383,9 +385,9 @@
    "dow": "Th",
    "dn": 25,
    "nba": 7,
-   "playing": 6,
-   "start": 6,
-   "empty": 4,
+   "playing": 7,
+   "start": 7,
+   "empty": 3,
    "sit": []
   },
   {
@@ -407,9 +409,9 @@
    "dow": "Fr",
    "dn": 26,
    "nba": 6,
-   "playing": 6,
-   "start": 6,
-   "empty": 4,
+   "playing": 5,
+   "start": 5,
+   "empty": 5,
    "sit": []
   },
   {
@@ -433,9 +435,9 @@
    "dow": "Sa",
    "dn": 27,
    "nba": 7,
-   "playing": 8,
-   "start": 8,
-   "empty": 2,
+   "playing": 9,
+   "start": 9,
+   "empty": 1,
    "sit": []
   },
   {
@@ -463,9 +465,9 @@
    "dow": "Su",
    "dn": 28,
    "nba": 9,
-   "playing": 9,
-   "start": 9,
-   "empty": 1,
+   "playing": 8,
+   "start": 8,
+   "empty": 2,
    "sit": []
   },
   {
@@ -491,9 +493,9 @@
    "dow": "Mo",
    "dn": 29,
    "nba": 8,
-   "playing": 9,
-   "start": 9,
-   "empty": 1,
+   "playing": 10,
+   "start": 10,
+   "empty": 0,
    "sit": []
   },
   {
@@ -515,9 +517,9 @@
    "dow": "Tu",
    "dn": 30,
    "nba": 6,
-   "playing": 4,
-   "start": 4,
-   "empty": 6,
+   "playing": 3,
+   "start": 3,
+   "empty": 7,
    "sit": []
   },
   {
@@ -547,10 +549,11 @@
    "dow": "We",
    "dn": 31,
    "nba": 10,
-   "playing": 11,
+   "playing": 12,
    "start": 10,
    "empty": 0,
    "sit": [
+    "De'Andre Hunter",
     "Matas Buzelis"
    ]
   },
@@ -569,9 +572,9 @@
    "dow": "Th",
    "dn": 1,
    "nba": 4,
-   "playing": 3,
-   "start": 3,
-   "empty": 7,
+   "playing": 2,
+   "start": 2,
+   "empty": 8,
    "sit": []
   },
   {
@@ -605,10 +608,11 @@
    "dow": "Fr",
    "dn": 2,
    "nba": 12,
-   "playing": 13,
+   "playing": 14,
    "start": 10,
    "empty": 0,
    "sit": [
+    "AJ Dybantsa",
     "De'Andre Hunter",
     "Matas Buzelis",
     "Naz Reid"
@@ -625,9 +629,9 @@
    "dow": "Sa",
    "dn": 3,
    "nba": 2,
-   "playing": 3,
-   "start": 3,
-   "empty": 7,
+   "playing": 2,
+   "start": 2,
+   "empty": 8,
    "sit": []
   },
   {
@@ -663,10 +667,11 @@
    "dow": "Su",
    "dn": 4,
    "nba": 13,
-   "playing": 12,
+   "playing": 13,
    "start": 10,
    "empty": 0,
    "sit": [
+    "De'Andre Hunter",
     "Matas Buzelis",
     "Naz Reid"
    ]
@@ -677,7 +682,7 @@
    "name": "Cooper Flagg",
    "team": "DAL",
    "pos": "SG/SF/PF",
-   "z": 16.19,
+   "z": 16.12,
    "tag": "core",
    "cells": [
     "S",
@@ -742,7 +747,7 @@
    "name": "Anthony Edwards",
    "team": "MIN",
    "pos": "PG/SG",
-   "z": 11.73,
+   "z": 11.65,
    "tag": "core",
    "cells": [
     "",
@@ -807,7 +812,7 @@
    "name": "Bam Adebayo",
    "team": "MIA",
    "pos": "PF/C",
-   "z": 6.88,
+   "z": 6.83,
    "tag": "core",
    "cells": [
     "",
@@ -872,7 +877,7 @@
    "name": "Desmond Bane",
    "team": "ORL",
    "pos": "SG/SF",
-   "z": 4.61,
+   "z": 4.58,
    "tag": "core",
    "cells": [
     "S",
@@ -937,7 +942,7 @@
    "name": "Joel Embiid",
    "team": "PHI",
    "pos": "C",
-   "z": 4.5,
+   "z": 4.54,
    "tag": "core",
    "cells": [
     "S",
@@ -1002,7 +1007,7 @@
    "name": "Ausar Thompson",
    "team": "DET",
    "pos": "SG/SF/PF",
-   "z": 3.33,
+   "z": 3.41,
    "tag": "core",
    "cells": [
     "",
@@ -1132,7 +1137,7 @@
    "name": "Trey Murphy III",
    "team": "BKN",
    "pos": "SG/SF",
-   "z": 1.62,
+   "z": 1.6,
    "tag": "hold",
    "cells": [
     "S",
@@ -1197,7 +1202,7 @@
    "name": "Domantas Sabonis",
    "team": "SAC",
    "pos": "PF/C",
-   "z": 1.25,
+   "z": 1.35,
    "tag": "hold",
    "cells": [
     "",
@@ -1262,7 +1267,7 @@
    "name": "Norman Powell",
    "team": "CHI",
    "pos": "SG/SF",
-   "z": -0.38,
+   "z": -0.33,
    "tag": "hold",
    "cells": [
     "S",
@@ -1324,10 +1329,75 @@
    "hs": "img/5506.webp"
   },
   {
+   "name": "Duncan Robinson",
+   "team": "DET",
+   "pos": "SG/SF",
+   "z": -0.81,
+   "tag": "",
+   "cells": [
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S"
+   ],
+   "opp": [
+    "",
+    "@ IND",
+    "",
+    "@ MIL",
+    "",
+    "vs CHA",
+    "",
+    "@ MIN",
+    "",
+    "@ CHA",
+    "vs HOU",
+    "",
+    "vs SAS",
+    "",
+    "vs LAC",
+    "",
+    "vs TOR",
+    "",
+    "@ CHI",
+    "",
+    "vs MIA"
+   ],
+   "wk": [
+    3,
+    4,
+    4
+   ],
+   "starts": [
+    3,
+    4,
+    4
+   ],
+   "b2b": 1,
+   "hs": "https://a.espncdn.com/i/headshots/nba/players/full/3157465.png"
+  },
+  {
    "name": "AJ Dybantsa",
    "team": "WAS",
    "pos": "SF",
-   "z": -1.95,
+   "z": -1.96,
    "tag": "trade",
    "cells": [
     "",
@@ -1348,7 +1418,7 @@
     "",
     "S",
     "",
-    "S",
+    "B",
     "S",
     ""
    ],
@@ -1383,7 +1453,7 @@
    "starts": [
     3,
     4,
-    3
+    2
    ],
    "b2b": 2,
    "hs": "img/10599.webp"
@@ -1411,11 +1481,11 @@
     "",
     "S",
     "",
-    "S",
+    "B",
     "",
     "B",
     "",
-    "S"
+    "B"
    ],
    "opp": [
     "",
@@ -1448,7 +1518,7 @@
    "starts": [
     4,
     3,
-    3
+    1
    ],
    "b2b": 2,
    "hs": "https://a.espncdn.com/i/headshots/nba/players/full/4065732.png"
@@ -1457,7 +1527,7 @@
    "name": "Matas Buzelis",
    "team": "CHI",
    "pos": "SF/PF",
-   "z": -2.25,
+   "z": -2.14,
    "tag": "trade",
    "cells": [
     "S",
@@ -1467,9 +1537,9 @@
     "",
     "S",
     "",
-    "S",
+    "B",
     "",
-    "S",
+    "B",
     "S",
     "",
     "S",
@@ -1512,7 +1582,7 @@
    ],
    "starts": [
     3,
-    4,
+    2,
     1
    ],
    "b2b": 1,
@@ -1522,7 +1592,7 @@
    "name": "Naz Reid",
    "team": "CHA",
    "pos": "PF/C",
-   "z": -2.46,
+   "z": -2.48,
    "tag": "trade",
    "cells": [
     "",
@@ -1582,71 +1652,6 @@
    ],
    "b2b": 1,
    "hs": "img/6253.webp"
-  },
-  {
-   "name": "Jared McCain",
-   "team": "OKC",
-   "pos": "PG/SG",
-   "z": -3.93,
-   "tag": "",
-   "cells": [
-    "",
-    "S",
-    "S",
-    "",
-    "",
-    "S",
-    "",
-    "",
-    "S",
-    "B",
-    "",
-    "S",
-    "",
-    "S",
-    "",
-    "S",
-    "",
-    "S",
-    "",
-    "S",
-    ""
-   ],
-   "opp": [
-    "",
-    "vs CHA",
-    "vs DAL",
-    "",
-    "",
-    "@ MEM",
-    "",
-    "",
-    "@ PHX",
-    "@ PHX",
-    "",
-    "vs LAC",
-    "",
-    "@ MIN",
-    "",
-    "@ UTA",
-    "",
-    "vs LAL",
-    "",
-    "vs NOP",
-    ""
-   ],
-   "wk": [
-    3,
-    4,
-    3
-   ],
-   "starts": [
-    3,
-    3,
-    3
-   ],
-   "b2b": 2,
-   "hs": "https://a.espncdn.com/i/headshots/nba/players/full/4683778.png"
   }
  ],
  "league": [
@@ -1654,17 +1659,17 @@
    "team": "Panathinaikos B.C.",
    "me": false,
    "weeks": [
-    52,
+    51,
     54,
-    51
+    52
    ],
    "games": [
-    53,
-    57,
+    52,
+    58,
     55
    ],
    "rank": [
-    2,
+    3,
     3,
     1
    ]
@@ -1702,7 +1707,7 @@
     54
    ],
    "rank": [
-    3,
+    2,
     4,
     4
    ]
@@ -1712,18 +1717,18 @@
    "me": true,
    "weeks": [
     51,
-    54,
-    49
+    53,
+    47
    ],
    "games": [
     51,
     56,
-    55
+    56
    ],
    "rank": [
     4,
     5,
-    5
+    6
    ]
   },
   {
@@ -1732,12 +1737,12 @@
    "weeks": [
     49,
     55,
-    48
+    47
    ],
    "games": [
-    50,
+    49,
     55,
-    54
+    55
    ],
    "rank": [
     6,
@@ -1780,7 +1785,7 @@
    "rank": [
     7,
     6,
-    6
+    5
    ]
   },
   {
@@ -2081,25 +2086,25 @@
    "give": [
     "Matas Buzelis"
    ],
-   "get": "Ivica Zubac",
-   "owner": "Extra chromosome strength",
-   "starts": 2,
+   "get": "Isaiah Hartenstein",
+   "owner": "Growling Carpetbaggers",
+   "starts": 3,
    "dw": [
+    0,
     1,
-    -1,
     2
    ],
-   "gain": 13.1,
-   "tq": "IND",
+   "gain": 8.7,
+   "tq": "OKC",
    "posq": "C",
-   "zq": -1.54,
+   "zq": -2.13,
    "wq": [
-    4,
     3,
-    4
+    4,
+    3
    ],
    "zg": [
-    -2.25
+    -2.14
    ],
    "tg": [
     "CHI"
@@ -2108,13 +2113,13 @@
     "trade"
    ],
    "plus": [
-    "DD",
     "REB",
+    "DD",
     "FG%"
    ],
    "minus": [
     "3PM",
-    "BLK"
+    "FT%"
    ],
    "hs": null,
    "hsg": [
@@ -2126,25 +2131,25 @@
    "give": [
     "AJ Dybantsa"
    ],
-   "get": "Isaiah Hartenstein",
-   "owner": "Growling Carpetbaggers",
-   "starts": 2,
+   "get": "Aday Mara",
+   "owner": "Panathinaikos B.C.",
+   "starts": 3,
    "dw": [
     0,
-    0,
+    1,
     2
    ],
-   "gain": 2.9,
+   "gain": 6.4,
    "tq": "OKC",
    "posq": "C",
-   "zq": -2.23,
+   "zq": -2.22,
    "wq": [
     3,
     4,
     3
    ],
    "zg": [
-    -1.95
+    -1.96
    ],
    "tg": [
     "WAS"
@@ -2154,12 +2159,12 @@
    ],
    "plus": [
     "FG%",
-    "REB",
+    "BLK",
     "3P%"
    ],
    "minus": [
-    "PTS",
-    "3PM"
+    "FT%",
+    "STL"
    ],
    "hs": null,
    "hsg": [
@@ -2169,67 +2174,12 @@
   {
    "kind": "2for1",
    "give": [
-    "AJ Dybantsa",
-    "Matas Buzelis"
-   ],
-   "get": "Daniel Gafford",
-   "owner": "LaOne Seed",
-   "starts": 11,
-   "streams": [
-    7,
-    6,
-    4
-   ],
-   "dw": [
-    5,
-    3,
-    3
-   ],
-   "gain": 16.2,
-   "tq": "DAL",
-   "posq": "C",
-   "zq": -0.66,
-   "wq": [
-    4,
-    4,
-    4
-   ],
-   "zg": [
-    -1.95,
-    -2.25
-   ],
-   "tg": [
-    "WAS",
-    "CHI"
-   ],
-   "tags": [
-    "trade",
-    "trade"
-   ],
-   "plus": [
-    "FG%",
-    "TO",
-    "BLK"
-   ],
-   "minus": [
-    "FT%",
-    "3PM"
-   ],
-   "hs": null,
-   "hsg": [
-    "img/10599.webp",
-    "img/10265.webp"
-   ]
-  },
-  {
-   "kind": "2for1",
-   "give": [
     "Norman Powell",
-    "Naz Reid"
+    "Matas Buzelis"
    ],
    "get": "Miles Bridges",
    "owner": "Extra chromosome strength",
-   "starts": 10,
+   "starts": 12,
    "streams": [
     7,
     6,
@@ -2237,25 +2187,25 @@
    ],
    "dw": [
     5,
-    3,
-    2
+    4,
+    3
    ],
-   "gain": 14.9,
+   "gain": 17.7,
    "tq": "PHX",
    "posq": "PF",
-   "zq": 0.75,
+   "zq": 0.77,
    "wq": [
     4,
     4,
     4
    ],
    "zg": [
-    -0.38,
-    -2.46
+    -0.33,
+    -2.14
    ],
    "tg": [
     "CHI",
-    "CHA"
+    "CHI"
    ],
    "tags": [
     "hold",
@@ -2263,17 +2213,72 @@
    ],
    "plus": [
     "TO",
-    "FG%",
-    "FT%"
+    "REB",
+    "FG%"
    ],
    "minus": [
-    "REB",
+    "BLK",
     "PTS"
    ],
    "hs": null,
    "hsg": [
     "img/5506.webp",
-    "img/6253.webp"
+    "img/10265.webp"
+   ]
+  },
+  {
+   "kind": "2for1",
+   "give": [
+    "Trey Murphy III",
+    "AJ Dybantsa"
+   ],
+   "get": "Franz Wagner",
+   "owner": "Panathinaikos B.C.",
+   "starts": 11,
+   "streams": [
+    7,
+    5,
+    4
+   ],
+   "dw": [
+    4,
+    2,
+    5
+   ],
+   "gain": 15.4,
+   "tq": "ORL",
+   "posq": "SF/PF",
+   "zq": 2.96,
+   "wq": [
+    4,
+    4,
+    3
+   ],
+   "zg": [
+    1.6,
+    -1.96
+   ],
+   "tg": [
+    "BKN",
+    "WAS"
+   ],
+   "tags": [
+    "hold",
+    "trade"
+   ],
+   "plus": [
+    "AST",
+    "PTS",
+    "FG%"
+   ],
+   "minus": [
+    "3P%",
+    "TO"
+   ],
+   "hs": null,
+   "hsg": [
+    "img/6559.webp",
+    "img/10599.webp"
    ]
   }
  ],
@@ -2281,18 +2286,18 @@
  "totals": {
   "starts": [
    51,
-   54,
-   49
+   53,
+   47
   ],
   "empty": [
    19,
-   16,
-   21
+   17,
+   23
   ],
   "sit": [
    0,
-   2,
-   6
+   3,
+   9
   ]
  }
 }

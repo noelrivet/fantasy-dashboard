@@ -1,30 +1,30 @@
 [
 {
-"level": "Watch",
-"text": "Domantas Sabonis is day-to-day. Check his status before his next game."
+"level": "Plan",
+"text": "Anthony Edwards is expected back around Dec 28. You will be over 15 active players, so Jared McCain is the drop that costs least."
 },
 {
 "level": "Plan",
 "text": "Joel Embiid is expected back around Dec 29. You will be over 15 active players, so Rui Hachimura is the drop that costs least."
 },
 {
-"level": "Plan",
-"text": "Anthony Edwards is expected back around Dec 28. You will be over 15 active players, so Jared McCain is the drop that costs least."
+"level": "Watch",
+"text": "Domantas Sabonis is day-to-day. Check his status before his next game."
 },
 {
 "level": "Gap",
-"text": "Fri Dec 25: 7 of 10 lineup spots are empty.",
-"changes": "MIN:5|FGM:5|3PM:4|PTS:5|REB:9|STL:3|BLK:6|TO:-3",
-"exp_gain": 0.35,
+"text": "Fri Dec 25: 8 of 10 lineup spots are empty.",
+"changes": "FGM:3|FG%:2|3PM:-2|PTS:2|REB:8|STL:-2|BLK:8|TO:-8",
+"exp_gain": 0.13,
 "alt_changes": "",
 "alt_exp_gain": 0,
-"add": "Rui Hachimura (DEN)",
-"drop": "De'Andre Hunter",
+"add": "Bones Hyland (MIN)",
+"drop": "Duncan Robinson",
 "drop_alt": "",
-"others": "Bones Hyland (MIN), Quentin Grimes (LAL)"
+"others": "Rui Hachimura (DEN), Tobias Harris (SAS)"
 },
 {
 "level": "Info",
-"text": "Moves this week: 2 of 15 used (De'Andre Hunter Dec 21, Cameron Johnson Dec 21)."
+"text": "Moves this week: 3 of 15 used (De'Andre Hunter Dec 21, Cameron Johnson Dec 21, Duncan Robinson Dec 22)."
 }
 ]

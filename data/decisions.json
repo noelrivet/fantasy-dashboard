@@ -1,21 +1,10 @@
 {
 "crunch": [
 {
-"player": "Trey Murphy III",
-"date": "2026-12-23",
-"label": "Now",
-"healthy": 16,
-"size": 15,
-"drop": "Cameron Johnson",
-"cost": 0.0,
-"alt": "Jared McCain",
-"alt_cost": 0.0
-},
-{
 "player": "Anthony Edwards",
 "date": "2026-12-28",
 "label": "Mon Dec 28",
-"healthy": 17,
+"healthy": 16,
 "size": 15,
 "drop": "Jared McCain",
 "cost": 0.0,
@@ -26,7 +15,7 @@
 "player": "Joel Embiid",
 "date": "2026-12-29",
 "label": "Tue Dec 29",
-"healthy": 18,
+"healthy": 17,
 "size": 15,
 "drop": "Rui Hachimura",
 "cost": 0.0,
@@ -47,14 +36,14 @@
 "Trey Murphy III",
 "Domantas Sabonis",
 "Norman Powell",
-"AJ Dybantsa",
-"De'Andre Hunter"
+"Duncan Robinson",
+"AJ Dybantsa"
 ],
 "sit": [
+"De'Andre Hunter",
 "Matas Buzelis",
 "Naz Reid",
 "Jared McCain",
-"Cameron Johnson",
 "Jaren Jackson Jr."
 ],
 "open": 0
@@ -64,11 +53,10 @@
 "label": "Fri Dec 25",
 "start": [
 "Bam Adebayo",
-"Jared McCain",
-"Cameron Johnson"
+"Jared McCain"
 ],
 "sit": [],
-"open": 7
+"open": 8
 },
 {
 "date": "2026-12-26",
@@ -80,39 +68,32 @@
 "Immanuel Quickley",
 "Trey Murphy III",
 "Norman Powell",
+"Duncan Robinson",
 "AJ Dybantsa",
-"Matas Buzelis",
 "Naz Reid",
 "Jaren Jackson Jr."
 ],
-"sit": [],
+"sit": [
+"Matas Buzelis"
+],
 "open": 0
 }
 ],
-"stash": [
-{
-"player": "De'Aaron Fox",
-"team": "SAS",
-"pos": "PG",
-"back": "Jan 6",
-"value": -5.0,
-"beats": 2
-}
-],
+"stash": [],
 "il_open": 2,
 "moves": [
 {
 "plan": "Plan A: only drops untagged players",
 "step": 1,
 "add": "Grayson Allen",
-"drop": "De'Andre Hunter",
+"drop": "Duncan Robinson",
 "add_status": "Free agent, plays from Wed Dec 23",
-"exp_gain": -0.0,
+"exp_gain": 0.01,
 "next_gain": -0.11,
-"later_gain": 1.22,
-"total_gain": 1.11,
+"later_gain": 0.9,
+"total_gain": 0.8,
 "games_gain": 0.0,
-"helps": "3PM +5%, STL +7%",
+"helps": "REB +4%",
 "team": "CHA",
 "pos": "SG/SF"
 },
@@ -120,21 +101,21 @@
 "plan": "Plan A: only drops untagged players",
 "step": 2,
 "add": "Rui Hachimura",
-"drop": "Jalen Green",
+"drop": "De'Andre Hunter",
 "add_status": "Free agent, plays from Wed Dec 23",
-"exp_gain": 0.12,
-"next_gain": 0.26,
+"exp_gain": 0.33,
+"next_gain": 0.27,
 "later_gain": 0.0,
-"total_gain": 0.39,
-"games_gain": 0.0,
-"helps": "REB +7%",
+"total_gain": 0.59,
+"games_gain": 1.0,
+"helps": "MIN +6%, FGM +5%, 3PM +4%, PTS +5%, REB +9%, STL +3%",
 "team": "DEN",
 "pos": "SF/PF"
 }
 ],
-"adds_left": 13,
+"adds_left": 12,
 "later_weeks": 9,
-"season_exp": 8.4,
+"season_exp": 8.5,
 "league": [
 {
 "team": "LaOne Seed",
@@ -143,12 +124,12 @@
 },
 {
 "team": "The Truth.",
-"exp": 8.4,
+"exp": 8.5,
 "me": true
 },
 {
 "team": "Kobe wagyu w/ side of curry",
-"exp": 8.2,
+"exp": 8.1,
 "me": false
 },
 {
@@ -173,14 +154,14 @@
 },
 {
 "team": "Growling Carpetbaggers",
-"exp": 6.0,
+"exp": 6.1,
 "me": false
 }
 ],
 "cats": [
 {
 "cat": "MIN",
-"p": 63
+"p": 67
 },
 {
 "cat": "FGM",
@@ -188,11 +169,11 @@
 },
 {
 "cat": "FG%",
-"p": 38
+"p": 31
 },
 {
 "cat": "FTM",
-"p": 78
+"p": 80
 },
 {
 "cat": "FT%",
@@ -200,47 +181,47 @@
 },
 {
 "cat": "3PM",
-"p": 58
+"p": 68
 },
 {
 "cat": "3P%",
-"p": 52
+"p": 50
 },
 {
 "cat": "PTS",
-"p": 62
+"p": 64
 },
 {
 "cat": "REB",
-"p": 65
+"p": 62
 },
 {
 "cat": "AST",
-"p": 31
+"p": 25
 },
 {
 "cat": "STL",
-"p": 65
+"p": 61
 },
 {
 "cat": "BLK",
-"p": 37
+"p": 34
 },
 {
 "cat": "TO",
-"p": 45
+"p": 49
 },
 {
 "cat": "DD",
-"p": 63
+"p": 66
 },
 {
 "cat": "TD",
-"p": 64
+"p": 62
 }
 ],
 "odds": {
-"playoffs": 85,
+"playoffs": 84,
 "bye": 16,
 "title": 9
 }
