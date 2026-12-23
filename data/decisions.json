@@ -91,7 +91,7 @@
 "exp_gain": 0.02,
 "next_gain": -0.11,
 "later_gain": 0.87,
-"total_gain": 0.77,
+"total_gain": 0.78,
 "games_gain": 0.0,
 "helps": "REB +4%",
 "team": "CHA",
@@ -103,12 +103,12 @@
 "add": "Rui Hachimura",
 "drop": "De'Andre Hunter",
 "add_status": "Free agent, plays from Wed Dec 23",
-"exp_gain": 0.32,
+"exp_gain": 0.31,
 "next_gain": 0.27,
 "later_gain": 0.0,
-"total_gain": 0.59,
+"total_gain": 0.58,
 "games_gain": 1.0,
-"helps": "MIN +6%, FGM +6%, 3PM +3%, PTS +4%, REB +9%, STL +3%",
+"helps": "MIN +6%, FGM +6%, 3PM +3%, PTS +4%, REB +8%, STL +3%",
 "team": "DEN",
 "pos": "SF/PF"
 }
@@ -221,8 +221,8 @@
 }
 ],
 "odds": {
-"playoffs": 84,
-"bye": 16,
+"playoffs": 86,
+"bye": 18,
 "title": 10
 }
 }

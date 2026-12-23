@@ -8,15 +8,11 @@
 "text": "Joel Embiid is expected back around Dec 29. You will be over 15 active players, so Rui Hachimura is the drop that costs least."
 },
 {
-"level": "Watch",
-"text": "Domantas Sabonis is day-to-day. Check his status before his next game."
-},
-{
 "level": "Gap",
 "text": "Fri Dec 25: 8 of 10 lineup spots are empty.",
-"changes": "FGM:2|3PM:3|PTS:2|AST:2|STL:3|TO:-3",
+"changes": "FGM:2|3PM:3|PTS:2|AST:3|STL:3|TO:-3",
 "exp_gain": 0.14,
-"alt_changes": "FGM:4|FG%:2|3PM:-2|PTS:2|REB:8|AST:2|STL:-2|BLK:8|TO:-8",
+"alt_changes": "FGM:4|FG%:2|3PM:-2|PTS:2|REB:7|AST:2|STL:-2|BLK:8|TO:-8",
 "alt_exp_gain": 0.13,
 "add": "Bones Hyland (MIN)",
 "drop": "Matas Buzelis",

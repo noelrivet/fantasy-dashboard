@@ -26,10 +26,10 @@
 "De'Andre Hunter",
 "Duncan Robinson"
 ],
-"base_exp": 8.95,
-"plan_exp": 9.6,
-"base_games": 31.5,
-"plan_games": 33.5,
+"base_exp": 9.15,
+"plan_exp": 9.76,
+"base_games": 32.0,
+"plan_games": 34.0,
 "adds": 2,
 "swing": [
 "MIN",
@@ -46,18 +46,18 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 61,
-"plan": 70
+"now": 65,
+"plan": 73
 },
 {
 "cat": "FGM",
-"now": 38,
-"plan": 49
+"now": 41,
+"plan": 51
 },
 {
 "cat": "FG%",
-"now": 44,
-"plan": 50
+"now": 45,
+"plan": 47
 },
 {
 "cat": "FTM",
@@ -66,53 +66,53 @@
 },
 {
 "cat": "FT%",
-"now": 98,
+"now": 97,
 "plan": 97
 },
 {
 "cat": "3PM",
 "now": 81,
-"plan": 77
+"plan": 81
 },
 {
 "cat": "3P%",
 "now": 86,
-"plan": 85
+"plan": 87
 },
 {
 "cat": "PTS",
-"now": 69,
-"plan": 75
+"now": 71,
+"plan": 77
 },
 {
 "cat": "REB",
-"now": 49,
-"plan": 74
+"now": 56,
+"plan": 77
 },
 {
 "cat": "AST",
-"now": 7,
-"plan": 7
+"now": 8,
+"plan": 9
 },
 {
 "cat": "STL",
-"now": 47,
-"plan": 48
+"now": 48,
+"plan": 58
 },
 {
 "cat": "BLK",
 "now": 30,
-"plan": 45
+"plan": 39
 },
 {
 "cat": "TO",
-"now": 54,
-"plan": 44
+"now": 50,
+"plan": 38
 },
 {
 "cat": "DD",
-"now": 69,
-"plan": 76
+"now": 73,
+"plan": 79
 },
 {
 "cat": "TD",
@@ -211,7 +211,7 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.34,
+"gain": 0.33,
 "games_added": 1.0,
 "helps": [
 [
@@ -228,7 +228,7 @@
 ],
 [
 "REB",
-14
+13
 ],
 [
 "BLK",
@@ -259,22 +259,22 @@
 },
 "alts": [
 {
-"add": "Charles Bassey",
-"team": "GSW",
-"gain": 0.34
+"add": "Jonathan Kuminga",
+"team": "MIN",
+"gain": 0.31
 },
 {
 "add": "Tobias Harris",
 "team": "SAS",
-"gain": 0.32
+"gain": 0.31
 }
 ]
 },
 {
-"add": "Charles Bassey",
-"team": "GSW",
-"pos": "C",
-"opp_tonight": "vs DEN",
+"add": "Tobias Harris",
+"team": "SAS",
+"pos": "PF",
+"opp_tonight": "@ NYK",
 "waiver": false,
 "clears": null,
 "games_left": 2,
@@ -284,7 +284,7 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.31,
+"gain": 0.28,
 "games_added": 1.0,
 "helps": [
 [
@@ -296,58 +296,50 @@
 4
 ],
 [
-"FG%",
-5
-],
-[
 "PTS",
 2
 ],
 [
 "REB",
+7
+],
+[
+"STL",
 11
 ],
 [
-"BLK",
-8
-],
-[
 "DD",
-5
+4
 ]
 ],
 "hurts": [
 [
-"3PM",
--4
-],
-[
 "TO",
--3
+-6
 ]
 ],
 "line": {
-"pts": 10.5,
-"reb": 7.7,
+"pts": 10.8,
+"reb": 6.2,
 "ast": 1.5,
-"st": 0.5,
-"blk": 0.8,
-"tpm": 0.0,
-"ftm": 1.5,
+"st": 1.7,
+"blk": 0.2,
+"tpm": 1.2,
+"ftm": 1.0,
 "dd": 0.25,
-"fg": 0.639,
-"tp": 0.0
+"fg": 0.5,
+"tp": 0.5
 },
 "alts": [
 {
-"add": "Tobias Harris",
-"team": "SAS",
-"gain": 0.29
-},
-{
 "add": "Jonathan Kuminga",
 "team": "MIN",
-"gain": 0.29
+"gain": 0.27
+},
+{
+"add": "Derrick Jones Jr.",
+"team": "DEN",
+"gain": 0.27
 }
 ]
 }
@@ -429,10 +421,10 @@
 "Duncan Robinson",
 "Jared McCain"
 ],
-"base_exp": 8.95,
-"plan_exp": 9.6,
-"base_games": 31.5,
-"plan_games": 33.5,
+"base_exp": 9.15,
+"plan_exp": 9.76,
+"base_games": 32.0,
+"plan_games": 34.0,
 "adds": 2,
 "swing": [
 "MIN",
@@ -449,18 +441,18 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 61,
-"plan": 70
+"now": 65,
+"plan": 73
 },
 {
 "cat": "FGM",
-"now": 38,
-"plan": 49
+"now": 41,
+"plan": 51
 },
 {
 "cat": "FG%",
-"now": 44,
-"plan": 50
+"now": 45,
+"plan": 47
 },
 {
 "cat": "FTM",
@@ -469,53 +461,53 @@
 },
 {
 "cat": "FT%",
-"now": 98,
+"now": 97,
 "plan": 97
 },
 {
 "cat": "3PM",
 "now": 81,
-"plan": 77
+"plan": 81
 },
 {
 "cat": "3P%",
 "now": 86,
-"plan": 85
+"plan": 87
 },
 {
 "cat": "PTS",
-"now": 69,
-"plan": 75
+"now": 71,
+"plan": 77
 },
 {
 "cat": "REB",
-"now": 49,
-"plan": 74
+"now": 56,
+"plan": 77
 },
 {
 "cat": "AST",
-"now": 7,
-"plan": 7
+"now": 8,
+"plan": 9
 },
 {
 "cat": "STL",
-"now": 47,
-"plan": 48
+"now": 48,
+"plan": 58
 },
 {
 "cat": "BLK",
 "now": 30,
-"plan": 45
+"plan": 39
 },
 {
 "cat": "TO",
-"now": 54,
-"plan": 44
+"now": 50,
+"plan": 38
 },
 {
 "cat": "DD",
-"now": 69,
-"plan": 76
+"now": 73,
+"plan": 79
 },
 {
 "cat": "TD",
@@ -614,7 +606,7 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.34,
+"gain": 0.33,
 "games_added": 1.0,
 "helps": [
 [
@@ -631,7 +623,7 @@
 ],
 [
 "REB",
-14
+13
 ],
 [
 "BLK",
@@ -662,22 +654,22 @@
 },
 "alts": [
 {
-"add": "Charles Bassey",
-"team": "GSW",
-"gain": 0.34
+"add": "Jonathan Kuminga",
+"team": "MIN",
+"gain": 0.31
 },
 {
 "add": "Tobias Harris",
 "team": "SAS",
-"gain": 0.32
+"gain": 0.31
 }
 ]
 },
 {
-"add": "Charles Bassey",
-"team": "GSW",
-"pos": "C",
-"opp_tonight": "vs DEN",
+"add": "Tobias Harris",
+"team": "SAS",
+"pos": "PF",
+"opp_tonight": "@ NYK",
 "waiver": false,
 "clears": null,
 "games_left": 2,
@@ -687,7 +679,7 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.31,
+"gain": 0.28,
 "games_added": 1.0,
 "helps": [
 [
@@ -699,58 +691,50 @@
 4
 ],
 [
-"FG%",
-5
-],
-[
 "PTS",
 2
 ],
 [
 "REB",
+7
+],
+[
+"STL",
 11
 ],
 [
-"BLK",
-8
-],
-[
 "DD",
-5
+4
 ]
 ],
 "hurts": [
 [
-"3PM",
--4
-],
-[
 "TO",
--3
+-6
 ]
 ],
 "line": {
-"pts": 10.5,
-"reb": 7.7,
+"pts": 10.8,
+"reb": 6.2,
 "ast": 1.5,
-"st": 0.5,
-"blk": 0.8,
-"tpm": 0.0,
-"ftm": 1.5,
+"st": 1.7,
+"blk": 0.2,
+"tpm": 1.2,
+"ftm": 1.0,
 "dd": 0.25,
-"fg": 0.639,
-"tp": 0.0
+"fg": 0.5,
+"tp": 0.5
 },
 "alts": [
 {
-"add": "Tobias Harris",
-"team": "SAS",
-"gain": 0.29
-},
-{
 "add": "Jonathan Kuminga",
 "team": "MIN",
-"gain": 0.29
+"gain": 0.27
+},
+{
+"add": "Derrick Jones Jr.",
+"team": "DEN",
+"gain": 0.27
 }
 ]
 }
