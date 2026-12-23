@@ -26,8 +26,8 @@
 "De'Andre Hunter",
 "Duncan Robinson"
 ],
-"base_exp": 8.74,
-"plan_exp": 9.4,
+"base_exp": 8.95,
+"plan_exp": 9.6,
 "base_games": 31.5,
 "plan_games": 33.5,
 "adds": 2,
@@ -46,53 +46,53 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 59,
-"plan": 67
+"now": 61,
+"plan": 70
 },
 {
 "cat": "FGM",
-"now": 33,
-"plan": 43
+"now": 38,
+"plan": 49
 },
 {
 "cat": "FG%",
-"now": 45,
-"plan": 51
+"now": 44,
+"plan": 50
 },
 {
 "cat": "FTM",
-"now": 97,
-"plan": 97
+"now": 98,
+"plan": 98
 },
 {
 "cat": "FT%",
-"now": 97,
+"now": 98,
 "plan": 97
 },
 {
 "cat": "3PM",
-"now": 80,
-"plan": 76
+"now": 81,
+"plan": 77
 },
 {
 "cat": "3P%",
-"now": 87,
-"plan": 87
+"now": 86,
+"plan": 85
 },
 {
 "cat": "PTS",
-"now": 63,
-"plan": 69
+"now": 69,
+"plan": 75
 },
 {
 "cat": "REB",
-"now": 47,
-"plan": 72
+"now": 49,
+"plan": 74
 },
 {
 "cat": "AST",
-"now": 4,
-"plan": 4
+"now": 7,
+"plan": 7
 },
 {
 "cat": "STL",
@@ -101,23 +101,23 @@
 },
 {
 "cat": "BLK",
-"now": 32,
-"plan": 47
+"now": 30,
+"plan": 45
 },
 {
 "cat": "TO",
-"now": 63,
-"plan": 54
+"now": 54,
+"plan": 44
 },
 {
 "cat": "DD",
-"now": 63,
-"plan": 70
+"now": 69,
+"plan": 76
 },
 {
 "cat": "TD",
-"now": 58,
-"plan": 58
+"now": 66,
+"plan": 66
 }
 ],
 "days": [
@@ -211,12 +211,12 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.35,
+"gain": 0.34,
 "games_added": 1.0,
 "helps": [
 [
 "MIN",
-7
+6
 ],
 [
 "FGM",
@@ -266,7 +266,7 @@
 {
 "add": "Tobias Harris",
 "team": "SAS",
-"gain": 0.33
+"gain": 0.32
 }
 ]
 },
@@ -284,7 +284,7 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.32,
+"gain": 0.31,
 "games_added": 1.0,
 "helps": [
 [
@@ -429,8 +429,8 @@
 "Duncan Robinson",
 "Jared McCain"
 ],
-"base_exp": 8.74,
-"plan_exp": 9.4,
+"base_exp": 8.95,
+"plan_exp": 9.6,
 "base_games": 31.5,
 "plan_games": 33.5,
 "adds": 2,
@@ -449,53 +449,53 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 59,
-"plan": 67
+"now": 61,
+"plan": 70
 },
 {
 "cat": "FGM",
-"now": 33,
-"plan": 43
+"now": 38,
+"plan": 49
 },
 {
 "cat": "FG%",
-"now": 45,
-"plan": 51
+"now": 44,
+"plan": 50
 },
 {
 "cat": "FTM",
-"now": 97,
-"plan": 97
+"now": 98,
+"plan": 98
 },
 {
 "cat": "FT%",
-"now": 97,
+"now": 98,
 "plan": 97
 },
 {
 "cat": "3PM",
-"now": 80,
-"plan": 76
+"now": 81,
+"plan": 77
 },
 {
 "cat": "3P%",
-"now": 87,
-"plan": 87
+"now": 86,
+"plan": 85
 },
 {
 "cat": "PTS",
-"now": 63,
-"plan": 69
+"now": 69,
+"plan": 75
 },
 {
 "cat": "REB",
-"now": 47,
-"plan": 72
+"now": 49,
+"plan": 74
 },
 {
 "cat": "AST",
-"now": 4,
-"plan": 4
+"now": 7,
+"plan": 7
 },
 {
 "cat": "STL",
@@ -504,23 +504,23 @@
 },
 {
 "cat": "BLK",
-"now": 32,
-"plan": 47
+"now": 30,
+"plan": 45
 },
 {
 "cat": "TO",
-"now": 63,
-"plan": 54
+"now": 54,
+"plan": 44
 },
 {
 "cat": "DD",
-"now": 63,
-"plan": 70
+"now": 69,
+"plan": 76
 },
 {
 "cat": "TD",
-"now": 58,
-"plan": 58
+"now": 66,
+"plan": 66
 }
 ],
 "days": [
@@ -614,12 +614,12 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.35,
+"gain": 0.34,
 "games_added": 1.0,
 "helps": [
 [
 "MIN",
-7
+6
 ],
 [
 "FGM",
@@ -669,7 +669,7 @@
 {
 "add": "Tobias Harris",
 "team": "SAS",
-"gain": 0.33
+"gain": 0.32
 }
 ]
 },
@@ -687,7 +687,7 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.32,
+"gain": 0.31,
 "games_added": 1.0,
 "helps": [
 [
