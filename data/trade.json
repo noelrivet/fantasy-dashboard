@@ -1688,7 +1688,7 @@
 "o": "LaOne Seed",
 "t": "NYK",
 "pos": "PG",
-"inj": "DTD",
+"inj": "",
 "ret": null,
 "start": null,
 "s": [
@@ -7021,7 +7021,7 @@
 "t": "DAL",
 "pos": "PF/C",
 "inj": "O",
-"ret": "2026-12-26",
+"ret": "2026-12-29",
 "start": null,
 "s": [
 29.864,
