@@ -154,7 +154,7 @@
 },
 {
 "team": "Growling Carpetbaggers",
-"exp": 6.0,
+"exp": 6.1,
 "me": false
 }
 ],
@@ -165,7 +165,7 @@
 },
 {
 "cat": "FGM",
-"p": 52
+"p": 53
 },
 {
 "cat": "FG%",

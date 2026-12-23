@@ -2445,8 +2445,8 @@
 "o": "LaOne Seed",
 "t": "POR",
 "pos": "PG",
-"inj": "DTD",
-"ret": null,
+"inj": "O",
+"ret": "2026-12-26",
 "start": null,
 "s": [
 31.249,
@@ -4677,7 +4677,7 @@
 "t": "DET",
 "pos": "C",
 "inj": "O",
-"ret": "2026-12-23",
+"ret": "2026-12-26",
 "start": null,
 "s": [
 18.156,
