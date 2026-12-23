@@ -95,7 +95,7 @@
 "team": "SAS",
 "pos": "PG",
 "back": "Jan 6",
-"value": -4.9,
+"value": -5.0,
 "beats": 2
 }
 ],
@@ -107,12 +107,12 @@
 "add": "Grayson Allen",
 "drop": "De'Andre Hunter",
 "add_status": "Free agent, plays from Wed Dec 23",
-"exp_gain": 0.02,
+"exp_gain": -0.0,
 "next_gain": -0.11,
-"later_gain": 1.23,
-"total_gain": 1.13,
+"later_gain": 1.22,
+"total_gain": 1.11,
 "games_gain": 0.0,
-"helps": "3PM +6%, STL +7%",
+"helps": "3PM +5%, STL +7%",
 "team": "CHA",
 "pos": "SG/SF"
 },
@@ -122,12 +122,12 @@
 "add": "Rui Hachimura",
 "drop": "Jalen Green",
 "add_status": "Free agent, plays from Wed Dec 23",
-"exp_gain": 0.11,
+"exp_gain": 0.12,
 "next_gain": 0.26,
 "later_gain": 0.0,
-"total_gain": 0.37,
+"total_gain": 0.39,
 "games_gain": 0.0,
-"helps": "REB +6%",
+"helps": "REB +7%",
 "team": "DEN",
 "pos": "SF/PF"
 }
@@ -173,7 +173,7 @@
 },
 {
 "team": "Growling Carpetbaggers",
-"exp": 5.9,
+"exp": 6.0,
 "me": false
 }
 ],
@@ -216,11 +216,11 @@
 },
 {
 "cat": "AST",
-"p": 32
+"p": 31
 },
 {
 "cat": "STL",
-"p": 66
+"p": 65
 },
 {
 "cat": "BLK",
@@ -228,11 +228,11 @@
 },
 {
 "cat": "TO",
-"p": 46
+"p": 45
 },
 {
 "cat": "DD",
-"p": 65
+"p": 63
 },
 {
 "cat": "TD",
@@ -240,7 +240,7 @@
 }
 ],
 "odds": {
-"playoffs": 84,
+"playoffs": 85,
 "bye": 16,
 "title": 9
 }

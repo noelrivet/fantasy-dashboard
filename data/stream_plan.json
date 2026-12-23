@@ -26,10 +26,10 @@
 "Cameron Johnson",
 "De'Andre Hunter"
 ],
-"base_exp": 8.34,
-"plan_exp": 8.73,
-"base_games": 37.5,
-"plan_games": 38.5,
+"base_exp": 8.48,
+"plan_exp": 8.91,
+"base_games": 32.5,
+"plan_games": 33.5,
 "adds": 2,
 "swing": [
 "MIN",
@@ -41,38 +41,39 @@
 "STL",
 "BLK",
 "TO",
+"DD",
 "TD"
 ],
 "cats": [
 {
 "cat": "MIN",
-"now": 57,
-"plan": 66
+"now": 55,
+"plan": 65
 },
 {
 "cat": "FGM",
-"now": 27,
-"plan": 33
+"now": 29,
+"plan": 36
 },
 {
 "cat": "FG%",
-"now": 43,
-"plan": 43
+"now": 40,
+"plan": 39
 },
 {
 "cat": "FTM",
-"now": 86,
-"plan": 87
+"now": 97,
+"plan": 97
 },
 {
 "cat": "FT%",
-"now": 90,
-"plan": 86
+"now": 98,
+"plan": 96
 },
 {
 "cat": "3PM",
-"now": 55,
-"plan": 59
+"now": 66,
+"plan": 70
 },
 {
 "cat": "3P%",
@@ -81,23 +82,23 @@
 },
 {
 "cat": "PTS",
-"now": 45,
-"plan": 52
+"now": 57,
+"plan": 64
 },
 {
 "cat": "REB",
-"now": 65,
-"plan": 76
+"now": 52,
+"plan": 65
 },
 {
 "cat": "AST",
-"now": 3,
-"plan": 3
+"now": 4,
+"plan": 4
 },
 {
 "cat": "STL",
-"now": 38,
-"plan": 38
+"now": 45,
+"plan": 45
 },
 {
 "cat": "BLK",
@@ -106,40 +107,21 @@
 },
 {
 "cat": "TO",
-"now": 67,
-"plan": 61
+"now": 64,
+"plan": 58
 },
 {
 "cat": "DD",
-"now": 77,
-"plan": 79
+"now": 63,
+"plan": 66
 },
 {
 "cat": "TD",
-"now": 62,
-"plan": 62
+"now": 58,
+"plan": 58
 }
 ],
 "days": [
-{
-"date": "2026-12-22",
-"label": "Tue 22",
-"today": false,
-"nba_games": 3,
-"teams": [
-"DAL",
-"DET",
-"GSW",
-"OKC",
-"TOR",
-"WAS"
-],
-"starters": 5,
-"open": 5,
-"picks": [],
-"note": "locked",
-"open_after": 5
-},
 {
 "date": "2026-12-23",
 "label": "Wed 23",
@@ -229,12 +211,12 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.32,
+"gain": 0.34,
 "games_added": 1.0,
 "helps": [
 [
 "MIN",
-6
+7
 ],
 [
 "FGM",
@@ -250,11 +232,15 @@
 ],
 [
 "REB",
-7
+9
 ],
 [
 "STL",
 3
+],
+[
+"DD",
+2
 ]
 ],
 "hurts": [
@@ -277,14 +263,14 @@
 },
 "alts": [
 {
-"add": "Jonathan Kuminga",
-"team": "MIN",
-"gain": 0.29
+"add": "Charles Bassey",
+"team": "GSW",
+"gain": 0.31
 },
 {
-"add": "Tobias Harris",
-"team": "SAS",
-"gain": 0.27
+"add": "Jonathan Kuminga",
+"team": "MIN",
+"gain": 0.31
 }
 ]
 },
@@ -303,7 +289,7 @@
 "Sun"
 ],
 "fills": false,
-"gain": 0.07,
+"gain": 0.09,
 "games_added": 0.0,
 "helps": [
 [
@@ -320,7 +306,7 @@
 ],
 [
 "REB",
-4
+5
 ],
 [
 "BLK",
@@ -329,16 +315,12 @@
 ],
 "hurts": [
 [
-"FT%",
--3
-],
-[
 "STL",
 -3
 ],
 [
 "TO",
--4
+-5
 ]
 ],
 "line": {
@@ -355,14 +337,14 @@
 },
 "alts": [
 {
-"add": "Derrick Jones Jr.",
-"team": "DEN",
-"gain": 0.05
+"add": "Charles Bassey",
+"team": "GSW",
+"gain": 0.09
 },
 {
 "add": "Tobias Harris",
 "team": "SAS",
-"gain": 0.05
+"gain": 0.09
 }
 ]
 }
@@ -444,10 +426,10 @@
 "De'Andre Hunter",
 "Jalen Green"
 ],
-"base_exp": 8.34,
-"plan_exp": 8.73,
-"base_games": 37.5,
-"plan_games": 38.5,
+"base_exp": 8.48,
+"plan_exp": 8.91,
+"base_games": 32.5,
+"plan_games": 33.5,
 "adds": 2,
 "swing": [
 "MIN",
@@ -459,38 +441,39 @@
 "STL",
 "BLK",
 "TO",
+"DD",
 "TD"
 ],
 "cats": [
 {
 "cat": "MIN",
-"now": 57,
-"plan": 66
+"now": 55,
+"plan": 65
 },
 {
 "cat": "FGM",
-"now": 27,
-"plan": 33
+"now": 29,
+"plan": 36
 },
 {
 "cat": "FG%",
-"now": 43,
-"plan": 43
+"now": 40,
+"plan": 39
 },
 {
 "cat": "FTM",
-"now": 86,
-"plan": 87
+"now": 97,
+"plan": 97
 },
 {
 "cat": "FT%",
-"now": 90,
-"plan": 86
+"now": 98,
+"plan": 96
 },
 {
 "cat": "3PM",
-"now": 55,
-"plan": 59
+"now": 66,
+"plan": 70
 },
 {
 "cat": "3P%",
@@ -499,23 +482,23 @@
 },
 {
 "cat": "PTS",
-"now": 45,
-"plan": 52
+"now": 57,
+"plan": 64
 },
 {
 "cat": "REB",
-"now": 65,
-"plan": 76
+"now": 52,
+"plan": 65
 },
 {
 "cat": "AST",
-"now": 3,
-"plan": 3
+"now": 4,
+"plan": 4
 },
 {
 "cat": "STL",
-"now": 38,
-"plan": 38
+"now": 45,
+"plan": 45
 },
 {
 "cat": "BLK",
@@ -524,40 +507,21 @@
 },
 {
 "cat": "TO",
-"now": 67,
-"plan": 61
+"now": 64,
+"plan": 58
 },
 {
 "cat": "DD",
-"now": 77,
-"plan": 79
+"now": 63,
+"plan": 66
 },
 {
 "cat": "TD",
-"now": 62,
-"plan": 62
+"now": 58,
+"plan": 58
 }
 ],
 "days": [
-{
-"date": "2026-12-22",
-"label": "Tue 22",
-"today": false,
-"nba_games": 3,
-"teams": [
-"DAL",
-"DET",
-"GSW",
-"OKC",
-"TOR",
-"WAS"
-],
-"starters": 5,
-"open": 5,
-"picks": [],
-"note": "locked",
-"open_after": 5
-},
 {
 "date": "2026-12-23",
 "label": "Wed 23",
@@ -647,12 +611,12 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.32,
+"gain": 0.34,
 "games_added": 1.0,
 "helps": [
 [
 "MIN",
-6
+7
 ],
 [
 "FGM",
@@ -668,11 +632,15 @@
 ],
 [
 "REB",
-7
+9
 ],
 [
 "STL",
 3
+],
+[
+"DD",
+2
 ]
 ],
 "hurts": [
@@ -695,14 +663,14 @@
 },
 "alts": [
 {
-"add": "Jonathan Kuminga",
-"team": "MIN",
-"gain": 0.29
+"add": "Charles Bassey",
+"team": "GSW",
+"gain": 0.31
 },
 {
-"add": "Tobias Harris",
-"team": "SAS",
-"gain": 0.27
+"add": "Jonathan Kuminga",
+"team": "MIN",
+"gain": 0.31
 }
 ]
 },
@@ -721,7 +689,7 @@
 "Sun"
 ],
 "fills": false,
-"gain": 0.07,
+"gain": 0.09,
 "games_added": 0.0,
 "helps": [
 [
@@ -738,7 +706,7 @@
 ],
 [
 "REB",
-4
+5
 ],
 [
 "BLK",
@@ -747,16 +715,12 @@
 ],
 "hurts": [
 [
-"FT%",
--3
-],
-[
 "STL",
 -3
 ],
 [
 "TO",
--4
+-5
 ]
 ],
 "line": {
@@ -773,14 +737,14 @@
 },
 "alts": [
 {
-"add": "Derrick Jones Jr.",
-"team": "DEN",
-"gain": 0.05
+"add": "Charles Bassey",
+"team": "GSW",
+"gain": 0.09
 },
 {
 "add": "Tobias Harris",
 "team": "SAS",
-"gain": 0.05
+"gain": 0.09
 }
 ]
 }
