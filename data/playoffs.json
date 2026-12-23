@@ -37,9 +37,9 @@
 "team": "Retirement Home",
 "record": "57-58-5",
 "pct": 0.496,
-"playoff_odds": 85,
-"title_odds": 8,
-"bye_odds": 16,
+"playoff_odds": 84,
+"title_odds": 7,
+"bye_odds": 15,
 "avg_finish": 4.5,
 "you": ""
 },
@@ -59,10 +59,10 @@
 "team": "Panathinaikos B.C.",
 "record": "56-58-6",
 "pct": 0.492,
-"playoff_odds": 69,
+"playoff_odds": 71,
 "title_odds": 3,
-"bye_odds": 7,
-"avg_finish": 5.3,
+"bye_odds": 8,
+"avg_finish": 5.2,
 "you": ""
 },
 {
@@ -70,8 +70,8 @@
 "team": "The Truth.",
 "record": "56-62-2",
 "pct": 0.475,
-"playoff_odds": 85,
-"title_odds": 10,
+"playoff_odds": 84,
+"title_odds": 9,
 "bye_odds": 16,
 "avg_finish": 4.5,
 "you": "Yes"

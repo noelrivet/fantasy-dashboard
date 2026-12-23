@@ -95,7 +95,7 @@
 "team": "PHX",
 "pos": "SF/PF",
 "back": "Dec 26",
-"value": -2.5,
+"value": -2.6,
 "beats": 4
 },
 {
@@ -123,10 +123,10 @@
 "add": "Grayson Allen",
 "drop": "De'Andre Hunter",
 "add_status": "Free agent, plays from Wed Dec 23",
-"exp_gain": 0.01,
+"exp_gain": 0.02,
 "next_gain": -0.11,
-"later_gain": 1.01,
-"total_gain": 0.91,
+"later_gain": 1.23,
+"total_gain": 1.14,
 "games_gain": 0.0,
 "helps": "3PM +6%, STL +7%",
 "team": "CHA",
@@ -150,31 +150,31 @@
 ],
 "adds_left": 13,
 "later_weeks": 9,
-"season_exp": 8.6,
+"season_exp": 8.4,
 "league": [
 {
 "team": "LaOne Seed",
-"exp": 8.9,
+"exp": 8.8,
 "me": false
 },
 {
 "team": "The Truth.",
-"exp": 8.6,
+"exp": 8.4,
 "me": true
 },
 {
 "team": "Kobe wagyu w/ side of curry",
-"exp": 8.3,
+"exp": 8.2,
 "me": false
 },
 {
 "team": "Retirement Home",
-"exp": 7.9,
+"exp": 7.8,
 "me": false
 },
 {
 "team": "Panathinaikos B.C.",
-"exp": 7.6,
+"exp": 7.7,
 "me": false
 },
 {
@@ -184,27 +184,27 @@
 },
 {
 "team": "Luka & Bums Co.",
-"exp": 7.3,
+"exp": 7.1,
 "me": false
 },
 {
 "team": "Growling Carpetbaggers",
-"exp": 5.8,
+"exp": 6.0,
 "me": false
 }
 ],
 "cats": [
 {
 "cat": "MIN",
-"p": 67
+"p": 63
 },
 {
 "cat": "FGM",
-"p": 58
+"p": 55
 },
 {
 "cat": "FG%",
-"p": 36
+"p": 39
 },
 {
 "cat": "FTM",
@@ -212,43 +212,43 @@
 },
 {
 "cat": "FT%",
-"p": 55
+"p": 60
 },
 {
 "cat": "3PM",
-"p": 52
+"p": 56
 },
 {
 "cat": "3P%",
-"p": 46
+"p": 51
 },
 {
 "cat": "PTS",
-"p": 64
-},
-{
-"cat": "REB",
-"p": 79
-},
-{
-"cat": "AST",
-"p": 30
-},
-{
-"cat": "STL",
 "p": 62
 },
 {
+"cat": "REB",
+"p": 65
+},
+{
+"cat": "AST",
+"p": 33
+},
+{
+"cat": "STL",
+"p": 65
+},
+{
 "cat": "BLK",
-"p": 43
+"p": 36
 },
 {
 "cat": "TO",
-"p": 38
+"p": 46
 },
 {
 "cat": "DD",
-"p": 70
+"p": 64
 },
 {
 "cat": "TD",
@@ -256,8 +256,8 @@
 }
 ],
 "odds": {
-"playoffs": 85,
+"playoffs": 84,
 "bye": 16,
-"title": 10
+"title": 9
 }
 }

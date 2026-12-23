@@ -18,14 +18,14 @@
 {
 "level": "Gap",
 "text": "Fri Dec 25: 7 of 10 lineup spots are empty.",
-"changes": "MIN:-2|FGM:2|FT%:2|3PM:5|PTS:3|STL:2|BLK:6|TO:-3",
-"exp_gain": 0.14,
+"changes": "MIN:5|FGM:5|3PM:5|PTS:5|REB:7|STL:2|BLK:6|TO:-3",
+"exp_gain": 0.34,
 "alt_changes": "",
 "alt_exp_gain": 0,
-"add": "Bones Hyland (MIN)",
+"add": "Rui Hachimura (DEN)",
 "drop": "De'Andre Hunter",
 "drop_alt": "",
-"others": "Rui Hachimura (DEN), Quentin Grimes (LAL)"
+"others": "Bones Hyland (MIN), Quentin Grimes (LAL)"
 },
 {
 "level": "Info",

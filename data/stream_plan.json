@@ -26,8 +26,8 @@
 "Cameron Johnson",
 "De'Andre Hunter"
 ],
-"base_exp": 8.36,
-"plan_exp": 8.74,
+"base_exp": 8.37,
+"plan_exp": 8.76,
 "base_games": 37.5,
 "plan_games": 38.5,
 "adds": 2,
@@ -52,22 +52,22 @@
 {
 "cat": "FGM",
 "now": 28,
-"plan": 35
+"plan": 34
 },
 {
 "cat": "FG%",
 "now": 44,
-"plan": 44
+"plan": 43
 },
 {
 "cat": "FTM",
-"now": 85,
-"plan": 86
+"now": 86,
+"plan": 87
 },
 {
 "cat": "FT%",
-"now": 88,
-"plan": 85
+"now": 89,
+"plan": 86
 },
 {
 "cat": "3PM",
@@ -76,48 +76,48 @@
 },
 {
 "cat": "3P%",
-"now": 82,
+"now": 81,
 "plan": 83
 },
 {
 "cat": "PTS",
 "now": 46,
-"plan": 52
+"plan": 53
 },
 {
 "cat": "REB",
-"now": 66,
-"plan": 77
+"now": 65,
+"plan": 76
 },
 {
 "cat": "AST",
 "now": 3,
-"plan": 3
+"plan": 4
 },
 {
 "cat": "STL",
-"now": 37,
-"plan": 37
+"now": 38,
+"plan": 38
 },
 {
 "cat": "BLK",
-"now": 40,
-"plan": 46
+"now": 39,
+"plan": 45
 },
 {
 "cat": "TO",
-"now": 66,
-"plan": 60
+"now": 67,
+"plan": 61
 },
 {
 "cat": "DD",
-"now": 75,
-"plan": 77
+"now": 76,
+"plan": 78
 },
 {
 "cat": "TD",
-"now": 63,
-"plan": 63
+"now": 62,
+"plan": 62
 }
 ],
 "days": [
@@ -279,7 +279,7 @@
 {
 "add": "Jonathan Kuminga",
 "team": "MIN",
-"gain": 0.28
+"gain": 0.29
 },
 {
 "add": "Tobias Harris",
@@ -444,8 +444,8 @@
 "De'Andre Hunter",
 "Jalen Green"
 ],
-"base_exp": 8.36,
-"plan_exp": 8.74,
+"base_exp": 8.37,
+"plan_exp": 8.76,
 "base_games": 37.5,
 "plan_games": 38.5,
 "adds": 2,
@@ -470,22 +470,22 @@
 {
 "cat": "FGM",
 "now": 28,
-"plan": 35
+"plan": 34
 },
 {
 "cat": "FG%",
 "now": 44,
-"plan": 44
+"plan": 43
 },
 {
 "cat": "FTM",
-"now": 85,
-"plan": 86
+"now": 86,
+"plan": 87
 },
 {
 "cat": "FT%",
-"now": 88,
-"plan": 85
+"now": 89,
+"plan": 86
 },
 {
 "cat": "3PM",
@@ -494,48 +494,48 @@
 },
 {
 "cat": "3P%",
-"now": 82,
+"now": 81,
 "plan": 83
 },
 {
 "cat": "PTS",
 "now": 46,
-"plan": 52
+"plan": 53
 },
 {
 "cat": "REB",
-"now": 66,
-"plan": 77
+"now": 65,
+"plan": 76
 },
 {
 "cat": "AST",
 "now": 3,
-"plan": 3
+"plan": 4
 },
 {
 "cat": "STL",
-"now": 37,
-"plan": 37
+"now": 38,
+"plan": 38
 },
 {
 "cat": "BLK",
-"now": 40,
-"plan": 46
+"now": 39,
+"plan": 45
 },
 {
 "cat": "TO",
-"now": 66,
-"plan": 60
+"now": 67,
+"plan": 61
 },
 {
 "cat": "DD",
-"now": 75,
-"plan": 77
+"now": 76,
+"plan": 78
 },
 {
 "cat": "TD",
-"now": 63,
-"plan": 63
+"now": 62,
+"plan": 62
 }
 ],
 "days": [
@@ -697,7 +697,7 @@
 {
 "add": "Jonathan Kuminga",
 "team": "MIN",
-"gain": 0.28
+"gain": 0.29
 },
 {
 "add": "Tobias Harris",
