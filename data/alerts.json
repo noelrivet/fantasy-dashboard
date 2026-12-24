@@ -10,14 +10,14 @@
 {
 "level": "Gap",
 "text": "Fri Dec 25: 8 of 10 lineup spots are empty.",
-"changes": "MIN:4|FGM:7|PTS:5|REB:9|AST:3|BLK:9|TO:-9",
-"exp_gain": 0.31,
+"changes": "MIN:8|FGM:7|PTS:4|REB:16|BLK:8|TO:-7|DD:2",
+"exp_gain": 0.36,
 "alt_changes": "",
 "alt_exp_gain": 0,
-"add": "Bones Hyland (MIN)",
+"add": "Rui Hachimura (DEN)",
 "drop": "Duncan Robinson",
 "drop_alt": "",
-"others": "Rui Hachimura (DEN), Quentin Grimes (LAL)"
+"others": "Bones Hyland (MIN), Quentin Grimes (LAL)"
 },
 {
 "level": "Info",

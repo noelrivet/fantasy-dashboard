@@ -94,9 +94,9 @@
 "drop": "Duncan Robinson",
 "add_status": "Waiver claim, plays from Fri Dec 25",
 "exp_gain": 0.05,
-"next_gain": 0.05,
-"later_gain": 1.64,
-"total_gain": 1.75,
+"next_gain": 0.01,
+"later_gain": 1.59,
+"total_gain": 1.65,
 "games_gain": 0.0,
 "helps": "REB +6%, STL +4%, BLK +6%",
 "team": "ORL",
@@ -109,7 +109,7 @@
 "drop": "De'Andre Hunter",
 "add_status": "Free agent, plays from Thu Dec 24",
 "exp_gain": 0.32,
-"next_gain": 0.27,
+"next_gain": 0.28,
 "later_gain": 0.0,
 "total_gain": 0.59,
 "games_gain": 1.0,
@@ -144,7 +144,7 @@
 },
 {
 "team": "Retirement Home",
-"exp": 7.7,
+"exp": 7.6,
 "me": false
 },
 {
@@ -154,7 +154,7 @@
 },
 {
 "team": "Luka & Bums Co.",
-"exp": 7.2,
+"exp": 7.4,
 "me": false
 },
 {
@@ -166,59 +166,59 @@
 "cats": [
 {
 "cat": "MIN",
-"p": 69
+"p": 68
 },
 {
 "cat": "FGM",
-"p": 54
+"p": 53
 },
 {
 "cat": "FG%",
-"p": 30
+"p": 31
 },
 {
 "cat": "FTM",
-"p": 77
+"p": 76
 },
 {
 "cat": "FT%",
-"p": 58
+"p": 59
 },
 {
 "cat": "3PM",
-"p": 67
+"p": 68
 },
 {
 "cat": "3P%",
-"p": 51
+"p": 53
 },
 {
 "cat": "PTS",
-"p": 64
+"p": 63
 },
 {
 "cat": "REB",
-"p": 71
+"p": 69
 },
 {
 "cat": "AST",
-"p": 33
+"p": 35
 },
 {
 "cat": "STL",
-"p": 69
+"p": 68
 },
 {
 "cat": "BLK",
-"p": 30
+"p": 28
 },
 {
 "cat": "TO",
-"p": 41
+"p": 43
 },
 {
 "cat": "DD",
-"p": 69
+"p": 68
 },
 {
 "cat": "TD",
@@ -226,7 +226,7 @@
 }
 ],
 "odds": {
-"playoffs": 87,
+"playoffs": 86,
 "bye": 19,
 "title": 10
 }
