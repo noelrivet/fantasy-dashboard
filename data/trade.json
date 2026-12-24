@@ -2238,7 +2238,7 @@
 "o": "LaOne Seed",
 "t": "LAC",
 "pos": "PG",
-"inj": "",
+"inj": "DTD",
 "ret": null,
 "start": null,
 "s": [
@@ -2705,8 +2705,8 @@
 "o": "LaOne Seed",
 "t": "MIN",
 "pos": "SG/SF",
-"inj": "O",
-"ret": "2027-01-03",
+"inj": "",
+"ret": null,
 "start": null,
 "s": [
 30.463,

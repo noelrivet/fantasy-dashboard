@@ -120,22 +120,17 @@
 ],
 "adds_left": 12,
 "later_weeks": 9,
-"season_exp": 8.7,
+"season_exp": 8.6,
 "league": [
-{
-"team": "The Truth.",
-"exp": 8.7,
-"me": true
-},
 {
 "team": "LaOne Seed",
 "exp": 8.7,
 "me": false
 },
 {
-"team": "Kobe wagyu w/ side of curry",
-"exp": 8.0,
-"me": false
+"team": "The Truth.",
+"exp": 8.6,
+"me": true
 },
 {
 "team": "Panathinaikos B.C.",
@@ -143,8 +138,13 @@
 "me": false
 },
 {
-"team": "Retirement Home",
+"team": "Kobe wagyu w/ side of curry",
 "exp": 7.9,
+"me": false
+},
+{
+"team": "Retirement Home",
+"exp": 7.8,
 "me": false
 },
 {
@@ -186,7 +186,7 @@
 },
 {
 "cat": "3PM",
-"p": 67
+"p": 66
 },
 {
 "cat": "3P%",
@@ -198,7 +198,7 @@
 },
 {
 "cat": "REB",
-"p": 69
+"p": 68
 },
 {
 "cat": "AST",
@@ -214,7 +214,7 @@
 },
 {
 "cat": "TO",
-"p": 40
+"p": 41
 },
 {
 "cat": "DD",
