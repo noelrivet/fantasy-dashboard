@@ -353,7 +353,7 @@ header#top{position:relative}header#top .teamname,header#top>.sub{padding-right:
 
   </header>
   <nav class="tabs" id="tabs" aria-label="Pages">
-    <a href="#home" data-p="home">🏠 This week</a><a href="#pickups-page" data-p="pickups">➕ Pickups</a><a href="#swap-page" data-p="swap">🔄 Swap tester</a><a href="#matchup-page" data-p="matchup">📊 Matchup</a><a href="#league" data-p="league">💱 Trade</a><a href="#team" data-p="team">👥 My team</a><a href="roster.html">🏷️ Roster tags</a><a href="playoffs.html">🏆 Playoffs</a>
+    <a href="#home" data-p="home">🏠 This week</a><a href="#pickups-page" data-p="pickups">➕ Pickups</a><a href="#swap-page" data-p="swap">🔄 Swap tester</a><a href="#matchup-page" data-p="matchup">📊 Matchup</a><a href="#compare-page" data-p="compare">⚖️ Compare</a><a href="#league" data-p="league">💱 Trade</a><a href="#team" data-p="team">👥 My team</a><a href="roster.html">🏷️ Roster tags</a><a href="playoffs.html">🏆 Playoffs</a>
   </nav>
 
 <div class="tB" data-draw="today" aria-label="Today"></div>
@@ -1613,8 +1613,8 @@ dash.draw('wk', () => {
 </script>
 <script>
 (() => {
-  const PAGES = { home: ['board', 'topgrid', 'streamplan'], pickups: ['pickups', 'streaming', 'calendar'], swap: ['swaptest'], matchup: ['versus', 'matchup', 'nextweek'], league: ['tradetest', 'playoffs', 'trades'], team: ['roster'] };
-  const HASH = { home: 'home', 'pickups-page': 'pickups', 'swap-page': 'swap', 'matchup-page': 'matchup', league: 'league', team: 'team' };
+  const PAGES = { home: ['board', 'topgrid', 'streamplan'], pickups: ['pickups', 'streaming', 'calendar'], swap: ['swaptest'], matchup: ['matchup', 'nextweek'], compare: ['versus'], league: ['tradetest', 'playoffs', 'trades'], team: ['roster'] };
+  const HASH = { home: 'home', 'pickups-page': 'pickups', 'swap-page': 'swap', 'matchup-page': 'matchup', 'compare-page': 'compare', league: 'league', team: 'team' };
   const secPage = {}; for (const [p, ids] of Object.entries(PAGES)) for (const id of ids) secPage[id] = p;
   secPage.glance = secPage.alerts = secPage.board = 'home';
   const blocks = () => [document.querySelector('.topgrid'), ...[...document.querySelectorAll('.tt > section')]];
