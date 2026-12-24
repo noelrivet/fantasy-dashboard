@@ -1250,7 +1250,7 @@
 "t": "MIN",
 "pos": "PG/SG",
 "inj": "O",
-"ret": "2026-12-28",
+"ret": "2027-01-18",
 "start": null,
 "s": [
 33.75,
@@ -8843,8 +8843,8 @@
 "o": "Retirement Home",
 "t": "PHI",
 "pos": "SF/PF",
-"inj": "O",
-"ret": "2026-12-25",
+"inj": "DTD",
+"ret": null,
 "start": null,
 "s": [
 33.013,

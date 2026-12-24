@@ -1,25 +1,14 @@
 {
 "crunch": [
 {
-"player": "Anthony Edwards",
-"date": "2026-12-28",
-"label": "Mon Dec 28",
-"healthy": 16,
-"size": 15,
-"drop": "Jared McCain",
-"cost": 0.0,
-"alt": "Bones Hyland",
-"alt_cost": 0.0
-},
-{
 "player": "Joel Embiid",
 "date": "2026-12-29",
 "label": "Tue Dec 29",
-"healthy": 17,
+"healthy": 16,
 "size": 15,
-"drop": "Bones Hyland",
+"drop": "Jonathan Kuminga",
 "cost": 0.0,
-"alt": "Anthony Black",
+"alt": "Bones Hyland",
 "alt_cost": 0.0
 }
 ],
@@ -94,9 +83,9 @@
 "drop": "De'Andre Hunter",
 "add_status": "Free agent, plays from Thu Dec 24",
 "exp_gain": 0.01,
-"next_gain": 0.01,
-"later_gain": 1.74,
-"total_gain": 1.76,
+"next_gain": -0.02,
+"later_gain": 1.82,
+"total_gain": 1.81,
 "games_gain": 0.0,
 "helps": "Small boost to many categories",
 "team": "ORL",
@@ -105,22 +94,37 @@
 {
 "plan": "Plan A: only drops untagged players",
 "step": 2,
-"add": "Bones Hyland",
+"add": "Jonathan Kuminga",
 "drop": "Duncan Robinson",
 "add_status": "Free agent, plays from Thu Dec 24",
-"exp_gain": 0.33,
-"next_gain": 0.28,
+"exp_gain": 0.39,
+"next_gain": 0.23,
 "later_gain": 0.0,
-"total_gain": 0.61,
+"total_gain": 0.62,
 "games_gain": 1.0,
-"helps": "MIN +4%, FGM +6%, PTS +5%, REB +8%, AST +7%, STL +6%, BLK +4%",
+"helps": "MIN +11%, FGM +7%, PTS +5%, REB +15%, AST +4%, STL +5%, BLK +6%",
+"team": "MIN",
+"pos": "SF/PF"
+},
+{
+"plan": "Plan A: only drops untagged players",
+"step": 3,
+"add": "Bones Hyland",
+"drop": "Jared McCain",
+"add_status": "Free agent, plays from Thu Dec 24",
+"exp_gain": -0.02,
+"next_gain": 0.29,
+"later_gain": 0.0,
+"total_gain": 0.28,
+"games_gain": 1.0,
+"helps": "AST +4%",
 "team": "MIN",
 "pos": "PG/SG"
 }
 ],
 "adds_left": 12,
 "later_weeks": 9,
-"season_exp": 8.6,
+"season_exp": 8.2,
 "league": [
 {
 "team": "LaOne Seed",
@@ -129,22 +133,22 @@
 },
 {
 "team": "The Truth.",
-"exp": 8.6,
+"exp": 8.2,
 "me": true
 },
 {
 "team": "Panathinaikos B.C.",
-"exp": 7.9,
+"exp": 8.0,
 "me": false
 },
 {
 "team": "Kobe wagyu w/ side of curry",
-"exp": 7.9,
+"exp": 8.0,
 "me": false
 },
 {
 "team": "Retirement Home",
-"exp": 7.8,
+"exp": 7.9,
 "me": false
 },
 {
@@ -159,66 +163,66 @@
 },
 {
 "team": "Growling Carpetbaggers",
-"exp": 6.1,
+"exp": 6.2,
 "me": false
 }
 ],
 "cats": [
 {
 "cat": "MIN",
-"p": 65
+"p": 57
 },
 {
 "cat": "FGM",
-"p": 54
+"p": 45
 },
 {
 "cat": "FG%",
-"p": 33
+"p": 32
 },
 {
 "cat": "FTM",
-"p": 79
+"p": 77
 },
 {
 "cat": "FT%",
-"p": 63
-},
-{
-"cat": "3PM",
-"p": 66
-},
-{
-"cat": "3P%",
-"p": 53
-},
-{
-"cat": "PTS",
 "p": 64
 },
 {
+"cat": "3PM",
+"p": 59
+},
+{
+"cat": "3P%",
+"p": 52
+},
+{
+"cat": "PTS",
+"p": 55
+},
+{
 "cat": "REB",
-"p": 68
+"p": 65
 },
 {
 "cat": "AST",
-"p": 27
+"p": 24
 },
 {
 "cat": "STL",
-"p": 63
+"p": 57
 },
 {
 "cat": "BLK",
-"p": 34
+"p": 31
 },
 {
 "cat": "TO",
-"p": 41
+"p": 47
 },
 {
 "cat": "DD",
-"p": 67
+"p": 65
 },
 {
 "cat": "TD",
@@ -226,8 +230,8 @@
 }
 ],
 "odds": {
-"playoffs": 85,
-"bye": 17,
-"title": 10
+"playoffs": 76,
+"bye": 10,
+"title": 6
 }
 }

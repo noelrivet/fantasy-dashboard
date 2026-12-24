@@ -7,22 +7,22 @@
 "games_you": 22.0,
 "games_opp": 23.5,
 "exp_now": 8.7,
-"exp_safe": 9.0,
+"exp_safe": 9.1,
 "exp_any": 9.1,
 "games_safe": 23.0,
 "games_any": 23.0,
 "moves_used": 3,
 "move_limit": 15,
-"playoff_odds": 85,
-"title_odds": 10,
-"bye_odds": 17,
+"playoff_odds": 76,
+"title_odds": 6,
+"bye_odds": 10,
 "sixth": "Panathinaikos B.C.",
 "sixth_gap": 2.0,
 "weeks_left": 11,
 "next_opp": "Kobe wagyu w/ side of curry",
 "next_dates": "Dec 28 – Jan 3",
-"next_games_you": 51.0,
+"next_games_you": 50.0,
 "next_games_opp": 52.0,
-"next_exp": 7.8
+"next_exp": 6.6
 }
 ]
