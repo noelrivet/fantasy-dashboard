@@ -10,8 +10,8 @@
 {
 "level": "Gap",
 "text": "Fri Dec 25: 8 of 10 lineup spots are empty.",
-"changes": "MIN:7|FGM:8|3PM:-3|PTS:4|REB:17|BLK:9|TO:-8|DD:4",
-"exp_gain": 0.36,
+"changes": "MIN:8|FGM:8|PTS:4|REB:15|BLK:7|TO:-6|DD:3",
+"exp_gain": 0.4,
 "alt_changes": "",
 "alt_exp_gain": 0,
 "add": "Rui Hachimura (DEN)",

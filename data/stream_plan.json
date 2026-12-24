@@ -26,15 +26,16 @@
 "De'Andre Hunter",
 "Duncan Robinson"
 ],
-"base_exp": 9.48,
-"plan_exp": 10.11,
-"base_games": 32.0,
-"plan_games": 34.0,
+"base_exp": 8.88,
+"plan_exp": 9.64,
+"base_games": 22.0,
+"plan_games": 24.0,
 "adds": 2,
 "swing": [
 "MIN",
 "FGM",
 "FG%",
+"PTS",
 "REB",
 "STL",
 "BLK",
@@ -45,124 +46,81 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 70,
-"plan": 80
+"now": 63,
+"plan": 75
 },
 {
 "cat": "FGM",
-"now": 50,
-"plan": 61
+"now": 36,
+"plan": 50
 },
 {
 "cat": "FG%",
-"now": 43,
-"plan": 49
+"now": 41,
+"plan": 48
 },
 {
 "cat": "FTM",
 "now": 99,
-"plan": 99
+"plan": 100
 },
 {
 "cat": "FT%",
-"now": 98,
-"plan": 97
+"now": 99,
+"plan": 98
 },
 {
 "cat": "3PM",
-"now": 88,
+"now": 89,
 "plan": 84
 },
 {
 "cat": "3P%",
-"now": 87,
-"plan": 86
+"now": 95,
+"plan": 95
 },
 {
 "cat": "PTS",
-"now": 79,
-"plan": 84
+"now": 74,
+"plan": 81
 },
 {
 "cat": "REB",
-"now": 63,
+"now": 60,
 "plan": 84
 },
 {
 "cat": "AST",
-"now": 11,
-"plan": 13
+"now": 7,
+"plan": 9
 },
 {
 "cat": "STL",
-"now": 47,
-"plan": 50
+"now": 19,
+"plan": 21
 },
 {
 "cat": "BLK",
-"now": 30,
-"plan": 50
+"now": 15,
+"plan": 35
 },
 {
 "cat": "TO",
-"now": 42,
-"plan": 30
+"now": 73,
+"plan": 59
 },
 {
 "cat": "DD",
-"now": 73,
-"plan": 78
+"now": 55,
+"plan": 62
 },
 {
 "cat": "TD",
-"now": 67,
-"plan": 67
+"now": 63,
+"plan": 63
 }
 ],
 "days": [
-{
-"date": "2026-12-23",
-"label": "Wed 23",
-"today": false,
-"nba_games": 15,
-"teams": [
-"ATL",
-"BKN",
-"BOS",
-"CHA",
-"CHI",
-"CLE",
-"DAL",
-"DEN",
-"DET",
-"GSW",
-"HOU",
-"IND",
-"LAC",
-"LAL",
-"MEM",
-"MIA",
-"MIL",
-"MIN",
-"NOP",
-"NYK",
-"OKC",
-"ORL",
-"PHI",
-"PHX",
-"POR",
-"SAC",
-"SAS",
-"TOR",
-"UTA",
-"WAS"
-],
-"starters": 10,
-"open": 0,
-"picks": [],
-"note": "full",
-"open_after": 0
-},
 {
 "date": "2026-12-24",
 "label": "Thu 24",
@@ -210,20 +168,20 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.34,
+"gain": 0.42,
 "games_added": 1.0,
 "helps": [
 [
 "MIN",
-2
+3
 ],
 [
 "FGM",
-5
+6
 ],
 [
 "FG%",
-7
+8
 ],
 [
 "PTS",
@@ -231,7 +189,7 @@
 ],
 [
 "REB",
-15
+18
 ],
 [
 "BLK",
@@ -239,13 +197,13 @@
 ],
 [
 "DD",
-5
+7
 ]
 ],
 "hurts": [
 [
 "3PM",
--6
+-7
 ],
 [
 "STL",
@@ -253,31 +211,31 @@
 ],
 [
 "TO",
--7
+-8
 ]
 ],
 "line": {
 "pts": 10.5,
-"reb": 7.7,
-"ast": 1.5,
+"reb": 7.5,
+"ast": 1.4,
 "st": 0.5,
 "blk": 0.8,
 "tpm": 0.0,
-"ftm": 1.5,
-"dd": 0.25,
-"fg": 0.639,
+"ftm": 1.6,
+"dd": 0.24,
+"fg": 0.642,
 "tp": 0.0
 },
 "alts": [
 {
-"add": "Jonathan Kuminga",
-"team": "MIN",
-"gain": 0.34
-},
-{
 "add": "Rui Hachimura",
 "team": "DEN",
-"gain": 0.33
+"gain": 0.4
+},
+{
+"add": "Jonathan Kuminga",
+"team": "MIN",
+"gain": 0.4
 }
 ]
 },
@@ -295,16 +253,16 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.29,
+"gain": 0.34,
 "games_added": 1.0,
 "helps": [
 [
 "MIN",
-7
+9
 ],
 [
 "FGM",
-6
+8
 ],
 [
 "3PM",
@@ -312,11 +270,11 @@
 ],
 [
 "PTS",
-4
+5
 ],
 [
 "REB",
-5
+6
 ],
 [
 "AST",
@@ -324,7 +282,7 @@
 ],
 [
 "STL",
-5
+4
 ],
 [
 "BLK",
@@ -334,7 +292,7 @@
 "hurts": [
 [
 "TO",
--5
+-7
 ]
 ],
 "line": {
@@ -353,12 +311,12 @@
 {
 "add": "Rui Hachimura",
 "team": "DEN",
-"gain": 0.28
+"gain": 0.34
 },
 {
 "add": "Derrick Jones Jr.",
 "team": "DEN",
-"gain": 0.28
+"gain": 0.31
 }
 ]
 }
@@ -440,15 +398,16 @@
 "Duncan Robinson",
 "Jared McCain"
 ],
-"base_exp": 9.48,
-"plan_exp": 10.11,
-"base_games": 32.0,
-"plan_games": 34.0,
+"base_exp": 8.88,
+"plan_exp": 9.64,
+"base_games": 22.0,
+"plan_games": 24.0,
 "adds": 2,
 "swing": [
 "MIN",
 "FGM",
 "FG%",
+"PTS",
 "REB",
 "STL",
 "BLK",
@@ -459,124 +418,81 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 70,
-"plan": 80
+"now": 63,
+"plan": 75
 },
 {
 "cat": "FGM",
-"now": 50,
-"plan": 61
+"now": 36,
+"plan": 50
 },
 {
 "cat": "FG%",
-"now": 43,
-"plan": 49
+"now": 41,
+"plan": 48
 },
 {
 "cat": "FTM",
 "now": 99,
-"plan": 99
+"plan": 100
 },
 {
 "cat": "FT%",
-"now": 98,
-"plan": 97
+"now": 99,
+"plan": 98
 },
 {
 "cat": "3PM",
-"now": 88,
+"now": 89,
 "plan": 84
 },
 {
 "cat": "3P%",
-"now": 87,
-"plan": 86
+"now": 95,
+"plan": 95
 },
 {
 "cat": "PTS",
-"now": 79,
-"plan": 84
+"now": 74,
+"plan": 81
 },
 {
 "cat": "REB",
-"now": 63,
+"now": 60,
 "plan": 84
 },
 {
 "cat": "AST",
-"now": 11,
-"plan": 13
+"now": 7,
+"plan": 9
 },
 {
 "cat": "STL",
-"now": 47,
-"plan": 50
+"now": 19,
+"plan": 21
 },
 {
 "cat": "BLK",
-"now": 30,
-"plan": 50
+"now": 15,
+"plan": 35
 },
 {
 "cat": "TO",
-"now": 42,
-"plan": 30
+"now": 73,
+"plan": 59
 },
 {
 "cat": "DD",
-"now": 73,
-"plan": 78
+"now": 55,
+"plan": 62
 },
 {
 "cat": "TD",
-"now": 67,
-"plan": 67
+"now": 63,
+"plan": 63
 }
 ],
 "days": [
-{
-"date": "2026-12-23",
-"label": "Wed 23",
-"today": false,
-"nba_games": 15,
-"teams": [
-"ATL",
-"BKN",
-"BOS",
-"CHA",
-"CHI",
-"CLE",
-"DAL",
-"DEN",
-"DET",
-"GSW",
-"HOU",
-"IND",
-"LAC",
-"LAL",
-"MEM",
-"MIA",
-"MIL",
-"MIN",
-"NOP",
-"NYK",
-"OKC",
-"ORL",
-"PHI",
-"PHX",
-"POR",
-"SAC",
-"SAS",
-"TOR",
-"UTA",
-"WAS"
-],
-"starters": 10,
-"open": 0,
-"picks": [],
-"note": "full",
-"open_after": 0
-},
 {
 "date": "2026-12-24",
 "label": "Thu 24",
@@ -624,20 +540,20 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.34,
+"gain": 0.42,
 "games_added": 1.0,
 "helps": [
 [
 "MIN",
-2
+3
 ],
 [
 "FGM",
-5
+6
 ],
 [
 "FG%",
-7
+8
 ],
 [
 "PTS",
@@ -645,7 +561,7 @@
 ],
 [
 "REB",
-15
+18
 ],
 [
 "BLK",
@@ -653,13 +569,13 @@
 ],
 [
 "DD",
-5
+7
 ]
 ],
 "hurts": [
 [
 "3PM",
--6
+-7
 ],
 [
 "STL",
@@ -667,31 +583,31 @@
 ],
 [
 "TO",
--7
+-8
 ]
 ],
 "line": {
 "pts": 10.5,
-"reb": 7.7,
-"ast": 1.5,
+"reb": 7.5,
+"ast": 1.4,
 "st": 0.5,
 "blk": 0.8,
 "tpm": 0.0,
-"ftm": 1.5,
-"dd": 0.25,
-"fg": 0.639,
+"ftm": 1.6,
+"dd": 0.24,
+"fg": 0.642,
 "tp": 0.0
 },
 "alts": [
 {
-"add": "Jonathan Kuminga",
-"team": "MIN",
-"gain": 0.34
-},
-{
 "add": "Rui Hachimura",
 "team": "DEN",
-"gain": 0.33
+"gain": 0.4
+},
+{
+"add": "Jonathan Kuminga",
+"team": "MIN",
+"gain": 0.4
 }
 ]
 },
@@ -709,16 +625,16 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.29,
+"gain": 0.34,
 "games_added": 1.0,
 "helps": [
 [
 "MIN",
-7
+9
 ],
 [
 "FGM",
-6
+8
 ],
 [
 "3PM",
@@ -726,11 +642,11 @@
 ],
 [
 "PTS",
-4
+5
 ],
 [
 "REB",
-5
+6
 ],
 [
 "AST",
@@ -738,7 +654,7 @@
 ],
 [
 "STL",
-5
+4
 ],
 [
 "BLK",
@@ -748,7 +664,7 @@
 "hurts": [
 [
 "TO",
--5
+-7
 ]
 ],
 "line": {
@@ -767,12 +683,12 @@
 {
 "add": "Rui Hachimura",
 "team": "DEN",
-"gain": 0.28
+"gain": 0.34
 },
 {
 "add": "Derrick Jones Jr.",
 "team": "DEN",
-"gain": 0.28
+"gain": 0.31
 }
 ]
 }

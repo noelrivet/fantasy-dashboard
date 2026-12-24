@@ -93,12 +93,12 @@
 "add": "Anthony Black",
 "drop": "De'Andre Hunter",
 "add_status": "Waiver claim, plays from Fri Dec 25",
-"exp_gain": 0.03,
+"exp_gain": 0.02,
 "next_gain": 0.01,
-"later_gain": 1.59,
+"later_gain": 1.6,
 "total_gain": 1.64,
 "games_gain": 0.0,
-"helps": "STL +4%",
+"helps": "STL +3%",
 "team": "ORL",
 "pos": "PG/SG/SF"
 },
@@ -108,12 +108,12 @@
 "add": "Rui Hachimura",
 "drop": "Duncan Robinson",
 "add_status": "Free agent, plays from Thu Dec 24",
-"exp_gain": 0.34,
+"exp_gain": 0.42,
 "next_gain": 0.28,
 "later_gain": 0.0,
-"total_gain": 0.62,
+"total_gain": 0.69,
 "games_gain": 1.0,
-"helps": "MIN +7%, FGM +6%, REB +13%, STL +4%, BLK +5%",
+"helps": "MIN +9%, FGM +7%, PTS +4%, REB +16%, STL +4%, BLK +5%, DD +3%",
 "team": "DEN",
 "pos": "SF/PF"
 }
@@ -123,14 +123,14 @@
 "season_exp": 8.6,
 "league": [
 {
-"team": "LaOne Seed",
-"exp": 8.7,
-"me": false
-},
-{
 "team": "The Truth.",
 "exp": 8.6,
 "me": true
+},
+{
+"team": "LaOne Seed",
+"exp": 8.6,
+"me": false
 },
 {
 "team": "Kobe wagyu w/ side of curry",
@@ -174,7 +174,7 @@
 },
 {
 "cat": "FG%",
-"p": 30
+"p": 31
 },
 {
 "cat": "FTM",
@@ -194,15 +194,15 @@
 },
 {
 "cat": "PTS",
-"p": 63
+"p": 64
 },
 {
 "cat": "REB",
-"p": 69
+"p": 68
 },
 {
 "cat": "AST",
-"p": 39
+"p": 40
 },
 {
 "cat": "STL",
@@ -214,7 +214,7 @@
 },
 {
 "cat": "TO",
-"p": 40
+"p": 39
 },
 {
 "cat": "DD",
@@ -226,8 +226,8 @@
 }
 ],
 "odds": {
-"playoffs": 88,
-"bye": 21,
-"title": 12
+"playoffs": 86,
+"bye": 20,
+"title": 11
 }
 }
