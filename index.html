@@ -486,6 +486,42 @@ header#top{position:relative}header#top .teamname,header#top>.sub{padding-right:
     </div>
   </section>
 
+  <section id="versus" data-embeddable>
+    <h2>You vs every team, this week</h2>
+    <p class="sub" data-draw="vs-sub"></p>
+    <div class="vs" data-draw="versus" data-source="trade"></div>
+<style>
+.vs button{font:inherit;color:inherit;cursor:pointer}
+.vs .vm{display:inline-flex;gap:2px;margin-top:10px;padding:2px;border:1px solid var(--color-border-line);border-radius:99px;font-size:13px}
+.vs .vm button{background:none;border:0;border-radius:99px;padding:6px 16px;min-height:40px;color:var(--color-fg-muted)}
+.vs .vm button[aria-pressed=true]{background:var(--color-border-line);color:var(--color-fg);font-weight:600}
+.vs .vt{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:10px}
+.vs .vt button{display:flex;flex-direction:column;gap:2px;text-align:left;background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:7px 9px;font-size:12px;min-height:44px}
+.vs .vt button[aria-pressed=true]{border-color:var(--color-fg);box-shadow:inset 0 0 0 1px var(--color-fg)}
+.vs .vt span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}
+.vs .vt b{font-size:15px;font-variant-numeric:tabular-nums}
+.vs .vt i{font-style:normal;font-size:11px;font-weight:400;color:var(--color-fg-muted);margin-left:5px}
+@media(max-width:760px){.vs .vt{grid-template-columns:repeat(3,minmax(0,1fr))}.vs .vt button{padding:7px 8px}}
+.vs .vc{margin-top:10px;background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:4px 12px;max-width:680px}
+.vs .vr{display:grid;grid-template-columns:44px 52px minmax(0,1fr) 52px 54px;gap:8px;align-items:center;padding:6px 0;font-size:14px;font-variant-numeric:tabular-nums;border-top:1px solid var(--color-border-line)}
+.vs .vr:first-child{border-top:0;font-size:12px;color:var(--color-fg-muted)}
+.vs .vr>:nth-child(2),.vs .vr>:last-child{text-align:right}
+.vs .vr .l{color:var(--color-fg-muted)}.vs .vr .w{font-weight:700}
+.vs .vh{text-align:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.vs .ok{color:var(--color-ok)}.vs .bad{color:var(--color-bad)}.vs .tie{color:var(--color-fg-muted)}
+.vs .vb{position:relative;height:10px}.vs .vb::before{content:'';position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--color-fg-muted)}
+.vs .vb i{position:absolute;top:0;bottom:0}.vs .vb .ok{right:50%;background:var(--color-ok);border-radius:4px 0 0 4px}.vs .vb .bad{left:50%;background:var(--color-bad);border-radius:0 4px 4px 0}
+.vs .vw{overflow-x:auto;margin-top:10px;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);background:var(--color-panel)}
+.vs table{border-collapse:separate;border-spacing:0;width:100%;font-size:13px;font-variant-numeric:tabular-nums}
+.vs th,.vs td{padding:7px 9px;text-align:right;white-space:nowrap;border-top:1px solid var(--color-border-line);background:var(--color-panel)}
+.vs thead th{border-top:0;font-size:12px;font-weight:600}
+.vs th:first-child{position:sticky;left:0;z-index:1;text-align:left;width:44px;min-width:44px;box-sizing:content-box}
+.vs th:nth-child(2),.vs td:nth-child(2){position:sticky;left:62px;z-index:1;font-weight:700;border-right:1px solid var(--color-fg-muted)}
+.vs td small{font-size:11px;font-weight:400;color:var(--color-fg-muted);margin-left:5px}
+.vs td.ok{background:color-mix(in srgb,var(--color-ok) 13%,var(--color-panel))}.vs td.bad{background:color-mix(in srgb,var(--color-bad) 13%,var(--color-panel))}
+</style>
+  </section>
+
   <section id="matchup" data-embeddable>
     <h2 id="wk-h2">This week vs LaOne Seed: projected final</h2>
     <p class="sub"><span id="wk-sub">Week 8 (Dec 14–20), you trail 2–12–1.</span> Each lineup is simulated night by night from tonight to Sunday, using season averages tilted about a quarter toward the last 2 weeks, a 10-spot position limit, a 15-man active roster, and nobody listed Out. Win chance is how often you'd take that category given normal game-to-game swings.</p>
@@ -1497,8 +1533,87 @@ dash.draw('wk', () => {
 })();
 </script>
 <script>
+// You vs every team: this week's totals for all 8 teams (trade.json matchups.this.totals), scored as if you had played each one.
 (() => {
-  const PAGES = { home: ['board', 'topgrid', 'streamplan'], pickups: ['pickups', 'streaming', 'calendar'], swap: ['swaptest'], matchup: ['matchup', 'nextweek'], league: ['tradetest', 'playoffs', 'trades'], team: ['roster'] };
+  const E = window.ttEl, st = { mode: 'one', team: null };
+  const CATS = [['MIN', 'min'], ['FGM', 'fgm'], ['FG%', 'fgm', 'fga'], ['FTM', 'ftm'], ['FT%', 'ftm', 'fta'], ['3PM', 'tpm'], ['3P%', 'tpm', 'tpa'], ['PTS', 'pts'], ['REB', 'reb'], ['AST', 'ast'], ['STL', 'st'], ['BLK', 'blk'], ['TO', 'to'], ['DD', 'dd'], ['TD', 'td']];
+  // compare the numbers as shown (percentages to 3 decimals, like Yahoo) so a tie on screen is a tie in the record
+  const val = (t, [, n, d]) => d ? (t[d] ? Math.round(t[n] / t[d] * 1000) / 1000 : 0) : Math.round(t[n]);
+  const fmt = (c, v) => c[2] ? v.toFixed(3).replace(/^0/, '') : String(v);
+  const better = (c, a, b) => Math.sign(c[0] === 'TO' ? b - a : a - b);
+  const cls = (r) => r > 0 ? 'ok' : r < 0 ? 'bad' : 'tie';
+  const SHORT = { 'Panathinaikos B.C.': 'Panathinaikos', 'Extra chromosome strength': 'Extra chrom.', 'Luka & Bums Co.': 'Luka & Bums', 'Growling Carpetbaggers': 'Carpetbaggers', 'Retirement Home': 'Retirement', 'Kobe wagyu w/ side of curry': 'Kobe wagyu' };
+  const short = (t) => SHORT[t] || t;
+  const load = () => {
+    const D = dash.data('trade'), m = D.data && D.data.matchups && D.data.matchups.this, tot = m && m.totals, me = D.data && D.data.me;
+    if (!tot || !tot[me]) return { status: D.status };
+    const opp = m.opp[me], teams = Object.keys(tot).filter((t) => t !== me);
+    const rec = {};
+    for (const t of teams) { const r = CATS.map((c) => better(c, val(tot[me], c), val(tot[t], c))); rec[t] = [r.filter((x) => x > 0).length, r.filter((x) => x < 0).length, r.filter((x) => !x).length]; }
+    teams.sort((a, b) => (b === opp) - (a === opp) || (rec[b][0] - rec[b][1]) - (rec[a][0] - rec[a][1]));
+    return { status: 'ok', tot, me, opp, teams, rec, started: teams.concat(me).some((t) => tot[t].min > 0) };
+  };
+  dash.draw('vs-sub', (el) => {
+    const d = load(), m = (dash.data('meta').data || [])[0] || {};
+    if (!d.tot) { el.textContent = ''; return; }
+    const through = m.through ? new Date(m.through + 'T12:00').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' }) : '';
+    const beat = d.teams.filter((t) => d.rec[t][0] > d.rec[t][1]).length;
+    el.textContent = m.stale ? 'These are the last totals read from Yahoo. Waiting for this week\u2019s update.' : !d.started ? 'No games counted yet this week.' :
+      'Your totals so far' + (through ? ' (through ' + through + ')' : '') + ' against each team\u2019s, as if you had played all of them. You would be ahead of ' + beat + ' of ' + d.teams.length + '. Records are wins\u2013losses\u2013ties across the 15 categories; fewer turnovers wins TO.' + ((m.est_days || []).length ? ' Any games since the last Yahoo update are estimated from box scores.' : '');
+  });
+  dash.draw('versus', (el) => {
+    const d = load(); el.textContent = '';
+    if (!d.tot) { el.appendChild(E('p', 'empty', d.status === 'loading' ? 'Loading\u2026' : 'Team totals are not available yet this week.')); return; }
+    if (!d.started) return;
+    const { tot, me, opp, teams, rec } = d;
+    if (!teams.includes(st.team)) st.team = teams[0];
+    const redraw = () => dash.draw('versus');
+    const btn = (label, on, fn) => { const b = E('button', null, label); b.type = 'button'; b.setAttribute('aria-pressed', on); b.onclick = fn; return b; };
+    const vm = E('div', 'vm');
+    for (const [k, l] of [['one', 'One team'], ['all', 'All teams']]) vm.appendChild(btn(l, st.mode === k, () => { st.mode = k; redraw(); }));
+    el.appendChild(vm);
+    if (st.mode === 'one') {
+      const vt = E('div', 'vt');
+      for (const t of teams) {
+        const b = btn(null, st.team === t, () => { st.team = t; redraw(); }); b.title = t;
+        b.appendChild(E('span', null, short(t)));
+        const r = E('b', cls(rec[t][0] - rec[t][1]), rec[t].join('\u2013')); if (t === opp) r.appendChild(E('i', null, 'now')); b.appendChild(r);
+        vt.appendChild(b);
+      }
+      el.appendChild(vt);
+      const vc = E('div', 'vc'), T = st.team, h = E('div', 'vr');
+      h.append(E('span', null, 'Cat'), E('span', null, 'You'), E('span', 'vh', '\u25c2 you \u00b7 them \u25b8'), E('span', null, 'Them'), E('span', null, 'Gap'));
+      vc.appendChild(h); vc.setAttribute('aria-label', 'You vs ' + T);
+      for (const c of CATS) {
+        const a = val(tot[me], c), b = val(tot[T], c), r = better(c, a, b), row = E('div', 'vr'), bar = E('span', 'vb');
+        if (r) { const i = E('i', cls(r)); i.style.width = Math.max(1.5, Math.min(1, Math.abs(a - b) / Math.max(a, b) * 2) * 50) + '%'; bar.appendChild(i); }
+        const g = a - b;
+        row.append(E('span', null, c[0]), E('span', r > 0 ? 'w' : 'l', fmt(c, a)), bar, E('span', r < 0 ? 'w' : 'l', fmt(c, b)), E('span', cls(r), r ? (g > 0 ? '+' : '\u2212') + fmt(c, Math.abs(g)) : 'tie'));
+        vc.appendChild(row);
+      }
+      el.appendChild(vc);
+      return;
+    }
+    const w = E('div', 'vw'), tb = E('table'), hr = E('tr'), th = E('thead'), bd = E('tbody');
+    hr.append(E('th', null, 'Cat'), E('th', null, 'You'));
+    for (const t of teams) { const x = E('th', null, short(t)); x.title = t; hr.appendChild(x); }
+    th.appendChild(hr);
+    const rr = E('tr'); rr.append(E('th', null, 'W\u2013L\u2013T'), E('td', null, '')); for (const t of teams) rr.appendChild(E('td', cls(rec[t][0] - rec[t][1]), rec[t].join('\u2013'))); bd.appendChild(rr);
+    for (const c of CATS) {
+      const a = val(tot[me], c), tr = E('tr'), rank = 1 + teams.filter((t) => better(c, a, val(tot[t], c)) < 0).length;
+      const you = E('td', null, fmt(c, a)); you.appendChild(E('small', null, '#' + rank));
+      tr.append(E('th', null, c[0]), you);
+      for (const t of teams) { const b = val(tot[t], c), r = better(c, a, b); const x = E('td', cls(r), (r > 0 ? '\u2713 ' : '') + fmt(c, b)); x.style.color = 'var(--color-fg)'; tr.appendChild(x); }
+      bd.appendChild(tr);
+    }
+    tb.append(th, bd); w.appendChild(tb); el.appendChild(w);
+    el.appendChild(E('p', 'meta', '\u2713 and green = you beat that team there. # is your rank among the ' + (teams.length + 1) + ' teams. Swipe sideways for more teams.'));
+  });
+})();
+</script>
+<script>
+(() => {
+  const PAGES = { home: ['board', 'topgrid', 'streamplan'], pickups: ['pickups', 'streaming', 'calendar'], swap: ['swaptest'], matchup: ['versus', 'matchup', 'nextweek'], league: ['tradetest', 'playoffs', 'trades'], team: ['roster'] };
   const HASH = { home: 'home', 'pickups-page': 'pickups', 'swap-page': 'swap', 'matchup-page': 'matchup', league: 'league', team: 'team' };
   const secPage = {}; for (const [p, ids] of Object.entries(PAGES)) for (const id of ids) secPage[id] = p;
   secPage.glance = secPage.alerts = secPage.board = 'home';
