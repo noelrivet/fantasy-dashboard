@@ -19,7 +19,7 @@
 "size": 15,
 "drop": "Rui Hachimura",
 "cost": 0.0,
-"alt": "Grayson Allen",
+"alt": "Anthony Black",
 "alt_cost": 0.0
 }
 ],
@@ -44,9 +44,9 @@
 "Immanuel Quickley",
 "Trey Murphy III",
 "Norman Powell",
+"Naz Reid",
 "Duncan Robinson",
 "AJ Dybantsa",
-"Naz Reid",
 "Jaren Jackson Jr."
 ],
 "sit": [
@@ -63,10 +63,10 @@
 "Ausar Thompson",
 "Trey Murphy III",
 "Domantas Sabonis",
-"Duncan Robinson",
-"AJ Dybantsa",
-"De'Andre Hunter",
 "Naz Reid",
+"Duncan Robinson",
+"De'Andre Hunter",
+"AJ Dybantsa",
 "Jared McCain"
 ],
 "sit": [
@@ -81,8 +81,8 @@
 "team": "PHX",
 "pos": "SF/PF",
 "back": "Dec 30",
-"value": -2.6,
-"beats": 3
+"value": -2.5,
+"beats": 4
 }
 ],
 "il_open": 2,
@@ -90,30 +90,30 @@
 {
 "plan": "Plan A: only drops untagged players",
 "step": 1,
-"add": "Grayson Allen",
-"drop": "De'Andre Hunter",
-"add_status": "Free agent, plays from Thu Dec 24",
-"exp_gain": -0.04,
-"next_gain": -0.11,
-"later_gain": 0.87,
-"total_gain": 0.72,
+"add": "Anthony Black",
+"drop": "Duncan Robinson",
+"add_status": "Waiver claim, plays from Fri Dec 25",
+"exp_gain": 0.05,
+"next_gain": 0.05,
+"later_gain": 1.64,
+"total_gain": 1.75,
 "games_gain": 0.0,
-"helps": "3PM +4%, STL +3%",
-"team": "CHA",
-"pos": "SG/SF"
+"helps": "REB +6%, STL +4%, BLK +6%",
+"team": "ORL",
+"pos": "PG/SG/SF"
 },
 {
 "plan": "Plan A: only drops untagged players",
 "step": 2,
 "add": "Rui Hachimura",
-"drop": "Duncan Robinson",
+"drop": "De'Andre Hunter",
 "add_status": "Free agent, plays from Thu Dec 24",
-"exp_gain": 0.36,
+"exp_gain": 0.32,
 "next_gain": 0.27,
 "later_gain": 0.0,
-"total_gain": 0.63,
+"total_gain": 0.59,
 "games_gain": 1.0,
-"helps": "MIN +8%, FGM +7%, PTS +4%, REB +17%, BLK +3%, DD +4%",
+"helps": "MIN +6%, FGM +6%, 3PM +4%, PTS +4%, REB +8%, STL +3%",
 "team": "DEN",
 "pos": "SF/PF"
 }
@@ -149,7 +149,7 @@
 },
 {
 "team": "Extra chromosome strength",
-"exp": 7.5,
+"exp": 7.4,
 "me": false
 },
 {
@@ -159,66 +159,66 @@
 },
 {
 "team": "Growling Carpetbaggers",
-"exp": 6.1,
+"exp": 6.0,
 "me": false
 }
 ],
 "cats": [
 {
 "cat": "MIN",
-"p": 66
+"p": 69
 },
 {
 "cat": "FGM",
-"p": 53
+"p": 54
 },
 {
 "cat": "FG%",
-"p": 32
+"p": 30
 },
 {
 "cat": "FTM",
-"p": 79
+"p": 77
 },
 {
 "cat": "FT%",
-"p": 59
+"p": 58
 },
 {
 "cat": "3PM",
-"p": 66
+"p": 67
 },
 {
 "cat": "3P%",
-"p": 50
+"p": 51
 },
 {
 "cat": "PTS",
-"p": 63
+"p": 64
 },
 {
 "cat": "REB",
-"p": 67
+"p": 71
 },
 {
 "cat": "AST",
-"p": 28
+"p": 33
 },
 {
 "cat": "STL",
-"p": 63
+"p": 69
 },
 {
 "cat": "BLK",
-"p": 35
+"p": 30
 },
 {
 "cat": "TO",
-"p": 46
+"p": 41
 },
 {
 "cat": "DD",
-"p": 67
+"p": 69
 },
 {
 "cat": "TD",
@@ -226,8 +226,8 @@
 }
 ],
 "odds": {
-"playoffs": 86,
-"bye": 18,
+"playoffs": 87,
+"bye": 19,
 "title": 10
 }
 }

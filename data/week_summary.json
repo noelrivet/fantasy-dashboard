@@ -6,16 +6,16 @@
 "now": "12–2–1",
 "games_you": 32.0,
 "games_opp": 34.0,
-"exp_now": 9.2,
+"exp_now": 9.1,
 "exp_safe": 9.5,
 "exp_any": 9.5,
 "games_safe": 33.0,
 "games_any": 33.0,
 "moves_used": 3,
 "move_limit": 15,
-"playoff_odds": 86,
+"playoff_odds": 87,
 "title_odds": 10,
-"bye_odds": 18,
+"bye_odds": 19,
 "sixth": "Panathinaikos B.C.",
 "sixth_gap": 2.0,
 "weeks_left": 11,
@@ -23,6 +23,6 @@
 "next_dates": "Dec 28 – Jan 3",
 "next_games_you": 51.0,
 "next_games_opp": 51.0,
-"next_exp": 8.0
+"next_exp": 7.9
 }
 ]

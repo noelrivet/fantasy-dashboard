@@ -26,8 +26,8 @@
 "De'Andre Hunter",
 "Duncan Robinson"
 ],
-"base_exp": 9.15,
-"plan_exp": 9.76,
+"base_exp": 9.1,
+"plan_exp": 9.72,
 "base_games": 32.0,
 "plan_games": 34.0,
 "adds": 2,
@@ -46,18 +46,18 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 65,
-"plan": 73
+"now": 64,
+"plan": 72
 },
 {
 "cat": "FGM",
-"now": 41,
-"plan": 51
+"now": 40,
+"plan": 50
 },
 {
 "cat": "FG%",
-"now": 45,
-"plan": 47
+"now": 43,
+"plan": 45
 },
 {
 "cat": "FTM",
@@ -66,28 +66,28 @@
 },
 {
 "cat": "FT%",
-"now": 97,
-"plan": 97
+"now": 98,
+"plan": 98
 },
 {
 "cat": "3PM",
-"now": 81,
-"plan": 81
+"now": 83,
+"plan": 83
 },
 {
 "cat": "3P%",
-"now": 86,
+"now": 87,
 "plan": 87
 },
 {
 "cat": "PTS",
-"now": 71,
-"plan": 77
+"now": 70,
+"plan": 76
 },
 {
 "cat": "REB",
-"now": 56,
-"plan": 77
+"now": 57,
+"plan": 78
 },
 {
 "cat": "AST",
@@ -96,23 +96,23 @@
 },
 {
 "cat": "STL",
-"now": 48,
-"plan": 58
+"now": 47,
+"plan": 57
 },
 {
 "cat": "BLK",
-"now": 30,
+"now": 31,
 "plan": 39
 },
 {
 "cat": "TO",
-"now": 50,
-"plan": 38
+"now": 47,
+"plan": 35
 },
 {
 "cat": "DD",
-"now": 73,
-"plan": 79
+"now": 72,
+"plan": 78
 },
 {
 "cat": "TD",
@@ -211,7 +211,7 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.33,
+"gain": 0.35,
 "games_added": 1.0,
 "helps": [
 [
@@ -261,12 +261,12 @@
 {
 "add": "Jonathan Kuminga",
 "team": "MIN",
-"gain": 0.31
+"gain": 0.33
 },
 {
 "add": "Tobias Harris",
 "team": "SAS",
-"gain": 0.31
+"gain": 0.33
 }
 ]
 },
@@ -334,7 +334,7 @@
 {
 "add": "Jonathan Kuminga",
 "team": "MIN",
-"gain": 0.27
+"gain": 0.28
 },
 {
 "add": "Derrick Jones Jr.",
@@ -421,8 +421,8 @@
 "Duncan Robinson",
 "Jared McCain"
 ],
-"base_exp": 9.15,
-"plan_exp": 9.76,
+"base_exp": 9.1,
+"plan_exp": 9.72,
 "base_games": 32.0,
 "plan_games": 34.0,
 "adds": 2,
@@ -441,18 +441,18 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 65,
-"plan": 73
+"now": 64,
+"plan": 72
 },
 {
 "cat": "FGM",
-"now": 41,
-"plan": 51
+"now": 40,
+"plan": 50
 },
 {
 "cat": "FG%",
-"now": 45,
-"plan": 47
+"now": 43,
+"plan": 45
 },
 {
 "cat": "FTM",
@@ -461,28 +461,28 @@
 },
 {
 "cat": "FT%",
-"now": 97,
-"plan": 97
+"now": 98,
+"plan": 98
 },
 {
 "cat": "3PM",
-"now": 81,
-"plan": 81
+"now": 83,
+"plan": 83
 },
 {
 "cat": "3P%",
-"now": 86,
+"now": 87,
 "plan": 87
 },
 {
 "cat": "PTS",
-"now": 71,
-"plan": 77
+"now": 70,
+"plan": 76
 },
 {
 "cat": "REB",
-"now": 56,
-"plan": 77
+"now": 57,
+"plan": 78
 },
 {
 "cat": "AST",
@@ -491,23 +491,23 @@
 },
 {
 "cat": "STL",
-"now": 48,
-"plan": 58
+"now": 47,
+"plan": 57
 },
 {
 "cat": "BLK",
-"now": 30,
+"now": 31,
 "plan": 39
 },
 {
 "cat": "TO",
-"now": 50,
-"plan": 38
+"now": 47,
+"plan": 35
 },
 {
 "cat": "DD",
-"now": 73,
-"plan": 79
+"now": 72,
+"plan": 78
 },
 {
 "cat": "TD",
@@ -606,7 +606,7 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.33,
+"gain": 0.35,
 "games_added": 1.0,
 "helps": [
 [
@@ -656,12 +656,12 @@
 {
 "add": "Jonathan Kuminga",
 "team": "MIN",
-"gain": 0.31
+"gain": 0.33
 },
 {
 "add": "Tobias Harris",
 "team": "SAS",
-"gain": 0.31
+"gain": 0.33
 }
 ]
 },
@@ -729,7 +729,7 @@
 {
 "add": "Jonathan Kuminga",
 "team": "MIN",
-"gain": 0.27
+"gain": 0.28
 },
 {
 "add": "Derrick Jones Jr.",
