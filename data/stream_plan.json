@@ -23,7 +23,7 @@
 "Duncan Robinson"
 ],
 "base_exp": 8.68,
-"plan_exp": 9.37,
+"plan_exp": 9.34,
 "base_games": 22.0,
 "plan_games": 24.0,
 "adds": 2,
@@ -42,17 +42,17 @@
 {
 "cat": "MIN",
 "now": 62,
-"plan": 75
+"plan": 70
 },
 {
 "cat": "FGM",
 "now": 29,
-"plan": 42
+"plan": 38
 },
 {
 "cat": "FG%",
 "now": 36,
-"plan": 44
+"plan": 47
 },
 {
 "cat": "FTM",
@@ -67,7 +67,7 @@
 {
 "cat": "3PM",
 "now": 82,
-"plan": 76
+"plan": 74
 },
 {
 "cat": "3P%",
@@ -77,17 +77,17 @@
 {
 "cat": "PTS",
 "now": 72,
-"plan": 79
+"plan": 76
 },
 {
 "cat": "REB",
 "now": 57,
-"plan": 82
+"plan": 80
 },
 {
 "cat": "AST",
 "now": 7,
-"plan": 9
+"plan": 7
 },
 {
 "cat": "STL",
@@ -97,17 +97,17 @@
 {
 "cat": "BLK",
 "now": 8,
-"plan": 23
+"plan": 26
 },
 {
 "cat": "TO",
 "now": 73,
-"plan": 59
+"plan": 65
 },
 {
 "cat": "DD",
 "now": 70,
-"plan": 76
+"plan": 75
 },
 {
 "cat": "TD",
@@ -149,80 +149,6 @@
 "open": 8,
 "picks": [
 {
-"add": "Jonathan Kuminga",
-"team": "MIN",
-"pos": "SF/PF",
-"opp_tonight": "vs OKC",
-"waiver": false,
-"clears": null,
-"games_left": 2,
-"drop": "Duncan Robinson",
-"drop_is_streamer": false,
-"drop_loses": [
-"Sat",
-"Sun"
-],
-"fills": true,
-"gain": 0.37,
-"games_added": 1.0,
-"helps": [
-[
-"MIN",
-10
-],
-[
-"FGM",
-8
-],
-[
-"PTS",
-5
-],
-[
-"REB",
-15
-],
-[
-"BLK",
-8
-]
-],
-"hurts": [
-[
-"3PM",
--2
-],
-[
-"TO",
--11
-]
-],
-"line": {
-"pts": 14.7,
-"reb": 5.6,
-"ast": 2.5,
-"st": 0.9,
-"blk": 0.6,
-"tpm": 1.8,
-"ftm": 2.4,
-"dd": 0.03,
-"fg": 0.46,
-"tp": 0.403
-},
-"alts": [
-{
-"add": "Charles Bassey",
-"team": "GSW",
-"gain": 0.35
-},
-{
-"add": "Derrick Jones Jr.",
-"team": "DEN",
-"gain": 0.31
-}
-]
-},
-{
 "add": "Charles Bassey",
 "team": "GSW",
 "pos": "C",
@@ -236,12 +162,12 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.33,
+"gain": 0.35,
 "games_added": 1.0,
 "helps": [
 [
 "MIN",
-2
+3
 ],
 [
 "FGM",
@@ -253,15 +179,15 @@
 ],
 [
 "PTS",
-2
+3
 ],
 [
 "REB",
-11
+14
 ],
 [
 "BLK",
-7
+5
 ],
 [
 "DD",
@@ -294,12 +220,94 @@
 {
 "add": "Derrick Jones Jr.",
 "team": "DEN",
-"gain": 0.3
+"gain": 0.31
 },
 {
-"add": "Bones Hyland",
-"team": "MIN",
+"add": "Tobias Harris",
+"team": "SAS",
 "gain": 0.28
+}
+]
+},
+{
+"add": "Derrick Jones Jr.",
+"team": "DEN",
+"pos": "SF/PF",
+"opp_tonight": "@ GSW",
+"waiver": false,
+"clears": null,
+"games_left": 2,
+"drop": "Duncan Robinson",
+"drop_is_streamer": false,
+"drop_loses": [
+"Sat",
+"Sun"
+],
+"fills": true,
+"gain": 0.31,
+"games_added": 1.0,
+"helps": [
+[
+"MIN",
+6
+],
+[
+"FGM",
+4
+],
+[
+"FG%",
+5
+],
+[
+"PTS",
+2
+],
+[
+"REB",
+10
+],
+[
+"STL",
+2
+],
+[
+"BLK",
+13
+]
+],
+"hurts": [
+[
+"3PM",
+-4
+],
+[
+"TO",
+-5
+]
+],
+"line": {
+"pts": 10.3,
+"reb": 4.4,
+"ast": 1.0,
+"st": 1.0,
+"blk": 0.8,
+"tpm": 1.4,
+"ftm": 1.3,
+"dd": 0.0,
+"fg": 0.552,
+"tp": 0.444
+},
+"alts": [
+{
+"add": "Neemias Queta",
+"team": "BOS",
+"gain": 0.26
+},
+{
+"add": "Cameron Johnson",
+"team": "DEN",
+"gain": 0.24
 }
 ]
 }
@@ -382,7 +390,7 @@
 "Jared McCain"
 ],
 "base_exp": 8.68,
-"plan_exp": 9.37,
+"plan_exp": 9.34,
 "base_games": 22.0,
 "plan_games": 24.0,
 "adds": 2,
@@ -401,17 +409,17 @@
 {
 "cat": "MIN",
 "now": 62,
-"plan": 75
+"plan": 70
 },
 {
 "cat": "FGM",
 "now": 29,
-"plan": 42
+"plan": 38
 },
 {
 "cat": "FG%",
 "now": 36,
-"plan": 44
+"plan": 47
 },
 {
 "cat": "FTM",
@@ -426,7 +434,7 @@
 {
 "cat": "3PM",
 "now": 82,
-"plan": 76
+"plan": 74
 },
 {
 "cat": "3P%",
@@ -436,17 +444,17 @@
 {
 "cat": "PTS",
 "now": 72,
-"plan": 79
+"plan": 76
 },
 {
 "cat": "REB",
 "now": 57,
-"plan": 82
+"plan": 80
 },
 {
 "cat": "AST",
 "now": 7,
-"plan": 9
+"plan": 7
 },
 {
 "cat": "STL",
@@ -456,17 +464,17 @@
 {
 "cat": "BLK",
 "now": 8,
-"plan": 23
+"plan": 26
 },
 {
 "cat": "TO",
 "now": 73,
-"plan": 59
+"plan": 65
 },
 {
 "cat": "DD",
 "now": 70,
-"plan": 76
+"plan": 75
 },
 {
 "cat": "TD",
@@ -508,80 +516,6 @@
 "open": 8,
 "picks": [
 {
-"add": "Jonathan Kuminga",
-"team": "MIN",
-"pos": "SF/PF",
-"opp_tonight": "vs OKC",
-"waiver": false,
-"clears": null,
-"games_left": 2,
-"drop": "Duncan Robinson",
-"drop_is_streamer": false,
-"drop_loses": [
-"Sat",
-"Sun"
-],
-"fills": true,
-"gain": 0.37,
-"games_added": 1.0,
-"helps": [
-[
-"MIN",
-10
-],
-[
-"FGM",
-8
-],
-[
-"PTS",
-5
-],
-[
-"REB",
-15
-],
-[
-"BLK",
-8
-]
-],
-"hurts": [
-[
-"3PM",
--2
-],
-[
-"TO",
--11
-]
-],
-"line": {
-"pts": 14.7,
-"reb": 5.6,
-"ast": 2.5,
-"st": 0.9,
-"blk": 0.6,
-"tpm": 1.8,
-"ftm": 2.4,
-"dd": 0.03,
-"fg": 0.46,
-"tp": 0.403
-},
-"alts": [
-{
-"add": "Charles Bassey",
-"team": "GSW",
-"gain": 0.35
-},
-{
-"add": "Derrick Jones Jr.",
-"team": "DEN",
-"gain": 0.31
-}
-]
-},
-{
 "add": "Charles Bassey",
 "team": "GSW",
 "pos": "C",
@@ -595,12 +529,12 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.33,
+"gain": 0.35,
 "games_added": 1.0,
 "helps": [
 [
 "MIN",
-2
+3
 ],
 [
 "FGM",
@@ -612,15 +546,15 @@
 ],
 [
 "PTS",
-2
+3
 ],
 [
 "REB",
-11
+14
 ],
 [
 "BLK",
-7
+5
 ],
 [
 "DD",
@@ -653,12 +587,94 @@
 {
 "add": "Derrick Jones Jr.",
 "team": "DEN",
-"gain": 0.3
+"gain": 0.31
 },
 {
-"add": "Bones Hyland",
-"team": "MIN",
+"add": "Tobias Harris",
+"team": "SAS",
 "gain": 0.28
+}
+]
+},
+{
+"add": "Derrick Jones Jr.",
+"team": "DEN",
+"pos": "SF/PF",
+"opp_tonight": "@ GSW",
+"waiver": false,
+"clears": null,
+"games_left": 2,
+"drop": "Duncan Robinson",
+"drop_is_streamer": false,
+"drop_loses": [
+"Sat",
+"Sun"
+],
+"fills": true,
+"gain": 0.31,
+"games_added": 1.0,
+"helps": [
+[
+"MIN",
+6
+],
+[
+"FGM",
+4
+],
+[
+"FG%",
+5
+],
+[
+"PTS",
+2
+],
+[
+"REB",
+10
+],
+[
+"STL",
+2
+],
+[
+"BLK",
+13
+]
+],
+"hurts": [
+[
+"3PM",
+-4
+],
+[
+"TO",
+-5
+]
+],
+"line": {
+"pts": 10.3,
+"reb": 4.4,
+"ast": 1.0,
+"st": 1.0,
+"blk": 0.8,
+"tpm": 1.4,
+"ftm": 1.3,
+"dd": 0.0,
+"fg": 0.552,
+"tp": 0.444
+},
+"alts": [
+{
+"add": "Neemias Queta",
+"team": "BOS",
+"gain": 0.26
+},
+{
+"add": "Cameron Johnson",
+"team": "DEN",
+"gain": 0.24
 }
 ]
 }

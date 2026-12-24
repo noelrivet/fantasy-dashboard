@@ -2705,8 +2705,8 @@
 "o": "LaOne Seed",
 "t": "MIN",
 "pos": "SG/SF",
-"inj": "",
-"ret": null,
+"inj": "O",
+"ret": "2026-12-25",
 "start": null,
 "s": [
 30.463,

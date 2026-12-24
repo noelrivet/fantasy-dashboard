@@ -190,7 +190,7 @@
 "pos": "PG/SG",
 "w": false,
 "start": "Thu 24",
-"inj": "",
+"inj": "O",
 "s": [
 15.0,
 2.6,
@@ -270,7 +270,7 @@
 "pos": "SF/PF",
 "w": false,
 "start": "Thu 24",
-"inj": "",
+"inj": "DTD",
 "s": [
 14.7,
 5.6,
@@ -1989,7 +1989,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": 0.45
+"later": 0.53
 },
 "0-1": {
 "this": {
@@ -2083,7 +2083,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -9.7
+"later": -9.64
 },
 "0-3": {
 "this": {
@@ -2130,7 +2130,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.23
+"later": -2.21
 },
 "0-4": {
 "this": {
@@ -2177,7 +2177,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -4.35
+"later": -4.26
 },
 "0-5": {
 "this": {
@@ -2224,7 +2224,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -4.34
+"later": -4.35
 },
 "0-6": {
 "this": {
@@ -2271,7 +2271,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.18
+"later": -2.12
 },
 "0-7": {
 "this": {
@@ -2318,7 +2318,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -1.25
+"later": -1.24
 },
 "0-8": {
 "this": {
@@ -2365,7 +2365,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.4
+"later": -2.33
 },
 "0-9": {
 "this": {
@@ -2412,7 +2412,7 @@
 "g": 48.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.93
+"later": -2.91
 },
 "0-10": {
 "this": {
@@ -2459,7 +2459,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": 0.3
+"later": 0.32
 },
 "0-11": {
 "this": {
@@ -2506,7 +2506,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": 0.13
+"later": 0.22
 },
 "0-12": {
 "this": {
@@ -2600,7 +2600,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": 0.45
+"later": 0.53
 },
 "0-14": {
 "this": {
@@ -2647,7 +2647,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": 0.45
+"later": 0.53
 },
 "0-15": {
 "this": {
@@ -2694,7 +2694,7 @@
 "g": 48.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": 0.45
+"later": 0.53
 },
 "0-16": {
 "this": {
@@ -2741,7 +2741,7 @@
 "g": 48.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": 0.45
+"later": 0.53
 },
 "1-0": {
 "this": {
@@ -2835,7 +2835,7 @@
 "g": 48.0,
 "days": "Tue 29:open|Sat 2:open"
 },
-"later": -1.23
+"later": -1.24
 },
 "1-2": {
 "this": {
@@ -2929,7 +2929,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Sat 2:open"
 },
-"later": -2.95
+"later": -2.94
 },
 "1-4": {
 "this": {
@@ -2976,7 +2976,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Sat 2:open"
 },
-"later": -4.07
+"later": -4.05
 },
 "1-5": {
 "this": {
@@ -3023,7 +3023,7 @@
 "g": 48.0,
 "days": "Tue 29:open|Sat 2:open"
 },
-"later": -5.51
+"later": -5.52
 },
 "1-6": {
 "this": {
@@ -3070,7 +3070,7 @@
 "g": 48.0,
 "days": "Tue 29:open|Sat 2:open"
 },
-"later": -2.48
+"later": -2.46
 },
 "1-7": {
 "this": {
@@ -3164,7 +3164,7 @@
 "g": 48.0,
 "days": "Tue 29:open|Sat 2:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "1-9": {
 "this": {
@@ -3211,7 +3211,7 @@
 "g": 47.0,
 "days": "Tue 29:open|Sat 2:open"
 },
-"later": -3.63
+"later": -3.6
 },
 "1-10": {
 "this": {
@@ -3258,7 +3258,7 @@
 "g": 48.0,
 "days": "Tue 29:open|Sat 2:open"
 },
-"later": -0.46
+"later": -0.44
 },
 "1-11": {
 "this": {
@@ -3587,7 +3587,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": 1.82
+"later": 1.9
 },
 "2-1": {
 "this": {
@@ -3634,7 +3634,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": 0.74
+"later": 0.75
 },
 "2-2": {
 "this": {
@@ -3681,7 +3681,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -8.28
+"later": -8.21
 },
 "2-3": {
 "this": {
@@ -3728,7 +3728,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -0.73
+"later": -0.72
 },
 "2-4": {
 "this": {
@@ -3775,7 +3775,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.67
+"later": -2.57
 },
 "2-5": {
 "this": {
@@ -3822,7 +3822,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -3.03
+"later": -3.04
 },
 "2-6": {
 "this": {
@@ -3869,7 +3869,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -0.66
+"later": -0.61
 },
 "2-7": {
 "this": {
@@ -3963,7 +3963,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -0.67
+"later": -0.59
 },
 "2-9": {
 "this": {
@@ -4010,7 +4010,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -1.67
+"later": -1.65
 },
 "2-10": {
 "this": {
@@ -4057,7 +4057,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": 1.73
+"later": 1.75
 },
 "2-11": {
 "this": {
@@ -4104,7 +4104,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": 1.52
+"later": 1.6
 },
 "2-12": {
 "this": {
@@ -4198,7 +4198,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": 1.82
+"later": 1.9
 },
 "2-14": {
 "this": {
@@ -4245,7 +4245,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": 1.82
+"later": 1.9
 },
 "2-15": {
 "this": {
@@ -4292,7 +4292,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": 1.82
+"later": 1.9
 },
 "2-16": {
 "this": {
@@ -4339,7 +4339,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": 1.82
+"later": 1.9
 },
 "3-0": {
 "this": {
@@ -4386,7 +4386,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": 0.03
+"later": 0.12
 },
 "3-1": {
 "this": {
@@ -4433,7 +4433,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -1.1
+"later": -1.03
 },
 "3-2": {
 "this": {
@@ -4480,7 +4480,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -9.65
+"later": -9.64
 },
 "3-3": {
 "this": {
@@ -4527,7 +4527,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.61
+"later": -2.59
 },
 "3-4": {
 "this": {
@@ -4574,7 +4574,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -4.28
+"later": -4.25
 },
 "3-5": {
 "this": {
@@ -4621,7 +4621,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -5.0
+"later": -4.99
 },
 "3-6": {
 "this": {
@@ -4668,7 +4668,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.34
+"later": -2.25
 },
 "3-7": {
 "this": {
@@ -4715,7 +4715,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -1.85
+"later": -1.83
 },
 "3-8": {
 "this": {
@@ -4762,7 +4762,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.43
+"later": -2.37
 },
 "3-9": {
 "this": {
@@ -4809,7 +4809,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -3.39
+"later": -3.36
 },
 "3-10": {
 "this": {
@@ -4856,7 +4856,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -0.15
+"later": -0.13
 },
 "3-11": {
 "this": {
@@ -4903,7 +4903,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -0.35
+"later": -0.29
 },
 "3-12": {
 "this": {
@@ -4950,7 +4950,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -1.55
+"later": -1.53
 },
 "3-13": {
 "this": {
@@ -4997,7 +4997,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": 0.03
+"later": 0.12
 },
 "3-14": {
 "this": {
@@ -5044,7 +5044,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": 0.03
+"later": 0.12
 },
 "3-15": {
 "this": {
@@ -5091,7 +5091,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": 0.03
+"later": 0.12
 },
 "3-16": {
 "this": {
@@ -5138,7 +5138,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": 0.03
+"later": 0.12
 },
 "4-0": {
 "this": {
@@ -5232,7 +5232,7 @@
 "g": 50.0,
 "days": "Mon 28:miss|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -1.17
+"later": -1.19
 },
 "4-2": {
 "this": {
@@ -5326,7 +5326,7 @@
 "g": 51.0,
 "days": "Mon 28:miss|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -2.85
+"later": -2.84
 },
 "4-4": {
 "this": {
@@ -5373,7 +5373,7 @@
 "g": 51.0,
 "days": "Mon 28:miss|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -4.47
+"later": -4.45
 },
 "4-5": {
 "this": {
@@ -5467,7 +5467,7 @@
 "g": 50.0,
 "days": "Mon 28:miss|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -2.48
+"later": -2.46
 },
 "4-7": {
 "this": {
@@ -5561,7 +5561,7 @@
 "g": 50.0,
 "days": "Mon 28:miss|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "4-9": {
 "this": {
@@ -5608,7 +5608,7 @@
 "g": 49.0,
 "days": "Mon 28:miss|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -3.12
+"later": -3.11
 },
 "4-10": {
 "this": {
@@ -5655,7 +5655,7 @@
 "g": 50.0,
 "days": "Mon 28:miss|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -0.22
+"later": -0.21
 },
 "4-11": {
 "this": {
@@ -5984,7 +5984,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": 1.03
+"later": 1.11
 },
 "5-1": {
 "this": {
@@ -6031,7 +6031,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -0.01
+"later": -0.03
 },
 "5-2": {
 "this": {
@@ -6078,7 +6078,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -9.05
+"later": -8.99
 },
 "5-3": {
 "this": {
@@ -6125,7 +6125,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -1.71
+"later": -1.7
 },
 "5-4": {
 "this": {
@@ -6172,7 +6172,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -3.63
+"later": -3.54
 },
 "5-5": {
 "this": {
@@ -6219,7 +6219,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -3.71
+"later": -3.72
 },
 "5-6": {
 "this": {
@@ -6266,7 +6266,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -1.56
+"later": -1.53
 },
 "5-7": {
 "this": {
@@ -6360,7 +6360,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -1.64
+"later": -1.55
 },
 "5-9": {
 "this": {
@@ -6407,7 +6407,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.31
+"later": -2.29
 },
 "5-10": {
 "this": {
@@ -6454,7 +6454,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": 0.86
+"later": 0.88
 },
 "5-11": {
 "this": {
@@ -6501,7 +6501,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": 0.66
+"later": 0.74
 },
 "5-12": {
 "this": {
@@ -6595,7 +6595,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": 1.03
+"later": 1.11
 },
 "5-14": {
 "this": {
@@ -6689,7 +6689,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": 1.03
+"later": 1.11
 },
 "5-16": {
 "this": {
@@ -6741,25 +6741,25 @@
 "6-0": {
 "this": {
 "p": [
-65,
-36,
-36,
+58,
+29,
+37,
 100,
 100,
-85,
-94,
-77,
-64,
-11,
-17,
-13,
-64,
+79,
+93,
+72,
+61,
+8,
+14,
+12,
+69,
 70,
 63
 ],
-"exp": 8.97,
-"g": 23.0,
-"days": "Fri 25:open|Sun 27:open"
+"exp": 8.66,
+"g": 22.0,
+"days": "Fri 25:miss|Sun 27:open"
 },
 "next": {
 "p": [
@@ -6788,25 +6788,25 @@
 "6-1": {
 "this": {
 "p": [
-65,
-35,
-35,
-100,
-100,
-88,
-94,
-78,
 58,
-12,
-20,
+29,
+36,
+100,
+100,
+84,
+94,
+72,
+54,
 9,
-69,
+17,
+8,
+73,
 70,
 63
 ],
-"exp": 8.95,
-"g": 23.0,
-"days": "Fri 25:open|Sun 27:open"
+"exp": 8.65,
+"g": 22.0,
+"days": "Fri 25:miss|Sun 27:open"
 },
 "next": {
 "p": [
@@ -6830,30 +6830,30 @@
 "g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -1.2
+"later": -1.24
 },
 "6-2": {
 "this": {
 "p": [
-63,
-28,
+56,
+23,
 34,
 100,
 100,
-88,
+84,
 95,
-72,
-56,
-7,
-14,
-10,
-73,
+65,
+53,
+5,
+11,
+9,
+78,
 63,
 61
 ],
-"exp": 8.64,
-"g": 23.0,
-"days": "Fri 25:open|Sun 27:open"
+"exp": 8.34,
+"g": 22.0,
+"days": "Fri 25:miss|Sun 27:open"
 },
 "next": {
 "p": [
@@ -6877,30 +6877,30 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "6-3": {
 "this": {
 "p": [
-65,
-35,
-35,
-100,
-100,
-88,
-94,
-78,
 58,
-12,
-20,
+29,
+36,
+100,
+100,
+84,
+94,
+72,
+54,
 9,
-69,
+17,
+8,
+73,
 70,
 63
 ],
-"exp": 8.95,
-"g": 23.0,
-"days": "Fri 25:open|Sun 27:open"
+"exp": 8.65,
+"g": 22.0,
+"days": "Fri 25:miss|Sun 27:open"
 },
 "next": {
 "p": [
@@ -6924,30 +6924,30 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.69
+"later": -3.09
 },
 "6-4": {
 "this": {
 "p": [
-54,
-25,
+46,
+19,
 32,
 100,
 100,
-88,
+84,
 95,
-68,
-39,
-8,
-13,
+61,
+35,
 6,
-73,
+10,
+5,
+78,
 60,
 61
 ],
-"exp": 8.2,
-"g": 22.0,
-"days": "Fri 25:open|Sun 27:open"
+"exp": 7.91,
+"g": 21.0,
+"days": "Fri 25:miss|Sun 27:open"
 },
 "next": {
 "p": [
@@ -6971,30 +6971,30 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "6-5": {
 "this": {
 "p": [
-63,
-32,
+55,
+26,
 36,
 100,
 100,
-81,
+75,
 92,
-74,
-61,
-10,
-17,
-11,
 68,
+57,
+7,
+14,
+10,
+73,
 70,
 63
 ],
-"exp": 8.79,
-"g": 23.0,
-"days": "Fri 25:open|Sun 27:open"
+"exp": 8.47,
+"g": 22.0,
+"days": "Fri 25:miss|Sun 27:open"
 },
 "next": {
 "p": [
@@ -7018,30 +7018,30 @@
 "g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -5.28
+"later": -5.52
 },
 "6-6": {
 "this": {
 "p": [
-65,
-36,
+58,
+30,
 32,
 100,
 100,
-93,
+89,
 94,
-80,
-46,
+75,
+43,
+4,
+11,
 6,
-14,
-7,
-70,
+75,
 59,
 58
 ],
-"exp": 8.61,
-"g": 23.0,
-"days": "Fri 25:open|Sun 27:open"
+"exp": 8.34,
+"g": 22.0,
+"days": "Fri 25:miss|Sun 27:open"
 },
 "next": {
 "p": [
@@ -7065,30 +7065,30 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "6-7": {
 "this": {
 "p": [
-63,
-34,
+56,
+28,
 36,
 100,
 100,
-86,
+81,
 94,
-76,
-58,
-11,
-15,
+70,
+54,
+8,
 12,
-67,
+11,
+72,
 70,
 63
 ],
-"exp": 8.84,
-"g": 23.0,
-"days": "Fri 25:open|Sun 27:open"
+"exp": 8.54,
+"g": 22.0,
+"days": "Fri 25:miss|Sun 27:open"
 },
 "next": {
 "p": [
@@ -7112,30 +7112,30 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -1.86
+"later": -2.31
 },
 "6-8": {
 "this": {
 "p": [
-66,
-35,
-32,
+59,
+28,
+33,
 100,
 100,
-91,
+87,
 94,
-78,
-47,
-10,
-20,
-9,
 72,
+43,
+7,
+17,
+8,
+77,
 62,
 62
 ],
-"exp": 8.78,
-"g": 23.0,
-"days": "Fri 25:open|Sun 27:open"
+"exp": 8.49,
+"g": 22.0,
+"days": "Fri 25:miss|Sun 27:open"
 },
 "next": {
 "p": [
@@ -7159,30 +7159,30 @@
 "g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "6-9": {
 "this": {
 "p": [
-55,
-27,
+48,
+21,
 38,
 100,
 100,
-84,
+78,
 95,
-70,
-55,
-7,
-17,
-9,
-73,
+63,
+51,
+5,
+14,
+8,
+77,
 68,
 62
 ],
-"exp": 8.57,
-"g": 22.0,
-"days": "Fri 25:open|Sun 27:open"
+"exp": 8.26,
+"g": 21.0,
+"days": "Fri 25:miss|Sun 27:open"
 },
 "next": {
 "p": [
@@ -7206,30 +7206,30 @@
 "g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -3.3
+"later": -3.6
 },
 "6-10": {
 "this": {
 "p": [
-62,
-33,
+55,
+26,
 39,
 100,
 100,
-91,
+87,
 95,
-76,
-50,
+70,
+46,
+7,
+15,
 10,
-18,
-11,
-72,
+77,
 64,
 63
 ],
-"exp": 8.82,
-"g": 23.0,
-"days": "Fri 25:open|Sun 27:open"
+"exp": 8.53,
+"g": 22.0,
+"days": "Fri 25:miss|Sun 27:open"
 },
 "next": {
 "p": [
@@ -7253,30 +7253,30 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -0.27
+"later": -0.44
 },
 "6-11": {
 "this": {
 "p": [
-65,
-32,
-36,
+58,
+26,
+37,
 100,
 100,
-87,
+82,
 94,
-75,
-63,
+69,
+59,
+9,
+14,
 12,
-17,
-13,
-68,
+72,
 70,
 63
 ],
-"exp": 8.96,
-"g": 23.0,
-"days": "Fri 25:open|Sun 27:open"
+"exp": 8.65,
+"g": 22.0,
+"days": "Fri 25:miss|Sun 27:open"
 },
 "next": {
 "p": [
@@ -7305,25 +7305,25 @@
 "6-12": {
 "this": {
 "p": [
-52,
-26,
-41,
+45,
+20,
+42,
 100,
 100,
-84,
+78,
 95,
-70,
-38,
-9,
-16,
+63,
+34,
 6,
-82,
+13,
+5,
+85,
 62,
 63
 ],
-"exp": 8.44,
-"g": 22.0,
-"days": "Fri 25:open|Sun 27:open"
+"exp": 8.12,
+"g": 21.0,
+"days": "Fri 25:miss|Sun 27:open"
 },
 "next": {
 "p": [
@@ -7347,30 +7347,30 @@
 "g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -1.97
+"later": -2.19
 },
 "6-13": {
 "this": {
 "p": [
-66,
-34,
-35,
+59,
+28,
+36,
 100,
 100,
-87,
+83,
 94,
-77,
-60,
-12,
-20,
+71,
+56,
 9,
-68,
+16,
+9,
+73,
 70,
 63
 ],
-"exp": 8.96,
-"g": 23.0,
-"days": "Fri 25:open|Sun 27:open"
+"exp": 8.65,
+"g": 22.0,
+"days": "Fri 25:miss|Sun 27:open"
 },
 "next": {
 "p": [
@@ -7399,25 +7399,25 @@
 "6-14": {
 "this": {
 "p": [
-59,
-28,
+52,
+22,
 36,
 100,
 100,
-86,
-95,
-72,
-54,
-11,
-17,
-7,
-74,
+81,
+94,
+65,
+51,
+8,
+14,
+6,
+79,
 69,
 63
 ],
-"exp": 8.7,
-"g": 22.0,
-"days": "Fri 25:open|Sun 27:open"
+"exp": 8.39,
+"g": 21.0,
+"days": "Fri 25:miss|Sun 27:open"
 },
 "next": {
 "p": [
@@ -7446,25 +7446,25 @@
 "6-15": {
 "this": {
 "p": [
-65,
-35,
-35,
-100,
-100,
-88,
-94,
-78,
 58,
-12,
-20,
+29,
+36,
+100,
+100,
+84,
+94,
+72,
+54,
 9,
-69,
+17,
+8,
+73,
 70,
 63
 ],
-"exp": 8.95,
-"g": 23.0,
-"days": "Fri 25:open|Sun 27:open"
+"exp": 8.65,
+"g": 22.0,
+"days": "Fri 25:miss|Sun 27:open"
 },
 "next": {
 "p": [
@@ -7493,25 +7493,25 @@
 "6-16": {
 "this": {
 "p": [
-56,
-27,
+48,
+21,
 36,
 100,
 100,
-83,
-95,
-70,
-56,
-10,
-17,
-9,
-72,
+78,
+94,
+64,
+52,
+7,
+14,
+8,
+77,
 70,
 63
 ],
-"exp": 8.63,
-"g": 22.0,
-"days": "Fri 25:open|Sun 27:open"
+"exp": 8.31,
+"g": 21.0,
+"days": "Fri 25:miss|Sun 27:open"
 },
 "next": {
 "p": [
@@ -7629,7 +7629,7 @@
 "g": 48.0,
 "days": "Tue 29:full|Wed 30:open|Sat 2:open"
 },
-"later": -1.2
+"later": -1.24
 },
 "7-2": {
 "this": {
@@ -7676,7 +7676,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "7-3": {
 "this": {
@@ -7723,7 +7723,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -2.69
+"later": -3.22
 },
 "7-4": {
 "this": {
@@ -7770,7 +7770,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "7-5": {
 "this": {
@@ -7817,7 +7817,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -5.28
+"later": -5.52
 },
 "7-6": {
 "this": {
@@ -7864,7 +7864,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Wed 30:open|Sat 2:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "7-7": {
 "this": {
@@ -7911,7 +7911,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -1.86
+"later": -2.31
 },
 "7-8": {
 "this": {
@@ -7958,7 +7958,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "7-9": {
 "this": {
@@ -8005,7 +8005,7 @@
 "g": 48.0,
 "days": "Tue 29:full|Wed 30:open|Sat 2:open"
 },
-"later": -3.3
+"later": -3.6
 },
 "7-10": {
 "this": {
@@ -8052,7 +8052,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Wed 30:open|Sat 2:open"
 },
-"later": -0.27
+"later": -0.44
 },
 "7-11": {
 "this": {
@@ -8146,7 +8146,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -1.97
+"later": -2.25
 },
 "7-13": {
 "this": {
@@ -8428,7 +8428,7 @@
 "g": 50.0,
 "days": "Wed 30:full|Thu 31:full|Sat 2:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "8-2": {
 "this": {
@@ -8475,7 +8475,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "8-3": {
 "this": {
@@ -8522,7 +8522,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "8-4": {
 "this": {
@@ -8569,7 +8569,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "8-5": {
 "this": {
@@ -8616,7 +8616,7 @@
 "g": 49.0,
 "days": "Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "8-6": {
 "this": {
@@ -8663,7 +8663,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "8-7": {
 "this": {
@@ -8710,7 +8710,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "8-8": {
 "this": {
@@ -8757,7 +8757,7 @@
 "g": 49.0,
 "days": "Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "8-9": {
 "this": {
@@ -8804,7 +8804,7 @@
 "g": 49.0,
 "days": "Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "8-10": {
 "this": {
@@ -8851,7 +8851,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "8-11": {
 "this": {
@@ -8945,7 +8945,7 @@
 "g": 49.0,
 "days": "Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "8-13": {
 "this": {
@@ -9227,7 +9227,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:full|Fri 1:full|Sun 3:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "9-2": {
 "this": {
@@ -9274,7 +9274,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "9-3": {
 "this": {
@@ -9321,7 +9321,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "9-4": {
 "this": {
@@ -9368,7 +9368,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "9-5": {
 "this": {
@@ -9415,7 +9415,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "9-6": {
 "this": {
@@ -9462,7 +9462,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "9-7": {
 "this": {
@@ -9509,7 +9509,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "9-8": {
 "this": {
@@ -9556,7 +9556,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "9-9": {
 "this": {
@@ -9603,7 +9603,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "9-10": {
 "this": {
@@ -9650,7 +9650,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "9-11": {
 "this": {
@@ -9744,7 +9744,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "9-13": {
 "this": {
@@ -9937,46 +9937,46 @@
 "10-0": {
 "this": {
 "p": [
-72,
-36,
+67,
+33,
 37,
 100,
 99,
-80,
+78,
 93,
-77,
-72,
-9,
-16,
-16,
-62,
+74,
+68,
+8,
+15,
+15,
+65,
 71,
 63
 ],
-"exp": 9.04,
-"g": 23.0,
+"exp": 8.88,
+"g": 22.5,
 "days": "Fri 25:open|Sun 27:open"
 },
 "next": {
 "p": [
-48,
+41,
+42,
+54,
+74,
 46,
-54,
-77,
-43,
-32,
-58,
-53,
-49,
-19,
-54,
+29,
+57,
+48,
+44,
+17,
+51,
 4,
-55,
-30,
+59,
+29,
 58
 ],
-"exp": 6.8,
-"g": 51.0,
+"exp": 6.52,
+"g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
 "later": 0.0
@@ -9984,516 +9984,516 @@
 "10-1": {
 "this": {
 "p": [
-72,
-36,
+67,
+32,
 36,
 100,
 99,
-84,
+83,
 93,
-77,
-66,
+75,
+62,
+9,
+18,
 10,
-19,
-11,
-67,
+70,
 70,
 63
 ],
-"exp": 9.04,
-"g": 23.0,
+"exp": 8.87,
+"g": 22.5,
 "days": "Fri 25:open|Sun 27:open"
 },
 "next": {
 "p": [
-47,
 45,
+44,
 52,
-77,
-53,
-41,
-59,
+76,
 53,
 40,
-20,
-55,
+59,
+52,
+38,
+19,
+54,
 3,
-60,
+61,
 29,
 58
 ],
-"exp": 6.9,
-"g": 51.0,
+"exp": 6.83,
+"g": 50.8,
 "days": "Mon 28:open|Thu 31:full|Sat 2:full|Sun 3:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "10-2": {
 "this": {
 "p": [
-70,
-30,
+67,
+28,
 34,
 100,
 99,
-86,
+85,
 94,
-72,
-61,
+71,
+59,
 5,
 13,
 10,
-73,
+74,
 64,
 61
 ],
-"exp": 8.72,
-"g": 23.0,
+"exp": 8.63,
+"g": 22.8,
 "days": "Fri 25:open|Sun 27:full"
 },
 "next": {
 "p": [
-44,
-34,
+36,
+29,
 48,
-59,
-37,
-41,
-63,
+56,
 39,
+38,
+63,
 35,
-7,
-42,
+30,
+6,
+39,
 2,
-72,
+75,
 18,
 54
 ],
-"exp": 5.95,
-"g": 51.0,
+"exp": 5.69,
+"g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "10-3": {
 "this": {
 "p": [
-72,
-36,
+67,
+32,
 36,
 100,
 99,
-84,
+83,
 93,
-77,
-66,
+75,
+62,
+9,
+18,
 10,
-19,
-11,
-67,
+70,
 70,
 63
 ],
-"exp": 9.04,
-"g": 23.0,
+"exp": 8.87,
+"g": 22.5,
 "days": "Fri 25:open|Sun 27:open"
 },
 "next": {
 "p": [
-47,
-43,
+40,
+38,
 56,
-63,
-36,
-48,
+60,
+39,
+45,
 65,
-48,
-32,
-16,
-52,
+43,
+27,
+14,
+49,
 2,
-65,
+69,
 20,
 55
 ],
-"exp": 6.47,
-"g": 51.0,
+"exp": 6.2,
+"g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "10-4": {
 "this": {
 "p": [
-62,
-25,
+56,
+22,
 32,
 100,
 100,
-84,
+83,
 94,
-68,
-48,
+64,
+44,
 6,
-12,
-8,
-71,
-61,
+11,
+7,
+74,
+60,
 61
 ],
-"exp": 8.31,
-"g": 22.0,
+"exp": 8.14,
+"g": 21.5,
 "days": "Fri 25:open|Sun 27:open"
 },
 "next": {
 "p": [
-46,
+39,
+36,
+48,
+66,
+52,
 41,
-48,
-69,
-49,
-45,
 62,
-48,
-31,
-17,
-48,
+43,
+27,
+16,
+45,
 3,
-57,
+62,
 21,
 56
-],
-"exp": 6.42,
-"g": 51.0,
-"days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
-},
-"later": -4.36
-},
-"10-5": {
-"this": {
-"p": [
-70,
-32,
-37,
-100,
-99,
-76,
-92,
-74,
-69,
-8,
-16,
-13,
-66,
-71,
-63
-],
-"exp": 8.86,
-"g": 23.0,
-"days": "Fri 25:open|Sun 27:open"
-},
-"next": {
-"p": [
-38,
-36,
-53,
-73,
-41,
-20,
-49,
-42,
-43,
-15,
-51,
-3,
-63,
-30,
-58
 ],
 "exp": 6.15,
 "g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -5.28
+"later": -4.33
+},
+"10-5": {
+"this": {
+"p": [
+65,
+29,
+37,
+100,
+99,
+74,
+91,
+71,
+65,
+7,
+15,
+12,
+69,
+71,
+63
+],
+"exp": 8.69,
+"g": 22.5,
+"days": "Fri 25:open|Sun 27:open"
+},
+"next": {
+"p": [
+30,
+32,
+53,
+71,
+44,
+17,
+48,
+37,
+37,
+14,
+48,
+3,
+67,
+29,
+58
+],
+"exp": 5.89,
+"g": 49.0,
+"days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
+},
+"later": -5.35
 },
 "10-6": {
 "this": {
 "p": [
-73,
-37,
+68,
+33,
 32,
 100,
-99,
-90,
+100,
+89,
 94,
-80,
-55,
-5,
-13,
-9,
-68,
+77,
+51,
+4,
+12,
+8,
+71,
 60,
 58
 ],
-"exp": 8.72,
-"g": 23.0,
+"exp": 8.57,
+"g": 22.5,
 "days": "Fri 25:open|Sun 27:open"
 },
 "next": {
 "p": [
-49,
-47,
-49,
-78,
-47,
-50,
-61,
-56,
-32,
-12,
+41,
+42,
 48,
+76,
+50,
+47,
+60,
+52,
+27,
+11,
+45,
 2,
-61,
+65,
 21,
 54
 ],
-"exp": 6.66,
-"g": 51.0,
+"exp": 6.4,
+"g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "10-7": {
 "this": {
 "p": [
-70,
-35,
+65,
+31,
 36,
 100,
 99,
-82,
+80,
 94,
-76,
-66,
-9,
+73,
+62,
+8,
+13,
 14,
-15,
-65,
+68,
 71,
 63
 ],
-"exp": 8.93,
-"g": 23.0,
+"exp": 8.76,
+"g": 22.5,
 "days": "Fri 25:open|Sun 27:open"
 },
 "next": {
 "p": [
-46,
-45,
+38,
+40,
 53,
-75,
-41,
-34,
-59,
-51,
-42,
-19,
-50,
-4,
-57,
-30,
+72,
+44,
+31,
+58,
+46,
+37,
+17,
+47,
+3,
+61,
+29,
 58
 ],
-"exp": 6.63,
-"g": 51.0,
+"exp": 6.36,
+"g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "10-8": {
 "this": {
 "p": [
-73,
-35,
+68,
+32,
 33,
 100,
 99,
-87,
+86,
 94,
-78,
-56,
-8,
-19,
-11,
-70,
+75,
+52,
+7,
+18,
+10,
+73,
 63,
 62
 ],
-"exp": 8.88,
-"g": 23.0,
+"exp": 8.71,
+"g": 22.5,
 "days": "Fri 25:open|Sun 27:open"
 },
 "next": {
 "p": [
-41,
-40,
-44,
-74,
+34,
+35,
+43,
+72,
+49,
 46,
-50,
-61,
-50,
-15,
-13,
-56,
-4,
-71,
-13,
+60,
+45,
+12,
+12,
+53,
+3,
+75,
+12,
 55
 ],
-"exp": 6.32,
-"g": 50.0,
+"exp": 6.07,
+"g": 49.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "10-9": {
 "this": {
 "p": [
-62,
-28,
+60,
+27,
 38,
 100,
 99,
 80,
 94,
-70,
-59,
-5,
-16,
+69,
+57,
+4,
+15,
 10,
-72,
+74,
 68,
 62
 ],
-"exp": 8.65,
-"g": 22.0,
+"exp": 8.56,
+"g": 21.8,
 "days": "Fri 25:open|Sun 27:full"
 },
 "next": {
 "p": [
-40,
-39,
-58,
-68,
-38,
 32,
-63,
-44,
-41,
-7,
-54,
-5,
-60,
+34,
+58,
+65,
+40,
+29,
+62,
+39,
+36,
+6,
+51,
+4,
+64,
 23,
 55
 ],
-"exp": 6.25,
-"g": 50.0,
+"exp": 5.99,
+"g": 49.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "10-10": {
 "this": {
 "p": [
-70,
-33,
+64,
+30,
 39,
 100,
-99,
-87,
-95,
-76,
-59,
-8,
-17,
-14,
-70,
-65,
+100,
+86,
+94,
+73,
+55,
+7,
+15,
+12,
+73,
+64,
 63
 ],
-"exp": 8.93,
-"g": 23.0,
+"exp": 8.76,
+"g": 22.5,
 "days": "Fri 25:open|Sun 27:open"
 },
 "next": {
 "p": [
-45,
-43,
+37,
+38,
 56,
-73,
+71,
+50,
+41,
+62,
 46,
-44,
-63,
-51,
-35,
-18,
-54,
+30,
+16,
+52,
 3,
-63,
+67,
 24,
 58
 ],
-"exp": 6.77,
-"g": 51.0,
+"exp": 6.5,
+"g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "10-11": {
 "this": {
 "p": [
-72,
-33,
+70,
+32,
 37,
 100,
 100,
-84,
+83,
 93,
-75,
-67,
+74,
+65,
 9,
 16,
 14,
-67,
-71,
+69,
+70,
 63
 ],
-"exp": 9.02,
-"g": 23.0,
+"exp": 8.94,
+"g": 22.8,
 "days": "Fri 25:open|Sun 27:full"
 },
 "next": {
 "p": [
-49,
 41,
-54,
-68,
-44,
 36,
-59,
+54,
+66,
 47,
-49,
-20,
-53,
+33,
+59,
+42,
+43,
+18,
+50,
 4,
-60,
-30,
+64,
+29,
 58
 ],
-"exp": 6.73,
-"g": 51.0,
+"exp": 6.45,
+"g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
 "later": -0.35
@@ -10501,93 +10501,93 @@
 "10-12": {
 "this": {
 "p": [
-61,
-26,
+55,
+23,
 42,
 100,
-99,
-79,
+100,
+77,
 94,
-70,
-47,
+66,
+43,
+6,
+14,
 7,
-15,
-7,
-80,
+82,
 63,
 63
 ],
-"exp": 8.54,
-"g": 22.0,
+"exp": 8.35,
+"g": 21.5,
 "days": "Fri 25:open|Sun 27:open"
 },
 "next": {
 "p": [
-37,
-36,
-60,
-75,
-50,
+30,
 32,
-62,
-45,
-23,
-17,
-51,
-2,
+60,
 73,
-21,
+53,
+29,
+61,
+40,
+19,
+15,
+48,
+2,
+77,
+20,
 58
 ],
-"exp": 6.42,
-"g": 50.0,
+"exp": 6.17,
+"g": 49.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "10-13": {
 "this": {
 "p": [
-72,
-35,
+70,
+34,
 36,
 100,
 99,
-85,
-94,
-77,
-64,
+84,
+93,
+76,
+63,
 9,
 18,
 10,
-68,
-71,
+69,
+70,
 63
 ],
-"exp": 9.02,
-"g": 23.0,
+"exp": 8.94,
+"g": 22.8,
 "days": "Fri 25:open|Sun 27:full"
 },
 "next": {
 "p": [
-50,
-46,
-52,
-75,
-40,
-38,
-59,
-53,
 42,
-21,
+41,
+52,
+73,
+43,
+35,
 59,
+48,
+37,
+19,
+56,
 2,
-61,
-30,
+65,
+29,
 58
 ],
-"exp": 6.87,
-"g": 51.0,
+"exp": 6.6,
+"g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
 "later": 0.0
@@ -10595,46 +10595,46 @@
 "10-14": {
 "this": {
 "p": [
-66,
-29,
+64,
+28,
 36,
 100,
 100,
 83,
 94,
-73,
-59,
+71,
+57,
 8,
-16,
-8,
-74,
+15,
+7,
+75,
 69,
 63
 ],
-"exp": 8.77,
-"g": 22.0,
+"exp": 8.68,
+"g": 21.8,
 "days": "Fri 25:open|Sun 27:full"
 },
 "next": {
 "p": [
-56,
-47,
-53,
-75,
-46,
-46,
+48,
+42,
+52,
+73,
+49,
+43,
 61,
-55,
-44,
-22,
-54,
-3,
-61,
+50,
+39,
+20,
+51,
+2,
+65,
 27,
 58
 ],
-"exp": 7.08,
-"g": 51.0,
+"exp": 6.8,
+"g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
 "later": 0.0
@@ -10642,46 +10642,46 @@
 "10-15": {
 "this": {
 "p": [
-72,
-36,
+67,
+32,
 36,
 100,
 99,
-84,
+83,
 93,
-77,
-66,
+75,
+62,
+9,
+18,
 10,
-19,
-11,
-67,
+70,
 70,
 63
 ],
-"exp": 9.04,
-"g": 23.0,
+"exp": 8.87,
+"g": 22.5,
 "days": "Fri 25:open|Sun 27:open"
 },
 "next": {
 "p": [
-47,
 45,
+44,
 52,
-77,
-53,
-41,
-59,
+76,
 53,
 40,
-20,
-55,
+59,
+52,
+38,
+19,
+54,
 3,
-60,
+61,
 29,
 58
 ],
-"exp": 6.9,
-"g": 51.0,
+"exp": 6.83,
+"g": 50.8,
 "days": "Mon 28:open|Thu 31:full|Sat 2:full|Sun 3:full"
 },
 "later": 0.0
@@ -10689,46 +10689,46 @@
 "10-16": {
 "this": {
 "p": [
-52,
-21,
+49,
+20,
 36,
 100,
-99,
-74,
+100,
+73,
 94,
-64,
-56,
+62,
+54,
 6,
-14,
-9,
-76,
-71,
+13,
+8,
+77,
+70,
 63
 ],
-"exp": 8.36,
-"g": 21.0,
+"exp": 8.27,
+"g": 20.8,
 "days": "Fri 25:open|Sun 27:full"
 },
 "next": {
 "p": [
-41,
-38,
-53,
-76,
-43,
-30,
-60,
+34,
+33,
+52,
+74,
 46,
-44,
-19,
-53,
+27,
+60,
+41,
+39,
+17,
+50,
 4,
-59,
-30,
+63,
+29,
 58
 ],
-"exp": 6.54,
-"g": 50.0,
+"exp": 6.27,
+"g": 49.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
 "later": 0.0
@@ -10825,7 +10825,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:full|Sat 2:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "11-2": {
 "this": {
@@ -10872,7 +10872,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "11-3": {
 "this": {
@@ -10919,7 +10919,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "11-4": {
 "this": {
@@ -10966,7 +10966,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "11-5": {
 "this": {
@@ -11013,7 +11013,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "11-6": {
 "this": {
@@ -11060,7 +11060,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Thu 31:open|Sat 2:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "11-7": {
 "this": {
@@ -11107,7 +11107,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "11-8": {
 "this": {
@@ -11154,7 +11154,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "11-9": {
 "this": {
@@ -11201,7 +11201,7 @@
 "g": 48.0,
 "days": "Tue 29:full|Thu 31:open|Sat 2:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "11-10": {
 "this": {
@@ -11248,7 +11248,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Thu 31:open|Sat 2:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "11-11": {
 "this": {
@@ -11342,7 +11342,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "11-13": {
 "this": {
@@ -11624,7 +11624,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:full|Fri 1:full|Sun 3:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "12-2": {
 "this": {
@@ -11671,7 +11671,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "12-3": {
 "this": {
@@ -11718,7 +11718,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "12-4": {
 "this": {
@@ -11765,7 +11765,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "12-5": {
 "this": {
@@ -11812,7 +11812,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "12-6": {
 "this": {
@@ -11859,7 +11859,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "12-7": {
 "this": {
@@ -11906,7 +11906,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "12-8": {
 "this": {
@@ -11953,7 +11953,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "12-9": {
 "this": {
@@ -12000,7 +12000,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "12-10": {
 "this": {
@@ -12047,7 +12047,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "12-11": {
 "this": {
@@ -12141,7 +12141,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "12-13": {
 "this": {
@@ -12423,7 +12423,7 @@
 "g": 50.0,
 "days": "Wed 30:full|Fri 1:full|Sat 2:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "13-2": {
 "this": {
@@ -12470,7 +12470,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "13-3": {
 "this": {
@@ -12517,7 +12517,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "13-4": {
 "this": {
@@ -12564,7 +12564,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "13-5": {
 "this": {
@@ -12611,7 +12611,7 @@
 "g": 49.0,
 "days": "Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "13-6": {
 "this": {
@@ -12658,7 +12658,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "13-7": {
 "this": {
@@ -12705,7 +12705,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "13-8": {
 "this": {
@@ -12752,7 +12752,7 @@
 "g": 49.0,
 "days": "Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "13-9": {
 "this": {
@@ -12799,7 +12799,7 @@
 "g": 49.0,
 "days": "Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "13-10": {
 "this": {
@@ -12846,7 +12846,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "13-11": {
 "this": {
@@ -12940,7 +12940,7 @@
 "g": 49.0,
 "days": "Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "13-13": {
 "this": {
@@ -13222,7 +13222,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:full|Sat 2:full|Sun 3:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "14-2": {
 "this": {
@@ -13269,7 +13269,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "14-3": {
 "this": {
@@ -13316,7 +13316,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "14-4": {
 "this": {
@@ -13363,7 +13363,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "14-5": {
 "this": {
@@ -13410,7 +13410,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "14-6": {
 "this": {
@@ -13457,7 +13457,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "14-7": {
 "this": {
@@ -13504,7 +13504,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "14-8": {
 "this": {
@@ -13551,7 +13551,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "14-9": {
 "this": {
@@ -13598,7 +13598,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "14-10": {
 "this": {
@@ -13645,7 +13645,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "14-11": {
 "this": {
@@ -13739,7 +13739,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "14-13": {
 "this": {
@@ -14021,7 +14021,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:full|Sat 2:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "15-2": {
 "this": {
@@ -14068,7 +14068,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Sat 2:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "15-3": {
 "this": {
@@ -14115,7 +14115,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Sat 2:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "15-4": {
 "this": {
@@ -14162,7 +14162,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Sat 2:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "15-5": {
 "this": {
@@ -14209,7 +14209,7 @@
 "g": 49.0,
 "days": "Mon 28:open|Wed 30:open|Sat 2:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "15-6": {
 "this": {
@@ -14256,7 +14256,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Sat 2:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "15-7": {
 "this": {
@@ -14303,7 +14303,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Sat 2:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "15-8": {
 "this": {
@@ -14350,7 +14350,7 @@
 "g": 49.0,
 "days": "Mon 28:open|Wed 30:open|Sat 2:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "15-9": {
 "this": {
@@ -14397,7 +14397,7 @@
 "g": 49.0,
 "days": "Mon 28:open|Wed 30:open|Sat 2:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "15-10": {
 "this": {
@@ -14444,7 +14444,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Sat 2:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "15-11": {
 "this": {
@@ -14538,7 +14538,7 @@
 "g": 49.0,
 "days": "Mon 28:open|Wed 30:open|Sat 2:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "15-13": {
 "this": {
@@ -14820,7 +14820,7 @@
 "g": 50.0,
 "days": "Wed 30:full|Fri 1:full|Sun 3:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "16-2": {
 "this": {
@@ -14867,7 +14867,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "16-3": {
 "this": {
@@ -14914,7 +14914,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "16-4": {
 "this": {
@@ -14961,7 +14961,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "16-5": {
 "this": {
@@ -15008,7 +15008,7 @@
 "g": 49.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "16-6": {
 "this": {
@@ -15055,7 +15055,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "16-7": {
 "this": {
@@ -15102,7 +15102,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "16-8": {
 "this": {
@@ -15149,7 +15149,7 @@
 "g": 49.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "16-9": {
 "this": {
@@ -15196,7 +15196,7 @@
 "g": 49.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "16-10": {
 "this": {
@@ -15243,7 +15243,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "16-11": {
 "this": {
@@ -15337,7 +15337,7 @@
 "g": 49.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "16-13": {
 "this": {
@@ -15619,7 +15619,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:full|Sat 2:full|Sun 3:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "17-2": {
 "this": {
@@ -15666,7 +15666,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "17-3": {
 "this": {
@@ -15713,7 +15713,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "17-4": {
 "this": {
@@ -15760,7 +15760,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "17-5": {
 "this": {
@@ -15807,7 +15807,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "17-6": {
 "this": {
@@ -15854,7 +15854,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "17-7": {
 "this": {
@@ -15901,7 +15901,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "17-8": {
 "this": {
@@ -15948,7 +15948,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "17-9": {
 "this": {
@@ -15995,7 +15995,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "17-10": {
 "this": {
@@ -16042,7 +16042,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "17-11": {
 "this": {
@@ -16136,7 +16136,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "17-13": {
 "this": {
@@ -16418,7 +16418,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:full|Fri 1:full|Sat 2:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "18-2": {
 "this": {
@@ -16465,7 +16465,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "18-3": {
 "this": {
@@ -16512,7 +16512,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "18-4": {
 "this": {
@@ -16559,7 +16559,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "18-5": {
 "this": {
@@ -16606,7 +16606,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "18-6": {
 "this": {
@@ -16653,7 +16653,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "18-7": {
 "this": {
@@ -16700,7 +16700,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "18-8": {
 "this": {
@@ -16747,7 +16747,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "18-9": {
 "this": {
@@ -16794,7 +16794,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "18-10": {
 "this": {
@@ -16841,7 +16841,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "18-11": {
 "this": {
@@ -16935,7 +16935,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "18-13": {
 "this": {
@@ -17217,7 +17217,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:full|Thu 31:full|Sat 2:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "19-2": {
 "this": {
@@ -17264,7 +17264,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "19-3": {
 "this": {
@@ -17311,7 +17311,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "19-4": {
 "this": {
@@ -17358,7 +17358,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "19-5": {
 "this": {
@@ -17405,7 +17405,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "19-6": {
 "this": {
@@ -17452,7 +17452,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "19-7": {
 "this": {
@@ -17499,7 +17499,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "19-8": {
 "this": {
@@ -17546,7 +17546,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "19-9": {
 "this": {
@@ -17593,7 +17593,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "19-10": {
 "this": {
@@ -17640,7 +17640,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "19-11": {
 "this": {
@@ -17734,7 +17734,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "19-13": {
 "this": {
@@ -18016,7 +18016,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:full|Thu 31:full|Sat 2:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "20-2": {
 "this": {
@@ -18063,7 +18063,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "20-3": {
 "this": {
@@ -18110,7 +18110,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "20-4": {
 "this": {
@@ -18157,7 +18157,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "20-5": {
 "this": {
@@ -18204,7 +18204,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "20-6": {
 "this": {
@@ -18251,7 +18251,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "20-7": {
 "this": {
@@ -18298,7 +18298,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "20-8": {
 "this": {
@@ -18345,7 +18345,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "20-9": {
 "this": {
@@ -18392,7 +18392,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "20-10": {
 "this": {
@@ -18439,7 +18439,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "20-11": {
 "this": {
@@ -18533,7 +18533,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "20-13": {
 "this": {
@@ -18815,7 +18815,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:full|Sat 2:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "21-2": {
 "this": {
@@ -18862,7 +18862,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "21-3": {
 "this": {
@@ -18909,7 +18909,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "21-4": {
 "this": {
@@ -18956,7 +18956,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "21-5": {
 "this": {
@@ -19003,7 +19003,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "21-6": {
 "this": {
@@ -19050,7 +19050,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Thu 31:open|Sat 2:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "21-7": {
 "this": {
@@ -19097,7 +19097,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "21-8": {
 "this": {
@@ -19144,7 +19144,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "21-9": {
 "this": {
@@ -19191,7 +19191,7 @@
 "g": 48.0,
 "days": "Tue 29:full|Thu 31:open|Sat 2:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "21-10": {
 "this": {
@@ -19238,7 +19238,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Thu 31:open|Sat 2:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "21-11": {
 "this": {
@@ -19332,7 +19332,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "21-13": {
 "this": {
@@ -19614,7 +19614,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:full|Sat 2:full|Sun 3:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "22-2": {
 "this": {
@@ -19661,7 +19661,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "22-3": {
 "this": {
@@ -19708,7 +19708,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "22-4": {
 "this": {
@@ -19755,7 +19755,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "22-5": {
 "this": {
@@ -19802,7 +19802,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "22-6": {
 "this": {
@@ -19849,7 +19849,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "22-7": {
 "this": {
@@ -19896,7 +19896,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "22-8": {
 "this": {
@@ -19943,7 +19943,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "22-9": {
 "this": {
@@ -19990,7 +19990,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "22-10": {
 "this": {
@@ -20037,7 +20037,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "22-11": {
 "this": {
@@ -20131,7 +20131,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "22-13": {
 "this": {
@@ -20413,7 +20413,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:full|Sat 2:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "23-2": {
 "this": {
@@ -20460,7 +20460,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "23-3": {
 "this": {
@@ -20507,7 +20507,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "23-4": {
 "this": {
@@ -20554,7 +20554,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "23-5": {
 "this": {
@@ -20601,7 +20601,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "23-6": {
 "this": {
@@ -20648,7 +20648,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Thu 31:open|Sat 2:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "23-7": {
 "this": {
@@ -20695,7 +20695,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "23-8": {
 "this": {
@@ -20742,7 +20742,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "23-9": {
 "this": {
@@ -20789,7 +20789,7 @@
 "g": 48.0,
 "days": "Tue 29:full|Thu 31:open|Sat 2:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "23-10": {
 "this": {
@@ -20836,7 +20836,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Thu 31:open|Sat 2:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "23-11": {
 "this": {
@@ -20930,7 +20930,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "23-13": {
 "this": {
@@ -21212,7 +21212,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:full|Fri 1:full|Sun 3:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "24-2": {
 "this": {
@@ -21259,7 +21259,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "24-3": {
 "this": {
@@ -21306,7 +21306,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "24-4": {
 "this": {
@@ -21353,7 +21353,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "24-5": {
 "this": {
@@ -21400,7 +21400,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "24-6": {
 "this": {
@@ -21447,7 +21447,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "24-7": {
 "this": {
@@ -21494,7 +21494,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "24-8": {
 "this": {
@@ -21541,7 +21541,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "24-9": {
 "this": {
@@ -21588,7 +21588,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "24-10": {
 "this": {
@@ -21635,7 +21635,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "24-11": {
 "this": {
@@ -21729,7 +21729,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "24-13": {
 "this": {
@@ -22011,7 +22011,7 @@
 "g": 50.0,
 "days": "Wed 30:full|Fri 1:full|Sun 3:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "25-2": {
 "this": {
@@ -22058,7 +22058,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "25-3": {
 "this": {
@@ -22105,7 +22105,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "25-4": {
 "this": {
@@ -22152,7 +22152,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "25-5": {
 "this": {
@@ -22199,7 +22199,7 @@
 "g": 49.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "25-6": {
 "this": {
@@ -22246,7 +22246,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "25-7": {
 "this": {
@@ -22293,7 +22293,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "25-8": {
 "this": {
@@ -22340,7 +22340,7 @@
 "g": 49.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "25-9": {
 "this": {
@@ -22387,7 +22387,7 @@
 "g": 49.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "25-10": {
 "this": {
@@ -22434,7 +22434,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "25-11": {
 "this": {
@@ -22528,7 +22528,7 @@
 "g": 49.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "25-13": {
 "this": {
@@ -22810,7 +22810,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:full|Sat 2:full|Sun 3:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "26-2": {
 "this": {
@@ -22857,7 +22857,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "26-3": {
 "this": {
@@ -22904,7 +22904,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "26-4": {
 "this": {
@@ -22951,7 +22951,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "26-5": {
 "this": {
@@ -22998,7 +22998,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "26-6": {
 "this": {
@@ -23045,7 +23045,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "26-7": {
 "this": {
@@ -23092,7 +23092,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "26-8": {
 "this": {
@@ -23139,7 +23139,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "26-9": {
 "this": {
@@ -23186,7 +23186,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "26-10": {
 "this": {
@@ -23233,7 +23233,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "26-11": {
 "this": {
@@ -23327,7 +23327,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "26-13": {
 "this": {
@@ -23609,7 +23609,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:full|Fri 1:full|Sat 2:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "27-2": {
 "this": {
@@ -23656,7 +23656,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "27-3": {
 "this": {
@@ -23703,7 +23703,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "27-4": {
 "this": {
@@ -23750,7 +23750,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "27-5": {
 "this": {
@@ -23797,7 +23797,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "27-6": {
 "this": {
@@ -23844,7 +23844,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "27-7": {
 "this": {
@@ -23891,7 +23891,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "27-8": {
 "this": {
@@ -23938,7 +23938,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "27-9": {
 "this": {
@@ -23985,7 +23985,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "27-10": {
 "this": {
@@ -24032,7 +24032,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "27-11": {
 "this": {
@@ -24126,7 +24126,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "27-13": {
 "this": {
@@ -24408,7 +24408,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:full|Sat 2:full|Sun 3:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "28-2": {
 "this": {
@@ -24455,7 +24455,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "28-3": {
 "this": {
@@ -24502,7 +24502,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "28-4": {
 "this": {
@@ -24549,7 +24549,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "28-5": {
 "this": {
@@ -24596,7 +24596,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "28-6": {
 "this": {
@@ -24643,7 +24643,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "28-7": {
 "this": {
@@ -24690,7 +24690,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "28-8": {
 "this": {
@@ -24737,7 +24737,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "28-9": {
 "this": {
@@ -24784,7 +24784,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "28-10": {
 "this": {
@@ -24831,7 +24831,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "28-11": {
 "this": {
@@ -24925,7 +24925,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "28-13": {
 "this": {
@@ -25207,7 +25207,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:full|Sat 2:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "29-2": {
 "this": {
@@ -25254,7 +25254,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Sat 2:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "29-3": {
 "this": {
@@ -25301,7 +25301,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Sat 2:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "29-4": {
 "this": {
@@ -25348,7 +25348,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Sat 2:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "29-5": {
 "this": {
@@ -25395,7 +25395,7 @@
 "g": 49.0,
 "days": "Mon 28:open|Wed 30:open|Sat 2:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "29-6": {
 "this": {
@@ -25442,7 +25442,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Sat 2:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "29-7": {
 "this": {
@@ -25489,7 +25489,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Sat 2:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "29-8": {
 "this": {
@@ -25536,7 +25536,7 @@
 "g": 49.0,
 "days": "Mon 28:open|Wed 30:open|Sat 2:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "29-9": {
 "this": {
@@ -25583,7 +25583,7 @@
 "g": 49.0,
 "days": "Mon 28:open|Wed 30:open|Sat 2:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "29-10": {
 "this": {
@@ -25630,7 +25630,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Sat 2:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "29-11": {
 "this": {
@@ -25724,7 +25724,7 @@
 "g": 49.0,
 "days": "Mon 28:open|Wed 30:open|Sat 2:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "29-13": {
 "this": {
@@ -26006,7 +26006,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:full|Sat 2:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "30-2": {
 "this": {
@@ -26053,7 +26053,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "30-3": {
 "this": {
@@ -26100,7 +26100,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "30-4": {
 "this": {
@@ -26147,7 +26147,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "30-5": {
 "this": {
@@ -26194,7 +26194,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "30-6": {
 "this": {
@@ -26241,7 +26241,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Thu 31:open|Sat 2:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "30-7": {
 "this": {
@@ -26288,7 +26288,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "30-8": {
 "this": {
@@ -26335,7 +26335,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "30-9": {
 "this": {
@@ -26382,7 +26382,7 @@
 "g": 48.0,
 "days": "Tue 29:full|Thu 31:open|Sat 2:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "30-10": {
 "this": {
@@ -26429,7 +26429,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Thu 31:open|Sat 2:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "30-11": {
 "this": {
@@ -26523,7 +26523,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "30-13": {
 "this": {
@@ -26805,7 +26805,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Wed 30:full|Sat 2:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "31-2": {
 "this": {
@@ -26852,7 +26852,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "31-3": {
 "this": {
@@ -26899,7 +26899,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "31-4": {
 "this": {
@@ -26946,7 +26946,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "31-5": {
 "this": {
@@ -26993,7 +26993,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "31-6": {
 "this": {
@@ -27040,7 +27040,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Wed 30:open|Sat 2:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "31-7": {
 "this": {
@@ -27087,7 +27087,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "31-8": {
 "this": {
@@ -27134,7 +27134,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "31-9": {
 "this": {
@@ -27181,7 +27181,7 @@
 "g": 48.0,
 "days": "Tue 29:full|Wed 30:open|Sat 2:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "31-10": {
 "this": {
@@ -27228,7 +27228,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Wed 30:open|Sat 2:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "31-11": {
 "this": {
@@ -27322,7 +27322,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "31-13": {
 "this": {
@@ -27604,7 +27604,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:full|Sat 2:full|Sun 3:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "32-2": {
 "this": {
@@ -27651,7 +27651,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "32-3": {
 "this": {
@@ -27698,7 +27698,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "32-4": {
 "this": {
@@ -27745,7 +27745,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "32-5": {
 "this": {
@@ -27792,7 +27792,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "32-6": {
 "this": {
@@ -27839,7 +27839,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "32-7": {
 "this": {
@@ -27886,7 +27886,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "32-8": {
 "this": {
@@ -27933,7 +27933,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "32-9": {
 "this": {
@@ -27980,7 +27980,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "32-10": {
 "this": {
@@ -28027,7 +28027,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "32-11": {
 "this": {
@@ -28121,7 +28121,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "32-13": {
 "this": {
@@ -28403,7 +28403,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Sun 3:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "33-2": {
 "this": {
@@ -28450,7 +28450,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Sun 3:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "33-3": {
 "this": {
@@ -28497,7 +28497,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Sun 3:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "33-4": {
 "this": {
@@ -28544,7 +28544,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Sun 3:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "33-5": {
 "this": {
@@ -28591,7 +28591,7 @@
 "g": 48.0,
 "days": "Tue 29:open|Sun 3:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "33-6": {
 "this": {
@@ -28638,7 +28638,7 @@
 "g": 48.0,
 "days": "Tue 29:full|Sun 3:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "33-7": {
 "this": {
@@ -28685,7 +28685,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Sun 3:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "33-8": {
 "this": {
@@ -28732,7 +28732,7 @@
 "g": 48.0,
 "days": "Tue 29:open|Sun 3:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "33-9": {
 "this": {
@@ -28779,7 +28779,7 @@
 "g": 47.0,
 "days": "Tue 29:full|Sun 3:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "33-10": {
 "this": {
@@ -28826,7 +28826,7 @@
 "g": 48.0,
 "days": "Tue 29:full|Sun 3:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "33-11": {
 "this": {
@@ -28920,7 +28920,7 @@
 "g": 48.0,
 "days": "Tue 29:open|Sun 3:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "33-13": {
 "this": {
@@ -29202,7 +29202,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Wed 30:full|Sat 2:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "34-2": {
 "this": {
@@ -29249,7 +29249,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "34-3": {
 "this": {
@@ -29296,7 +29296,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "34-4": {
 "this": {
@@ -29343,7 +29343,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "34-5": {
 "this": {
@@ -29390,7 +29390,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "34-6": {
 "this": {
@@ -29437,7 +29437,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Wed 30:open|Sat 2:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "34-7": {
 "this": {
@@ -29484,7 +29484,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "34-8": {
 "this": {
@@ -29531,7 +29531,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "34-9": {
 "this": {
@@ -29578,7 +29578,7 @@
 "g": 48.0,
 "days": "Tue 29:full|Wed 30:open|Sat 2:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "34-10": {
 "this": {
@@ -29625,7 +29625,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Wed 30:open|Sat 2:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "34-11": {
 "this": {
@@ -29719,7 +29719,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "34-13": {
 "this": {
@@ -30001,7 +30001,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:full|Thu 31:full|Sat 2:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "35-2": {
 "this": {
@@ -30048,7 +30048,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "35-3": {
 "this": {
@@ -30095,7 +30095,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "35-4": {
 "this": {
@@ -30142,7 +30142,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "35-5": {
 "this": {
@@ -30189,7 +30189,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "35-6": {
 "this": {
@@ -30236,7 +30236,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "35-7": {
 "this": {
@@ -30283,7 +30283,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "35-8": {
 "this": {
@@ -30330,7 +30330,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "35-9": {
 "this": {
@@ -30377,7 +30377,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "35-10": {
 "this": {
@@ -30424,7 +30424,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "35-11": {
 "this": {
@@ -30518,7 +30518,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "35-13": {
 "this": {
@@ -30800,7 +30800,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:full|Sat 2:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "36-2": {
 "this": {
@@ -30847,7 +30847,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "36-3": {
 "this": {
@@ -30894,7 +30894,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "36-4": {
 "this": {
@@ -30941,7 +30941,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "36-5": {
 "this": {
@@ -30988,7 +30988,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "36-6": {
 "this": {
@@ -31035,7 +31035,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Thu 31:open|Sat 2:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "36-7": {
 "this": {
@@ -31082,7 +31082,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "36-8": {
 "this": {
@@ -31129,7 +31129,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "36-9": {
 "this": {
@@ -31176,7 +31176,7 @@
 "g": 48.0,
 "days": "Tue 29:full|Thu 31:open|Sat 2:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "36-10": {
 "this": {
@@ -31223,7 +31223,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Thu 31:open|Sat 2:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "36-11": {
 "this": {
@@ -31317,7 +31317,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "36-13": {
 "this": {
@@ -31599,7 +31599,7 @@
 "g": 50.0,
 "days": "Wed 30:full|Fri 1:full|Sat 2:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "37-2": {
 "this": {
@@ -31646,7 +31646,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "37-3": {
 "this": {
@@ -31693,7 +31693,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "37-4": {
 "this": {
@@ -31740,7 +31740,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "37-5": {
 "this": {
@@ -31787,7 +31787,7 @@
 "g": 49.0,
 "days": "Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "37-6": {
 "this": {
@@ -31834,7 +31834,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "37-7": {
 "this": {
@@ -31881,7 +31881,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "37-8": {
 "this": {
@@ -31928,7 +31928,7 @@
 "g": 49.0,
 "days": "Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "37-9": {
 "this": {
@@ -31975,7 +31975,7 @@
 "g": 49.0,
 "days": "Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "37-10": {
 "this": {
@@ -32022,7 +32022,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "37-11": {
 "this": {
@@ -32116,7 +32116,7 @@
 "g": 49.0,
 "days": "Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "37-13": {
 "this": {
@@ -32398,7 +32398,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:full|Fri 1:full|Sun 3:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "38-2": {
 "this": {
@@ -32445,7 +32445,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "38-3": {
 "this": {
@@ -32492,7 +32492,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "38-4": {
 "this": {
@@ -32539,7 +32539,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "38-5": {
 "this": {
@@ -32586,7 +32586,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "38-6": {
 "this": {
@@ -32633,7 +32633,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "38-7": {
 "this": {
@@ -32680,7 +32680,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "38-8": {
 "this": {
@@ -32727,7 +32727,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "38-9": {
 "this": {
@@ -32774,7 +32774,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "38-10": {
 "this": {
@@ -32821,7 +32821,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "38-11": {
 "this": {
@@ -32915,7 +32915,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "38-13": {
 "this": {
@@ -33197,7 +33197,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:full|Thu 31:full|Sat 2:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "39-2": {
 "this": {
@@ -33244,7 +33244,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "39-3": {
 "this": {
@@ -33291,7 +33291,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "39-4": {
 "this": {
@@ -33338,7 +33338,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "39-5": {
 "this": {
@@ -33385,7 +33385,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "39-6": {
 "this": {
@@ -33432,7 +33432,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "39-7": {
 "this": {
@@ -33479,7 +33479,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "39-8": {
 "this": {
@@ -33526,7 +33526,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "39-9": {
 "this": {
@@ -33573,7 +33573,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "39-10": {
 "this": {
@@ -33620,7 +33620,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "39-11": {
 "this": {
@@ -33714,7 +33714,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "39-13": {
 "this": {
@@ -33996,7 +33996,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:full|Fri 1:full|Sun 3:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "40-2": {
 "this": {
@@ -34043,7 +34043,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "40-3": {
 "this": {
@@ -34090,7 +34090,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "40-4": {
 "this": {
@@ -34137,7 +34137,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "40-5": {
 "this": {
@@ -34184,7 +34184,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "40-6": {
 "this": {
@@ -34231,7 +34231,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "40-7": {
 "this": {
@@ -34278,7 +34278,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "40-8": {
 "this": {
@@ -34325,7 +34325,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "40-9": {
 "this": {
@@ -34372,7 +34372,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "40-10": {
 "this": {
@@ -34419,7 +34419,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "40-11": {
 "this": {
@@ -34513,7 +34513,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "40-13": {
 "this": {
@@ -34795,7 +34795,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:full|Thu 31:full|Sat 2:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "41-2": {
 "this": {
@@ -34842,7 +34842,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "41-3": {
 "this": {
@@ -34889,7 +34889,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "41-4": {
 "this": {
@@ -34936,7 +34936,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "41-5": {
 "this": {
@@ -34983,7 +34983,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "41-6": {
 "this": {
@@ -35030,7 +35030,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "41-7": {
 "this": {
@@ -35077,7 +35077,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "41-8": {
 "this": {
@@ -35124,7 +35124,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "41-9": {
 "this": {
@@ -35171,7 +35171,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "41-10": {
 "this": {
@@ -35218,7 +35218,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "41-11": {
 "this": {
@@ -35312,7 +35312,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "41-13": {
 "this": {
@@ -35594,7 +35594,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Wed 30:full|Sat 2:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "42-2": {
 "this": {
@@ -35641,7 +35641,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "42-3": {
 "this": {
@@ -35688,7 +35688,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "42-4": {
 "this": {
@@ -35735,7 +35735,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "42-5": {
 "this": {
@@ -35782,7 +35782,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "42-6": {
 "this": {
@@ -35829,7 +35829,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Wed 30:open|Sat 2:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "42-7": {
 "this": {
@@ -35876,7 +35876,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "42-8": {
 "this": {
@@ -35923,7 +35923,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "42-9": {
 "this": {
@@ -35970,7 +35970,7 @@
 "g": 48.0,
 "days": "Tue 29:full|Wed 30:open|Sat 2:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "42-10": {
 "this": {
@@ -36017,7 +36017,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Wed 30:open|Sat 2:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "42-11": {
 "this": {
@@ -36111,7 +36111,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "42-13": {
 "this": {
@@ -36393,7 +36393,7 @@
 "g": 50.0,
 "days": "Wed 30:full|Fri 1:full|Sun 3:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "43-2": {
 "this": {
@@ -36440,7 +36440,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "43-3": {
 "this": {
@@ -36487,7 +36487,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "43-4": {
 "this": {
@@ -36534,7 +36534,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "43-5": {
 "this": {
@@ -36581,7 +36581,7 @@
 "g": 49.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "43-6": {
 "this": {
@@ -36628,7 +36628,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "43-7": {
 "this": {
@@ -36675,7 +36675,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "43-8": {
 "this": {
@@ -36722,7 +36722,7 @@
 "g": 49.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "43-9": {
 "this": {
@@ -36769,7 +36769,7 @@
 "g": 49.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "43-10": {
 "this": {
@@ -36816,7 +36816,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "43-11": {
 "this": {
@@ -36910,7 +36910,7 @@
 "g": 49.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "43-13": {
 "this": {
@@ -37192,7 +37192,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:full|Sat 2:full|Sun 3:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "44-2": {
 "this": {
@@ -37239,7 +37239,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "44-3": {
 "this": {
@@ -37286,7 +37286,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "44-4": {
 "this": {
@@ -37333,7 +37333,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "44-5": {
 "this": {
@@ -37380,7 +37380,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "44-6": {
 "this": {
@@ -37427,7 +37427,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "44-7": {
 "this": {
@@ -37474,7 +37474,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "44-8": {
 "this": {
@@ -37521,7 +37521,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "44-9": {
 "this": {
@@ -37568,7 +37568,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "44-10": {
 "this": {
@@ -37615,7 +37615,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "44-11": {
 "this": {
@@ -37709,7 +37709,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "44-13": {
 "this": {
@@ -37991,7 +37991,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:full|Fri 1:full|Sun 3:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "45-2": {
 "this": {
@@ -38038,7 +38038,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "45-3": {
 "this": {
@@ -38085,7 +38085,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "45-4": {
 "this": {
@@ -38132,7 +38132,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "45-5": {
 "this": {
@@ -38179,7 +38179,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "45-6": {
 "this": {
@@ -38226,7 +38226,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "45-7": {
 "this": {
@@ -38273,7 +38273,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "45-8": {
 "this": {
@@ -38320,7 +38320,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "45-9": {
 "this": {
@@ -38367,7 +38367,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "45-10": {
 "this": {
@@ -38414,7 +38414,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "45-11": {
 "this": {
@@ -38508,7 +38508,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "45-13": {
 "this": {
@@ -38790,7 +38790,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:full|Fri 1:full|Sat 2:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "46-2": {
 "this": {
@@ -38837,7 +38837,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "46-3": {
 "this": {
@@ -38884,7 +38884,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "46-4": {
 "this": {
@@ -38931,7 +38931,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "46-5": {
 "this": {
@@ -38978,7 +38978,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "46-6": {
 "this": {
@@ -39025,7 +39025,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "46-7": {
 "this": {
@@ -39072,7 +39072,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "46-8": {
 "this": {
@@ -39119,7 +39119,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "46-9": {
 "this": {
@@ -39166,7 +39166,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "46-10": {
 "this": {
@@ -39213,7 +39213,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "46-11": {
 "this": {
@@ -39307,7 +39307,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "46-13": {
 "this": {
@@ -39589,7 +39589,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Sun 3:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "47-2": {
 "this": {
@@ -39636,7 +39636,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Sun 3:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "47-3": {
 "this": {
@@ -39683,7 +39683,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Sun 3:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "47-4": {
 "this": {
@@ -39730,7 +39730,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Sun 3:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "47-5": {
 "this": {
@@ -39777,7 +39777,7 @@
 "g": 48.0,
 "days": "Tue 29:open|Sun 3:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "47-6": {
 "this": {
@@ -39824,7 +39824,7 @@
 "g": 48.0,
 "days": "Tue 29:full|Sun 3:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "47-7": {
 "this": {
@@ -39871,7 +39871,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Sun 3:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "47-8": {
 "this": {
@@ -39918,7 +39918,7 @@
 "g": 48.0,
 "days": "Tue 29:open|Sun 3:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "47-9": {
 "this": {
@@ -39965,7 +39965,7 @@
 "g": 47.0,
 "days": "Tue 29:full|Sun 3:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "47-10": {
 "this": {
@@ -40012,7 +40012,7 @@
 "g": 48.0,
 "days": "Tue 29:full|Sun 3:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "47-11": {
 "this": {
@@ -40106,7 +40106,7 @@
 "g": 48.0,
 "days": "Tue 29:open|Sun 3:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "47-13": {
 "this": {
@@ -40388,7 +40388,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:full|Fri 1:full|Sun 3:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "48-2": {
 "this": {
@@ -40435,7 +40435,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "48-3": {
 "this": {
@@ -40482,7 +40482,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "48-4": {
 "this": {
@@ -40529,7 +40529,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "48-5": {
 "this": {
@@ -40576,7 +40576,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "48-6": {
 "this": {
@@ -40623,7 +40623,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "48-7": {
 "this": {
@@ -40670,7 +40670,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "48-8": {
 "this": {
@@ -40717,7 +40717,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "48-9": {
 "this": {
@@ -40764,7 +40764,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "48-10": {
 "this": {
@@ -40811,7 +40811,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "48-11": {
 "this": {
@@ -40905,7 +40905,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "48-13": {
 "this": {
@@ -41187,7 +41187,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:full|Fri 1:full|Sat 2:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "49-2": {
 "this": {
@@ -41234,7 +41234,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "49-3": {
 "this": {
@@ -41281,7 +41281,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "49-4": {
 "this": {
@@ -41328,7 +41328,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "49-5": {
 "this": {
@@ -41375,7 +41375,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "49-6": {
 "this": {
@@ -41422,7 +41422,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "49-7": {
 "this": {
@@ -41469,7 +41469,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "49-8": {
 "this": {
@@ -41516,7 +41516,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "49-9": {
 "this": {
@@ -41563,7 +41563,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "49-10": {
 "this": {
@@ -41610,7 +41610,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "49-11": {
 "this": {
@@ -41704,7 +41704,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "49-13": {
 "this": {
@@ -41986,7 +41986,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Wed 30:full|Sat 2:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "50-2": {
 "this": {
@@ -42033,7 +42033,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "50-3": {
 "this": {
@@ -42080,7 +42080,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "50-4": {
 "this": {
@@ -42127,7 +42127,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "50-5": {
 "this": {
@@ -42174,7 +42174,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "50-6": {
 "this": {
@@ -42221,7 +42221,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Wed 30:open|Sat 2:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "50-7": {
 "this": {
@@ -42268,7 +42268,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "50-8": {
 "this": {
@@ -42315,7 +42315,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "50-9": {
 "this": {
@@ -42362,7 +42362,7 @@
 "g": 48.0,
 "days": "Tue 29:full|Wed 30:open|Sat 2:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "50-10": {
 "this": {
@@ -42409,7 +42409,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Wed 30:open|Sat 2:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "50-11": {
 "this": {
@@ -42503,7 +42503,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "50-13": {
 "this": {
@@ -42785,7 +42785,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Wed 30:full|Sat 2:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "51-2": {
 "this": {
@@ -42832,7 +42832,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "51-3": {
 "this": {
@@ -42879,7 +42879,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "51-4": {
 "this": {
@@ -42926,7 +42926,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "51-5": {
 "this": {
@@ -42973,7 +42973,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "51-6": {
 "this": {
@@ -43020,7 +43020,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Wed 30:open|Sat 2:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "51-7": {
 "this": {
@@ -43067,7 +43067,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "51-8": {
 "this": {
@@ -43114,7 +43114,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "51-9": {
 "this": {
@@ -43161,7 +43161,7 @@
 "g": 48.0,
 "days": "Tue 29:full|Wed 30:open|Sat 2:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "51-10": {
 "this": {
@@ -43208,7 +43208,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Wed 30:open|Sat 2:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "51-11": {
 "this": {
@@ -43302,7 +43302,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "51-13": {
 "this": {
@@ -43584,7 +43584,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Wed 30:full|Fri 1:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "52-2": {
 "this": {
@@ -43631,7 +43631,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Fri 1:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "52-3": {
 "this": {
@@ -43678,7 +43678,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Fri 1:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "52-4": {
 "this": {
@@ -43725,7 +43725,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Fri 1:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "52-5": {
 "this": {
@@ -43772,7 +43772,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Wed 30:open|Fri 1:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "52-6": {
 "this": {
@@ -43819,7 +43819,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Wed 30:open|Fri 1:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "52-7": {
 "this": {
@@ -43866,7 +43866,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Fri 1:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "52-8": {
 "this": {
@@ -43913,7 +43913,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Wed 30:open|Fri 1:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "52-9": {
 "this": {
@@ -43960,7 +43960,7 @@
 "g": 48.0,
 "days": "Tue 29:full|Wed 30:open|Fri 1:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "52-10": {
 "this": {
@@ -44007,7 +44007,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Wed 30:open|Fri 1:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "52-11": {
 "this": {
@@ -44101,7 +44101,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Wed 30:open|Fri 1:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "52-13": {
 "this": {
@@ -44383,7 +44383,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Fri 1:full|Sat 2:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "53-2": {
 "this": {
@@ -44430,7 +44430,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Fri 1:open|Sat 2:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "53-3": {
 "this": {
@@ -44477,7 +44477,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Fri 1:open|Sat 2:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "53-4": {
 "this": {
@@ -44524,7 +44524,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Fri 1:open|Sat 2:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "53-5": {
 "this": {
@@ -44571,7 +44571,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Fri 1:open|Sat 2:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "53-6": {
 "this": {
@@ -44618,7 +44618,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Fri 1:open|Sat 2:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "53-7": {
 "this": {
@@ -44665,7 +44665,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Fri 1:open|Sat 2:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "53-8": {
 "this": {
@@ -44712,7 +44712,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Fri 1:open|Sat 2:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "53-9": {
 "this": {
@@ -44759,7 +44759,7 @@
 "g": 48.0,
 "days": "Tue 29:full|Fri 1:open|Sat 2:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "53-10": {
 "this": {
@@ -44806,7 +44806,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Fri 1:open|Sat 2:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "53-11": {
 "this": {
@@ -44900,7 +44900,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Fri 1:open|Sat 2:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "53-13": {
 "this": {
@@ -45182,7 +45182,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:full|Fri 1:full|Sun 3:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "54-2": {
 "this": {
@@ -45229,7 +45229,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "54-3": {
 "this": {
@@ -45276,7 +45276,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "54-4": {
 "this": {
@@ -45323,7 +45323,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "54-5": {
 "this": {
@@ -45370,7 +45370,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "54-6": {
 "this": {
@@ -45417,7 +45417,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "54-7": {
 "this": {
@@ -45464,7 +45464,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "54-8": {
 "this": {
@@ -45511,7 +45511,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "54-9": {
 "this": {
@@ -45558,7 +45558,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "54-10": {
 "this": {
@@ -45605,7 +45605,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "54-11": {
 "this": {
@@ -45699,7 +45699,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "54-13": {
 "this": {
@@ -45981,7 +45981,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:full|Sat 2:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "55-2": {
 "this": {
@@ -46028,7 +46028,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "55-3": {
 "this": {
@@ -46075,7 +46075,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "55-4": {
 "this": {
@@ -46122,7 +46122,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "55-5": {
 "this": {
@@ -46169,7 +46169,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "55-6": {
 "this": {
@@ -46216,7 +46216,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Thu 31:open|Sat 2:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "55-7": {
 "this": {
@@ -46263,7 +46263,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "55-8": {
 "this": {
@@ -46310,7 +46310,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "55-9": {
 "this": {
@@ -46357,7 +46357,7 @@
 "g": 48.0,
 "days": "Tue 29:full|Thu 31:open|Sat 2:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "55-10": {
 "this": {
@@ -46404,7 +46404,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Thu 31:open|Sat 2:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "55-11": {
 "this": {
@@ -46498,7 +46498,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "55-13": {
 "this": {
@@ -46780,7 +46780,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Sat 2:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "56-2": {
 "this": {
@@ -46827,7 +46827,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Sat 2:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "56-3": {
 "this": {
@@ -46874,7 +46874,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Sat 2:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "56-4": {
 "this": {
@@ -46921,7 +46921,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Sat 2:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "56-5": {
 "this": {
@@ -46968,7 +46968,7 @@
 "g": 48.0,
 "days": "Tue 29:open|Sat 2:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "56-6": {
 "this": {
@@ -47015,7 +47015,7 @@
 "g": 48.0,
 "days": "Tue 29:full|Sat 2:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "56-7": {
 "this": {
@@ -47062,7 +47062,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Sat 2:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "56-8": {
 "this": {
@@ -47109,7 +47109,7 @@
 "g": 48.0,
 "days": "Tue 29:open|Sat 2:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "56-9": {
 "this": {
@@ -47156,7 +47156,7 @@
 "g": 47.0,
 "days": "Tue 29:full|Sat 2:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "56-10": {
 "this": {
@@ -47203,7 +47203,7 @@
 "g": 48.0,
 "days": "Tue 29:full|Sat 2:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "56-11": {
 "this": {
@@ -47297,7 +47297,7 @@
 "g": 48.0,
 "days": "Tue 29:open|Sat 2:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "56-13": {
 "this": {
@@ -47579,7 +47579,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:full|Sat 2:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "57-2": {
 "this": {
@@ -47626,7 +47626,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Sat 2:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "57-3": {
 "this": {
@@ -47673,7 +47673,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Sat 2:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "57-4": {
 "this": {
@@ -47720,7 +47720,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Sat 2:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "57-5": {
 "this": {
@@ -47767,7 +47767,7 @@
 "g": 49.0,
 "days": "Mon 28:open|Wed 30:open|Sat 2:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "57-6": {
 "this": {
@@ -47814,7 +47814,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Sat 2:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "57-7": {
 "this": {
@@ -47861,7 +47861,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Sat 2:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "57-8": {
 "this": {
@@ -47908,7 +47908,7 @@
 "g": 49.0,
 "days": "Mon 28:open|Wed 30:open|Sat 2:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "57-9": {
 "this": {
@@ -47955,7 +47955,7 @@
 "g": 49.0,
 "days": "Mon 28:open|Wed 30:open|Sat 2:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "57-10": {
 "this": {
@@ -48002,7 +48002,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Sat 2:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "57-11": {
 "this": {
@@ -48096,7 +48096,7 @@
 "g": 49.0,
 "days": "Mon 28:open|Wed 30:open|Sat 2:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "57-13": {
 "this": {
@@ -48378,7 +48378,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:full|Sat 2:full|Sun 3:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "58-2": {
 "this": {
@@ -48425,7 +48425,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "58-3": {
 "this": {
@@ -48472,7 +48472,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "58-4": {
 "this": {
@@ -48519,7 +48519,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "58-5": {
 "this": {
@@ -48566,7 +48566,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "58-6": {
 "this": {
@@ -48613,7 +48613,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "58-7": {
 "this": {
@@ -48660,7 +48660,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "58-8": {
 "this": {
@@ -48707,7 +48707,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "58-9": {
 "this": {
@@ -48754,7 +48754,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "58-10": {
 "this": {
@@ -48801,7 +48801,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "58-11": {
 "this": {
@@ -48895,7 +48895,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "58-13": {
 "this": {
@@ -49177,7 +49177,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:full|Sat 2:full|Sun 3:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "59-2": {
 "this": {
@@ -49224,7 +49224,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "59-3": {
 "this": {
@@ -49271,7 +49271,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "59-4": {
 "this": {
@@ -49318,7 +49318,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "59-5": {
 "this": {
@@ -49365,7 +49365,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "59-6": {
 "this": {
@@ -49412,7 +49412,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "59-7": {
 "this": {
@@ -49459,7 +49459,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "59-8": {
 "this": {
@@ -49506,7 +49506,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "59-9": {
 "this": {
@@ -49553,7 +49553,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "59-10": {
 "this": {
@@ -49600,7 +49600,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "59-11": {
 "this": {
@@ -49694,7 +49694,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "59-13": {
 "this": {
@@ -49976,7 +49976,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Sun 3:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "60-2": {
 "this": {
@@ -50023,7 +50023,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Sun 3:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "60-3": {
 "this": {
@@ -50070,7 +50070,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Sun 3:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "60-4": {
 "this": {
@@ -50117,7 +50117,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Sun 3:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "60-5": {
 "this": {
@@ -50164,7 +50164,7 @@
 "g": 48.0,
 "days": "Tue 29:open|Sun 3:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "60-6": {
 "this": {
@@ -50211,7 +50211,7 @@
 "g": 48.0,
 "days": "Tue 29:full|Sun 3:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "60-7": {
 "this": {
@@ -50258,7 +50258,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Sun 3:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "60-8": {
 "this": {
@@ -50305,7 +50305,7 @@
 "g": 48.0,
 "days": "Tue 29:open|Sun 3:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "60-9": {
 "this": {
@@ -50352,7 +50352,7 @@
 "g": 47.0,
 "days": "Tue 29:full|Sun 3:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "60-10": {
 "this": {
@@ -50399,7 +50399,7 @@
 "g": 48.0,
 "days": "Tue 29:full|Sun 3:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "60-11": {
 "this": {
@@ -50493,7 +50493,7 @@
 "g": 48.0,
 "days": "Tue 29:open|Sun 3:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "60-13": {
 "this": {
@@ -50775,7 +50775,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:full|Sat 2:full|Sun 3:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "61-2": {
 "this": {
@@ -50822,7 +50822,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "61-3": {
 "this": {
@@ -50869,7 +50869,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "61-4": {
 "this": {
@@ -50916,7 +50916,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "61-5": {
 "this": {
@@ -50963,7 +50963,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "61-6": {
 "this": {
@@ -51010,7 +51010,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "61-7": {
 "this": {
@@ -51057,7 +51057,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "61-8": {
 "this": {
@@ -51104,7 +51104,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "61-9": {
 "this": {
@@ -51151,7 +51151,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "61-10": {
 "this": {
@@ -51198,7 +51198,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "61-11": {
 "this": {
@@ -51292,7 +51292,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "61-13": {
 "this": {
@@ -51574,7 +51574,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:full|Sat 2:full|Sun 3:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "62-2": {
 "this": {
@@ -51621,7 +51621,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "62-3": {
 "this": {
@@ -51668,7 +51668,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "62-4": {
 "this": {
@@ -51715,7 +51715,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "62-5": {
 "this": {
@@ -51762,7 +51762,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "62-6": {
 "this": {
@@ -51809,7 +51809,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "62-7": {
 "this": {
@@ -51856,7 +51856,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "62-8": {
 "this": {
@@ -51903,7 +51903,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "62-9": {
 "this": {
@@ -51950,7 +51950,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "62-10": {
 "this": {
@@ -51997,7 +51997,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "62-11": {
 "this": {
@@ -52091,7 +52091,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "62-13": {
 "this": {
@@ -52373,7 +52373,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Sat 2:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "63-2": {
 "this": {
@@ -52420,7 +52420,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Sat 2:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "63-3": {
 "this": {
@@ -52467,7 +52467,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Sat 2:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "63-4": {
 "this": {
@@ -52514,7 +52514,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Sat 2:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "63-5": {
 "this": {
@@ -52561,7 +52561,7 @@
 "g": 48.0,
 "days": "Tue 29:open|Sat 2:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "63-6": {
 "this": {
@@ -52608,7 +52608,7 @@
 "g": 48.0,
 "days": "Tue 29:full|Sat 2:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "63-7": {
 "this": {
@@ -52655,7 +52655,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Sat 2:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "63-8": {
 "this": {
@@ -52702,7 +52702,7 @@
 "g": 48.0,
 "days": "Tue 29:open|Sat 2:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "63-9": {
 "this": {
@@ -52749,7 +52749,7 @@
 "g": 47.0,
 "days": "Tue 29:full|Sat 2:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "63-10": {
 "this": {
@@ -52796,7 +52796,7 @@
 "g": 48.0,
 "days": "Tue 29:full|Sat 2:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "63-11": {
 "this": {
@@ -52890,7 +52890,7 @@
 "g": 48.0,
 "days": "Tue 29:open|Sat 2:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "63-13": {
 "this": {
@@ -53172,7 +53172,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Wed 30:full|Sat 2:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "64-2": {
 "this": {
@@ -53219,7 +53219,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "64-3": {
 "this": {
@@ -53266,7 +53266,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "64-4": {
 "this": {
@@ -53313,7 +53313,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "64-5": {
 "this": {
@@ -53360,7 +53360,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "64-6": {
 "this": {
@@ -53407,7 +53407,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Wed 30:open|Sat 2:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "64-7": {
 "this": {
@@ -53454,7 +53454,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "64-8": {
 "this": {
@@ -53501,7 +53501,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "64-9": {
 "this": {
@@ -53548,7 +53548,7 @@
 "g": 48.0,
 "days": "Tue 29:full|Wed 30:open|Sat 2:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "64-10": {
 "this": {
@@ -53595,7 +53595,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Wed 30:open|Sat 2:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "64-11": {
 "this": {
@@ -53689,7 +53689,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Wed 30:open|Sat 2:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "64-13": {
 "this": {
@@ -53971,7 +53971,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:full|Fri 1:full|Sun 3:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "65-2": {
 "this": {
@@ -54018,7 +54018,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "65-3": {
 "this": {
@@ -54065,7 +54065,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "65-4": {
 "this": {
@@ -54112,7 +54112,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "65-5": {
 "this": {
@@ -54159,7 +54159,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "65-6": {
 "this": {
@@ -54206,7 +54206,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "65-7": {
 "this": {
@@ -54253,7 +54253,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "65-8": {
 "this": {
@@ -54300,7 +54300,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "65-9": {
 "this": {
@@ -54347,7 +54347,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "65-10": {
 "this": {
@@ -54394,7 +54394,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "65-11": {
 "this": {
@@ -54488,7 +54488,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "65-13": {
 "this": {
@@ -54770,7 +54770,7 @@
 "g": 50.0,
 "days": "Wed 30:full|Thu 31:full|Sat 2:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "66-2": {
 "this": {
@@ -54817,7 +54817,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "66-3": {
 "this": {
@@ -54864,7 +54864,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "66-4": {
 "this": {
@@ -54911,7 +54911,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "66-5": {
 "this": {
@@ -54958,7 +54958,7 @@
 "g": 49.0,
 "days": "Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "66-6": {
 "this": {
@@ -55005,7 +55005,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "66-7": {
 "this": {
@@ -55052,7 +55052,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "66-8": {
 "this": {
@@ -55099,7 +55099,7 @@
 "g": 49.0,
 "days": "Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "66-9": {
 "this": {
@@ -55146,7 +55146,7 @@
 "g": 49.0,
 "days": "Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "66-10": {
 "this": {
@@ -55193,7 +55193,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "66-11": {
 "this": {
@@ -55287,7 +55287,7 @@
 "g": 49.0,
 "days": "Wed 30:open|Thu 31:open|Sat 2:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "66-13": {
 "this": {
@@ -55569,7 +55569,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Fri 1:full|Sat 2:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "67-2": {
 "this": {
@@ -55616,7 +55616,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Fri 1:open|Sat 2:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "67-3": {
 "this": {
@@ -55663,7 +55663,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Fri 1:open|Sat 2:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "67-4": {
 "this": {
@@ -55710,7 +55710,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Fri 1:open|Sat 2:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "67-5": {
 "this": {
@@ -55757,7 +55757,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Fri 1:open|Sat 2:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "67-6": {
 "this": {
@@ -55804,7 +55804,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Fri 1:open|Sat 2:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "67-7": {
 "this": {
@@ -55851,7 +55851,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Fri 1:open|Sat 2:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "67-8": {
 "this": {
@@ -55898,7 +55898,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Fri 1:open|Sat 2:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "67-9": {
 "this": {
@@ -55945,7 +55945,7 @@
 "g": 48.0,
 "days": "Tue 29:full|Fri 1:open|Sat 2:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "67-10": {
 "this": {
@@ -55992,7 +55992,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Fri 1:open|Sat 2:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "67-11": {
 "this": {
@@ -56086,7 +56086,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Fri 1:open|Sat 2:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "67-13": {
 "this": {
@@ -56368,7 +56368,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:full|Sat 2:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "68-2": {
 "this": {
@@ -56415,7 +56415,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "68-3": {
 "this": {
@@ -56462,7 +56462,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "68-4": {
 "this": {
@@ -56509,7 +56509,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "68-5": {
 "this": {
@@ -56556,7 +56556,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "68-6": {
 "this": {
@@ -56603,7 +56603,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Thu 31:open|Sat 2:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "68-7": {
 "this": {
@@ -56650,7 +56650,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "68-8": {
 "this": {
@@ -56697,7 +56697,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "68-9": {
 "this": {
@@ -56744,7 +56744,7 @@
 "g": 48.0,
 "days": "Tue 29:full|Thu 31:open|Sat 2:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "68-10": {
 "this": {
@@ -56791,7 +56791,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Thu 31:open|Sat 2:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "68-11": {
 "this": {
@@ -56885,7 +56885,7 @@
 "g": 49.0,
 "days": "Tue 29:open|Thu 31:open|Sat 2:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "68-13": {
 "this": {
@@ -57167,7 +57167,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:full|Fri 1:full|Sun 3:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "69-2": {
 "this": {
@@ -57214,7 +57214,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "69-3": {
 "this": {
@@ -57261,7 +57261,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "69-4": {
 "this": {
@@ -57308,7 +57308,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "69-5": {
 "this": {
@@ -57355,7 +57355,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "69-6": {
 "this": {
@@ -57402,7 +57402,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "69-7": {
 "this": {
@@ -57449,7 +57449,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "69-8": {
 "this": {
@@ -57496,7 +57496,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "69-9": {
 "this": {
@@ -57543,7 +57543,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "69-10": {
 "this": {
@@ -57590,7 +57590,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "69-11": {
 "this": {
@@ -57684,7 +57684,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "69-13": {
 "this": {
@@ -57966,7 +57966,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:full|Fri 1:full|Sun 3:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "70-2": {
 "this": {
@@ -58013,7 +58013,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "70-3": {
 "this": {
@@ -58060,7 +58060,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "70-4": {
 "this": {
@@ -58107,7 +58107,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "70-5": {
 "this": {
@@ -58154,7 +58154,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "70-6": {
 "this": {
@@ -58201,7 +58201,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "70-7": {
 "this": {
@@ -58248,7 +58248,7 @@
 "g": 51.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "70-8": {
 "this": {
@@ -58295,7 +58295,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "70-9": {
 "this": {
@@ -58342,7 +58342,7 @@
 "g": 49.0,
 "days": "Tue 29:full|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "70-10": {
 "this": {
@@ -58389,7 +58389,7 @@
 "g": 50.0,
 "days": "Tue 29:full|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "70-11": {
 "this": {
@@ -58483,7 +58483,7 @@
 "g": 50.0,
 "days": "Tue 29:open|Thu 31:open|Fri 1:open|Sun 3:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "70-13": {
 "this": {
@@ -58765,7 +58765,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:full|Fri 1:full|Sat 2:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "71-2": {
 "this": {
@@ -58812,7 +58812,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "71-3": {
 "this": {
@@ -58859,7 +58859,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "71-4": {
 "this": {
@@ -58906,7 +58906,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "71-5": {
 "this": {
@@ -58953,7 +58953,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "71-6": {
 "this": {
@@ -59000,7 +59000,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "71-7": {
 "this": {
@@ -59047,7 +59047,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "71-8": {
 "this": {
@@ -59094,7 +59094,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "71-9": {
 "this": {
@@ -59141,7 +59141,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "71-10": {
 "this": {
@@ -59188,7 +59188,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "71-11": {
 "this": {
@@ -59282,7 +59282,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Wed 30:open|Fri 1:open|Sat 2:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "71-13": {
 "this": {
@@ -59564,7 +59564,7 @@
 "g": 50.0,
 "days": "Wed 30:full|Fri 1:full|Sun 3:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "72-2": {
 "this": {
@@ -59611,7 +59611,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "72-3": {
 "this": {
@@ -59658,7 +59658,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "72-4": {
 "this": {
@@ -59705,7 +59705,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "72-5": {
 "this": {
@@ -59752,7 +59752,7 @@
 "g": 49.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "72-6": {
 "this": {
@@ -59799,7 +59799,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "72-7": {
 "this": {
@@ -59846,7 +59846,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "72-8": {
 "this": {
@@ -59893,7 +59893,7 @@
 "g": 49.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "72-9": {
 "this": {
@@ -59940,7 +59940,7 @@
 "g": 49.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "72-10": {
 "this": {
@@ -59987,7 +59987,7 @@
 "g": 50.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "72-11": {
 "this": {
@@ -60081,7 +60081,7 @@
 "g": 49.0,
 "days": "Wed 30:open|Fri 1:open|Sun 3:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "72-13": {
 "this": {
@@ -60363,7 +60363,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:full|Sat 2:full|Sun 3:full"
 },
-"later": -1.2
+"later": -1.24
 },
 "73-2": {
 "this": {
@@ -60410,7 +60410,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -10.22
+"later": -10.21
 },
 "73-3": {
 "this": {
@@ -60457,7 +60457,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.69
+"later": -2.74
 },
 "73-4": {
 "this": {
@@ -60504,7 +60504,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -4.36
+"later": -4.33
 },
 "73-5": {
 "this": {
@@ -60551,7 +60551,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -5.28
+"later": -5.35
 },
 "73-6": {
 "this": {
@@ -60598,7 +60598,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.41
+"later": -2.46
 },
 "73-7": {
 "this": {
@@ -60645,7 +60645,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -1.86
+"later": -1.94
 },
 "73-8": {
 "this": {
@@ -60692,7 +60692,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -2.55
+"later": -2.53
 },
 "73-9": {
 "this": {
@@ -60739,7 +60739,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -3.3
+"later": -3.35
 },
 "73-10": {
 "this": {
@@ -60786,7 +60786,7 @@
 "g": 51.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -0.27
+"later": -0.31
 },
 "73-11": {
 "this": {
@@ -60880,7 +60880,7 @@
 "g": 50.0,
 "days": "Mon 28:open|Thu 31:open|Sat 2:open|Sun 3:open"
 },
-"later": -1.97
+"later": -2.04
 },
 "73-13": {
 "this": {

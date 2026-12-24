@@ -6,9 +6,9 @@
 "label": "Tue Dec 29",
 "healthy": 16,
 "size": 15,
-"drop": "Jonathan Kuminga",
+"drop": "Charles Bassey",
 "cost": 0.0,
-"alt": "Bones Hyland",
+"alt": "Tristan da Silva",
 "alt_cost": 0.0
 }
 ],
@@ -84,8 +84,8 @@
 "add_status": "Free agent, plays from Thu Dec 24",
 "exp_gain": 0.01,
 "next_gain": -0.02,
-"later_gain": 1.82,
-"total_gain": 1.81,
+"later_gain": 1.9,
+"total_gain": 1.88,
 "games_gain": 0.0,
 "helps": "Small boost to many categories",
 "team": "ORL",
@@ -94,37 +94,37 @@
 {
 "plan": "Plan A: only drops untagged players",
 "step": 2,
-"add": "Jonathan Kuminga",
+"add": "Tristan da Silva",
 "drop": "Duncan Robinson",
 "add_status": "Free agent, plays from Thu Dec 24",
-"exp_gain": 0.39,
-"next_gain": 0.23,
-"later_gain": 0.0,
-"total_gain": 0.62,
-"games_gain": 1.0,
-"helps": "MIN +11%, FGM +7%, PTS +5%, REB +15%, AST +4%, STL +5%, BLK +6%",
-"team": "MIN",
+"exp_gain": 0.03,
+"next_gain": -0.06,
+"later_gain": 0.62,
+"total_gain": 0.58,
+"games_gain": 0.0,
+"helps": "REB +6%",
+"team": "ORL",
 "pos": "SF/PF"
 },
 {
 "plan": "Plan A: only drops untagged players",
 "step": 3,
-"add": "Bones Hyland",
+"add": "Charles Bassey",
 "drop": "Jared McCain",
 "add_status": "Free agent, plays from Thu Dec 24",
-"exp_gain": -0.02,
-"next_gain": 0.29,
+"exp_gain": -0.01,
+"next_gain": 0.25,
 "later_gain": 0.0,
-"total_gain": 0.28,
-"games_gain": 1.0,
-"helps": "AST +4%",
-"team": "MIN",
-"pos": "PG/SG"
+"total_gain": 0.24,
+"games_gain": 0.0,
+"helps": "FG% +7%, REB +11%, BLK +6%, DD +6%",
+"team": "GSW",
+"pos": "C"
 }
 ],
 "adds_left": 12,
 "later_weeks": 9,
-"season_exp": 8.2,
+"season_exp": 8.1,
 "league": [
 {
 "team": "LaOne Seed",
@@ -133,7 +133,7 @@
 },
 {
 "team": "The Truth.",
-"exp": 8.2,
+"exp": 8.1,
 "me": true
 },
 {
@@ -170,7 +170,7 @@
 "cats": [
 {
 "cat": "MIN",
-"p": 57
+"p": 56
 },
 {
 "cat": "FGM",
@@ -178,11 +178,11 @@
 },
 {
 "cat": "FG%",
-"p": 32
+"p": 33
 },
 {
 "cat": "FTM",
-"p": 77
+"p": 76
 },
 {
 "cat": "FT%",
@@ -194,7 +194,7 @@
 },
 {
 "cat": "3P%",
-"p": 52
+"p": 53
 },
 {
 "cat": "PTS",
