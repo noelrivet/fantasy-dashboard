@@ -12,7 +12,7 @@
   "2027-04-01",
   "2027-04-03"
  ],
- "generated": "2026-12-24T05:09",
+ "generated": "2026-12-24T06:03",
  "deadline": "2027-03-04",
  "weeks": [
   {
@@ -300,7 +300,7 @@
    "start": 10,
    "empty": 0,
    "sit": [
-    "Matas Buzelis"
+    "De'Andre Hunter"
    ]
   },
   {
@@ -360,8 +360,8 @@
    "start": 10,
    "empty": 0,
    "sit": [
-    "AJ Dybantsa",
-    "Matas Buzelis"
+    "Matas Buzelis",
+    "De'Andre Hunter"
    ]
   },
   {
@@ -553,8 +553,8 @@
    "start": 10,
    "empty": 0,
    "sit": [
-    "AJ Dybantsa",
-    "Matas Buzelis"
+    "Matas Buzelis",
+    "De'Andre Hunter"
    ]
   },
   {
@@ -613,9 +613,9 @@
    "empty": 0,
    "sit": [
     "Duncan Robinson",
-    "De'Andre Hunter",
     "AJ Dybantsa",
-    "Matas Buzelis"
+    "Matas Buzelis",
+    "De'Andre Hunter"
    ]
   },
   {
@@ -672,8 +672,8 @@
    "empty": 0,
    "sit": [
     "Duncan Robinson",
-    "De'Andre Hunter",
-    "Matas Buzelis"
+    "Matas Buzelis",
+    "De'Andre Hunter"
    ]
   }
  ],
@@ -682,7 +682,7 @@
    "name": "Cooper Flagg",
    "team": "DAL",
    "pos": "SG/SF/PF",
-   "z": 16.15,
+   "z": 16.84,
    "tag": "core",
    "cells": [
     "S",
@@ -747,7 +747,7 @@
    "name": "Anthony Edwards",
    "team": "MIN",
    "pos": "PG/SG",
-   "z": 11.74,
+   "z": 11.78,
    "tag": "core",
    "cells": [
     "",
@@ -812,7 +812,7 @@
    "name": "Bam Adebayo",
    "team": "MIA",
    "pos": "PF/C",
-   "z": 5.87,
+   "z": 5.93,
    "tag": "core",
    "cells": [
     "",
@@ -877,7 +877,7 @@
    "name": "Desmond Bane",
    "team": "ORL",
    "pos": "SG/SF",
-   "z": 4.82,
+   "z": 4.81,
    "tag": "core",
    "cells": [
     "S",
@@ -942,7 +942,7 @@
    "name": "Joel Embiid",
    "team": "PHI",
    "pos": "C",
-   "z": 4.5,
+   "z": 4.56,
    "tag": "core",
    "cells": [
     "S",
@@ -1007,7 +1007,7 @@
    "name": "Ausar Thompson",
    "team": "DET",
    "pos": "SG/SF/PF",
-   "z": 2.95,
+   "z": 3.01,
    "tag": "core",
    "cells": [
     "",
@@ -1072,7 +1072,7 @@
    "name": "Immanuel Quickley",
    "team": "TOR",
    "pos": "PG/SG",
-   "z": 1.6,
+   "z": 1.63,
    "tag": "hold",
    "cells": [
     "S",
@@ -1137,7 +1137,7 @@
    "name": "Trey Murphy III",
    "team": "BKN",
    "pos": "SG/SF",
-   "z": 1.48,
+   "z": 1.49,
    "tag": "hold",
    "cells": [
     "S",
@@ -1202,7 +1202,7 @@
    "name": "Domantas Sabonis",
    "team": "SAC",
    "pos": "PF/C",
-   "z": 1.31,
+   "z": 1.34,
    "tag": "hold",
    "cells": [
     "",
@@ -1332,7 +1332,7 @@
    "name": "Naz Reid",
    "team": "CHA",
    "pos": "PF/C",
-   "z": -1.46,
+   "z": -1.44,
    "tag": "trade",
    "cells": [
     "",
@@ -1397,7 +1397,7 @@
    "name": "Duncan Robinson",
    "team": "DET",
    "pos": "SG/SF",
-   "z": -1.69,
+   "z": -1.7,
    "tag": "",
    "cells": [
     "",
@@ -1459,75 +1459,10 @@
    "hs": "https://a.espncdn.com/i/headshots/nba/players/full/3157465.png"
   },
   {
-   "name": "De'Andre Hunter",
-   "team": "SAC",
-   "pos": "SF/PF",
-   "z": -2.01,
-   "tag": "",
-   "cells": [
-    "",
-    "S",
-    "S",
-    "",
-    "S",
-    "",
-    "S",
-    "S",
-    "",
-    "S",
-    "",
-    "",
-    "S",
-    "",
-    "S",
-    "",
-    "S",
-    "",
-    "B",
-    "",
-    "B"
-   ],
-   "opp": [
-    "",
-    "@ BOS",
-    "@ NYK",
-    "",
-    "@ TOR",
-    "",
-    "@ BKN",
-    "@ CHI",
-    "",
-    "vs ATL",
-    "",
-    "",
-    "vs TOR",
-    "",
-    "vs DEN",
-    "",
-    "@ MIN",
-    "",
-    "@ DAL",
-    "",
-    "vs GSW"
-   ],
-   "wk": [
-    4,
-    3,
-    4
-   ],
-   "starts": [
-    4,
-    3,
-    2
-   ],
-   "b2b": 2,
-   "hs": "https://a.espncdn.com/i/headshots/nba/players/full/4065732.png"
-  },
-  {
    "name": "AJ Dybantsa",
    "team": "WAS",
    "pos": "SF",
-   "z": -2.25,
+   "z": -2.22,
    "tag": "trade",
    "cells": [
     "",
@@ -1539,14 +1474,14 @@
     "",
     "S",
     "",
-    "B",
+    "S",
     "",
     "",
     "S",
     "S",
     "",
     "",
-    "B",
+    "S",
     "",
     "B",
     "S",
@@ -1582,8 +1517,8 @@
    ],
    "starts": [
     3,
-    3,
-    1
+    4,
+    2
    ],
    "b2b": 2,
    "hs": "img/10599.webp"
@@ -1592,7 +1527,7 @@
    "name": "Matas Buzelis",
    "team": "CHI",
    "pos": "SF/PF",
-   "z": -2.67,
+   "z": -2.68,
    "tag": "trade",
    "cells": [
     "S",
@@ -1602,7 +1537,7 @@
     "",
     "S",
     "",
-    "B",
+    "S",
     "",
     "B",
     "S",
@@ -1647,11 +1582,76 @@
    ],
    "starts": [
     3,
-    2,
+    3,
     1
    ],
    "b2b": 1,
    "hs": "img/10265.webp"
+  },
+  {
+   "name": "De'Andre Hunter",
+   "team": "SAC",
+   "pos": "SF/PF",
+   "z": -3.0,
+   "tag": "",
+   "cells": [
+    "",
+    "S",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "B",
+    "",
+    "B",
+    "",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "B",
+    "",
+    "B",
+    "",
+    "B"
+   ],
+   "opp": [
+    "",
+    "@ BOS",
+    "@ NYK",
+    "",
+    "@ TOR",
+    "",
+    "@ BKN",
+    "@ CHI",
+    "",
+    "vs ATL",
+    "",
+    "",
+    "vs TOR",
+    "",
+    "vs DEN",
+    "",
+    "@ MIN",
+    "",
+    "@ DAL",
+    "",
+    "vs GSW"
+   ],
+   "wk": [
+    4,
+    3,
+    4
+   ],
+   "starts": [
+    4,
+    1,
+    1
+   ],
+   "b2b": 2,
+   "hs": "https://a.espncdn.com/i/headshots/nba/players/full/4065732.png"
   }
  ],
  "league": [
@@ -1713,6 +1713,25 @@
    ]
   },
   {
+   "team": "Kobe wagyu w/ side of curry",
+   "me": false,
+   "weeks": [
+    49,
+    55,
+    48
+   ],
+   "games": [
+    49,
+    55,
+    56
+   ],
+   "rank": [
+    6,
+    1,
+    6
+   ]
+  },
+  {
    "team": "The Truth.",
    "me": true,
    "weeks": [
@@ -1728,25 +1747,6 @@
    "rank": [
     4,
     5,
-    6
-   ]
-  },
-  {
-   "team": "Kobe wagyu w/ side of curry",
-   "me": false,
-   "weeks": [
-    49,
-    55,
-    47
-   ],
-   "games": [
-    49,
-    55,
-    55
-   ],
-   "rank": [
-    6,
-    1,
     7
    ]
   },
@@ -1770,6 +1770,25 @@
    ]
   },
   {
+   "team": "Growling Carpetbaggers",
+   "me": false,
+   "weeks": [
+    47,
+    49,
+    53
+   ],
+   "games": [
+    49,
+    51,
+    59
+   ],
+   "rank": [
+    8,
+    8,
+    2
+   ]
+  },
+  {
    "team": "LaOne Seed",
    "me": false,
    "weeks": [
@@ -1786,25 +1805,6 @@
     7,
     6,
     5
-   ]
-  },
-  {
-   "team": "Growling Carpetbaggers",
-   "me": false,
-   "weeks": [
-    48,
-    48,
-    51
-   ],
-   "games": [
-    50,
-    50,
-    59
-   ],
-   "rank": [
-    8,
-    8,
-    2
    ]
   }
  ],
@@ -2094,17 +2094,17 @@
     1,
     2
    ],
-   "gain": 16.1,
+   "gain": 15.4,
    "tq": "OKC",
    "posq": "C",
-   "zq": -1.4,
+   "zq": -1.39,
    "wq": [
     3,
     4,
     3
    ],
    "zg": [
-    -2.25
+    -2.22
    ],
    "tg": [
     "WAS"
@@ -2139,7 +2139,7 @@
     0,
     2
    ],
-   "gain": 4.8,
+   "gain": 4.7,
    "tq": "ORL",
    "posq": "PG/SG",
    "zq": -2.91,
@@ -2149,7 +2149,7 @@
     3
    ],
    "zg": [
-    -2.67
+    -2.68
    ],
    "tg": [
     "CHI"
@@ -2193,15 +2193,15 @@
    "gain": 21.6,
    "tq": "ORL",
    "posq": "SF/PF",
-   "zq": 2.93,
+   "zq": 2.95,
    "wq": [
     4,
     4,
     3
    ],
    "zg": [
-    1.48,
-    -2.67
+    1.49,
+    -2.68
    ],
    "tg": [
     "BKN",
@@ -2229,55 +2229,55 @@
   {
    "kind": "2for1",
    "give": [
-    "Norman Powell",
+    "Naz Reid",
     "AJ Dybantsa"
    ],
-   "get": "Keyonte George",
-   "owner": "Kobe wagyu w/ side of curry",
-   "starts": 12,
+   "get": "Miles Bridges",
+   "owner": "Extra chromosome strength",
+   "starts": 9,
    "streams": [
     7,
     6,
-    4
+    3
    ],
    "dw": [
-    4,
     5,
-    3
-   ],
-   "gain": 15.4,
-   "tq": "UTA",
-   "posq": "PG/SG",
-   "zq": 0.52,
-   "wq": [
-    3,
     4,
-    3
+    0
+   ],
+   "gain": 13.9,
+   "tq": "PHX",
+   "posq": "PF",
+   "zq": -0.02,
+   "wq": [
+    4,
+    4,
+    4
    ],
    "zg": [
-    -0.95,
-    -2.25
+    -1.44,
+    -2.22
    ],
    "tg": [
-    "CHI",
+    "CHA",
     "WAS"
    ],
    "tags": [
-    "hold",
+    "trade",
     "trade"
    ],
    "plus": [
-    "AST",
-    "FT%",
-    "DD"
+    "TO",
+    "FG%",
+    "FT%"
    ],
    "minus": [
-    "TO",
-    "3P%"
+    "REB",
+    "DD"
    ],
    "hs": null,
    "hsg": [
-    "img/5506.webp",
+    "img/6253.webp",
     "img/10599.webp"
    ]
   }

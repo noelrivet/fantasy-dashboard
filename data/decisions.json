@@ -65,8 +65,8 @@
 "Domantas Sabonis",
 "Naz Reid",
 "Duncan Robinson",
-"De'Andre Hunter",
 "AJ Dybantsa",
+"De'Andre Hunter",
 "Jared McCain"
 ],
 "sit": [
@@ -91,14 +91,14 @@
 "plan": "Plan A: only drops untagged players",
 "step": 1,
 "add": "Anthony Black",
-"drop": "Duncan Robinson",
+"drop": "De'Andre Hunter",
 "add_status": "Waiver claim, plays from Fri Dec 25",
-"exp_gain": 0.05,
+"exp_gain": 0.03,
 "next_gain": 0.01,
-"later_gain": 1.58,
+"later_gain": 1.59,
 "total_gain": 1.64,
 "games_gain": 0.0,
-"helps": "REB +6%, STL +4%, BLK +6%",
+"helps": "STL +4%",
 "team": "ORL",
 "pos": "PG/SG/SF"
 },
@@ -106,14 +106,14 @@
 "plan": "Plan A: only drops untagged players",
 "step": 2,
 "add": "Rui Hachimura",
-"drop": "De'Andre Hunter",
+"drop": "Duncan Robinson",
 "add_status": "Free agent, plays from Thu Dec 24",
-"exp_gain": 0.32,
+"exp_gain": 0.34,
 "next_gain": 0.28,
 "later_gain": 0.0,
-"total_gain": 0.59,
+"total_gain": 0.62,
 "games_gain": 1.0,
-"helps": "MIN +6%, FGM +6%, 3PM +4%, PTS +4%, REB +8%, STL +3%",
+"helps": "MIN +7%, FGM +6%, REB +13%, STL +4%, BLK +5%",
 "team": "DEN",
 "pos": "SF/PF"
 }
@@ -166,31 +166,31 @@
 "cats": [
 {
 "cat": "MIN",
-"p": 68
+"p": 66
 },
 {
 "cat": "FGM",
-"p": 53
+"p": 54
 },
 {
 "cat": "FG%",
-"p": 31
+"p": 30
 },
 {
 "cat": "FTM",
-"p": 76
+"p": 77
 },
 {
 "cat": "FT%",
-"p": 59
+"p": 61
 },
 {
 "cat": "3PM",
-"p": 68
+"p": 67
 },
 {
 "cat": "3P%",
-"p": 53
+"p": 51
 },
 {
 "cat": "PTS",
@@ -202,23 +202,23 @@
 },
 {
 "cat": "AST",
-"p": 35
+"p": 39
 },
 {
 "cat": "STL",
-"p": 68
+"p": 72
 },
 {
 "cat": "BLK",
-"p": 28
+"p": 30
 },
 {
 "cat": "TO",
-"p": 43
+"p": 40
 },
 {
 "cat": "DD",
-"p": 68
+"p": 69
 },
 {
 "cat": "TD",
@@ -226,8 +226,8 @@
 }
 ],
 "odds": {
-"playoffs": 86,
-"bye": 19,
-"title": 10
+"playoffs": 88,
+"bye": 21,
+"title": 12
 }
 }

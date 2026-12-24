@@ -26,8 +26,8 @@
 "De'Andre Hunter",
 "Duncan Robinson"
 ],
-"base_exp": 9.03,
-"plan_exp": 9.68,
+"base_exp": 9.48,
+"plan_exp": 10.11,
 "base_games": 32.0,
 "plan_games": 34.0,
 "adds": 2,
@@ -35,7 +35,6 @@
 "MIN",
 "FGM",
 "FG%",
-"PTS",
 "REB",
 "STL",
 "BLK",
@@ -46,78 +45,78 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 62,
-"plan": 72
+"now": 70,
+"plan": 80
 },
 {
 "cat": "FGM",
-"now": 39,
-"plan": 50
+"now": 50,
+"plan": 61
 },
 {
 "cat": "FG%",
-"now": 45,
-"plan": 51
+"now": 43,
+"plan": 49
 },
 {
 "cat": "FTM",
-"now": 97,
-"plan": 98
+"now": 99,
+"plan": 99
 },
 {
 "cat": "FT%",
-"now": 97,
-"plan": 96
+"now": 98,
+"plan": 97
 },
 {
 "cat": "3PM",
-"now": 83,
-"plan": 78
+"now": 88,
+"plan": 84
 },
 {
 "cat": "3P%",
-"now": 88,
-"plan": 87
+"now": 87,
+"plan": 86
 },
 {
 "cat": "PTS",
-"now": 69,
-"plan": 76
+"now": 79,
+"plan": 84
 },
 {
 "cat": "REB",
-"now": 57,
-"plan": 79
+"now": 63,
+"plan": 84
 },
 {
 "cat": "AST",
-"now": 7,
-"plan": 9
+"now": 11,
+"plan": 13
 },
 {
 "cat": "STL",
-"now": 43,
-"plan": 45
+"now": 47,
+"plan": 50
 },
 {
 "cat": "BLK",
-"now": 28,
-"plan": 47
+"now": 30,
+"plan": 50
 },
 {
 "cat": "TO",
-"now": 52,
-"plan": 38
+"now": 42,
+"plan": 30
 },
 {
 "cat": "DD",
-"now": 69,
-"plan": 75
+"now": 73,
+"plan": 78
 },
 {
 "cat": "TD",
-"now": 66,
-"plan": 66
+"now": 67,
+"plan": 67
 }
 ],
 "days": [
@@ -197,12 +196,12 @@
 "open": 8,
 "picks": [
 {
-"add": "Jonathan Kuminga",
-"team": "MIN",
-"pos": "SF/PF",
-"opp_tonight": "vs OKC",
-"waiver": true,
-"clears": "Dec 24",
+"add": "Charles Bassey",
+"team": "GSW",
+"pos": "C",
+"opp_tonight": "vs DEN",
+"waiver": false,
+"clears": null,
 "games_left": 2,
 "drop": "Duncan Robinson",
 "drop_is_streamer": false,
@@ -211,101 +210,32 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.35,
+"gain": 0.34,
 "games_added": 1.0,
 "helps": [
 [
 "MIN",
-9
+2
 ],
 [
 "FGM",
+5
+],
+[
+"FG%",
 7
 ],
 [
 "PTS",
-5
-],
-[
-"REB",
-13
-],
-[
-"BLK",
-11
-]
-],
-"hurts": [
-[
-"TO",
--10
-]
-],
-"line": {
-"pts": 14.7,
-"reb": 5.6,
-"ast": 2.5,
-"st": 0.9,
-"blk": 0.6,
-"tpm": 1.8,
-"ftm": 2.4,
-"dd": 0.03,
-"fg": 0.46,
-"tp": 0.403
-},
-"alts": [
-{
-"add": "Charles Bassey",
-"team": "GSW",
-"gain": 0.35
-},
-{
-"add": "Rui Hachimura",
-"team": "DEN",
-"gain": 0.35
-}
-]
-},
-{
-"add": "Charles Bassey",
-"team": "GSW",
-"pos": "C",
-"opp_tonight": "vs DEN",
-"waiver": false,
-"clears": null,
-"games_left": 2,
-"drop": "De'Andre Hunter",
-"drop_is_streamer": false,
-"drop_loses": [
-"Sun"
-],
-"fills": true,
-"gain": 0.3,
-"games_added": 1.0,
-"helps": [
-[
-"MIN",
-2
-],
-[
-"FGM",
-4
-],
-[
-"FG%",
-5
-],
-[
-"PTS",
 2
 ],
 [
 "REB",
-10
+15
 ],
 [
 "BLK",
-8
+14
 ],
 [
 "DD",
@@ -315,11 +245,15 @@
 "hurts": [
 [
 "3PM",
--4
+-6
+],
+[
+"STL",
+-2
 ],
 [
 "TO",
--3
+-7
 ]
 ],
 "line": {
@@ -336,14 +270,95 @@
 },
 "alts": [
 {
+"add": "Jonathan Kuminga",
+"team": "MIN",
+"gain": 0.34
+},
+{
 "add": "Rui Hachimura",
 "team": "DEN",
-"gain": 0.29
+"gain": 0.33
+}
+]
+},
+{
+"add": "Jonathan Kuminga",
+"team": "MIN",
+"pos": "SF/PF",
+"opp_tonight": "vs OKC",
+"waiver": true,
+"clears": "Dec 24",
+"games_left": 2,
+"drop": "De'Andre Hunter",
+"drop_is_streamer": false,
+"drop_loses": [
+"Sun"
+],
+"fills": true,
+"gain": 0.29,
+"games_added": 1.0,
+"helps": [
+[
+"MIN",
+7
+],
+[
+"FGM",
+6
+],
+[
+"3PM",
+2
+],
+[
+"PTS",
+4
+],
+[
+"REB",
+5
+],
+[
+"AST",
+2
+],
+[
+"STL",
+5
+],
+[
+"BLK",
+5
+]
+],
+"hurts": [
+[
+"TO",
+-5
+]
+],
+"line": {
+"pts": 14.7,
+"reb": 5.6,
+"ast": 2.5,
+"st": 0.9,
+"blk": 0.6,
+"tpm": 1.8,
+"ftm": 2.4,
+"dd": 0.03,
+"fg": 0.46,
+"tp": 0.403
+},
+"alts": [
+{
+"add": "Rui Hachimura",
+"team": "DEN",
+"gain": 0.28
 },
 {
 "add": "Derrick Jones Jr.",
 "team": "DEN",
-"gain": 0.27
+"gain": 0.28
 }
 ]
 }
@@ -425,8 +440,8 @@
 "Duncan Robinson",
 "Jared McCain"
 ],
-"base_exp": 9.03,
-"plan_exp": 9.68,
+"base_exp": 9.48,
+"plan_exp": 10.11,
 "base_games": 32.0,
 "plan_games": 34.0,
 "adds": 2,
@@ -434,7 +449,6 @@
 "MIN",
 "FGM",
 "FG%",
-"PTS",
 "REB",
 "STL",
 "BLK",
@@ -445,78 +459,78 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 62,
-"plan": 72
+"now": 70,
+"plan": 80
 },
 {
 "cat": "FGM",
-"now": 39,
-"plan": 50
+"now": 50,
+"plan": 61
 },
 {
 "cat": "FG%",
-"now": 45,
-"plan": 51
+"now": 43,
+"plan": 49
 },
 {
 "cat": "FTM",
-"now": 97,
-"plan": 98
+"now": 99,
+"plan": 99
 },
 {
 "cat": "FT%",
-"now": 97,
-"plan": 96
+"now": 98,
+"plan": 97
 },
 {
 "cat": "3PM",
-"now": 83,
-"plan": 78
+"now": 88,
+"plan": 84
 },
 {
 "cat": "3P%",
-"now": 88,
-"plan": 87
+"now": 87,
+"plan": 86
 },
 {
 "cat": "PTS",
-"now": 69,
-"plan": 76
+"now": 79,
+"plan": 84
 },
 {
 "cat": "REB",
-"now": 57,
-"plan": 79
+"now": 63,
+"plan": 84
 },
 {
 "cat": "AST",
-"now": 7,
-"plan": 9
+"now": 11,
+"plan": 13
 },
 {
 "cat": "STL",
-"now": 43,
-"plan": 45
+"now": 47,
+"plan": 50
 },
 {
 "cat": "BLK",
-"now": 28,
-"plan": 47
+"now": 30,
+"plan": 50
 },
 {
 "cat": "TO",
-"now": 52,
-"plan": 38
+"now": 42,
+"plan": 30
 },
 {
 "cat": "DD",
-"now": 69,
-"plan": 75
+"now": 73,
+"plan": 78
 },
 {
 "cat": "TD",
-"now": 66,
-"plan": 66
+"now": 67,
+"plan": 67
 }
 ],
 "days": [
@@ -596,12 +610,12 @@
 "open": 8,
 "picks": [
 {
-"add": "Jonathan Kuminga",
-"team": "MIN",
-"pos": "SF/PF",
-"opp_tonight": "vs OKC",
-"waiver": true,
-"clears": "Dec 24",
+"add": "Charles Bassey",
+"team": "GSW",
+"pos": "C",
+"opp_tonight": "vs DEN",
+"waiver": false,
+"clears": null,
 "games_left": 2,
 "drop": "Duncan Robinson",
 "drop_is_streamer": false,
@@ -610,101 +624,32 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.35,
+"gain": 0.34,
 "games_added": 1.0,
 "helps": [
 [
 "MIN",
-9
+2
 ],
 [
 "FGM",
+5
+],
+[
+"FG%",
 7
 ],
 [
 "PTS",
-5
-],
-[
-"REB",
-13
-],
-[
-"BLK",
-11
-]
-],
-"hurts": [
-[
-"TO",
--10
-]
-],
-"line": {
-"pts": 14.7,
-"reb": 5.6,
-"ast": 2.5,
-"st": 0.9,
-"blk": 0.6,
-"tpm": 1.8,
-"ftm": 2.4,
-"dd": 0.03,
-"fg": 0.46,
-"tp": 0.403
-},
-"alts": [
-{
-"add": "Charles Bassey",
-"team": "GSW",
-"gain": 0.35
-},
-{
-"add": "Rui Hachimura",
-"team": "DEN",
-"gain": 0.35
-}
-]
-},
-{
-"add": "Charles Bassey",
-"team": "GSW",
-"pos": "C",
-"opp_tonight": "vs DEN",
-"waiver": false,
-"clears": null,
-"games_left": 2,
-"drop": "De'Andre Hunter",
-"drop_is_streamer": false,
-"drop_loses": [
-"Sun"
-],
-"fills": true,
-"gain": 0.3,
-"games_added": 1.0,
-"helps": [
-[
-"MIN",
-2
-],
-[
-"FGM",
-4
-],
-[
-"FG%",
-5
-],
-[
-"PTS",
 2
 ],
 [
 "REB",
-10
+15
 ],
 [
 "BLK",
-8
+14
 ],
 [
 "DD",
@@ -714,11 +659,15 @@
 "hurts": [
 [
 "3PM",
--4
+-6
+],
+[
+"STL",
+-2
 ],
 [
 "TO",
--3
+-7
 ]
 ],
 "line": {
@@ -735,14 +684,95 @@
 },
 "alts": [
 {
+"add": "Jonathan Kuminga",
+"team": "MIN",
+"gain": 0.34
+},
+{
 "add": "Rui Hachimura",
 "team": "DEN",
-"gain": 0.29
+"gain": 0.33
+}
+]
+},
+{
+"add": "Jonathan Kuminga",
+"team": "MIN",
+"pos": "SF/PF",
+"opp_tonight": "vs OKC",
+"waiver": true,
+"clears": "Dec 24",
+"games_left": 2,
+"drop": "De'Andre Hunter",
+"drop_is_streamer": false,
+"drop_loses": [
+"Sun"
+],
+"fills": true,
+"gain": 0.29,
+"games_added": 1.0,
+"helps": [
+[
+"MIN",
+7
+],
+[
+"FGM",
+6
+],
+[
+"3PM",
+2
+],
+[
+"PTS",
+4
+],
+[
+"REB",
+5
+],
+[
+"AST",
+2
+],
+[
+"STL",
+5
+],
+[
+"BLK",
+5
+]
+],
+"hurts": [
+[
+"TO",
+-5
+]
+],
+"line": {
+"pts": 14.7,
+"reb": 5.6,
+"ast": 2.5,
+"st": 0.9,
+"blk": 0.6,
+"tpm": 1.8,
+"ftm": 2.4,
+"dd": 0.03,
+"fg": 0.46,
+"tp": 0.403
+},
+"alts": [
+{
+"add": "Rui Hachimura",
+"team": "DEN",
+"gain": 0.28
 },
 {
 "add": "Derrick Jones Jr.",
 "team": "DEN",
-"gain": 0.27
+"gain": 0.28
 }
 ]
 }

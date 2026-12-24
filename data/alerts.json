@@ -10,14 +10,14 @@
 {
 "level": "Gap",
 "text": "Fri Dec 25: 8 of 10 lineup spots are empty.",
-"changes": "MIN:8|FGM:7|PTS:4|REB:16|BLK:8|TO:-7|DD:2",
+"changes": "MIN:7|FGM:8|3PM:-3|PTS:4|REB:17|BLK:9|TO:-8|DD:4",
 "exp_gain": 0.36,
 "alt_changes": "",
 "alt_exp_gain": 0,
 "add": "Rui Hachimura (DEN)",
 "drop": "Duncan Robinson",
 "drop_alt": "",
-"others": "Bones Hyland (MIN), Quentin Grimes (LAL)"
+"others": "Bones Hyland (MIN), Jonathan Kuminga (MIN, waiver)"
 },
 {
 "level": "Info",
