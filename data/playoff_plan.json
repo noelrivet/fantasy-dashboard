@@ -12,7 +12,7 @@
   "2027-04-01",
   "2027-04-03"
  ],
- "generated": "2026-12-24T13:20",
+ "generated": "2026-12-24T14:23",
  "deadline": "2027-03-04",
  "weeks": [
   {
@@ -682,7 +682,7 @@
    "name": "Cooper Flagg",
    "team": "DAL",
    "pos": "SG/SF/PF",
-   "z": 16.82,
+   "z": 16.86,
    "tag": "core",
    "cells": [
     "S",
@@ -747,7 +747,7 @@
    "name": "Anthony Edwards",
    "team": "MIN",
    "pos": "PG/SG",
-   "z": 11.81,
+   "z": 11.85,
    "tag": "core",
    "cells": [
     "",
@@ -812,7 +812,7 @@
    "name": "Bam Adebayo",
    "team": "MIA",
    "pos": "PF/C",
-   "z": 5.92,
+   "z": 5.94,
    "tag": "core",
    "cells": [
     "",
@@ -877,7 +877,7 @@
    "name": "Desmond Bane",
    "team": "ORL",
    "pos": "SG/SF",
-   "z": 4.86,
+   "z": 4.88,
    "tag": "core",
    "cells": [
     "S",
@@ -942,7 +942,7 @@
    "name": "Joel Embiid",
    "team": "PHI",
    "pos": "C",
-   "z": 4.52,
+   "z": 4.53,
    "tag": "core",
    "cells": [
     "S",
@@ -1007,7 +1007,7 @@
    "name": "Ausar Thompson",
    "team": "DET",
    "pos": "SG/SF/PF",
-   "z": 3.01,
+   "z": 3.03,
    "tag": "core",
    "cells": [
     "",
@@ -1072,7 +1072,7 @@
    "name": "Immanuel Quickley",
    "team": "TOR",
    "pos": "PG/SG",
-   "z": 1.62,
+   "z": 1.63,
    "tag": "hold",
    "cells": [
     "S",
@@ -1137,7 +1137,7 @@
    "name": "Trey Murphy III",
    "team": "BKN",
    "pos": "SG/SF",
-   "z": 1.5,
+   "z": 1.51,
    "tag": "hold",
    "cells": [
     "S",
@@ -1202,7 +1202,7 @@
    "name": "Domantas Sabonis",
    "team": "SAC",
    "pos": "PF/C",
-   "z": 1.34,
+   "z": 1.35,
    "tag": "hold",
    "cells": [
     "",
@@ -1267,7 +1267,7 @@
    "name": "Norman Powell",
    "team": "CHI",
    "pos": "SG/SF",
-   "z": -0.95,
+   "z": -0.96,
    "tag": "hold",
    "cells": [
     "S",
@@ -1527,7 +1527,7 @@
    "name": "Matas Buzelis",
    "team": "CHI",
    "pos": "SF/PF",
-   "z": -2.68,
+   "z": -2.69,
    "tag": "trade",
    "cells": [
     "S",
@@ -1660,18 +1660,18 @@
    "me": false,
    "weeks": [
     52,
-    53,
-    53
+    54,
+    51
    ],
    "games": [
-    53,
-    57,
-    55
+    52,
+    58,
+    54
    ],
    "rank": [
     2,
-    4,
-    1
+    3,
+    2
    ]
   },
   {
@@ -1708,7 +1708,7 @@
    ],
    "rank": [
     3,
-    3,
+    4,
     4
    ]
   },
@@ -1728,7 +1728,7 @@
    "rank": [
     6,
     1,
-    6
+    5
    ]
   },
   {
@@ -1747,7 +1747,7 @@
    "rank": [
     4,
     5,
-    7
+    6
    ]
   },
   {
@@ -1785,7 +1785,7 @@
    "rank": [
     8,
     8,
-    2
+    1
    ]
   },
   {
@@ -1794,7 +1794,7 @@
    "weeks": [
     48,
     51,
-    48
+    47
    ],
    "games": [
     51,
@@ -1804,7 +1804,7 @@
    "rank": [
     7,
     6,
-    5
+    7
    ]
   }
  ],
@@ -2094,10 +2094,10 @@
     1,
     2
    ],
-   "gain": 15.7,
+   "gain": 15.8,
    "tq": "OKC",
    "posq": "C",
-   "zq": -1.38,
+   "zq": -1.37,
    "wq": [
     3,
     4,
@@ -2149,7 +2149,7 @@
     3
    ],
    "zg": [
-    -2.68
+    -2.69
    ],
    "tg": [
     "CHI"
@@ -2190,18 +2190,18 @@
     2,
     5
    ],
-   "gain": 21.3,
+   "gain": 21.4,
    "tq": "ORL",
    "posq": "SF/PF",
-   "zq": 2.92,
+   "zq": 2.94,
    "wq": [
     4,
     4,
     3
    ],
    "zg": [
-    1.5,
-    -2.68
+    1.51,
+    -2.69
    ],
    "tg": [
     "BKN",
@@ -2245,10 +2245,10 @@
     4,
     0
    ],
-   "gain": 14.1,
+   "gain": 14.2,
    "tq": "PHX",
    "posq": "PF",
-   "zq": -0.02,
+   "zq": -0.01,
    "wq": [
     4,
     4,

@@ -5,19 +5,19 @@
 },
 {
 "level": "Plan",
-"text": "Joel Embiid is expected back around Dec 29. You will be over 15 active players, so Rui Hachimura is the drop that costs least."
+"text": "Joel Embiid is expected back around Dec 29. You will be over 15 active players, so Bones Hyland is the drop that costs least."
 },
 {
 "level": "Gap",
 "text": "Fri Dec 25: 8 of 10 lineup spots are empty.",
-"changes": "MIN:8|FGM:8|PTS:4|REB:15|BLK:7|TO:-6|DD:3",
-"exp_gain": 0.4,
+"changes": "MIN:3|FGM:7|3PM:3|PTS:6|REB:8|AST:4|STL:2|BLK:5|TO:-9",
+"exp_gain": 0.29,
 "alt_changes": "",
 "alt_exp_gain": 0,
-"add": "Rui Hachimura (DEN)",
+"add": "Bones Hyland (MIN)",
 "drop": "Duncan Robinson",
 "drop_alt": "",
-"others": "Bones Hyland (MIN), Jonathan Kuminga (MIN, waiver)"
+"others": "Jonathan Kuminga (MIN), Quentin Grimes (LAL)"
 },
 {
 "level": "Info",
