@@ -1,7 +1,7 @@
 {
 "week": 9,
 "opp": "Luka & Bums Co.",
-"today": "2026-12-23",
+"today": "2026-12-24",
 "moves_used": 3,
 "move_limit": 15,
 "adds_left": 12,
@@ -26,8 +26,8 @@
 "De'Andre Hunter",
 "Duncan Robinson"
 ],
-"base_exp": 9.01,
-"plan_exp": 9.66,
+"base_exp": 9.03,
+"plan_exp": 9.68,
 "base_games": 32.0,
 "plan_games": 34.0,
 "adds": 2,
@@ -46,7 +46,7 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 61,
+"now": 62,
 "plan": 72
 },
 {
@@ -66,7 +66,7 @@
 },
 {
 "cat": "FT%",
-"now": 98,
+"now": 97,
 "plan": 96
 },
 {
@@ -82,12 +82,12 @@
 {
 "cat": "PTS",
 "now": 69,
-"plan": 75
+"plan": 76
 },
 {
 "cat": "REB",
-"now": 58,
-"plan": 80
+"now": 57,
+"plan": 79
 },
 {
 "cat": "AST",
@@ -106,8 +106,8 @@
 },
 {
 "cat": "TO",
-"now": 50,
-"plan": 37
+"now": 52,
+"plan": 38
 },
 {
 "cat": "DD",
@@ -124,7 +124,7 @@
 {
 "date": "2026-12-23",
 "label": "Wed 23",
-"today": true,
+"today": false,
 "nba_games": 15,
 "teams": [
 "ATL",
@@ -167,7 +167,7 @@
 {
 "date": "2026-12-24",
 "label": "Thu 24",
-"today": false,
+"today": true,
 "nba_games": 0,
 "teams": [],
 "starters": 0,
@@ -228,7 +228,7 @@
 ],
 [
 "REB",
-12
+13
 ],
 [
 "BLK",
@@ -425,8 +425,8 @@
 "Duncan Robinson",
 "Jared McCain"
 ],
-"base_exp": 9.01,
-"plan_exp": 9.66,
+"base_exp": 9.03,
+"plan_exp": 9.68,
 "base_games": 32.0,
 "plan_games": 34.0,
 "adds": 2,
@@ -445,7 +445,7 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 61,
+"now": 62,
 "plan": 72
 },
 {
@@ -465,7 +465,7 @@
 },
 {
 "cat": "FT%",
-"now": 98,
+"now": 97,
 "plan": 96
 },
 {
@@ -481,12 +481,12 @@
 {
 "cat": "PTS",
 "now": 69,
-"plan": 75
+"plan": 76
 },
 {
 "cat": "REB",
-"now": 58,
-"plan": 80
+"now": 57,
+"plan": 79
 },
 {
 "cat": "AST",
@@ -505,8 +505,8 @@
 },
 {
 "cat": "TO",
-"now": 50,
-"plan": 37
+"now": 52,
+"plan": 38
 },
 {
 "cat": "DD",
@@ -523,7 +523,7 @@
 {
 "date": "2026-12-23",
 "label": "Wed 23",
-"today": true,
+"today": false,
 "nba_games": 15,
 "teams": [
 "ATL",
@@ -566,7 +566,7 @@
 {
 "date": "2026-12-24",
 "label": "Thu 24",
-"today": false,
+"today": true,
 "nba_games": 0,
 "teams": [],
 "starters": 0,
@@ -627,7 +627,7 @@
 ],
 [
 "REB",
-12
+13
 ],
 [
 "BLK",

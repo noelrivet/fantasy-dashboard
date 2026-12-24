@@ -95,8 +95,8 @@
 "add_status": "Waiver claim, plays from Fri Dec 25",
 "exp_gain": 0.05,
 "next_gain": 0.01,
-"later_gain": 1.59,
-"total_gain": 1.65,
+"later_gain": 1.58,
+"total_gain": 1.64,
 "games_gain": 0.0,
 "helps": "REB +6%, STL +4%, BLK +6%",
 "team": "ORL",
@@ -134,7 +134,7 @@
 },
 {
 "team": "Kobe wagyu w/ side of curry",
-"exp": 8.1,
+"exp": 8.0,
 "me": false
 },
 {
