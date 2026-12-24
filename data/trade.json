@@ -1,7 +1,7 @@
 {
-"eff": "2026-12-25",
-"eff_label": "Fri Dec 25",
-"fa_start": "2026-12-23",
+"eff": "2026-12-26",
+"eff_label": "Sat Dec 26",
+"fa_start": "2026-12-24",
 "me": "The Truth.",
 "teams": [
 "Panathinaikos B.C.",
@@ -2793,7 +2793,7 @@
 "o": "LaOne Seed",
 "t": "IND",
 "pos": "SF/PF",
-"inj": "DTD",
+"inj": "",
 "ret": null,
 "start": null,
 "s": [
@@ -5375,7 +5375,7 @@
 "o": "Extra chromosome strength",
 "t": "MEM",
 "pos": "SG/SF",
-"inj": "DTD",
+"inj": "",
 "ret": null,
 "start": null,
 "s": [
@@ -5436,7 +5436,7 @@
 "o": "Extra chromosome strength",
 "t": "IND",
 "pos": "C",
-"inj": "DTD",
+"inj": "",
 "ret": null,
 "start": null,
 "s": [
@@ -5613,7 +5613,7 @@
 "o": "Extra chromosome strength",
 "t": "PHX",
 "pos": "PF",
-"inj": "DTD",
+"inj": "",
 "ret": null,
 "start": null,
 "s": [
@@ -9286,7 +9286,7 @@
 "t": "PHX",
 "pos": "SF/PF",
 "inj": "O",
-"ret": "2026-12-26",
+"ret": "2026-12-30",
 "start": null,
 "s": [
 28.562,
@@ -9404,7 +9404,7 @@
 "o": "FA",
 "t": "MIN",
 "pos": "PG/SG",
-"inj": "DTD",
+"inj": "",
 "ret": null,
 "start": null,
 "s": [

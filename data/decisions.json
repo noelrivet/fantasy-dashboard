@@ -25,30 +25,6 @@
 ],
 "nights": [
 {
-"date": "2026-12-23",
-"label": "Wed Dec 23",
-"start": [
-"Cooper Flagg",
-"Bam Adebayo",
-"Desmond Bane",
-"Ausar Thompson",
-"Immanuel Quickley",
-"Trey Murphy III",
-"Domantas Sabonis",
-"Norman Powell",
-"Duncan Robinson",
-"AJ Dybantsa"
-],
-"sit": [
-"De'Andre Hunter",
-"Matas Buzelis",
-"Naz Reid",
-"Jared McCain",
-"Jaren Jackson Jr."
-],
-"open": 0
-},
-{
 "date": "2026-12-25",
 "label": "Fri Dec 25",
 "start": [
@@ -77,23 +53,52 @@
 "Matas Buzelis"
 ],
 "open": 0
+},
+{
+"date": "2026-12-27",
+"label": "Sun Dec 27",
+"start": [
+"Bam Adebayo",
+"Desmond Bane",
+"Ausar Thompson",
+"Trey Murphy III",
+"Domantas Sabonis",
+"Duncan Robinson",
+"AJ Dybantsa",
+"De'Andre Hunter",
+"Naz Reid",
+"Jared McCain"
+],
+"sit": [
+"Jaren Jackson Jr."
+],
+"open": 0
 }
 ],
-"stash": [],
+"stash": [
+{
+"player": "Dillon Brooks",
+"team": "PHX",
+"pos": "SF/PF",
+"back": "Dec 30",
+"value": -2.6,
+"beats": 3
+}
+],
 "il_open": 2,
 "moves": [
 {
 "plan": "Plan A: only drops untagged players",
 "step": 1,
 "add": "Grayson Allen",
-"drop": "Duncan Robinson",
-"add_status": "Free agent, plays from Wed Dec 23",
-"exp_gain": 0.02,
+"drop": "De'Andre Hunter",
+"add_status": "Free agent, plays from Thu Dec 24",
+"exp_gain": -0.04,
 "next_gain": -0.11,
 "later_gain": 0.87,
-"total_gain": 0.78,
+"total_gain": 0.72,
 "games_gain": 0.0,
-"helps": "REB +4%",
+"helps": "3PM +4%, STL +3%",
 "team": "CHA",
 "pos": "SG/SF"
 },
@@ -101,14 +106,14 @@
 "plan": "Plan A: only drops untagged players",
 "step": 2,
 "add": "Rui Hachimura",
-"drop": "De'Andre Hunter",
-"add_status": "Free agent, plays from Wed Dec 23",
-"exp_gain": 0.31,
+"drop": "Duncan Robinson",
+"add_status": "Free agent, plays from Thu Dec 24",
+"exp_gain": 0.36,
 "next_gain": 0.27,
 "later_gain": 0.0,
-"total_gain": 0.58,
+"total_gain": 0.63,
 "games_gain": 1.0,
-"helps": "MIN +6%, FGM +6%, 3PM +3%, PTS +4%, REB +8%, STL +3%",
+"helps": "MIN +8%, FGM +7%, PTS +4%, REB +17%, BLK +3%, DD +4%",
 "team": "DEN",
 "pos": "SF/PF"
 }
@@ -222,7 +227,7 @@
 ],
 "odds": {
 "playoffs": 86,
-"bye": 19,
+"bye": 18,
 "title": 10
 }
 }
