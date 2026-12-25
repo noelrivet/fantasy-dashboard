@@ -47,11 +47,14 @@ jobs:
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
       - if: steps.commit.outputs.changed == 'true'
+        name: Lock the site with the password
+        run: node lock/build.mjs _site
+      - if: steps.commit.outputs.changed == 'true'
         uses: actions/configure-pages@v5
       - if: steps.commit.outputs.changed == 'true'
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _site
       - if: steps.commit.outputs.changed == 'true'
         id: deploy1
         uses: actions/deploy-pages@v4
