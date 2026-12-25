@@ -12,7 +12,7 @@
   "2027-04-01",
   "2027-04-03"
  ],
- "generated": "2026-12-25T19:53",
+ "generated": "2026-12-25T20:53",
  "deadline": "2027-03-04",
  "weeks": [
   {
@@ -682,7 +682,7 @@
    "name": "Cooper Flagg",
    "team": "DAL",
    "pos": "SG/SF/PF",
-   "z": 16.91,
+   "z": 16.92,
    "tag": "core",
    "cells": [
     "S",
@@ -1202,7 +1202,7 @@
    "name": "Trey Murphy III",
    "team": "BKN",
    "pos": "SG/SF",
-   "z": 1.29,
+   "z": 1.3,
    "tag": "hold",
    "cells": [
     "S",

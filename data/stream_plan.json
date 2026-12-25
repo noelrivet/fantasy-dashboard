@@ -210,9 +210,9 @@
 "gain": 0.31
 },
 {
-"add": "Neemias Queta",
-"team": "BOS",
-"gain": 0.28
+"add": "Tobias Harris",
+"team": "SAS",
+"gain": 0.31
 }
 ]
 },
@@ -287,13 +287,13 @@
 },
 "alts": [
 {
-"add": "Neemias Queta",
-"team": "BOS",
-"gain": 0.24
+"add": "Tobias Harris",
+"team": "SAS",
+"gain": 0.25
 },
 {
-"add": "Cameron Johnson",
-"team": "DEN",
+"add": "Neemias Queta",
+"team": "BOS",
 "gain": 0.24
 }
 ]
@@ -564,9 +564,9 @@
 "gain": 0.31
 },
 {
-"add": "Neemias Queta",
-"team": "BOS",
-"gain": 0.28
+"add": "Tobias Harris",
+"team": "SAS",
+"gain": 0.31
 }
 ]
 },
@@ -641,13 +641,13 @@
 },
 "alts": [
 {
-"add": "Neemias Queta",
-"team": "BOS",
-"gain": 0.24
+"add": "Tobias Harris",
+"team": "SAS",
+"gain": 0.25
 },
 {
-"add": "Cameron Johnson",
-"team": "DEN",
+"add": "Neemias Queta",
+"team": "BOS",
 "gain": 0.24
 }
 ]
