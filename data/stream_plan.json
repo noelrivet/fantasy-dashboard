@@ -22,8 +22,8 @@
 "De'Andre Hunter",
 "Duncan Robinson"
 ],
-"base_exp": 9.05,
-"plan_exp": 9.7,
+"base_exp": 8.99,
+"plan_exp": 9.65,
 "base_games": 22.0,
 "plan_games": 24.0,
 "adds": 2,
@@ -40,7 +40,7 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 69,
+"now": 68,
 "plan": 76
 },
 {
@@ -50,7 +50,7 @@
 },
 {
 "cat": "FG%",
-"now": 39,
+"now": 38,
 "plan": 50
 },
 {
@@ -65,8 +65,8 @@
 },
 {
 "cat": "3PM",
-"now": 85,
-"plan": 78
+"now": 84,
+"plan": 77
 },
 {
 "cat": "3P%",
@@ -76,7 +76,7 @@
 {
 "cat": "PTS",
 "now": 78,
-"plan": 83
+"plan": 82
 },
 {
 "cat": "REB",
@@ -90,8 +90,8 @@
 },
 {
 "cat": "STL",
-"now": 17,
-"plan": 20
+"now": 16,
+"plan": 19
 },
 {
 "cat": "BLK",
@@ -100,18 +100,18 @@
 },
 {
 "cat": "TO",
-"now": 69,
+"now": 68,
 "plan": 60
 },
 {
 "cat": "DD",
-"now": 73,
+"now": 72,
 "plan": 78
 },
 {
 "cat": "TD",
-"now": 65,
-"plan": 65
+"now": 64,
+"plan": 64
 }
 ],
 "days": [
@@ -154,7 +154,7 @@
 "helps": [
 [
 "MIN",
-2
+3
 ],
 [
 "FGM",
@@ -270,7 +270,7 @@
 ],
 [
 "TO",
--5
+-6
 ]
 ],
 "line": {
@@ -294,7 +294,7 @@
 {
 "add": "Neemias Queta",
 "team": "BOS",
-"gain": 0.24
+"gain": 0.25
 }
 ]
 }
@@ -376,8 +376,8 @@
 "Duncan Robinson",
 "Jared McCain"
 ],
-"base_exp": 9.05,
-"plan_exp": 9.7,
+"base_exp": 8.99,
+"plan_exp": 9.65,
 "base_games": 22.0,
 "plan_games": 24.0,
 "adds": 2,
@@ -394,7 +394,7 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 69,
+"now": 68,
 "plan": 76
 },
 {
@@ -404,7 +404,7 @@
 },
 {
 "cat": "FG%",
-"now": 39,
+"now": 38,
 "plan": 50
 },
 {
@@ -419,8 +419,8 @@
 },
 {
 "cat": "3PM",
-"now": 85,
-"plan": 78
+"now": 84,
+"plan": 77
 },
 {
 "cat": "3P%",
@@ -430,7 +430,7 @@
 {
 "cat": "PTS",
 "now": 78,
-"plan": 83
+"plan": 82
 },
 {
 "cat": "REB",
@@ -444,8 +444,8 @@
 },
 {
 "cat": "STL",
-"now": 17,
-"plan": 20
+"now": 16,
+"plan": 19
 },
 {
 "cat": "BLK",
@@ -454,18 +454,18 @@
 },
 {
 "cat": "TO",
-"now": 69,
+"now": 68,
 "plan": 60
 },
 {
 "cat": "DD",
-"now": 73,
+"now": 72,
 "plan": 78
 },
 {
 "cat": "TD",
-"now": 65,
-"plan": 65
+"now": 64,
+"plan": 64
 }
 ],
 "days": [
@@ -508,7 +508,7 @@
 "helps": [
 [
 "MIN",
-2
+3
 ],
 [
 "FGM",
@@ -624,7 +624,7 @@
 ],
 [
 "TO",
--5
+-6
 ]
 ],
 "line": {
@@ -648,7 +648,7 @@
 {
 "add": "Neemias Queta",
 "team": "BOS",
-"gain": 0.24
+"gain": 0.25
 }
 ]
 }

@@ -47,8 +47,8 @@
 "date": "2026-12-27",
 "label": "Sun Dec 27",
 "start": [
-"Bam Adebayo",
 "Desmond Bane",
+"Bam Adebayo",
 "Ausar Thompson",
 "Domantas Sabonis",
 "Trey Murphy III",
@@ -82,12 +82,12 @@
 "add": "Anthony Black",
 "drop": "De'Andre Hunter",
 "add_status": "Free agent, plays from Fri Dec 25",
-"exp_gain": -0.0,
+"exp_gain": -0.01,
 "next_gain": 0.02,
-"later_gain": 2.09,
-"total_gain": 2.11,
+"later_gain": 2.06,
+"total_gain": 2.07,
 "games_gain": 0.0,
-"helps": "AST +4%, STL +5%, BLK +3%",
+"helps": "AST +3%, STL +5%, BLK +3%",
 "team": "ORL",
 "pos": "PG/SG/SF"
 },
@@ -99,8 +99,8 @@
 "add_status": "Free agent, plays from Fri Dec 25",
 "exp_gain": 0.06,
 "next_gain": -0.05,
-"later_gain": 0.78,
-"total_gain": 0.79,
+"later_gain": 0.66,
+"total_gain": 0.67,
 "games_gain": 0.0,
 "helps": "REB +9%, DD +3%",
 "team": "ORL",
@@ -117,7 +117,7 @@
 "later_gain": 0.0,
 "total_gain": 0.26,
 "games_gain": 0.0,
-"helps": "FG% +8%, REB +9%, BLK +7%, DD +5%",
+"helps": "FG% +8%, REB +10%, BLK +7%, DD +5%",
 "team": "GSW",
 "pos": "C"
 }
@@ -128,7 +128,7 @@
 "league": [
 {
 "team": "LaOne Seed",
-"exp": 8.6,
+"exp": 8.7,
 "me": false
 },
 {
@@ -137,40 +137,40 @@
 "me": true
 },
 {
+"team": "Retirement Home",
+"exp": 8.0,
+"me": false
+},
+{
 "team": "Kobe wagyu w/ side of curry",
 "exp": 7.9,
 "me": false
 },
 {
-"team": "Retirement Home",
-"exp": 7.9,
-"me": false
-},
-{
 "team": "Panathinaikos B.C.",
-"exp": 7.8,
+"exp": 7.7,
 "me": false
 },
 {
 "team": "Extra chromosome strength",
-"exp": 7.8,
+"exp": 7.7,
 "me": false
 },
 {
 "team": "Luka & Bums Co.",
-"exp": 7.2,
+"exp": 7.3,
 "me": false
 },
 {
 "team": "Growling Carpetbaggers",
-"exp": 6.2,
+"exp": 6.1,
 "me": false
 }
 ],
 "cats": [
 {
 "cat": "MIN",
-"p": 56
+"p": 55
 },
 {
 "cat": "FGM",
@@ -178,7 +178,7 @@
 },
 {
 "cat": "FG%",
-"p": 33
+"p": 32
 },
 {
 "cat": "FTM",
@@ -186,11 +186,11 @@
 },
 {
 "cat": "FT%",
-"p": 65
+"p": 66
 },
 {
 "cat": "3PM",
-"p": 60
+"p": 63
 },
 {
 "cat": "3P%",
@@ -202,15 +202,15 @@
 },
 {
 "cat": "REB",
-"p": 64
+"p": 61
 },
 {
 "cat": "AST",
-"p": 28
+"p": 27
 },
 {
 "cat": "STL",
-"p": 63
+"p": 62
 },
 {
 "cat": "BLK",
@@ -218,11 +218,11 @@
 },
 {
 "cat": "TO",
-"p": 41
+"p": 43
 },
 {
 "cat": "DD",
-"p": 63
+"p": 62
 },
 {
 "cat": "TD",
@@ -230,8 +230,8 @@
 }
 ],
 "odds": {
-"playoffs": 79,
-"bye": 10,
+"playoffs": 78,
+"bye": 9,
 "title": 7
 }
 }
