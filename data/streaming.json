@@ -5,11 +5,11 @@
 "nba_games": 5,
 "your_starters": 2,
 "open_slots": 8,
-"best_streamers": "Jonathan Kuminga (MIN), Quentin Grimes (LAL), Neemias Queta (BOS)",
+"best_streamers": "Quentin Grimes (LAL), Neemias Queta (BOS), Derrick Jones Jr. (DEN)",
 "verdict": "Stream",
 "best_drop": "Matas Buzelis",
-"drop_note": "or De'Andre Hunter to keep your tagged players",
-"add": "Jonathan Kuminga"
+"drop_note": "or Duncan Robinson to keep your tagged players",
+"add": "Quentin Grimes"
 },
 {
 "date": "2026-12-26",
@@ -39,11 +39,11 @@
 "nba_games": 4,
 "your_starters": 1,
 "open_slots": 9,
-"best_streamers": "Jonathan Kuminga (MIN), Sam Merrill (CLE), Neemias Queta (BOS)",
+"best_streamers": "Sam Merrill (CLE), Neemias Queta (BOS), Derrick Jones Jr. (DEN)",
 "verdict": "Stream",
 "best_drop": "Jaren Jackson Jr.",
-"drop_note": "or Duncan Robinson to keep your tagged players",
-"add": "Jonathan Kuminga"
+"drop_note": "or De'Andre Hunter to keep your tagged players",
+"add": "Sam Merrill"
 },
 {
 "date": "2026-12-29",
@@ -98,7 +98,7 @@
 "nba_games": 10,
 "your_starters": 9,
 "open_slots": 1,
-"best_streamers": "Grayson Allen (CHA), Jrue Holiday (POR), Jonathan Kuminga (MIN)",
+"best_streamers": "Grayson Allen (CHA), Jrue Holiday (POR), Sam Merrill (CLE)",
 "verdict": "Small gap",
 "best_drop": "Matas Buzelis",
 "drop_note": "or De'Andre Hunter to keep your tagged players",

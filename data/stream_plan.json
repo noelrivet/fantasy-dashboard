@@ -22,8 +22,8 @@
 "De'Andre Hunter",
 "Duncan Robinson"
 ],
-"base_exp": 9.01,
-"plan_exp": 9.66,
+"base_exp": 9.05,
+"plan_exp": 9.7,
 "base_games": 22.0,
 "plan_games": 24.0,
 "adds": 2,
@@ -50,8 +50,8 @@
 },
 {
 "cat": "FG%",
-"now": 37,
-"plan": 49
+"now": 39,
+"plan": 50
 },
 {
 "cat": "FTM",
@@ -65,18 +65,18 @@
 },
 {
 "cat": "3PM",
-"now": 84,
-"plan": 77
+"now": 85,
+"plan": 78
 },
 {
 "cat": "3P%",
-"now": 93,
+"now": 94,
 "plan": 93
 },
 {
 "cat": "PTS",
 "now": 78,
-"plan": 82
+"plan": 83
 },
 {
 "cat": "REB",
@@ -85,13 +85,13 @@
 },
 {
 "cat": "AST",
-"now": 8,
+"now": 7,
 "plan": 7
 },
 {
 "cat": "STL",
 "now": 17,
-"plan": 19
+"plan": 20
 },
 {
 "cat": "BLK",
@@ -270,7 +270,7 @@
 ],
 [
 "TO",
--6
+-5
 ]
 ],
 "line": {
@@ -376,8 +376,8 @@
 "Duncan Robinson",
 "Jared McCain"
 ],
-"base_exp": 9.01,
-"plan_exp": 9.66,
+"base_exp": 9.05,
+"plan_exp": 9.7,
 "base_games": 22.0,
 "plan_games": 24.0,
 "adds": 2,
@@ -404,8 +404,8 @@
 },
 {
 "cat": "FG%",
-"now": 37,
-"plan": 49
+"now": 39,
+"plan": 50
 },
 {
 "cat": "FTM",
@@ -419,18 +419,18 @@
 },
 {
 "cat": "3PM",
-"now": 84,
-"plan": 77
+"now": 85,
+"plan": 78
 },
 {
 "cat": "3P%",
-"now": 93,
+"now": 94,
 "plan": 93
 },
 {
 "cat": "PTS",
 "now": 78,
-"plan": 82
+"plan": 83
 },
 {
 "cat": "REB",
@@ -439,13 +439,13 @@
 },
 {
 "cat": "AST",
-"now": 8,
+"now": 7,
 "plan": 7
 },
 {
 "cat": "STL",
 "now": 17,
-"plan": 19
+"plan": 20
 },
 {
 "cat": "BLK",
@@ -624,7 +624,7 @@
 ],
 [
 "TO",
--6
+-5
 ]
 ],
 "line": {

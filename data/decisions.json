@@ -70,7 +70,7 @@
 "team": "PHX",
 "pos": "SF/PF",
 "back": "Dec 30",
-"value": -3.5,
+"value": -3.4,
 "beats": 2
 }
 ],
@@ -83,9 +83,9 @@
 "drop": "De'Andre Hunter",
 "add_status": "Free agent, plays from Fri Dec 25",
 "exp_gain": -0.0,
-"next_gain": 0.03,
-"later_gain": 2.05,
-"total_gain": 2.08,
+"next_gain": 0.02,
+"later_gain": 2.09,
+"total_gain": 2.1,
 "games_gain": 0.0,
 "helps": "AST +4%, STL +5%, BLK +3%",
 "team": "ORL",
@@ -98,9 +98,9 @@
 "drop": "Duncan Robinson",
 "add_status": "Free agent, plays from Fri Dec 25",
 "exp_gain": 0.06,
-"next_gain": -0.04,
-"later_gain": 0.66,
-"total_gain": 0.69,
+"next_gain": -0.05,
+"later_gain": 0.8,
+"total_gain": 0.81,
 "games_gain": 0.0,
 "helps": "REB +9%, DD +3%",
 "team": "ORL",
@@ -124,22 +124,17 @@
 ],
 "adds_left": 12,
 "later_weeks": 9,
-"season_exp": 8.2,
+"season_exp": 8.1,
 "league": [
 {
 "team": "LaOne Seed",
-"exp": 8.7,
+"exp": 8.6,
 "me": false
 },
 {
 "team": "The Truth.",
-"exp": 8.2,
+"exp": 8.1,
 "me": true
-},
-{
-"team": "Panathinaikos B.C.",
-"exp": 7.9,
-"me": false
 },
 {
 "team": "Kobe wagyu w/ side of curry",
@@ -152,18 +147,23 @@
 "me": false
 },
 {
+"team": "Panathinaikos B.C.",
+"exp": 7.8,
+"me": false
+},
+{
 "team": "Extra chromosome strength",
-"exp": 7.6,
+"exp": 7.7,
 "me": false
 },
 {
 "team": "Luka & Bums Co.",
-"exp": 7.4,
+"exp": 7.2,
 "me": false
 },
 {
 "team": "Growling Carpetbaggers",
-"exp": 6.2,
+"exp": 6.1,
 "me": false
 }
 ],
@@ -174,31 +174,31 @@
 },
 {
 "cat": "FGM",
-"p": 47
+"p": 46
 },
 {
 "cat": "FG%",
-"p": 31
+"p": 33
 },
 {
 "cat": "FTM",
-"p": 79
+"p": 77
 },
 {
 "cat": "FT%",
-"p": 67
+"p": 65
 },
 {
 "cat": "3PM",
-"p": 61
+"p": 60
 },
 {
 "cat": "3P%",
-"p": 51
+"p": 53
 },
 {
 "cat": "PTS",
-"p": 58
+"p": 57
 },
 {
 "cat": "REB",
@@ -210,19 +210,19 @@
 },
 {
 "cat": "STL",
-"p": 62
+"p": 63
 },
 {
 "cat": "BLK",
-"p": 33
+"p": 32
 },
 {
 "cat": "TO",
-"p": 40
+"p": 41
 },
 {
 "cat": "DD",
-"p": 64
+"p": 63
 },
 {
 "cat": "TD",
@@ -230,8 +230,8 @@
 }
 ],
 "odds": {
-"playoffs": 80,
-"bye": 11,
-"title": 8
+"playoffs": 79,
+"bye": 10,
+"title": 7
 }
 }

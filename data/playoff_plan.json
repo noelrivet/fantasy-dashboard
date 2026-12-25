@@ -12,7 +12,7 @@
   "2027-04-01",
   "2027-04-03"
  ],
- "generated": "2026-12-25T19:01",
+ "generated": "2026-12-25T19:53",
  "deadline": "2027-03-04",
  "weeks": [
   {
@@ -747,7 +747,7 @@
    "name": "Anthony Edwards",
    "team": "MIN",
    "pos": "PG/SG",
-   "z": 11.83,
+   "z": 11.85,
    "tag": "core",
    "cells": [
     "",
@@ -812,7 +812,7 @@
    "name": "Bam Adebayo",
    "team": "MIA",
    "pos": "PF/C",
-   "z": 5.97,
+   "z": 5.98,
    "tag": "core",
    "cells": [
     "",
@@ -877,7 +877,7 @@
    "name": "Joel Embiid",
    "team": "PHI",
    "pos": "C",
-   "z": 5.01,
+   "z": 5.02,
    "tag": "core",
    "cells": [
     "S",
@@ -942,7 +942,7 @@
    "name": "Desmond Bane",
    "team": "ORL",
    "pos": "SG/SF",
-   "z": 4.95,
+   "z": 4.96,
    "tag": "core",
    "cells": [
     "S",
@@ -1007,7 +1007,7 @@
    "name": "Ausar Thompson",
    "team": "DET",
    "pos": "SG/SF/PF",
-   "z": 3.0,
+   "z": 3.01,
    "tag": "core",
    "cells": [
     "",
@@ -1072,7 +1072,7 @@
    "name": "Domantas Sabonis",
    "team": "SAC",
    "pos": "PF/C",
-   "z": 1.69,
+   "z": 1.7,
    "tag": "hold",
    "cells": [
     "",
@@ -1137,7 +1137,7 @@
    "name": "Immanuel Quickley",
    "team": "TOR",
    "pos": "PG/SG",
-   "z": 1.36,
+   "z": 1.37,
    "tag": "hold",
    "cells": [
     "S",
@@ -1202,7 +1202,7 @@
    "name": "Trey Murphy III",
    "team": "BKN",
    "pos": "SG/SF",
-   "z": 1.28,
+   "z": 1.29,
    "tag": "hold",
    "cells": [
     "S",
@@ -1332,7 +1332,7 @@
    "name": "Naz Reid",
    "team": "CHA",
    "pos": "PF/C",
-   "z": -1.43,
+   "z": -1.41,
    "tag": "trade",
    "cells": [
     "",
@@ -1397,7 +1397,7 @@
    "name": "Duncan Robinson",
    "team": "DET",
    "pos": "SG/SF",
-   "z": -1.45,
+   "z": -1.44,
    "tag": "",
    "cells": [
     "",
@@ -1462,7 +1462,7 @@
    "name": "AJ Dybantsa",
    "team": "WAS",
    "pos": "SF",
-   "z": -2.36,
+   "z": -2.35,
    "tag": "trade",
    "cells": [
     "",
@@ -1527,7 +1527,7 @@
    "name": "Matas Buzelis",
    "team": "CHI",
    "pos": "SF/PF",
-   "z": -2.65,
+   "z": -2.63,
    "tag": "trade",
    "cells": [
     "S",
@@ -1592,7 +1592,7 @@
    "name": "De'Andre Hunter",
    "team": "SAC",
    "pos": "SF/PF",
-   "z": -3.3,
+   "z": -3.29,
    "tag": "",
    "cells": [
     "",
@@ -1680,17 +1680,17 @@
    "weeks": [
     53,
     54,
-    49
+    50
    ],
    "games": [
-    53,
+    54,
     56,
-    54
+    53
    ],
    "rank": [
     2,
     4,
-    4
+    3
    ]
   },
   {
@@ -1709,7 +1709,7 @@
    "rank": [
     1,
     7,
-    3
+    4
    ]
   },
   {
@@ -2097,14 +2097,14 @@
    "gain": 15.7,
    "tq": "OKC",
    "posq": "C",
-   "zq": -1.46,
+   "zq": -1.45,
    "wq": [
     3,
     4,
     3
    ],
    "zg": [
-    -2.36
+    -2.35
    ],
    "tg": [
     "WAS"
@@ -2142,14 +2142,14 @@
    "gain": 9.0,
    "tq": "ORL",
    "posq": "PG/SG",
-   "zq": -2.46,
+   "zq": -2.44,
    "wq": [
     4,
     4,
     3
    ],
    "zg": [
-    -2.65
+    -2.63
    ],
    "tg": [
     "CHI"
@@ -2190,18 +2190,18 @@
     4,
     5
    ],
-   "gain": 23.9,
+   "gain": 23.8,
    "tq": "ORL",
    "posq": "SF/PF",
-   "zq": 3.17,
+   "zq": 3.18,
    "wq": [
     4,
     4,
     3
    ],
    "zg": [
-    1.69,
-    -2.65
+    1.7,
+    -2.63
    ],
    "tg": [
     "SAC",
@@ -2245,10 +2245,10 @@
     2,
     4
    ],
-   "gain": 18.2,
+   "gain": 18.3,
    "tq": "IND",
    "posq": "PF/C",
-   "zq": 0.8,
+   "zq": 0.81,
    "wq": [
     4,
     3,
@@ -2256,7 +2256,7 @@
    ],
    "zg": [
     -0.59,
-    -2.36
+    -2.35
    ],
    "tg": [
     "CHI",
