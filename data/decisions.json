@@ -83,9 +83,9 @@
 "drop": "De'Andre Hunter",
 "add_status": "Free agent, plays from Fri Dec 25",
 "exp_gain": -0.0,
-"next_gain": 0.02,
+"next_gain": 0.03,
 "later_gain": 2.05,
-"total_gain": 2.06,
+"total_gain": 2.08,
 "games_gain": 0.0,
 "helps": "AST +4%, STL +5%, BLK +3%",
 "team": "ORL",
@@ -98,9 +98,9 @@
 "drop": "Duncan Robinson",
 "add_status": "Free agent, plays from Fri Dec 25",
 "exp_gain": 0.06,
-"next_gain": -0.05,
+"next_gain": -0.04,
 "later_gain": 0.66,
-"total_gain": 0.68,
+"total_gain": 0.69,
 "games_gain": 0.0,
 "helps": "REB +9%, DD +3%",
 "team": "ORL",
@@ -113,7 +113,7 @@
 "drop": "Jared McCain",
 "add_status": "Free agent, plays from Fri Dec 25",
 "exp_gain": 0.0,
-"next_gain": 0.25,
+"next_gain": 0.26,
 "later_gain": 0.0,
 "total_gain": 0.26,
 "games_gain": 0.0,
@@ -230,8 +230,8 @@
 }
 ],
 "odds": {
-"playoffs": 78,
-"bye": 10,
-"title": 7
+"playoffs": 80,
+"bye": 11,
+"title": 8
 }
 }
