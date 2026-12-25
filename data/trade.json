@@ -1537,7 +1537,7 @@
 "o": "LaOne Seed",
 "t": "NOP",
 "pos": "PF/C",
-"inj": "DTD",
+"inj": "",
 "ret": null,
 "start": null,
 "s": [
@@ -2700,8 +2700,8 @@
 "o": "LaOne Seed",
 "t": "MIN",
 "pos": "SG/SF",
-"inj": "O",
-"ret": "2026-12-25",
+"inj": "",
+"ret": null,
 "start": null,
 "s": [
 30.463,
@@ -4645,7 +4645,7 @@
 "t": "DAL",
 "pos": "PG/SG",
 "inj": "O",
-"ret": "2026-12-26",
+"ret": "2026-12-29",
 "start": null,
 "s": [
 29.317,
@@ -4703,7 +4703,7 @@
 "t": "DET",
 "pos": "C",
 "inj": "O",
-"ret": "2026-12-26",
+"ret": "2026-12-27",
 "start": null,
 "s": [
 18.156,
@@ -9550,7 +9550,7 @@
 "t": "CHI",
 "pos": "PF/C",
 "inj": "O",
-"ret": "2026-12-26",
+"ret": "2026-12-29",
 "start": null,
 "s": [
 25.812,
