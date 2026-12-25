@@ -3236,8 +3236,8 @@
 "o": "Luka & Bums Co.",
 "t": "LAL",
 "pos": "PG/SG",
-"inj": "DTD",
-"ret": null,
+"inj": "O",
+"ret": "2026-12-27",
 "start": null,
 "s": [
 34.783,
@@ -8901,7 +8901,7 @@
 "o": "Retirement Home",
 "t": "GSW",
 "pos": "PG",
-"inj": "",
+"inj": "DTD",
 "ret": null,
 "start": null,
 "s": [

@@ -82,12 +82,12 @@
 "add": "Anthony Black",
 "drop": "De'Andre Hunter",
 "add_status": "Free agent, plays from Fri Dec 25",
-"exp_gain": 0.01,
+"exp_gain": 0.02,
 "next_gain": -0.02,
 "later_gain": 1.9,
-"total_gain": 1.88,
+"total_gain": 1.89,
 "games_gain": 0.0,
-"helps": "Small boost to many categories",
+"helps": "STL +3%",
 "team": "ORL",
 "pos": "PG/SG/SF"
 },
@@ -99,8 +99,8 @@
 "add_status": "Free agent, plays from Fri Dec 25",
 "exp_gain": 0.03,
 "next_gain": -0.06,
-"later_gain": 0.62,
-"total_gain": 0.58,
+"later_gain": 0.61,
+"total_gain": 0.59,
 "games_gain": 0.0,
 "helps": "REB +6%",
 "team": "ORL",
@@ -112,19 +112,19 @@
 "add": "Charles Bassey",
 "drop": "Jared McCain",
 "add_status": "Free agent, plays from Fri Dec 25",
-"exp_gain": -0.01,
+"exp_gain": -0.0,
 "next_gain": 0.25,
 "later_gain": 0.0,
-"total_gain": 0.24,
+"total_gain": 0.25,
 "games_gain": 0.0,
-"helps": "FG% +7%, REB +11%, BLK +6%, DD +6%",
+"helps": "FG% +7%, REB +11%, BLK +6%, DD +5%",
 "team": "GSW",
 "pos": "C"
 }
 ],
 "adds_left": 12,
 "later_weeks": 9,
-"season_exp": 8.1,
+"season_exp": 8.2,
 "league": [
 {
 "team": "LaOne Seed",
@@ -133,7 +133,7 @@
 },
 {
 "team": "The Truth.",
-"exp": 8.1,
+"exp": 8.2,
 "me": true
 },
 {
@@ -153,12 +153,12 @@
 },
 {
 "team": "Extra chromosome strength",
-"exp": 7.5,
+"exp": 7.6,
 "me": false
 },
 {
 "team": "Luka & Bums Co.",
-"exp": 7.4,
+"exp": 7.3,
 "me": false
 },
 {
@@ -190,7 +190,7 @@
 },
 {
 "cat": "3PM",
-"p": 59
+"p": 60
 },
 {
 "cat": "3P%",
@@ -198,7 +198,7 @@
 },
 {
 "cat": "PTS",
-"p": 55
+"p": 56
 },
 {
 "cat": "REB",
@@ -218,7 +218,7 @@
 },
 {
 "cat": "TO",
-"p": 47
+"p": 46
 },
 {
 "cat": "DD",
@@ -230,8 +230,8 @@
 }
 ],
 "odds": {
-"playoffs": 76,
+"playoffs": 77,
 "bye": 10,
-"title": 6
+"title": 7
 }
 }
