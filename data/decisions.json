@@ -50,8 +50,8 @@
 "Bam Adebayo",
 "Desmond Bane",
 "Ausar Thompson",
-"Trey Murphy III",
 "Domantas Sabonis",
+"Trey Murphy III",
 "Naz Reid",
 "Duncan Robinson",
 "AJ Dybantsa",
@@ -70,8 +70,8 @@
 "team": "PHX",
 "pos": "SF/PF",
 "back": "Dec 30",
-"value": -2.5,
-"beats": 4
+"value": -3.5,
+"beats": 2
 }
 ],
 "il_open": 2,
@@ -82,12 +82,12 @@
 "add": "Anthony Black",
 "drop": "De'Andre Hunter",
 "add_status": "Free agent, plays from Fri Dec 25",
-"exp_gain": 0.02,
-"next_gain": -0.02,
-"later_gain": 1.9,
-"total_gain": 1.89,
+"exp_gain": -0.0,
+"next_gain": 0.02,
+"later_gain": 2.05,
+"total_gain": 2.06,
 "games_gain": 0.0,
-"helps": "STL +3%",
+"helps": "AST +4%, STL +5%, BLK +3%",
 "team": "ORL",
 "pos": "PG/SG/SF"
 },
@@ -97,12 +97,12 @@
 "add": "Tristan da Silva",
 "drop": "Duncan Robinson",
 "add_status": "Free agent, plays from Fri Dec 25",
-"exp_gain": 0.03,
-"next_gain": -0.06,
-"later_gain": 0.61,
-"total_gain": 0.59,
+"exp_gain": 0.06,
+"next_gain": -0.05,
+"later_gain": 0.66,
+"total_gain": 0.68,
 "games_gain": 0.0,
-"helps": "REB +6%",
+"helps": "REB +9%, DD +3%",
 "team": "ORL",
 "pos": "SF/PF"
 },
@@ -112,12 +112,12 @@
 "add": "Charles Bassey",
 "drop": "Jared McCain",
 "add_status": "Free agent, plays from Fri Dec 25",
-"exp_gain": -0.0,
+"exp_gain": 0.0,
 "next_gain": 0.25,
 "later_gain": 0.0,
-"total_gain": 0.25,
+"total_gain": 0.26,
 "games_gain": 0.0,
-"helps": "FG% +7%, REB +11%, BLK +6%, DD +5%",
+"helps": "FG% +8%, REB +9%, BLK +7%, DD +5%",
 "team": "GSW",
 "pos": "C"
 }
@@ -128,7 +128,7 @@
 "league": [
 {
 "team": "LaOne Seed",
-"exp": 8.7,
+"exp": 8.6,
 "me": false
 },
 {
@@ -137,17 +137,17 @@
 "me": true
 },
 {
-"team": "Panathinaikos B.C.",
+"team": "Retirement Home",
 "exp": 8.0,
+"me": false
+},
+{
+"team": "Panathinaikos B.C.",
+"exp": 7.9,
 "me": false
 },
 {
 "team": "Kobe wagyu w/ side of curry",
-"exp": 8.0,
-"me": false
-},
-{
-"team": "Retirement Home",
 "exp": 7.9,
 "me": false
 },
@@ -158,7 +158,7 @@
 },
 {
 "team": "Luka & Bums Co.",
-"exp": 7.3,
+"exp": 7.4,
 "me": false
 },
 {
@@ -174,31 +174,31 @@
 },
 {
 "cat": "FGM",
-"p": 45
+"p": 47
 },
 {
 "cat": "FG%",
-"p": 33
+"p": 31
 },
 {
 "cat": "FTM",
-"p": 76
+"p": 79
 },
 {
 "cat": "FT%",
-"p": 64
+"p": 67
 },
 {
 "cat": "3PM",
-"p": 60
+"p": 61
 },
 {
 "cat": "3P%",
-"p": 53
+"p": 51
 },
 {
 "cat": "PTS",
-"p": 56
+"p": 59
 },
 {
 "cat": "REB",
@@ -206,32 +206,32 @@
 },
 {
 "cat": "AST",
-"p": 24
+"p": 29
 },
 {
 "cat": "STL",
-"p": 57
+"p": 63
 },
 {
 "cat": "BLK",
-"p": 31
+"p": 33
 },
 {
 "cat": "TO",
-"p": 46
+"p": 40
 },
 {
 "cat": "DD",
-"p": 65
+"p": 64
 },
 {
 "cat": "TD",
-"p": 62
+"p": 63
 }
 ],
 "odds": {
-"playoffs": 77,
-"bye": 10,
-"title": 7
+"playoffs": 79,
+"bye": 11,
+"title": 8
 }
 }

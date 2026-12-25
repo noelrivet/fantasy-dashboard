@@ -1,16 +1,5 @@
 [
 {
-"date": "2026-12-24",
-"week": "this",
-"nba_games": 0,
-"your_starters": 0,
-"open_slots": 10,
-"best_streamers": "",
-"verdict": "No NBA games",
-"best_drop": "",
-"drop_note": ""
-},
-{
 "date": "2026-12-25",
 "week": "this",
 "nba_games": 5,
@@ -19,7 +8,7 @@
 "best_streamers": "Jonathan Kuminga (MIN), Quentin Grimes (LAL), Neemias Queta (BOS)",
 "verdict": "Stream",
 "best_drop": "Matas Buzelis",
-"drop_note": "or Duncan Robinson to keep your tagged players",
+"drop_note": "or De'Andre Hunter to keep your tagged players",
 "add": "Jonathan Kuminga"
 },
 {
@@ -52,8 +41,8 @@
 "open_slots": 9,
 "best_streamers": "Jonathan Kuminga (MIN), Sam Merrill (CLE), Neemias Queta (BOS)",
 "verdict": "Stream",
-"best_drop": "De'Andre Hunter",
-"drop_note": "",
+"best_drop": "Jaren Jackson Jr.",
+"drop_note": "or Duncan Robinson to keep your tagged players",
 "add": "Jonathan Kuminga"
 },
 {

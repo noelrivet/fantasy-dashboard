@@ -10,13 +10,13 @@
 {
 "level": "Gap",
 "text": "Fri Dec 25: 8 of 10 lineup spots are empty.",
-"changes": "MIN:7|FGM:5|3PM:2|PTS:4|REB:6|AST:2|STL:2|BLK:2|TO:-5",
-"exp_gain": 0.24,
-"alt_changes": "MIN:5|FGM:5|3PM:-3|PTS:2|REB:11|BLK:7|TO:-9",
-"alt_exp_gain": 0.19,
+"changes": "MIN:5|FGM:4|PTS:3|REB:5|STL:3|BLK:2|TO:-5",
+"exp_gain": 0.2,
+"alt_changes": "MIN:5|FGM:4|PTS:3|REB:5|STL:3|BLK:2|TO:-5",
+"alt_exp_gain": 0.2,
 "add": "Jonathan Kuminga (MIN)",
 "drop": "Matas Buzelis",
-"drop_alt": "Duncan Robinson",
+"drop_alt": "De'Andre Hunter",
 "others": "Quentin Grimes (LAL), Neemias Queta (BOS)"
 },
 {

@@ -1,7 +1,7 @@
 {
 "week": 9,
 "opp": "Luka & Bums Co.",
-"today": "2026-12-24",
+"today": "2026-12-25",
 "moves_used": 3,
 "move_limit": 15,
 "adds_left": 12,
@@ -22,8 +22,8 @@
 "De'Andre Hunter",
 "Duncan Robinson"
 ],
-"base_exp": 8.98,
-"plan_exp": 9.63,
+"base_exp": 9.01,
+"plan_exp": 9.66,
 "base_games": 22.0,
 "plan_games": 24.0,
 "adds": 2,
@@ -40,18 +40,18 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 68,
+"now": 69,
 "plan": 76
 },
 {
 "cat": "FGM",
-"now": 36,
-"plan": 45
+"now": 34,
+"plan": 44
 },
 {
 "cat": "FG%",
-"now": 35,
-"plan": 47
+"now": 37,
+"plan": 49
 },
 {
 "cat": "FTM",
@@ -65,72 +65,60 @@
 },
 {
 "cat": "3PM",
-"now": 86,
-"plan": 80
-},
-{
-"cat": "3P%",
-"now": 94,
-"plan": 94
-},
-{
-"cat": "PTS",
-"now": 79,
-"plan": 83
-},
-{
-"cat": "REB",
-"now": 61,
-"plan": 83
-},
-{
-"cat": "AST",
-"now": 10,
-"plan": 9
-},
-{
-"cat": "STL",
-"now": 18,
-"plan": 20
-},
-{
-"cat": "BLK",
-"now": 9,
-"plan": 27
-},
-{
-"cat": "TO",
-"now": 67,
-"plan": 58
-},
-{
-"cat": "DD",
-"now": 72,
+"now": 84,
 "plan": 77
 },
 {
+"cat": "3P%",
+"now": 93,
+"plan": 93
+},
+{
+"cat": "PTS",
+"now": 78,
+"plan": 82
+},
+{
+"cat": "REB",
+"now": 66,
+"plan": 86
+},
+{
+"cat": "AST",
+"now": 8,
+"plan": 7
+},
+{
+"cat": "STL",
+"now": 17,
+"plan": 19
+},
+{
+"cat": "BLK",
+"now": 10,
+"plan": 30
+},
+{
+"cat": "TO",
+"now": 69,
+"plan": 60
+},
+{
+"cat": "DD",
+"now": 73,
+"plan": 78
+},
+{
 "cat": "TD",
-"now": 64,
-"plan": 64
+"now": 65,
+"plan": 65
 }
 ],
 "days": [
 {
-"date": "2026-12-24",
-"label": "Thu 24",
-"today": true,
-"nba_games": 0,
-"teams": [],
-"starters": 0,
-"open": 10,
-"picks": [],
-"note": "nogames",
-"open_after": 10
-},
-{
 "date": "2026-12-25",
 "label": "Fri 25",
-"today": false,
+"today": true,
 "nba_games": 5,
 "teams": [
 "BOS",
@@ -182,7 +170,7 @@
 ],
 [
 "REB",
-13
+12
 ],
 [
 "BLK",
@@ -204,15 +192,15 @@
 ]
 ],
 "line": {
-"pts": 10.5,
+"pts": 10.4,
 "reb": 7.5,
 "ast": 1.4,
 "st": 0.5,
-"blk": 0.8,
+"blk": 0.9,
 "tpm": 0.0,
 "ftm": 1.6,
 "dd": 0.24,
-"fg": 0.642,
+"fg": 0.643,
 "tp": 0.0
 },
 "alts": [
@@ -222,8 +210,8 @@
 "gain": 0.31
 },
 {
-"add": "Tobias Harris",
-"team": "SAS",
+"add": "Neemias Queta",
+"team": "BOS",
 "gain": 0.28
 }
 ]
@@ -252,7 +240,7 @@
 ],
 [
 "FGM",
-4
+5
 ],
 [
 "FG%",
@@ -264,7 +252,7 @@
 ],
 [
 "REB",
-9
+8
 ],
 [
 "STL",
@@ -272,7 +260,7 @@
 ],
 [
 "BLK",
-13
+14
 ]
 ],
 "hurts": [
@@ -286,22 +274,22 @@
 ]
 ],
 "line": {
-"pts": 10.3,
+"pts": 10.4,
 "reb": 4.4,
-"ast": 1.0,
+"ast": 0.9,
 "st": 1.0,
 "blk": 0.8,
 "tpm": 1.4,
-"ftm": 1.3,
+"ftm": 1.4,
 "dd": 0.0,
-"fg": 0.552,
-"tp": 0.444
+"fg": 0.56,
+"tp": 0.452
 },
 "alts": [
 {
 "add": "Neemias Queta",
 "team": "BOS",
-"gain": 0.25
+"gain": 0.24
 },
 {
 "add": "Cameron Johnson",
@@ -388,8 +376,8 @@
 "Duncan Robinson",
 "Jared McCain"
 ],
-"base_exp": 8.98,
-"plan_exp": 9.63,
+"base_exp": 9.01,
+"plan_exp": 9.66,
 "base_games": 22.0,
 "plan_games": 24.0,
 "adds": 2,
@@ -406,18 +394,18 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 68,
+"now": 69,
 "plan": 76
 },
 {
 "cat": "FGM",
-"now": 36,
-"plan": 45
+"now": 34,
+"plan": 44
 },
 {
 "cat": "FG%",
-"now": 35,
-"plan": 47
+"now": 37,
+"plan": 49
 },
 {
 "cat": "FTM",
@@ -431,72 +419,60 @@
 },
 {
 "cat": "3PM",
-"now": 86,
-"plan": 80
-},
-{
-"cat": "3P%",
-"now": 94,
-"plan": 94
-},
-{
-"cat": "PTS",
-"now": 79,
-"plan": 83
-},
-{
-"cat": "REB",
-"now": 61,
-"plan": 83
-},
-{
-"cat": "AST",
-"now": 10,
-"plan": 9
-},
-{
-"cat": "STL",
-"now": 18,
-"plan": 20
-},
-{
-"cat": "BLK",
-"now": 9,
-"plan": 27
-},
-{
-"cat": "TO",
-"now": 67,
-"plan": 58
-},
-{
-"cat": "DD",
-"now": 72,
+"now": 84,
 "plan": 77
 },
 {
+"cat": "3P%",
+"now": 93,
+"plan": 93
+},
+{
+"cat": "PTS",
+"now": 78,
+"plan": 82
+},
+{
+"cat": "REB",
+"now": 66,
+"plan": 86
+},
+{
+"cat": "AST",
+"now": 8,
+"plan": 7
+},
+{
+"cat": "STL",
+"now": 17,
+"plan": 19
+},
+{
+"cat": "BLK",
+"now": 10,
+"plan": 30
+},
+{
+"cat": "TO",
+"now": 69,
+"plan": 60
+},
+{
+"cat": "DD",
+"now": 73,
+"plan": 78
+},
+{
 "cat": "TD",
-"now": 64,
-"plan": 64
+"now": 65,
+"plan": 65
 }
 ],
 "days": [
 {
-"date": "2026-12-24",
-"label": "Thu 24",
-"today": true,
-"nba_games": 0,
-"teams": [],
-"starters": 0,
-"open": 10,
-"picks": [],
-"note": "nogames",
-"open_after": 10
-},
-{
 "date": "2026-12-25",
 "label": "Fri 25",
-"today": false,
+"today": true,
 "nba_games": 5,
 "teams": [
 "BOS",
@@ -548,7 +524,7 @@
 ],
 [
 "REB",
-13
+12
 ],
 [
 "BLK",
@@ -570,15 +546,15 @@
 ]
 ],
 "line": {
-"pts": 10.5,
+"pts": 10.4,
 "reb": 7.5,
 "ast": 1.4,
 "st": 0.5,
-"blk": 0.8,
+"blk": 0.9,
 "tpm": 0.0,
 "ftm": 1.6,
 "dd": 0.24,
-"fg": 0.642,
+"fg": 0.643,
 "tp": 0.0
 },
 "alts": [
@@ -588,8 +564,8 @@
 "gain": 0.31
 },
 {
-"add": "Tobias Harris",
-"team": "SAS",
+"add": "Neemias Queta",
+"team": "BOS",
 "gain": 0.28
 }
 ]
@@ -618,7 +594,7 @@
 ],
 [
 "FGM",
-4
+5
 ],
 [
 "FG%",
@@ -630,7 +606,7 @@
 ],
 [
 "REB",
-9
+8
 ],
 [
 "STL",
@@ -638,7 +614,7 @@
 ],
 [
 "BLK",
-13
+14
 ]
 ],
 "hurts": [
@@ -652,22 +628,22 @@
 ]
 ],
 "line": {
-"pts": 10.3,
+"pts": 10.4,
 "reb": 4.4,
-"ast": 1.0,
+"ast": 0.9,
 "st": 1.0,
 "blk": 0.8,
 "tpm": 1.4,
-"ftm": 1.3,
+"ftm": 1.4,
 "dd": 0.0,
-"fg": 0.552,
-"tp": 0.444
+"fg": 0.56,
+"tp": 0.452
 },
 "alts": [
 {
 "add": "Neemias Queta",
 "team": "BOS",
-"gain": 0.25
+"gain": 0.24
 },
 {
 "add": "Cameron Johnson",
