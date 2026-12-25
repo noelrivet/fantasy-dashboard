@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fantasy dashboard</title><meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏀</text></svg>">
+<style>
+:root{color-scheme:dark}
+body{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;background:#0f1115;color:#eceef2;font:16px/1.5 system-ui,-apple-system,sans-serif}
+form{width:min(320px,calc(100vw - 48px));display:grid;gap:12px}
+form[hidden]{display:none}
+h1{font-size:22px;margin:0}
+label{color:#a5abb8}
+input[type=password]{box-sizing:border-box;width:100%;font:inherit;padding:12px;border-radius:10px;border:1px solid #4a5162;background:#191c23;color:inherit}
+button{font:inherit;font-weight:600;padding:12px;border:0;border-radius:10px;background:#f08a3c;color:#1a1005;cursor:pointer}
+button:disabled{opacity:.6}
+.r{display:flex;gap:8px;align-items:center}
+.r input{width:18px;height:18px;margin:0;accent-color:#f08a3c}
+#m{margin:0;min-height:1.5em;color:#ff9b8f}
+:focus-visible{outline:2px solid #fff;outline-offset:2px}
+</style></head><body>
+<form id="f" hidden>
+<h1>🏀 Fantasy dashboard</h1>
+<label for="p">Password</label>
+<input id="p" type="password" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false" required>
+<label class="r"><input id="k" type="checkbox" checked> Remember this device</label>
+<button id="b">Open dashboard</button>
+<p id="m" role="alert"></p>
+</form>
+<noscript>This page needs JavaScript.</noscript>
+<script>
+(() => {
+  const KEY = __KEY__, PAGE = '__PAGE__', STORE = 'dashboardKey';
+  const S = crypto.subtle, $ = (id) => document.getElementById(id);
+  const bytes = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
+  const plainFetch = window.fetch.bind(window);
+  // Storage can be blocked (private browsing); the password is then asked each time.
+  const each = (fn) => [storage('localStorage'), storage('sessionStorage')].map((s) => { try { return s && fn(s); } catch (e) { return null; } });
+  function storage(n) { try { return window[n]; } catch (e) { return null; } }
+
+  async function derive(password) {
+    const base = await S.importKey('raw', new TextEncoder().encode(password), 'PBKDF2', false, ['deriveBits']);
+    return new Uint8Array(await S.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: bytes(KEY.salt), iterations: KEY.iterations }, base, 256));
+  }
+  // Throws when the password (or a remembered key) is wrong.
+  async function unlock(bits) {
+    const aes = await S.importKey('raw', bits, 'AES-GCM', false, ['decrypt']);
+    const pkcs8 = await S.decrypt({ name: 'AES-GCM', iv: bytes(KEY.iv) }, aes, bytes(KEY.privateKey));
+    return S.importKey('pkcs8', pkcs8, { name: 'RSA-OAEP', hash: 'SHA-256' }, false, ['decrypt']);
+  }
+  async function decrypt(priv, buf) {
+    const raw = await S.decrypt({ name: 'RSA-OAEP' }, priv, buf.slice(0, 256));
+    const aes = await S.importKey('raw', raw, 'AES-GCM', false, ['decrypt']);
+    return S.decrypt({ name: 'AES-GCM', iv: buf.slice(256, 268) }, aes, buf.slice(268));
+  }
+  async function open(priv) {
+    const r = await plainFetch(PAGE + '.enc', { cache: 'no-cache' });
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const html = new TextDecoder().decode(await decrypt(priv, await r.arrayBuffer()));
+    // The dashboard keeps asking for data/x.json; hand it the decrypted data/x.json.enc.
+    window.fetch = async (url, opt) => {
+      const m = typeof url === 'string' && url.match(/^(data\/[\w-]+\.json)(\?.*)?$/);
+      if (!m) return plainFetch(url, opt);
+      const res = await plainFetch(m[1] + '.enc' + (m[2] || ''), opt);
+      if (!res.ok) return res;
+      return new Response(await decrypt(priv, await res.arrayBuffer()), { headers: { 'Content-Type': 'application/json' } });
+    };
+    document.open(); document.write(html); document.close();
+  }
+  const NET = 'Could not load the dashboard. Check your connection and try again.';
+  function ask(msg) { $('f').hidden = false; $('m').textContent = msg || ''; $('p').focus(); }
+
+  $('f').onsubmit = async (e) => {
+    e.preventDefault();
+    $('b').disabled = true; $('b').textContent = 'Opening…'; $('m').textContent = '';
+    let priv, msg;
+    try {
+      const bits = await derive($('p').value.trim());
+      priv = await unlock(bits);
+      const saved = btoa(String.fromCharCode(...bits)), keep = $('k').checked;
+      each((s) => s.removeItem(STORE));
+      try { (keep ? localStorage : sessionStorage).setItem(STORE, saved); } catch (x) {}
+    } catch (x) { msg = 'Wrong password. Try again.'; $('p').value = ''; }
+    if (priv) { try { await open(priv); return; } catch (x) { msg = NET; } }
+    $('b').disabled = false; $('b').textContent = 'Open dashboard'; ask(msg);
+  };
+
+  (async () => {
+    const saved = each((s) => s.getItem(STORE)).find(Boolean);
+    if (!saved) return ask();
+    let priv;
+    try { priv = await unlock(bytes(saved)); } catch (x) { each((s) => s.removeItem(STORE)); return ask(); }
+    try { await open(priv); } catch (x) { ask(NET); }
+  })();
+})();
+</script></body></html>

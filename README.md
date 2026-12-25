@@ -6,6 +6,14 @@ A phone-friendly dashboard for The Truth. in the Eurobums League (Yahoo, league 
 - `img/` holds player headshots (Yahoo Sports).
 - `.github/workflows/pages.yml` publishes the site to GitHub Pages on every push to `main`.
 
+## Password
+
+The published site asks for a password. On every deploy `lock/build.mjs` encrypts the pages and `data/*.json`, and publishes only those files, the password screen and the player photos.
+
+- `lock/key.json` holds the key that locks the site and the unlocking key, itself encrypted with the password. The password is not stored in the repository.
+- To change it: `DASH_PASSWORD='new password' node lock/set_password.mjs`, then commit `lock/key.json`. Every device has to enter the new one.
+- The password covers the website only. While this repository is public, the unencrypted files and their history can be read on GitHub.
+
 ## How the data refreshes
 
 - **Every hour (GitHub Actions, `.github/workflows/refresh.yml`)**: `scripts/refresh_public.py` pulls public ESPN data (schedule, injuries, player game logs, box scores), reruns the projection, move plan, streaming planner, calendar, alerts, next-week preview and playoff odds, commits `data/*.json` and redeploys the site. No computer needed.
