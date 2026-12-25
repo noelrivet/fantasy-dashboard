@@ -128,7 +128,7 @@
 "league": [
 {
 "team": "LaOne Seed",
-"exp": 8.6,
+"exp": 8.7,
 "me": false
 },
 {
@@ -137,17 +137,17 @@
 "me": true
 },
 {
-"team": "Retirement Home",
-"exp": 8.0,
-"me": false
-},
-{
 "team": "Panathinaikos B.C.",
 "exp": 7.9,
 "me": false
 },
 {
 "team": "Kobe wagyu w/ side of curry",
+"exp": 7.9,
+"me": false
+},
+{
+"team": "Retirement Home",
 "exp": 7.9,
 "me": false
 },
@@ -198,7 +198,7 @@
 },
 {
 "cat": "PTS",
-"p": 59
+"p": 58
 },
 {
 "cat": "REB",
@@ -230,8 +230,8 @@
 }
 ],
 "odds": {
-"playoffs": 79,
-"bye": 11,
-"title": 8
+"playoffs": 78,
+"bye": 10,
+"title": 7
 }
 }
