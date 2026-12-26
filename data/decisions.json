@@ -31,7 +31,7 @@
 "drop": "Bones Hyland",
 "cost": 0.0,
 "alt": "Jared McCain",
-"alt_cost": 1.48
+"alt_cost": 1.46
 },
 {
 "player": "Dillon Brooks",
@@ -40,7 +40,7 @@
 "healthy": 19,
 "size": 15,
 "drop": "Jared McCain",
-"cost": 1.48,
+"cost": 1.46,
 "alt": "Rui Hachimura",
 "alt_cost": 0.0
 }
@@ -107,8 +107,8 @@
 "add_status": "Waiver claim, plays from Mon Dec 28",
 "exp_gain": 0.0,
 "next_gain": 0.23,
-"later_gain": 0.06,
-"total_gain": 0.29,
+"later_gain": 0.04,
+"total_gain": 0.28,
 "games_gain": 0.0,
 "helps": "Small boost to many categories",
 "team": "DEN",
@@ -122,8 +122,8 @@
 "add_status": "Waiver claim, plays from Mon Dec 28",
 "exp_gain": 0.0,
 "next_gain": 0.23,
-"later_gain": 0.2,
-"total_gain": 0.42,
+"later_gain": 0.18,
+"total_gain": 0.41,
 "games_gain": 0.0,
 "helps": "Small boost to many categories",
 "team": "LAC",
@@ -136,7 +136,7 @@
 "league": [
 {
 "team": "LaOne Seed",
-"exp": 8.7,
+"exp": 8.8,
 "me": false
 },
 {
@@ -178,7 +178,7 @@
 "cats": [
 {
 "cat": "MIN",
-"p": 59
+"p": 58
 },
 {
 "cat": "FGM",
@@ -198,7 +198,7 @@
 },
 {
 "cat": "3PM",
-"p": 61
+"p": 59
 },
 {
 "cat": "3P%",
@@ -206,15 +206,15 @@
 },
 {
 "cat": "PTS",
-"p": 64
+"p": 63
 },
 {
 "cat": "REB",
-"p": 64
+"p": 65
 },
 {
 "cat": "AST",
-"p": 27
+"p": 29
 },
 {
 "cat": "STL",
@@ -226,7 +226,7 @@
 },
 {
 "cat": "TO",
-"p": 40
+"p": 39
 },
 {
 "cat": "DD",
@@ -234,12 +234,12 @@
 },
 {
 "cat": "TD",
-"p": 62
+"p": 63
 }
 ],
 "odds": {
 "playoffs": 84,
-"bye": 15,
+"bye": 16,
 "title": 9
 }
 }

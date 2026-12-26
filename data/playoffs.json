@@ -17,8 +17,8 @@
 "pct": 0.542,
 "playoff_odds": 95,
 "title_odds": 12,
-"bye_odds": 38,
-"avg_finish": 3.4,
+"bye_odds": 37,
+"avg_finish": 3.5,
 "you": ""
 },
 {
@@ -37,10 +37,10 @@
 "team": "Retirement Home",
 "record": "57-58-5",
 "pct": 0.496,
-"playoff_odds": 83,
-"title_odds": 7,
-"bye_odds": 14,
-"avg_finish": 4.6,
+"playoff_odds": 84,
+"title_odds": 8,
+"bye_odds": 15,
+"avg_finish": 4.5,
 "you": ""
 },
 {
@@ -60,8 +60,8 @@
 "record": "56-58-6",
 "pct": 0.492,
 "playoff_odds": 84,
-"title_odds": 8,
-"bye_odds": 14,
+"title_odds": 7,
+"bye_odds": 13,
 "avg_finish": 4.6,
 "you": ""
 },
@@ -72,7 +72,7 @@
 "pct": 0.475,
 "playoff_odds": 84,
 "title_odds": 9,
-"bye_odds": 15,
+"bye_odds": 16,
 "avg_finish": 4.5,
 "you": "Yes"
 },
