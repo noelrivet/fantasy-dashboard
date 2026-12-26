@@ -12,7 +12,7 @@
   "2027-04-01",
   "2027-04-03"
  ],
- "generated": "2026-12-26T19:49",
+ "generated": "2026-12-26T20:52",
  "deadline": "2027-03-04",
  "weeks": [
   {
@@ -677,7 +677,7 @@
    "name": "Cooper Flagg",
    "team": "DAL",
    "pos": "SG/SF/PF",
-   "z": 16.85,
+   "z": 16.82,
    "tag": "core",
    "cells": [
     "S",
@@ -742,7 +742,7 @@
    "name": "Anthony Edwards",
    "team": "MIN",
    "pos": "PG/SG",
-   "z": 11.76,
+   "z": 11.74,
    "tag": "core",
    "cells": [
     "",
@@ -807,7 +807,7 @@
    "name": "Joel Embiid",
    "team": "PHI",
    "pos": "C",
-   "z": 4.95,
+   "z": 4.93,
    "tag": "core",
    "cells": [
     "S",
@@ -872,7 +872,7 @@
    "name": "Desmond Bane",
    "team": "ORL",
    "pos": "SG/SF",
-   "z": 4.84,
+   "z": 4.8,
    "tag": "core",
    "cells": [
     "S",
@@ -937,7 +937,7 @@
    "name": "Bam Adebayo",
    "team": "MIA",
    "pos": "PF/C",
-   "z": 4.45,
+   "z": 4.42,
    "tag": "core",
    "cells": [
     "",
@@ -1002,7 +1002,7 @@
    "name": "Ausar Thompson",
    "team": "DET",
    "pos": "SG/SF/PF",
-   "z": 2.76,
+   "z": 2.73,
    "tag": "core",
    "cells": [
     "",
@@ -1067,7 +1067,7 @@
    "name": "Domantas Sabonis",
    "team": "SAC",
    "pos": "PF/C",
-   "z": 1.49,
+   "z": 1.48,
    "tag": "hold",
    "cells": [
     "",
@@ -1132,7 +1132,7 @@
    "name": "Immanuel Quickley",
    "team": "TOR",
    "pos": "PG/SG",
-   "z": 1.34,
+   "z": 1.32,
    "tag": "hold",
    "cells": [
     "S",
@@ -1197,7 +1197,7 @@
    "name": "Trey Murphy III",
    "team": "BKN",
    "pos": "SG/SF",
-   "z": 1.25,
+   "z": 1.22,
    "tag": "hold",
    "cells": [
     "S",
@@ -1262,7 +1262,7 @@
    "name": "Norman Powell",
    "team": "CHI",
    "pos": "SG/SF",
-   "z": -0.59,
+   "z": -0.61,
    "tag": "hold",
    "cells": [
     "S",
@@ -1327,7 +1327,7 @@
    "name": "Naz Reid",
    "team": "CHA",
    "pos": "PF/C",
-   "z": -1.57,
+   "z": -1.58,
    "tag": "trade",
    "cells": [
     "",
@@ -1389,75 +1389,10 @@
    "hs": "img/6253.webp"
   },
   {
-   "name": "Jared McCain",
-   "team": "OKC",
-   "pos": "PG/SG",
-   "z": -2.33,
-   "tag": "",
-   "cells": [
-    "",
-    "S",
-    "S",
-    "",
-    "",
-    "S",
-    "",
-    "",
-    "S",
-    "S",
-    "",
-    "S",
-    "",
-    "S",
-    "",
-    "S",
-    "",
-    "S",
-    "",
-    "S",
-    ""
-   ],
-   "opp": [
-    "",
-    "vs CHA",
-    "vs DAL",
-    "",
-    "",
-    "@ MEM",
-    "",
-    "",
-    "@ PHX",
-    "@ PHX",
-    "",
-    "vs LAC",
-    "",
-    "@ MIN",
-    "",
-    "@ UTA",
-    "",
-    "vs LAL",
-    "",
-    "vs NOP",
-    ""
-   ],
-   "wk": [
-    3,
-    4,
-    3
-   ],
-   "starts": [
-    3,
-    4,
-    3
-   ],
-   "b2b": 2,
-   "hs": "https://a.espncdn.com/i/headshots/nba/players/full/4683778.png"
-  },
-  {
    "name": "AJ Dybantsa",
    "team": "WAS",
    "pos": "SF",
-   "z": -2.37,
+   "z": -1.78,
    "tag": "trade",
    "cells": [
     "",
@@ -1519,10 +1454,75 @@
    "hs": "img/10599.webp"
   },
   {
+   "name": "Jared McCain",
+   "team": "OKC",
+   "pos": "PG/SG",
+   "z": -2.35,
+   "tag": "",
+   "cells": [
+    "",
+    "S",
+    "S",
+    "",
+    "",
+    "S",
+    "",
+    "",
+    "S",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    ""
+   ],
+   "opp": [
+    "",
+    "vs CHA",
+    "vs DAL",
+    "",
+    "",
+    "@ MEM",
+    "",
+    "",
+    "@ PHX",
+    "@ PHX",
+    "",
+    "vs LAC",
+    "",
+    "@ MIN",
+    "",
+    "@ UTA",
+    "",
+    "vs LAL",
+    "",
+    "vs NOP",
+    ""
+   ],
+   "wk": [
+    3,
+    4,
+    3
+   ],
+   "starts": [
+    3,
+    4,
+    3
+   ],
+   "b2b": 2,
+   "hs": "https://a.espncdn.com/i/headshots/nba/players/full/4683778.png"
+  },
+  {
    "name": "Matas Buzelis",
    "team": "CHI",
    "pos": "SF/PF",
-   "z": -2.77,
+   "z": -2.8,
    "tag": "trade",
    "cells": [
     "S",
@@ -1587,7 +1587,7 @@
    "name": "Dillon Brooks",
    "team": "PHX",
    "pos": "SF/PF",
-   "z": -3.51,
+   "z": -3.53,
    "tag": "",
    "cells": [
     "S",
@@ -2089,17 +2089,17 @@
     0,
     2
    ],
-   "gain": 8.7,
+   "gain": 3.1,
    "tq": "ORL",
    "posq": "PG/SG/SF",
-   "zq": -2.19,
+   "zq": -2.22,
    "wq": [
     4,
     4,
     3
    ],
    "zg": [
-    -2.37
+    -1.78
    ],
    "tg": [
     "WAS"
@@ -2108,8 +2108,8 @@
     "trade"
    ],
    "plus": [
-    "STL",
     "3P%",
+    "STL",
     "AST"
    ],
    "minus": [
@@ -2137,14 +2137,14 @@
    "gain": 11.0,
    "tq": "IND",
    "posq": "C",
-   "zq": -2.0,
+   "zq": -2.02,
    "wq": [
     4,
     3,
     4
    ],
    "zg": [
-    -2.77
+    -2.8
    ],
    "tg": [
     "CHI"
@@ -2185,18 +2185,18 @@
     1,
     5
    ],
-   "gain": 19.0,
+   "gain": 19.8,
    "tq": "IND",
    "posq": "PF/C",
-   "zq": 0.84,
+   "zq": 0.82,
    "wq": [
     4,
     3,
     4
    ],
    "zg": [
-    -0.59,
-    -2.77
+    -0.61,
+    -2.8
    ],
    "tg": [
     "CHI",
@@ -2227,31 +2227,31 @@
     "Domantas Sabonis",
     "AJ Dybantsa"
    ],
-   "get": "Deni Avdija",
+   "get": "Cam Spencer",
    "owner": "Luka & Bums Co.",
-   "starts": 11,
+   "starts": 10,
    "streams": [
     7,
-    6,
+    5,
     5
    ],
    "dw": [
     4,
+    3,
+    3
+   ],
+   "gain": 8.1,
+   "tq": "MEM",
+   "posq": "PG/SG",
+   "zq": 2.97,
+   "wq": [
+    4,
     4,
     3
    ],
-   "gain": 13.3,
-   "tq": "POR",
-   "posq": "SG/SF/PF",
-   "zq": 2.88,
-   "wq": [
-    4,
-    3,
-    4
-   ],
    "zg": [
-    1.49,
-    -2.37
+    1.48,
+    -1.78
    ],
    "tg": [
     "SAC",
@@ -2262,13 +2262,13 @@
     "trade"
    ],
    "plus": [
+    "3P%",
     "AST",
-    "PTS",
     "3PM"
    ],
    "minus": [
-    "FT%",
-    "FG%"
+    "REB",
+    "DD"
    ],
    "hs": null,
    "hsg": [
