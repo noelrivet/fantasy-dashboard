@@ -2,31 +2,31 @@
 {
 "plan": "Plan B: best overall",
 "step": 1,
-"add": "Isaiah Joe",
+"add": "Rui Hachimura",
 "drop": "Jaren Jackson Jr.",
 "add_status": "Waiver claim, plays from Mon Dec 28",
 "exp_gain": 0.0,
-"next_gain": 0.26,
-"later_gain": 0.0,
-"total_gain": 0.26,
+"next_gain": 0.23,
+"later_gain": 0.04,
+"total_gain": 0.27,
 "games_gain": 0.0,
 "helps": "Small boost to many categories",
-"team": "DET",
-"pos": "SG/SF"
+"team": "DEN",
+"pos": "SF/PF"
 },
 {
 "plan": "Plan B: best overall",
 "step": 2,
-"add": "Tari Eason",
+"add": "Brook Lopez",
 "drop": "Matas Buzelis",
-"add_status": "Free agent, plays from Sat Dec 26",
-"exp_gain": 0.05,
+"add_status": "Waiver claim, plays from Mon Dec 28",
+"exp_gain": 0.0,
 "next_gain": 0.23,
-"later_gain": 0.12,
-"total_gain": 0.4,
+"later_gain": 0.18,
+"total_gain": 0.41,
 "games_gain": 0.0,
-"helps": "STL +4%, TO +4%",
-"team": "HOU",
-"pos": "SG/SF/PF"
+"helps": "Small boost to many categories",
+"team": "LAC",
+"pos": "C"
 }
 ]

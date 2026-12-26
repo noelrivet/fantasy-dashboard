@@ -31,7 +31,7 @@
 "drop": "Bones Hyland",
 "cost": 0.0,
 "alt": "Jared McCain",
-"alt_cost": 1.28
+"alt_cost": 1.5
 },
 {
 "player": "Dillon Brooks",
@@ -40,8 +40,8 @@
 "healthy": 19,
 "size": 15,
 "drop": "Jared McCain",
-"cost": 1.28,
-"alt": "Isaiah Joe",
+"cost": 1.5,
+"alt": "Rui Hachimura",
 "alt_cost": 0.0
 }
 ],
@@ -102,55 +102,50 @@
 {
 "plan": "Plan B: best overall",
 "step": 1,
-"add": "Isaiah Joe",
+"add": "Rui Hachimura",
 "drop": "Jaren Jackson Jr.",
 "add_status": "Waiver claim, plays from Mon Dec 28",
 "exp_gain": 0.0,
-"next_gain": 0.26,
-"later_gain": 0.0,
-"total_gain": 0.26,
+"next_gain": 0.23,
+"later_gain": 0.04,
+"total_gain": 0.27,
 "games_gain": 0.0,
 "helps": "Small boost to many categories",
-"team": "DET",
-"pos": "SG/SF"
+"team": "DEN",
+"pos": "SF/PF"
 },
 {
 "plan": "Plan B: best overall",
 "step": 2,
-"add": "Tari Eason",
+"add": "Brook Lopez",
 "drop": "Matas Buzelis",
-"add_status": "Free agent, plays from Sat Dec 26",
-"exp_gain": 0.05,
+"add_status": "Waiver claim, plays from Mon Dec 28",
+"exp_gain": 0.0,
 "next_gain": 0.23,
-"later_gain": 0.12,
-"total_gain": 0.4,
+"later_gain": 0.18,
+"total_gain": 0.41,
 "games_gain": 0.0,
-"helps": "STL +4%, TO +4%",
-"team": "HOU",
-"pos": "SG/SF/PF"
+"helps": "Small boost to many categories",
+"team": "LAC",
+"pos": "C"
 }
 ],
 "adds_left": 7,
 "later_weeks": 9,
-"season_exp": 8.2,
+"season_exp": 8.1,
 "league": [
 {
 "team": "LaOne Seed",
-"exp": 8.9,
+"exp": 8.7,
 "me": false
 },
 {
 "team": "The Truth.",
-"exp": 8.2,
+"exp": 8.1,
 "me": true
 },
 {
 "team": "Retirement Home",
-"exp": 7.9,
-"me": false
-},
-{
-"team": "Kobe wagyu w/ side of curry",
 "exp": 7.8,
 "me": false
 },
@@ -160,33 +155,38 @@
 "me": false
 },
 {
-"team": "Extra chromosome strength",
+"team": "Kobe wagyu w/ side of curry",
 "exp": 7.7,
 "me": false
 },
 {
+"team": "Extra chromosome strength",
+"exp": 7.6,
+"me": false
+},
+{
 "team": "Luka & Bums Co.",
-"exp": 7.3,
+"exp": 7.1,
 "me": false
 },
 {
 "team": "Growling Carpetbaggers",
-"exp": 6.1,
+"exp": 6.0,
 "me": false
 }
 ],
 "cats": [
 {
 "cat": "MIN",
-"p": 60
+"p": 59
 },
 {
 "cat": "FGM",
-"p": 53
+"p": 56
 },
 {
 "cat": "FG%",
-"p": 34
+"p": 35
 },
 {
 "cat": "FTM",
@@ -194,7 +194,7 @@
 },
 {
 "cat": "FT%",
-"p": 66
+"p": 67
 },
 {
 "cat": "3PM",
@@ -202,35 +202,35 @@
 },
 {
 "cat": "3P%",
-"p": 50
+"p": 51
 },
 {
 "cat": "PTS",
-"p": 62
+"p": 64
 },
 {
 "cat": "REB",
-"p": 69
+"p": 65
 },
 {
 "cat": "AST",
-"p": 27
+"p": 26
 },
 {
 "cat": "STL",
-"p": 62
+"p": 60
 },
 {
 "cat": "BLK",
-"p": 33
+"p": 28
 },
 {
 "cat": "TO",
-"p": 39
+"p": 40
 },
 {
 "cat": "DD",
-"p": 63
+"p": 62
 },
 {
 "cat": "TD",
@@ -238,7 +238,7 @@
 }
 ],
 "odds": {
-"playoffs": 85,
+"playoffs": 84,
 "bye": 15,
 "title": 9
 }

@@ -7,7 +7,7 @@
 "proj_opp": 1485.9,
 "win_pct": 51,
 "win_pct_plan": 51,
-"win_pct_plan_any": 53,
+"win_pct_plan_any": 51,
 "projection": "Toss-up",
 "advice": "Chase"
 },
@@ -19,7 +19,7 @@
 "proj_opp": 290.6,
 "win_pct": 42,
 "win_pct_plan": 42,
-"win_pct_plan_any": 40,
+"win_pct_plan_any": 42,
 "projection": "Lean loss",
 "advice": "Chase"
 },
@@ -67,7 +67,7 @@
 "proj_opp": 85.5,
 "win_pct": 78,
 "win_pct_plan": 78,
-"win_pct_plan_any": 80,
+"win_pct_plan_any": 78,
 "projection": "Likely win",
 "advice": "Hold"
 },
@@ -91,7 +91,7 @@
 "proj_opp": 804.0,
 "win_pct": 84,
 "win_pct_plan": 84,
-"win_pct_plan_any": 82,
+"win_pct_plan_any": 84,
 "projection": "Likely win",
 "advice": "Hold"
 },
@@ -103,7 +103,7 @@
 "proj_opp": 255.1,
 "win_pct": 88,
 "win_pct_plan": 88,
-"win_pct_plan_any": 89,
+"win_pct_plan_any": 88,
 "projection": "Likely win",
 "advice": "Hold"
 },
@@ -115,7 +115,7 @@
 "proj_opp": 224.4,
 "win_pct": 1,
 "win_pct_plan": 1,
-"win_pct_plan_any": 2,
+"win_pct_plan_any": 1,
 "projection": "Likely loss",
 "advice": "Punt"
 },
@@ -127,7 +127,7 @@
 "proj_opp": 57.7,
 "win_pct": 17,
 "win_pct_plan": 17,
-"win_pct_plan_any": 21,
+"win_pct_plan_any": 17,
 "projection": "Likely loss",
 "advice": "Chase"
 },
@@ -139,7 +139,7 @@
 "proj_opp": 28.2,
 "win_pct": 37,
 "win_pct_plan": 37,
-"win_pct_plan_any": 31,
+"win_pct_plan_any": 37,
 "projection": "Lean loss",
 "advice": "Chase"
 },
@@ -151,7 +151,7 @@
 "proj_opp": 111.4,
 "win_pct": 63,
 "win_pct_plan": 63,
-"win_pct_plan_any": 67,
+"win_pct_plan_any": 63,
 "projection": "Lean win",
 "advice": "Chase"
 },
@@ -163,7 +163,7 @@
 "proj_opp": 5.1,
 "win_pct": 72,
 "win_pct_plan": 72,
-"win_pct_plan_any": 73,
+"win_pct_plan_any": 72,
 "projection": "Likely win",
 "advice": "Hold"
 },
