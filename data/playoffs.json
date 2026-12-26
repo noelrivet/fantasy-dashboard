@@ -15,10 +15,10 @@
 "team": "Extra chromosome strength",
 "record": "64-54-2",
 "pct": 0.542,
-"playoff_odds": 96,
+"playoff_odds": 95,
 "title_odds": 14,
-"bye_odds": 42,
-"avg_finish": 3.3,
+"bye_odds": 39,
+"avg_finish": 3.4,
 "you": ""
 },
 {
@@ -26,10 +26,10 @@
 "team": "Luka & Bums Co.",
 "record": "57-53-10",
 "pct": 0.517,
-"playoff_odds": 82,
-"title_odds": 8,
-"bye_odds": 12,
-"avg_finish": 4.7,
+"playoff_odds": 80,
+"title_odds": 7,
+"bye_odds": 11,
+"avg_finish": 4.8,
 "you": ""
 },
 {
@@ -37,10 +37,10 @@
 "team": "Retirement Home",
 "record": "57-58-5",
 "pct": 0.496,
-"playoff_odds": 83,
+"playoff_odds": 86,
 "title_odds": 8,
-"bye_odds": 13,
-"avg_finish": 4.6,
+"bye_odds": 16,
+"avg_finish": 4.4,
 "you": ""
 },
 {
@@ -48,10 +48,10 @@
 "team": "Kobe wagyu w/ side of curry",
 "record": "56-57-7",
 "pct": 0.496,
-"playoff_odds": 87,
+"playoff_odds": 86,
 "title_odds": 7,
-"bye_odds": 16,
-"avg_finish": 4.3,
+"bye_odds": 15,
+"avg_finish": 4.5,
 "you": ""
 },
 {
@@ -61,7 +61,7 @@
 "pct": 0.492,
 "playoff_odds": 71,
 "title_odds": 4,
-"bye_odds": 6,
+"bye_odds": 7,
 "avg_finish": 5.3,
 "you": ""
 },
@@ -70,10 +70,10 @@
 "team": "The Truth.",
 "record": "56-62-2",
 "pct": 0.475,
-"playoff_odds": 81,
+"playoff_odds": 83,
 "title_odds": 8,
-"bye_odds": 11,
-"avg_finish": 4.8,
+"bye_odds": 13,
+"avg_finish": 4.6,
 "you": "Yes"
 },
 {

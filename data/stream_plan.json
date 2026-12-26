@@ -22,10 +22,10 @@
 "De'Andre Hunter",
 "Duncan Robinson"
 ],
-"base_exp": 9.03,
-"plan_exp": 9.03,
-"base_games": 22.0,
-"plan_games": 22.0,
+"base_exp": 9.5,
+"plan_exp": 9.5,
+"base_games": 20.0,
+"plan_games": 20.0,
 "adds": 0,
 "swing": [
 "MIN",
@@ -40,18 +40,18 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 68,
-"plan": 68
+"now": 67,
+"plan": 67
 },
 {
 "cat": "FGM",
-"now": 35,
-"plan": 35
+"now": 46,
+"plan": 46
 },
 {
 "cat": "FG%",
-"now": 39,
-"plan": 39
+"now": 64,
+"plan": 64
 },
 {
 "cat": "FTM",
@@ -65,48 +65,48 @@
 },
 {
 "cat": "3PM",
-"now": 85,
-"plan": 85
+"now": 90,
+"plan": 90
 },
 {
 "cat": "3P%",
-"now": 94,
-"plan": 94
+"now": 99,
+"plan": 99
 },
 {
 "cat": "PTS",
-"now": 79,
-"plan": 79
+"now": 88,
+"plan": 88
 },
 {
 "cat": "REB",
-"now": 66,
-"plan": 66
+"now": 74,
+"plan": 74
 },
 {
 "cat": "AST",
+"now": 3,
+"plan": 3
+},
+{
+"cat": "STL",
+"now": 16,
+"plan": 16
+},
+{
+"cat": "BLK",
 "now": 7,
 "plan": 7
 },
 {
-"cat": "STL",
-"now": 17,
-"plan": 17
-},
-{
-"cat": "BLK",
-"now": 10,
-"plan": 10
-},
-{
 "cat": "TO",
-"now": 68,
-"plan": 68
+"now": 63,
+"plan": 63
 },
 {
 "cat": "DD",
-"now": 72,
-"plan": 72
+"now": 70,
+"plan": 70
 },
 {
 "cat": "TD",
@@ -115,29 +115,6 @@
 }
 ],
 "days": [
-{
-"date": "2026-12-25",
-"label": "Fri 25",
-"today": false,
-"nba_games": 5,
-"teams": [
-"BOS",
-"DEN",
-"GSW",
-"LAL",
-"MIA",
-"MIN",
-"NYK",
-"OKC",
-"PHI",
-"SAS"
-],
-"starters": 2,
-"open": 8,
-"picks": [],
-"note": "locked",
-"open_after": 8
-},
 {
 "date": "2026-12-26",
 "label": "Sat 26",
@@ -212,10 +189,10 @@
 "Duncan Robinson",
 "Jared McCain"
 ],
-"base_exp": 9.03,
-"plan_exp": 9.03,
-"base_games": 22.0,
-"plan_games": 22.0,
+"base_exp": 9.5,
+"plan_exp": 9.5,
+"base_games": 20.0,
+"plan_games": 20.0,
 "adds": 0,
 "swing": [
 "MIN",
@@ -230,18 +207,18 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 68,
-"plan": 68
+"now": 67,
+"plan": 67
 },
 {
 "cat": "FGM",
-"now": 35,
-"plan": 35
+"now": 46,
+"plan": 46
 },
 {
 "cat": "FG%",
-"now": 39,
-"plan": 39
+"now": 64,
+"plan": 64
 },
 {
 "cat": "FTM",
@@ -255,48 +232,48 @@
 },
 {
 "cat": "3PM",
-"now": 85,
-"plan": 85
+"now": 90,
+"plan": 90
 },
 {
 "cat": "3P%",
-"now": 94,
-"plan": 94
+"now": 99,
+"plan": 99
 },
 {
 "cat": "PTS",
-"now": 79,
-"plan": 79
+"now": 88,
+"plan": 88
 },
 {
 "cat": "REB",
-"now": 66,
-"plan": 66
+"now": 74,
+"plan": 74
 },
 {
 "cat": "AST",
+"now": 3,
+"plan": 3
+},
+{
+"cat": "STL",
+"now": 16,
+"plan": 16
+},
+{
+"cat": "BLK",
 "now": 7,
 "plan": 7
 },
 {
-"cat": "STL",
-"now": 17,
-"plan": 17
-},
-{
-"cat": "BLK",
-"now": 10,
-"plan": 10
-},
-{
 "cat": "TO",
-"now": 68,
-"plan": 68
+"now": 63,
+"plan": 63
 },
 {
 "cat": "DD",
-"now": 72,
-"plan": 72
+"now": 70,
+"plan": 70
 },
 {
 "cat": "TD",
@@ -305,29 +282,6 @@
 }
 ],
 "days": [
-{
-"date": "2026-12-25",
-"label": "Fri 25",
-"today": false,
-"nba_games": 5,
-"teams": [
-"BOS",
-"DEN",
-"GSW",
-"LAL",
-"MIA",
-"MIN",
-"NYK",
-"OKC",
-"PHI",
-"SAS"
-],
-"starters": 2,
-"open": 8,
-"picks": [],
-"note": "locked",
-"open_after": 8
-},
 {
 "date": "2026-12-26",
 "label": "Sat 26",

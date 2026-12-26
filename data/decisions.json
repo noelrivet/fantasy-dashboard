@@ -7,7 +7,7 @@
 "healthy": 16,
 "size": 15,
 "drop": "Jared McCain",
-"cost": 1.05,
+"cost": 1.06,
 "alt": "Anthony Black",
 "alt_cost": 0.0
 }
@@ -20,8 +20,8 @@
 "Cooper Flagg",
 "Desmond Bane",
 "Ausar Thompson",
-"Immanuel Quickley",
 "Trey Murphy III",
+"Immanuel Quickley",
 "Norman Powell",
 "Duncan Robinson",
 "Naz Reid",
@@ -72,12 +72,12 @@
 "add": "Anthony Black",
 "drop": "De'Andre Hunter",
 "add_status": "Free agent, plays from Sat Dec 26",
-"exp_gain": -0.01,
+"exp_gain": -0.03,
 "next_gain": -0.06,
 "later_gain": 1.84,
-"total_gain": 1.78,
+"total_gain": 1.76,
 "games_gain": 0.0,
-"helps": "AST +3%, STL +5%, BLK +3%",
+"helps": "STL +6%",
 "team": "ORL",
 "pos": "PG/SG/SF"
 }
@@ -88,7 +88,7 @@
 "league": [
 {
 "team": "LaOne Seed",
-"exp": 8.6,
+"exp": 8.7,
 "me": false
 },
 {
@@ -146,7 +146,7 @@
 },
 {
 "cat": "FT%",
-"p": 69
+"p": 70
 },
 {
 "cat": "3PM",
@@ -178,7 +178,7 @@
 },
 {
 "cat": "TO",
-"p": 44
+"p": 45
 },
 {
 "cat": "DD",
@@ -186,12 +186,12 @@
 },
 {
 "cat": "TD",
-"p": 64
+"p": 63
 }
 ],
 "odds": {
-"playoffs": 81,
-"bye": 11,
+"playoffs": 83,
+"bye": 13,
 "title": 8
 }
 }
