@@ -10,9 +10,11 @@ next-week preview and playoff odds, and patches schedule/injury fields in the pl
 Usage: python3 scripts/refresh_public.py [--fixtures DIR] [--now 2026-12-17T10:00]
 Reads/writes only files under the repo; never touches Yahoo.
 """
-import argparse, collections, concurrent.futures as cf, datetime as dt, json, math, os, random, re, sys, urllib.request
+import argparse, collections, concurrent.futures as cf, datetime as dt, json, math, os, random, re, sys, unicodedata, urllib.request
 from zoneinfo import ZoneInfo
 
+import boxlog
+import breakout
 import decisions as D
 from tables import Tables
 
@@ -148,7 +150,7 @@ def fetch_injuries(fx):
             st = (it.get('status') or '').lower()
             code = 'O' if 'out' in st or 'doubtful' in st else 'DTD'
             out[aid] = dict(code=code, status=it.get('status'), comment=it.get('shortComment') or '',
-                            ret=((it.get('details') or {}).get('returnDate')))
+                            ret=((it.get('details') or {}).get('returnDate')), kind=(it.get('details') or {}).get('type') or '')
     return out
 
 
@@ -1103,9 +1105,44 @@ def main():
         playoff_plan.main(fetch=not fx.fixtures)
     except Exception as e:  # noqa: BLE001
         print('playoff_plan failed:', e)
+    try:  # breakout watch; never let it break the hourly refresh
+        save('breakout', breakout_watch(fx, P, S, INJ if inj_ok else {}, zs, today, done))
+    except Exception as e:  # noqa: BLE001
+        print('breakout watch failed:', e)
     write_meta(now, st, through=through, est_days=est_days, logs_ok=logs_ok, nplayers=len(P), inj_ok=inj_ok, box_ok=box_ok)
     print('week %d vs %s: now %s, expected %.1f cats (%.1f with moves), playoff odds %d%%' %
           (cur_wk['num'], cur_wk['opp'], summary['now'], E, plans['any']['exp'], summary['playoff_odds']))
+
+
+def breakout_watch(fx, P, S, INJ, zs, today, done):
+    """Players across the whole NBA whose role is growing, from every box score this season (state/box)."""
+    boxlog.update(fx, today, SITE, stat_line, ESPN2YAHOO, et_date)
+    games = boxlog.load()
+    ahead = [d for d in sorted(S) if d >= today and not done(d)]
+    sched = {t: [d for d in ahead if t in S[d]] for t in {t for d in ahead for t in S[d]}}
+
+    def chart(t):
+        try:
+            code = {v: k for k, v in ESPN2YAHOO.items()}.get(t, t)
+            return t, breakout.parse_depth(fx.get(SITE + 'teams/%s/depthcharts' % code.lower()))
+        except Exception:  # noqa: BLE001
+            return t, ({}, {})
+    with cf.ThreadPoolExecutor(8) as pool:
+        depth = dict(pool.map(chart, sched))
+    path = os.path.join(ROOT, 'state', 'breakout_model.json')
+    model = json.load(open(path)) if os.path.exists(path) else None
+    by_id, by_name = {p['espn']: p for p in P.values() if p['espn']}, {fold(n): p for n, p in P.items()}
+
+    def owner(i, name):
+        p = by_id.get(i) or by_name.get(fold(name))
+        return p['owner'] if p else None
+    return breakout.build(games, INJ, {t: v[0] for t, v in sched.items()}, sched, lambda q: sum(D.z_vec(q, zs, PCT)), owner, depth, today, load('breakout'), model)
+
+
+def fold(name):
+    """'Nikola Jokić Jr.' -> 'nikolajokic', so ESPN and Yahoo spellings match."""
+    s = unicodedata.normalize('NFKD', name).encode('ascii', 'ignore').decode().lower()
+    return re.sub(r'[^a-z]', '', re.sub(r'\b(jr|sr|ii|iii|iv)\b\.?', '', s))
 
 
 def load(name):
