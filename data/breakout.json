@@ -5237,10 +5237,10 @@
 "team": "WAS",
 "pos": "PF/SF/SG",
 "owner": "FA",
-"kind": "Bigger role",
-"new": false,
-"key": null,
-"holder": null,
+"kind": "Taking over",
+"new": true,
+"key": "Anthony Davis",
+"holder": "Anthony Davis",
 "since": "2026-12-26",
 "season": {
 "min": 13.2,
@@ -5261,13 +5261,13 @@
 "tpm": 0.7
 },
 "expect": {
-"min": 18.5,
-"pts": 6.7,
-"reb": 1.7,
-"ast": 0.9,
-"st": 0.6,
+"min": 20.7,
+"pts": 7.4,
+"reb": 1.9,
+"ast": 1.0,
+"st": 0.7,
 "blk": 0.2,
-"tpm": 0.8
+"tpm": 0.9
 },
 "log": [
 [
@@ -5317,7 +5317,7 @@
 28,
 10,
 1,
-0
+1
 ],
 [
 "2026-12-20",
@@ -5338,19 +5338,21 @@
 26,
 6,
 0,
-0
+1
 ]
 ],
 "gp": 28,
 "why": [
-"Minutes are up with no injury behind it: 25 over his last 3, 13 for the season."
+"Anthony Davis (36 min a game) has missed 1 game.",
+"In 5 games without him this season: 20 min and 6.8 pts. With him: 12 and 4.3.",
+"Next in line at PF on ESPN's depth chart."
 ],
 "caution": [
-"Anthony Davis may return and take minutes back.",
+"Short window: Anthony Davis could be back after 1 game.",
 "Hitting 59% over his last 5 (season 50%), which should cool off."
 ],
-"back": null,
-"window": null,
+"back": "2026-12-27",
+"window": 1,
 "days": [
 "2026-12-26",
 "2026-12-27",
@@ -5358,9 +5360,9 @@
 "2027-01-01",
 "2027-01-03"
 ],
-"jump": 26,
-"up": 3.0,
-"score": -3.11
+"jump": 43,
+"up": 4.1,
+"score": -3.51
 },
 {
 "id": "4683935",
@@ -6504,6 +6506,37 @@
 ],
 "out": [
 {
+"player": "Kyshawn George",
+"team": "WAS",
+"pos": "SG/SF",
+"owner": "Panathinaikos B.C.",
+"min": 34,
+"missed": 0,
+"first": "2026-12-26",
+"injury": "Groin",
+"back": "2026-12-27",
+"fill": [
+{
+"player": "Khris Middleton",
+"owner": null,
+"was": 14,
+"now": 17
+},
+{
+"player": "Alex Sarr",
+"owner": "Retirement Home",
+"was": 27,
+"now": 28
+},
+{
+"player": "Will Riley",
+"owner": "FA",
+"was": 13,
+"now": 21
+}
+]
+},
+{
 "player": "Coby White",
 "team": "CHA",
 "pos": "PG/SG",
@@ -6576,6 +6609,37 @@
 "injury": "Personal",
 "back": "2027-01-02",
 "fill": []
+},
+{
+"player": "Anthony Davis",
+"team": "WAS",
+"pos": "PF/C",
+"owner": "LaOne Seed",
+"min": 36,
+"missed": 1,
+"first": "2026-12-23",
+"injury": "Back",
+"back": "2026-12-27",
+"fill": [
+{
+"player": "Tre Mann",
+"owner": null,
+"was": 5,
+"now": 6
+},
+{
+"player": "Will Riley",
+"owner": "FA",
+"was": 13,
+"now": 21
+},
+{
+"player": "Deandre Ayton",
+"owner": null,
+"was": 13,
+"now": 16
+}
+]
 },
 {
 "player": "Moussa Diabate",
@@ -7350,7 +7414,7 @@
 "player": "Will Riley",
 "owner": "FA",
 "was": 13,
-"now": 18
+"now": 21
 }
 ]
 },
