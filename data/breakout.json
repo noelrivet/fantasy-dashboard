@@ -780,6 +780,139 @@
 "score": 4.64
 },
 {
+"id": "5105623",
+"player": "Kel'el Ware",
+"team": "MIL",
+"pos": "C/PF",
+"owner": "Retirement Home",
+"kind": "Taking over",
+"new": false,
+"key": "Myles Turner",
+"holder": "Myles Turner",
+"since": "2026-12-26",
+"season": {
+"min": 23.4,
+"pts": 11.6,
+"reb": 8.1,
+"ast": 1.3,
+"st": 0.8,
+"blk": 1.2,
+"tpm": 0.9
+},
+"last3": {
+"min": 30.0,
+"pts": 17.0,
+"reb": 11.7,
+"ast": 2.0,
+"st": 1.3,
+"blk": 1.0,
+"tpm": 1.3
+},
+"expect": {
+"min": 27.8,
+"pts": 14.0,
+"reb": 9.7,
+"ast": 1.6,
+"st": 1.0,
+"blk": 1.3,
+"tpm": 1.1
+},
+"log": [
+[
+"2026-12-02",
+30,
+18,
+1,
+1
+],
+[
+"2026-12-06",
+32,
+8,
+1,
+1
+],
+[
+"2026-12-10",
+28,
+9,
+1,
+1
+],
+[
+"2026-12-12",
+27,
+13,
+1,
+1
+],
+[
+"2026-12-14",
+32,
+12,
+1,
+1
+],
+[
+"2026-12-16",
+28,
+7,
+1,
+1
+],
+[
+"2026-12-18",
+36,
+27,
+1,
+1
+],
+[
+"2026-12-20",
+32,
+20,
+1,
+1
+],
+[
+"2026-12-21",
+25,
+12,
+1,
+1
+],
+[
+"2026-12-23",
+33,
+19,
+1,
+1
+]
+],
+"gp": 32,
+"why": [
+"Myles Turner (25 min a game) has missed 11 games.",
+"In 13 games without him this season: 29 min and 14.2 pts. With him: 19 and 9.9.",
+"Jaime Jaquez Jr. is out too.",
+"Started 3 of the last 3 after mostly coming off the bench."
+],
+"caution": [
+"He is on the injury report himself (hamstring)."
+],
+"back": "2027-01-12",
+"window": 5,
+"days": [
+"2026-12-27",
+"2026-12-29",
+"2026-12-31",
+"2027-01-01",
+"2027-01-03"
+],
+"jump": 27,
+"up": 3.5,
+"score": 3.4
+},
+{
 "id": "4431736",
 "player": "Toumani Camara",
 "team": "POR",
@@ -906,138 +1039,6 @@
 "jump": 7,
 "up": 2.7,
 "score": 2.94
-},
-{
-"id": "5105623",
-"player": "Kel'el Ware",
-"team": "MIL",
-"pos": "C/PF",
-"owner": "Retirement Home",
-"kind": "Taking over",
-"new": false,
-"key": "Myles Turner",
-"holder": "Myles Turner",
-"since": "2026-12-26",
-"season": {
-"min": 23.4,
-"pts": 11.6,
-"reb": 8.1,
-"ast": 1.3,
-"st": 0.8,
-"blk": 1.2,
-"tpm": 0.9
-},
-"last3": {
-"min": 30.0,
-"pts": 17.0,
-"reb": 11.7,
-"ast": 2.0,
-"st": 1.3,
-"blk": 1.0,
-"tpm": 1.3
-},
-"expect": {
-"min": 27.3,
-"pts": 13.4,
-"reb": 9.4,
-"ast": 1.6,
-"st": 1.0,
-"blk": 1.4,
-"tpm": 1.1
-},
-"log": [
-[
-"2026-12-02",
-30,
-18,
-1,
-1
-],
-[
-"2026-12-06",
-32,
-8,
-1,
-1
-],
-[
-"2026-12-10",
-28,
-9,
-1,
-1
-],
-[
-"2026-12-12",
-27,
-13,
-1,
-1
-],
-[
-"2026-12-14",
-32,
-12,
-1,
-1
-],
-[
-"2026-12-16",
-28,
-7,
-1,
-1
-],
-[
-"2026-12-18",
-36,
-27,
-1,
-1
-],
-[
-"2026-12-20",
-32,
-20,
-1,
-1
-],
-[
-"2026-12-21",
-25,
-12,
-1,
-1
-],
-[
-"2026-12-23",
-33,
-19,
-1,
-1
-]
-],
-"gp": 32,
-"why": [
-"Myles Turner (25 min a game) has missed 11 games.",
-"In 13 games without him this season: 29 min and 14.2 pts. With him: 19 and 9.9.",
-"Started 3 of the last 3 after mostly coming off the bench."
-],
-"caution": [
-"Jaime Jaquez Jr. and Nate Ament may return and take minutes back."
-],
-"back": "2027-01-12",
-"window": 5,
-"days": [
-"2026-12-27",
-"2026-12-29",
-"2026-12-31",
-"2027-01-01",
-"2027-01-03"
-],
-"jump": 16,
-"up": 3.1,
-"score": 2.78
 },
 {
 "id": "4396909",
@@ -1432,6 +1433,266 @@
 "jump": 13,
 "up": 3.3,
 "score": 2.24
+},
+{
+"id": "4591725",
+"player": "Ryan Rollins",
+"team": "MIL",
+"pos": "PG",
+"owner": "Luka & Bums Co.",
+"kind": "Taking over",
+"new": false,
+"key": "Tyler Herro",
+"holder": "Tyler Herro",
+"since": "2026-12-26",
+"season": {
+"min": 26.3,
+"pts": 12.9,
+"reb": 4.2,
+"ast": 4.3,
+"st": 1.3,
+"blk": 0.3,
+"tpm": 1.8
+},
+"last3": {
+"min": 33.0,
+"pts": 21.7,
+"reb": 5.0,
+"ast": 5.0,
+"st": 2.3,
+"blk": 0.0,
+"tpm": 2.7
+},
+"expect": {
+"min": 30.4,
+"pts": 15.4,
+"reb": 4.8,
+"ast": 5.0,
+"st": 1.6,
+"blk": 0.3,
+"tpm": 2.2
+},
+"log": [
+[
+"2026-12-02",
+33,
+13,
+1,
+0
+],
+[
+"2026-12-06",
+29,
+12,
+1,
+0
+],
+[
+"2026-12-10",
+17,
+4,
+1,
+0
+],
+[
+"2026-12-12",
+20,
+5,
+1,
+0
+],
+[
+"2026-12-14",
+32,
+24,
+1,
+0
+],
+[
+"2026-12-16",
+23,
+16,
+1,
+0
+],
+[
+"2026-12-18",
+33,
+19,
+1,
+1
+],
+[
+"2026-12-20",
+29,
+24,
+1,
+1
+],
+[
+"2026-12-21",
+33,
+20,
+1,
+1
+],
+[
+"2026-12-23",
+37,
+21,
+1,
+1
+]
+],
+"gp": 30,
+"why": [
+"Tyler Herro (33 min a game) has missed 4 games.",
+"In 6 games without him this season: 32 min and 21.0 pts. With him: 25 and 10.9.",
+"Jaime Jaquez Jr. is out too.",
+"Shooting more: 16.8 shots a game over his last 5, 11.8 for the season."
+],
+"caution": [],
+"back": null,
+"window": null,
+"days": [
+"2026-12-27",
+"2026-12-29",
+"2026-12-31",
+"2027-01-01",
+"2027-01-03"
+],
+"jump": 21,
+"up": 3.2,
+"score": 1.94
+},
+{
+"id": "5082206",
+"player": "Brayden Burries",
+"team": "MIL",
+"pos": "PG/SG",
+"owner": "FA",
+"kind": "Taking over",
+"new": false,
+"key": "Tyler Herro",
+"holder": "Tyler Herro",
+"since": "2026-12-26",
+"season": {
+"min": 25.0,
+"pts": 12.3,
+"reb": 5.6,
+"ast": 2.8,
+"st": 1.2,
+"blk": 0.2,
+"tpm": 1.2
+},
+"last3": {
+"min": 34.0,
+"pts": 12.3,
+"reb": 6.0,
+"ast": 2.3,
+"st": 2.0,
+"blk": 0.3,
+"tpm": 1.3
+},
+"expect": {
+"min": 30.3,
+"pts": 15.0,
+"reb": 6.6,
+"ast": 3.3,
+"st": 1.4,
+"blk": 0.2,
+"tpm": 1.5
+},
+"log": [
+[
+"2026-12-02",
+19,
+10,
+0,
+0
+],
+[
+"2026-12-06",
+22,
+7,
+0,
+0
+],
+[
+"2026-12-10",
+26,
+13,
+0,
+0
+],
+[
+"2026-12-12",
+25,
+14,
+0,
+0
+],
+[
+"2026-12-14",
+25,
+21,
+0,
+0
+],
+[
+"2026-12-16",
+27,
+18,
+0,
+0
+],
+[
+"2026-12-18",
+38,
+16,
+1,
+1
+],
+[
+"2026-12-20",
+33,
+4,
+1,
+1
+],
+[
+"2026-12-21",
+33,
+18,
+1,
+1
+],
+[
+"2026-12-23",
+36,
+15,
+1,
+1
+]
+],
+"gp": 32,
+"why": [
+"Tyler Herro (33 min a game) has missed 4 games.",
+"In 6 games without him this season: 34 min and 12.7 pts. With him: 23 and 12.3."
+],
+"caution": [],
+"back": null,
+"window": null,
+"days": [
+"2026-12-27",
+"2026-12-29",
+"2026-12-31",
+"2027-01-01",
+"2027-01-03"
+],
+"jump": 22,
+"up": 3.3,
+"score": 1.83
 },
 {
 "id": "4683778",
@@ -3014,6 +3275,138 @@
 "score": -0.5
 },
 {
+"id": "4431679",
+"player": "Precious Achiuwa",
+"team": "SAC",
+"pos": "PF/C",
+"owner": "FA",
+"kind": "Taking over",
+"new": true,
+"key": "Leaky Black",
+"holder": "Leaky Black",
+"since": "2026-12-26",
+"season": {
+"min": 24.5,
+"pts": 10.2,
+"reb": 5.7,
+"ast": 1.2,
+"st": 1.0,
+"blk": 0.8,
+"tpm": 0.3
+},
+"last3": {
+"min": 33.3,
+"pts": 11.0,
+"reb": 4.7,
+"ast": 1.7,
+"st": 1.0,
+"blk": 0.7,
+"tpm": 0.3
+},
+"expect": {
+"min": 30.6,
+"pts": 12.6,
+"reb": 6.8,
+"ast": 1.4,
+"st": 1.2,
+"blk": 0.9,
+"tpm": 0.4
+},
+"log": [
+[
+"2026-11-30",
+35,
+14,
+1,
+0
+],
+[
+"2026-12-02",
+7,
+2,
+0,
+0
+],
+[
+"2026-12-06",
+30,
+9,
+1,
+0
+],
+[
+"2026-12-10",
+20,
+9,
+0,
+0
+],
+[
+"2026-12-13",
+25,
+8,
+0,
+0
+],
+[
+"2026-12-16",
+17,
+12,
+0,
+0
+],
+[
+"2026-12-18",
+37,
+21,
+1,
+0
+],
+[
+"2026-12-20",
+34,
+8,
+1,
+0
+],
+[
+"2026-12-21",
+24,
+7,
+1,
+0
+],
+[
+"2026-12-23",
+42,
+18,
+1,
+1
+]
+],
+"gp": 26,
+"why": [
+"Leaky Black (15 min a game) has missed 1 game.",
+"In 3 games without him this season: 36 min and 16.0 pts. With him: 22 and 8.8.",
+"Next in line at PF on ESPN's depth chart."
+],
+"caution": [
+"Short window: Leaky Black could be back after 1 game."
+],
+"back": "2026-12-29",
+"window": 1,
+"days": [
+"2026-12-27",
+"2026-12-29",
+"2026-12-31",
+"2027-01-02",
+"2027-01-03"
+],
+"jump": 20,
+"up": 3.3,
+"score": -0.58
+},
+{
 "id": "4592479",
 "player": "Julian Champagnie",
 "team": "SAS",
@@ -3145,137 +3538,135 @@
 "score": -0.66
 },
 {
-"id": "4431679",
-"player": "Precious Achiuwa",
-"team": "SAC",
-"pos": "PF/C",
-"owner": "FA",
+"id": "4397475",
+"player": "AJ Green",
+"team": "MIL",
+"pos": "SG/SF",
+"owner": null,
 "kind": "Taking over",
 "new": false,
-"key": "Keegan Murray",
-"holder": "Keegan Murray",
+"key": "Tyler Herro",
+"holder": "Tyler Herro",
 "since": "2026-12-26",
 "season": {
-"min": 24.5,
-"pts": 10.2,
-"reb": 5.7,
-"ast": 1.2,
-"st": 1.0,
-"blk": 0.8,
-"tpm": 0.3
+"min": 17.4,
+"pts": 6.9,
+"reb": 1.8,
+"ast": 1.3,
+"st": 0.1,
+"blk": 0.1,
+"tpm": 2.0
 },
 "last3": {
-"min": 33.3,
-"pts": 11.0,
-"reb": 4.7,
-"ast": 1.7,
-"st": 1.0,
-"blk": 0.7,
-"tpm": 0.3
+"min": 27.3,
+"pts": 9.3,
+"reb": 4.3,
+"ast": 1.3,
+"st": 0.3,
+"blk": 0.0,
+"tpm": 2.7
 },
 "expect": {
-"min": 28.8,
-"pts": 11.8,
-"reb": 6.4,
-"ast": 1.4,
-"st": 1.1,
-"blk": 0.9,
-"tpm": 0.4
+"min": 23.7,
+"pts": 9.5,
+"reb": 2.6,
+"ast": 1.7,
+"st": 0.2,
+"blk": 0.1,
+"tpm": 2.7
 },
 "log": [
 [
-"2026-11-30",
-35,
-14,
-1,
-0
-],
-[
 "2026-12-02",
-7,
-2,
-0,
-0
-],
-[
-"2026-12-06",
-30,
-9,
-1,
-0
-],
-[
-"2026-12-10",
 20,
-9,
-0,
-0
-],
-[
-"2026-12-13",
-25,
-8,
-0,
-1
-],
-[
-"2026-12-16",
-17,
 12,
 0,
 0
 ],
 [
+"2026-12-06",
+17,
+13,
+0,
+0
+],
+[
+"2026-12-10",
+15,
+5,
+0,
+0
+],
+[
+"2026-12-12",
+15,
+6,
+0,
+0
+],
+[
+"2026-12-14",
+22,
+10,
+0,
+0
+],
+[
+"2026-12-16",
+16,
+8,
+0,
+0
+],
+[
 "2026-12-18",
-37,
 21,
-1,
+6,
+0,
 1
 ],
 [
 "2026-12-20",
-34,
-8,
+19,
+1,
 1,
 1
 ],
 [
 "2026-12-21",
-24,
-7,
+31,
+15,
 1,
 1
 ],
 [
 "2026-12-23",
-42,
-18,
-1,
+32,
+12,
+0,
 1
 ]
 ],
-"gp": 26,
+"gp": 30,
 "why": [
-"Keegan Murray (33 min a game) has missed 4 games.",
-"In 12 games without him this season: 29 min and 10.8 pts. With him: 21 and 9.6.",
-"Next in line at PF on ESPN's depth chart."
+"Tyler Herro (33 min a game) has missed 4 games.",
+"In 6 games without him this season: 22 min and 6.5 pts. With him: 16 and 7.0.",
+"Jaime Jaquez Jr. is out too.",
+"Started 2 of the last 3 after mostly coming off the bench."
 ],
-"caution": [
-"Short window: Keegan Murray could be back after 2 games.",
-"Leaky Black may return and take minutes back."
-],
-"back": "2026-12-31",
-"window": 2,
+"caution": [],
+"back": null,
+"window": null,
 "days": [
 "2026-12-27",
 "2026-12-29",
 "2026-12-31",
-"2027-01-02",
+"2027-01-01",
 "2027-01-03"
 ],
-"jump": 15,
-"up": 2.4,
-"score": -0.84
+"jump": 44,
+"up": 3.5,
+"score": -0.71
 },
 {
 "id": "3147657",
@@ -4709,6 +5100,136 @@
 "score": -2.1
 },
 {
+"id": "4277843",
+"player": "Gary Trent Jr.",
+"team": "MIL",
+"pos": "G",
+"owner": "FA",
+"kind": "Taking over",
+"new": false,
+"key": "Tyler Herro",
+"holder": "Tyler Herro",
+"since": "2026-12-26",
+"season": {
+"min": 14.4,
+"pts": 7.4,
+"reb": 0.8,
+"ast": 0.6,
+"st": 0.8,
+"blk": 0.0,
+"tpm": 1.6
+},
+"last3": {
+"min": 24.0,
+"pts": 17.0,
+"reb": 1.0,
+"ast": 1.0,
+"st": 1.0,
+"blk": 0.0,
+"tpm": 3.3
+},
+"expect": {
+"min": 18.9,
+"pts": 9.8,
+"reb": 1.0,
+"ast": 0.8,
+"st": 1.0,
+"blk": 0.0,
+"tpm": 2.0
+},
+"log": [
+[
+"2026-11-13",
+16,
+1,
+0,
+0
+],
+[
+"2026-11-15",
+30,
+18,
+0,
+0
+],
+[
+"2026-11-18",
+16,
+1,
+0,
+0
+],
+[
+"2026-11-19",
+7,
+0,
+0,
+0
+],
+[
+"2026-11-23",
+5,
+0,
+0,
+0
+],
+[
+"2026-11-28",
+20,
+4,
+1,
+1
+],
+[
+"2026-12-16",
+12,
+12,
+0,
+0
+],
+[
+"2026-12-18",
+25,
+16,
+0,
+1
+],
+[
+"2026-12-20",
+28,
+26,
+0,
+1
+],
+[
+"2026-12-21",
+19,
+9,
+0,
+1
+]
+],
+"gp": 14,
+"why": [
+"Tyler Herro (33 min a game) has missed 4 games.",
+"In 5 games without him this season: 20 min and 12.0 pts. With him: 11 and 4.9.",
+"Jaime Jaquez Jr. is out too."
+],
+"caution": [],
+"back": null,
+"window": null,
+"days": [
+"2026-12-27",
+"2026-12-29",
+"2026-12-31",
+"2027-01-01",
+"2027-01-03"
+],
+"jump": 34,
+"up": 2.9,
+"score": -2.25
+},
+{
 "id": "5060701",
 "player": "Christian Anderson",
 "team": "CHA",
@@ -5977,6 +6498,138 @@
 "score": -4.97
 },
 {
+"id": "4397233",
+"player": "Pete Nance",
+"team": "MIL",
+"pos": "C/PF/SF",
+"owner": null,
+"kind": "Next up",
+"new": true,
+"key": "Kyle Kuzma",
+"holder": "Kyle Kuzma",
+"since": "2026-12-26",
+"season": {
+"min": 21.2,
+"pts": 5.7,
+"reb": 2.7,
+"ast": 1.5,
+"st": 0.3,
+"blk": 0.3,
+"tpm": 1.1
+},
+"last3": {
+"min": 25.3,
+"pts": 4.3,
+"reb": 2.3,
+"ast": 1.3,
+"st": 0.3,
+"blk": 0.0,
+"tpm": 0.3
+},
+"expect": {
+"min": 26.1,
+"pts": 6.9,
+"reb": 3.3,
+"ast": 1.9,
+"st": 0.4,
+"blk": 0.3,
+"tpm": 1.2
+},
+"log": [
+[
+"2026-12-02",
+18,
+8,
+0,
+0
+],
+[
+"2026-12-06",
+13,
+5,
+0,
+0
+],
+[
+"2026-12-10",
+22,
+10,
+0,
+0
+],
+[
+"2026-12-12",
+29,
+12,
+1,
+1
+],
+[
+"2026-12-14",
+26,
+3,
+0,
+1
+],
+[
+"2026-12-16",
+30,
+7,
+1,
+1
+],
+[
+"2026-12-18",
+16,
+2,
+0,
+0
+],
+[
+"2026-12-20",
+20,
+4,
+0,
+0
+],
+[
+"2026-12-21",
+30,
+5,
+1,
+1
+],
+[
+"2026-12-23",
+26,
+4,
+1,
+0
+]
+],
+"gp": 15,
+"why": [
+"Kyle Kuzma (28 min a game) was just ruled out.",
+"In 6 games without him this season: 28 min and 7.2 pts. With him: 16 and 4.8.",
+"Started 2 of the last 3 after mostly coming off the bench."
+],
+"caution": [
+"Short window: Kyle Kuzma could be back after 1 game."
+],
+"back": "2026-12-29",
+"window": 1,
+"days": [
+"2026-12-27",
+"2026-12-29",
+"2026-12-31",
+"2027-01-01",
+"2027-01-03"
+],
+"jump": 27,
+"up": 1.7,
+"score": -5.7
+},
+{
 "id": "4888725",
 "player": "Ryan Dunn",
 "team": "PHX",
@@ -6108,6 +6761,138 @@
 "jump": 20,
 "up": 1.1,
 "score": -5.76
+},
+{
+"id": "5164559",
+"player": "Nate Ament",
+"team": "MIL",
+"pos": "SF/PF",
+"owner": null,
+"kind": "Next up",
+"new": true,
+"key": "Kyle Kuzma",
+"holder": "Kyle Kuzma",
+"since": "2026-12-26",
+"season": {
+"min": 19.1,
+"pts": 6.9,
+"reb": 3.1,
+"ast": 0.7,
+"st": 0.4,
+"blk": 0.2,
+"tpm": 0.8
+},
+"last3": {
+"min": 24.7,
+"pts": 9.0,
+"reb": 3.0,
+"ast": 1.3,
+"st": 0.3,
+"blk": 0.0,
+"tpm": 1.0
+},
+"expect": {
+"min": 22.7,
+"pts": 8.1,
+"reb": 3.6,
+"ast": 1.0,
+"st": 0.4,
+"blk": 0.3,
+"tpm": 0.9
+},
+"log": [
+[
+"2026-11-25",
+21,
+8,
+0,
+0
+],
+[
+"2026-11-27",
+13,
+0,
+0,
+0
+],
+[
+"2026-11-28",
+20,
+2,
+1,
+1
+],
+[
+"2026-11-30",
+16,
+0,
+1,
+0
+],
+[
+"2026-12-02",
+10,
+0,
+0,
+0
+],
+[
+"2026-12-06",
+16,
+2,
+0,
+0
+],
+[
+"2026-12-10",
+25,
+19,
+0,
+0
+],
+[
+"2026-12-12",
+23,
+4,
+0,
+1
+],
+[
+"2026-12-14",
+32,
+19,
+1,
+1
+],
+[
+"2026-12-21",
+19,
+4,
+0,
+1
+]
+],
+"gp": 26,
+"why": [
+"Kyle Kuzma (28 min a game) was just ruled out.",
+"In 5 games without him this season: 26 min and 9.4 pts. With him: 18 and 6.3.",
+"Next in line at PF on ESPN's depth chart."
+],
+"caution": [
+"Short window: Kyle Kuzma could be back after 1 game."
+],
+"back": "2026-12-29",
+"window": 1,
+"days": [
+"2026-12-27",
+"2026-12-29",
+"2026-12-31",
+"2027-01-01",
+"2027-01-03"
+],
+"jump": 26,
+"up": 1.5,
+"score": -6.36
 },
 {
 "id": "5149115",
@@ -6378,6 +7163,56 @@
 ],
 "out": [
 {
+"player": "Kyle Kuzma",
+"team": "MIL",
+"pos": "PF",
+"owner": "FA",
+"min": 28,
+"missed": 0,
+"first": "2026-12-27",
+"injury": "Abdomen",
+"back": "2026-12-29",
+"fill": [
+{
+"player": "Pete Nance",
+"owner": null,
+"was": 21,
+"now": 26
+},
+{
+"player": "Nate Ament",
+"owner": null,
+"was": 19,
+"now": 23
+},
+{
+"player": "Kel'el Ware",
+"owner": "Retirement Home",
+"was": 23,
+"now": 28
+}
+]
+},
+{
+"player": "Ousmane Dieng",
+"team": "MIL",
+"pos": "PF/C/SF",
+"owner": null,
+"min": 21,
+"missed": 0,
+"first": "2026-12-27",
+"injury": "Finger",
+"back": "2026-12-29",
+"fill": [
+{
+"player": "Brayden Burries",
+"owner": "FA",
+"was": 25,
+"now": 30
+}
+]
+},
+{
 "player": "Kyshawn George",
 "team": "WAS",
 "pos": "SG/SF",
@@ -6613,6 +7448,25 @@
 ]
 },
 {
+"player": "Leaky Black",
+"team": "SAC",
+"pos": "PF/SF",
+"owner": null,
+"min": 15,
+"missed": 1,
+"first": "2026-12-23",
+"injury": "Ankle",
+"back": "2026-12-29",
+"fill": [
+{
+"player": "Precious Achiuwa",
+"owner": "FA",
+"was": 25,
+"now": 31
+}
+]
+},
+{
 "player": "Joel Embiid",
 "team": "PHI",
 "pos": "C",
@@ -6806,6 +7660,37 @@
 ]
 },
 {
+"player": "Tyler Herro",
+"team": "MIL",
+"pos": "SG",
+"owner": "Kobe wagyu w/ side of curry",
+"min": 33,
+"missed": 4,
+"first": "2026-12-18",
+"injury": "Not playing",
+"back": null,
+"fill": [
+{
+"player": "Brayden Burries",
+"owner": "FA",
+"was": 25,
+"now": 30
+},
+{
+"player": "Ryan Rollins",
+"owner": "Luka & Bums Co.",
+"was": 26,
+"now": 30
+},
+{
+"player": "Gary Trent Jr.",
+"owner": "FA",
+"was": 14,
+"now": 19
+}
+]
+},
+{
 "player": "Keegan Murray",
 "team": "SAC",
 "pos": "PF/SF",
@@ -6820,7 +7705,7 @@
 "player": "Precious Achiuwa",
 "owner": "FA",
 "was": 25,
-"now": 29
+"now": 31
 }
 ]
 },
@@ -7054,6 +7939,37 @@
 ]
 },
 {
+"player": "Jaime Jaquez Jr.",
+"team": "MIL",
+"pos": "SF",
+"owner": "Growling Carpetbaggers",
+"min": 27,
+"missed": 6,
+"first": "2026-12-14",
+"injury": "Ankle",
+"back": "2026-12-29",
+"fill": [
+{
+"player": "Caris LeVert",
+"owner": null,
+"was": 11,
+"now": 17
+},
+{
+"player": "Kel'el Ware",
+"owner": "Retirement Home",
+"was": 23,
+"now": 28
+},
+{
+"player": "Gary Trent Jr.",
+"owner": "FA",
+"was": 14,
+"now": 19
+}
+]
+},
+{
 "player": "De'Aaron Fox",
 "team": "SAS",
 "pos": "PG",
@@ -7212,7 +8128,19 @@
 "player": "Kel'el Ware",
 "owner": "Retirement Home",
 "was": 23,
-"now": 27
+"now": 28
+},
+{
+"player": "Jericho Sims",
+"owner": null,
+"was": 11,
+"now": 15
+},
+{
+"player": "Nate Ament",
+"owner": null,
+"was": 19,
+"now": 23
 }
 ]
 },
@@ -7287,7 +8215,7 @@
 "missed": 14,
 "first": "2026-11-24",
 "injury": "Knee",
-"back": "2026-12-27",
+"back": "2027-01-10",
 "fill": [
 {
 "player": "Ebuka Okorie",

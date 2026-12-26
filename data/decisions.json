@@ -106,9 +106,9 @@
 "drop": "Jaren Jackson Jr.",
 "add_status": "Waiver claim, plays from Mon Dec 28",
 "exp_gain": 0.0,
-"next_gain": 0.23,
+"next_gain": 0.22,
 "later_gain": 0.04,
-"total_gain": 0.28,
+"total_gain": 0.26,
 "games_gain": 0.0,
 "helps": "Small boost to many categories",
 "team": "DEN",
@@ -121,8 +121,8 @@
 "drop": "Matas Buzelis",
 "add_status": "Waiver claim, plays from Mon Dec 28",
 "exp_gain": 0.0,
-"next_gain": 0.23,
-"later_gain": 0.18,
+"next_gain": 0.22,
+"later_gain": 0.19,
 "total_gain": 0.41,
 "games_gain": 0.0,
 "helps": "Small boost to many categories",
@@ -132,7 +132,7 @@
 ],
 "adds_left": 7,
 "later_weeks": 9,
-"season_exp": 8.1,
+"season_exp": 8.2,
 "league": [
 {
 "team": "LaOne Seed",
@@ -141,27 +141,27 @@
 },
 {
 "team": "The Truth.",
-"exp": 8.1,
+"exp": 8.2,
 "me": true
 },
 {
-"team": "Panathinaikos B.C.",
-"exp": 7.7,
-"me": false
-},
-{
 "team": "Kobe wagyu w/ side of curry",
-"exp": 7.7,
+"exp": 7.8,
 "me": false
 },
 {
 "team": "Retirement Home",
-"exp": 7.7,
+"exp": 7.8,
 "me": false
 },
 {
 "team": "Extra chromosome strength",
-"exp": 7.6,
+"exp": 7.7,
+"me": false
+},
+{
+"team": "Panathinaikos B.C.",
+"exp": 7.4,
 "me": false
 },
 {
@@ -178,7 +178,7 @@
 "cats": [
 {
 "cat": "MIN",
-"p": 58
+"p": 59
 },
 {
 "cat": "FGM",
@@ -198,7 +198,7 @@
 },
 {
 "cat": "3PM",
-"p": 59
+"p": 60
 },
 {
 "cat": "3P%",
@@ -206,11 +206,11 @@
 },
 {
 "cat": "PTS",
-"p": 63
+"p": 64
 },
 {
 "cat": "REB",
-"p": 65
+"p": 66
 },
 {
 "cat": "AST",
@@ -218,7 +218,7 @@
 },
 {
 "cat": "STL",
-"p": 60
+"p": 61
 },
 {
 "cat": "BLK",
@@ -226,11 +226,11 @@
 },
 {
 "cat": "TO",
-"p": 39
+"p": 38
 },
 {
 "cat": "DD",
-"p": 61
+"p": 62
 },
 {
 "cat": "TD",
@@ -238,8 +238,8 @@
 }
 ],
 "odds": {
-"playoffs": 84,
-"bye": 16,
+"playoffs": 86,
+"bye": 18,
 "title": 9
 }
 }

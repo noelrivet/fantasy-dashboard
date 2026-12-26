@@ -4977,7 +4977,7 @@
 "t": "DET",
 "pos": "PG/SG",
 "inj": "O",
-"ret": "2026-12-27",
+"ret": "2027-01-10",
 "start": null,
 "s": [
 34.933,
@@ -7199,7 +7199,7 @@
 "t": "MIL",
 "pos": "SG/SF/PF",
 "inj": "O",
-"ret": "2026-12-27",
+"ret": "2026-12-29",
 "start": null,
 "s": [
 28.147,
@@ -7430,8 +7430,8 @@
 "o": "Kobe wagyu w/ side of curry",
 "t": "MIL",
 "pos": "PG/SG",
-"inj": "O",
-"ret": "2026-12-27",
+"inj": "",
+"ret": null,
 "start": null,
 "s": [
 30.789,
@@ -7778,7 +7778,7 @@
 "o": "Kobe wagyu w/ side of curry",
 "t": "SAS",
 "pos": "C",
-"inj": "",
+"inj": "DTD",
 "ret": null,
 "start": null,
 "s": [
@@ -8651,7 +8651,7 @@
 "o": "Retirement Home",
 "t": "MIL",
 "pos": "C",
-"inj": "",
+"inj": "DTD",
 "ret": null,
 "start": null,
 "s": [
