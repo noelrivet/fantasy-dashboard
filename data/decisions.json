@@ -7,7 +7,7 @@
 "healthy": 16,
 "size": 15,
 "drop": "Jared McCain",
-"cost": 1.06,
+"cost": 1.05,
 "alt": "Anthony Black",
 "alt_cost": 0.0
 }
@@ -20,11 +20,11 @@
 "Cooper Flagg",
 "Desmond Bane",
 "Ausar Thompson",
-"Trey Murphy III",
 "Immanuel Quickley",
+"Trey Murphy III",
 "Norman Powell",
-"Duncan Robinson",
 "Naz Reid",
+"Duncan Robinson",
 "AJ Dybantsa",
 "Jaren Jackson Jr."
 ],
@@ -42,8 +42,8 @@
 "Ausar Thompson",
 "Domantas Sabonis",
 "Trey Murphy III",
-"Duncan Robinson",
 "Naz Reid",
+"Duncan Robinson",
 "Jared McCain",
 "AJ Dybantsa",
 "De'Andre Hunter"
@@ -74,8 +74,8 @@
 "add_status": "Free agent, plays from Sat Dec 26",
 "exp_gain": -0.03,
 "next_gain": -0.06,
-"later_gain": 1.84,
-"total_gain": 1.76,
+"later_gain": 2.02,
+"total_gain": 1.94,
 "games_gain": 0.0,
 "helps": "STL +6%",
 "team": "ORL",
@@ -118,7 +118,7 @@
 },
 {
 "team": "Luka & Bums Co.",
-"exp": 7.4,
+"exp": 7.3,
 "me": false
 },
 {
@@ -138,15 +138,15 @@
 },
 {
 "cat": "FG%",
-"p": 31
+"p": 30
 },
 {
 "cat": "FTM",
-"p": 79
+"p": 78
 },
 {
 "cat": "FT%",
-"p": 70
+"p": 69
 },
 {
 "cat": "3PM",
@@ -154,7 +154,7 @@
 },
 {
 "cat": "3P%",
-"p": 51
+"p": 50
 },
 {
 "cat": "PTS",
@@ -162,7 +162,7 @@
 },
 {
 "cat": "REB",
-"p": 57
+"p": 59
 },
 {
 "cat": "AST",
@@ -174,15 +174,15 @@
 },
 {
 "cat": "BLK",
-"p": 28
+"p": 29
 },
 {
 "cat": "TO",
-"p": 45
+"p": 43
 },
 {
 "cat": "DD",
-"p": 61
+"p": 62
 },
 {
 "cat": "TD",

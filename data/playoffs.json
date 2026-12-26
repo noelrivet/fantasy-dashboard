@@ -5,7 +5,7 @@
 "record": "81-35-4",
 "pct": 0.692,
 "playoff_odds": 100,
-"title_odds": 51,
+"title_odds": 52,
 "bye_odds": 100,
 "avg_finish": 1.0,
 "you": ""
@@ -16,7 +16,7 @@
 "record": "64-54-2",
 "pct": 0.542,
 "playoff_odds": 95,
-"title_odds": 14,
+"title_odds": 13,
 "bye_odds": 39,
 "avg_finish": 3.4,
 "you": ""
@@ -39,8 +39,8 @@
 "pct": 0.496,
 "playoff_odds": 86,
 "title_odds": 8,
-"bye_odds": 16,
-"avg_finish": 4.4,
+"bye_odds": 15,
+"avg_finish": 4.5,
 "you": ""
 },
 {
@@ -51,7 +51,7 @@
 "playoff_odds": 86,
 "title_odds": 7,
 "bye_odds": 15,
-"avg_finish": 4.5,
+"avg_finish": 4.4,
 "you": ""
 },
 {
@@ -59,7 +59,7 @@
 "team": "Panathinaikos B.C.",
 "record": "56-58-6",
 "pct": 0.492,
-"playoff_odds": 71,
+"playoff_odds": 70,
 "title_odds": 4,
 "bye_odds": 7,
 "avg_finish": 5.3,
