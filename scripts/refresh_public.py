@@ -1129,12 +1129,14 @@ def breakout_watch(fx, P, S, INJ, zs, today, done):
             return t, ({}, {})
     with cf.ThreadPoolExecutor(8) as pool:
         depth = dict(pool.map(chart, sched))
+    path = os.path.join(ROOT, 'state', 'breakout_model.json')
+    model = json.load(open(path)) if os.path.exists(path) else None
     by_id, by_name = {p['espn']: p for p in P.values() if p['espn']}, {fold(n): p for n, p in P.items()}
 
     def owner(i, name):
         p = by_id.get(i) or by_name.get(fold(name))
         return p['owner'] if p else None
-    return breakout.build(games, INJ, {t: v[0] for t, v in sched.items()}, sched, lambda q: sum(D.z_vec(q, zs, PCT)), owner, depth, today, load('breakout'))
+    return breakout.build(games, INJ, {t: v[0] for t, v in sched.items()}, sched, lambda q: sum(D.z_vec(q, zs, PCT)), owner, depth, today, load('breakout'), model)
 
 
 def fold(name):

@@ -113,9 +113,46 @@ def project(L, t, out):
     return here
 
 
+# ---------------------------------------------------------------- chance of a big jump
+JUMP_GAMES, JUMP_SHARE, JUMP_POINTS = 4, 1.4, 7.0  # over the next 4 games: 40%+ and 7+ above his season production
+
+
+def production(q):
+    """One number for a stat line, so a jump in any mix of categories counts."""
+    return q['pts'] + 1.2 * q['reb'] + 1.5 * q['ast'] + 3 * q['st'] + 3 * q['blk'] - q['to']
+
+
+def features(L, i, q, out):
+    """What is known about player i before the next game. q: his entry from project(); out: ids of missing teammates."""
+    logs, s, t = L.logs[i], L.season(i), L.team[i]
+    l1, l3, l5 = logs[-1][2], L.recent(i, 3), L.recent(i, 5)
+    y, per = production(s), lambda r: production(r) / max(8.0, r['min'])
+    use = lambda r: (r['fga'] + .44 * r['fta'] + r['to']) / max(8.0, r['min'])
+    efg = lambda r: (r['fgm'] + .5 * r['tpm']) / r['fga'] if r['fga'] >= 2 else .5
+    started = [g['start'] for _, _, g in logs]
+    vals = [production(g) for _, _, g in logs]
+    best4 = max(sum(vals[k:k + 4]) / 4 for k in range(max(1, len(vals) - 3)))
+    big = [g for _, _, g in logs if g['min'] >= max(24, s['min'] + 4)]
+    gap = [overlap(L.pos[i], L.pos[x]) * L.typ[x] * q['new'].get(x, 0) for x in out if L.typ[x] >= ROTATION]
+    return dict(
+        min_season=s['min'], prod_season=y, per_min=per(s), min_gain=q['min'] - s['min'], prod_gain=production(q['line']) - y,
+        min_last=l1['min'] - s['min'], min3=l3['min'] - s['min'], min5=l5['min'] - s['min'], prod3=production(l3) - y, prod5=production(l5) - y,
+        use5=100 * (use(l5) - use(s)), luck5=100 * (efg(l5) - efg(s)), start_rate=sum(started) / len(started), start3=sum(started[-3:]) / min(3, len(started)),
+        fresh_gap=sum(gap), biggest_gap=max(gap, default=0.0), out_min=sum(L.typ[x] for x in out), ceiling=best4 - y,
+        big_role=(_mean([production(g) for g in big]) - y) * len(big) / (len(big) + 3.0), games=min(40, len(logs)),
+        new_team=float(sum(1 for _, tt, _ in logs if tt == t) < min(8, len(logs))), center=float(L.pos[i] == 'C'), guard=float(L.pos[i] == 'G'))
+
+
+def chance(model, x):
+    """Learned chance of a big jump (scripts/train_breakout.py)."""
+    v = model['intercept'] + sum(c * (x[f] - m) / d for f, c, m, d in zip(model['features'], model['coef'], model['mean'], model['scale']))
+    return 1 / (1 + math.exp(-v))
+
+
 # ---------------------------------------------------------------- the watch list
 MIN_MINUTES = 18.0  # expected minutes to be worth a roster spot
 MIN_JUMP = 3.0      # minutes above season average
+MIN_CHANCE = 0.2    # or this chance of a big jump
 MIN_LIFT = 1.5      # or this much more all-category value than his season average
 SHOW = ['min', 'pts', 'reb', 'ast', 'st', 'blk', 'tpm']
 
@@ -167,7 +204,7 @@ def _list(xs):
     return xs[0] if len(xs) == 1 else ', '.join(xs[:-1]) + ' and ' + xs[-1]
 
 
-def build(games, inj, next_game, sched, value, owner, depth, today, prev=None):
+def build(games, inj, next_game, sched, value, owner, depth, today, prev=None, model=None):
     """-> dict(players=[...], out=[...]) for data/breakout.json.
 
     inj: {id: dict(code, comment, ret, kind)}; next_game: {team: date}; sched: {team: [dates]}; value: line -> all-category
@@ -199,7 +236,8 @@ def build(games, inj, next_game, sched, value, owner, depth, today, prev=None):
             s = L.season(i)
             lift[i] = q['min'] - s['min']
             own = owner(i, L.name[i])
-            if not flagged(s, q['line'], value):
+            jump = chance(model, features(L, i, q, set(gone))) if model and len(L.logs[i]) >= 6 else None
+            if not flagged(s, q['line'], value) and not (q['line']['min'] >= MIN_MINUTES and (jump or 0) >= MIN_CHANCE):
                 continue
             # the absence that explains most of it: teammate whose games out came with the most extra minutes, or a fresh gap
             owed = sorted(((credit(L, q, i, x), x) for x in gone), reverse=True)
@@ -252,6 +290,8 @@ def build(games, inj, next_game, sched, value, owner, depth, today, prev=None):
             left = len([d for d in sched.get(t, []) if d < ret]) if ret else None
             if left is not None and left <= 2:
                 caution.append('Short window: %s could be back after %d game%s.' % (L.name[holder], left, '' if left == 1 else 's'))
+            if holder != key and len([d for d in sched.get(t, []) if d < gone[key]['ret']]) <= 2:
+                caution.append('%s could be back soon, which would take some minutes away.' % L.name[key])
             rivals = [L.name[x] for x in soon if x != i and overlap(L.pos[i], L.pos[x]) >= .35][:2]
             if rivals:
                 caution.append('%s may return and take minutes back.' % _list(rivals))
@@ -268,7 +308,7 @@ def build(games, inj, next_game, sched, value, owner, depth, today, prev=None):
             players.append(dict(
                 id=i, player=L.name[i], team=t, pos='/'.join(dpos.get(i) or [L.pos[i]]), owner=own, kind=kind, new=bool(fresh), key=L.name[key] if key else None, holder=L.name[holder] if holder else None,
                 since=since.get(i, today), season=rnd(s), last3=rnd(l3), expect=rnd(q['line']), log=log, gp=len(L.logs[i]), why=why, caution=caution,
-                back=ret, window=left, days=[d for d in sched.get(t, [])], up=round(up, 1), score=round(score, 2)))
+                back=ret, window=left, days=[d for d in sched.get(t, [])], jump=None if jump is None else round(100 * jump), up=round(up, 1), score=round(score, 2)))
         for x, j in gone.items():
             got = sorted(((credit(L, proj[i], i, x), i) for i in lift if lift[i] >= 1.5), reverse=True)
             fill = [dict(player=L.name[i], owner=owner(i, L.name[i]), was=round(L.season(i)['min']), now=round(proj[i]['min'])) for d, i in got[:3] if d >= .8]
@@ -278,4 +318,4 @@ def build(games, inj, next_game, sched, value, owner, depth, today, prev=None):
                              first=tg[-m][0] if m else g, injury=j.get('kind') or '', back=j.get('ret'), fill=fill))
     players.sort(key=lambda p: -p['score'])
     outs.sort(key=lambda o: (o['first'], o['min']), reverse=True)
-    return dict(players=players, out=outs, day=today)
+    return dict(players=players, out=outs, day=today, test=(model or {}).get('test'))

@@ -62,14 +62,14 @@ def update(fx, today, site, line, abbr, et_date):
                 json.dump(games, f, ensure_ascii=False, separators=(',', ':'))
 
 
-def load(before=None):
+def load(before=None, folder=BOX):
     """-> [(date, {team: {espn id: dict(name, pos, start, **stats)}})] in date order, one entry per game."""
     out = []
-    for fn in sorted(os.listdir(BOX)) if os.path.isdir(BOX) else []:
+    for fn in sorted(os.listdir(folder)) if os.path.isdir(folder) else []:
         ds = fn[:10]
         if not fn.endswith('.json') or (before and ds >= before):
             continue
-        for g in json.load(open(os.path.join(BOX, fn))):
+        for g in json.load(open(os.path.join(folder, fn))):
             out.append((ds, {t: {r[0]: dict(name=r[1], pos=r[2], start=r[3], **dict(zip(COLS, r[4:]))) for r in rows} for t, rows in g['teams'].items()}))
     return out
 

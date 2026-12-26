@@ -481,7 +481,7 @@ header#top{position:relative}header#top .teamname,header#top>.sub{padding-right:
 .bk .kd{font-size:11.5px;font-weight:600;border:1px solid var(--color-border-line);border-radius:999px;padding:2px 9px;white-space:nowrap}
 .bk .mn{display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
 .bk .mn .n{font-size:26px;font-weight:600;line-height:1.1;font-variant-numeric:tabular-nums;white-space:nowrap}.bk .mn .n i{font-style:normal;font-size:16px;font-weight:400;color:var(--color-fg-muted)}
-.bk .br{position:relative;display:flex;align-items:flex-end;gap:2px;height:46px;width:140px;flex:none}
+.bk .br{position:relative;display:flex;align-items:flex-end;gap:2px;height:46px;width:118px;flex:none}.bk .n.hi{color:var(--color-ok)}
 .bk .br span{flex:1;height:100%;display:flex;align-items:flex-end}.bk .br span i{display:block;width:100%;border-radius:3px 3px 0 0;background:#77746c}.bk .br span.o i{background:#4a9be8}
 .bk .br u{position:absolute;left:0;right:0;border-top:1px dashed var(--color-fg-muted);pointer-events:none}
 .bk .st{display:grid;grid-template-columns:repeat(6,1fr);text-align:center;border-block:1px solid var(--color-border-line);padding:7px 0;font-variant-numeric:tabular-nums}
@@ -1645,7 +1645,7 @@ dash.draw('wk', () => {
 <script>
 (() => {
   const E = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
-  const st = { who: 'fa', pos: '', all: false, out: false };
+  const st = { who: 'fa', pos: '', sort: 'jump', all: false, out: false };
   const day = (d) => new Date(d + 'T12:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
   const free = (o) => !o || o === 'FA' || /^W\b/.test(o);
   const KIND = { 'Next up': '🩹 Next up', 'Taking over': '📈 Taking over', 'Bigger role': '⏱️ Bigger role', 'Heating up': '🔥 Heating up' };
@@ -1657,6 +1657,7 @@ dash.draw('wk', () => {
     id.appendChild(E('b', null, p.player)); id.appendChild(E('small', null, p.team + ' · ' + p.pos)); t.appendChild(id); t.appendChild(E('span', 'kd', KIND[p.kind] || p.kind)); c.appendChild(t);
     const m = E('div', 'mn'), n = E('div'), big = E('div', 'n'); big.appendChild(E('i', null, Math.round(p.season.min) + ' → ')); big.appendChild(document.createTextNode(Math.round(p.expect.min))); big.appendChild(E('i', null, ' min'));
     n.appendChild(big); n.appendChild(E('div', 'mu', 'season → expected')); m.appendChild(n);
+    if (p.jump != null) { const j = E('div'); j.appendChild(E('div', 'n' + (p.jump >= 30 ? ' hi' : ''), p.jump + '%')); j.appendChild(E('div', 'mu', 'big jump')); m.appendChild(j); }
     const br = E('div', 'br'); br.setAttribute('role', 'img'); br.setAttribute('aria-label', 'Minutes in his last ' + p.log.length + ' games: ' + p.log.map((g) => g[1]).join(', '));
     for (const g of p.log) { const s = E('span', g[4] ? 'o' : ''), i = E('i'); i.style.height = Math.min(100, 100 * g[1] / 42) + '%'; s.title = day(g[0]) + ': ' + g[1] + ' min, ' + g[2] + ' pts' + (g[3] ? ', started' : '') + (g[4] ? ', ' + p.key + ' out' : ''); s.appendChild(i); br.appendChild(s); }
     const u = E('u'); u.style.bottom = 100 * p.season.min / 42 + '%'; br.appendChild(u); m.appendChild(br); c.appendChild(m);
@@ -1674,19 +1675,20 @@ dash.draw('wk', () => {
     const me = ((dash.data('trade').data || {}).me) || 'The Truth.';
     const inWho = (p, w) => w === 'fa' ? free(p.owner) : w === 'me' ? p.owner === me : !free(p.owner) && p.owner !== me;
     el.appendChild(E('h2', null, 'Breakout watch'));
-    el.appendChild(E('p', 'sub', 'Players likely to beat their season averages because of an injury, a lineup change or a jump in production. Best first. ' + ttRead() + '.'));
+    el.appendChild(E('p', 'sub', 'Players likely to beat their season averages because of an injury, a lineup change or a jump in production. Big jump = chance his next 4 games average at least 40% above his season production, learned from the last two seasons. ' + ttRead() + '.'));
     const f = E('div', 'bkf'), sg = E('div', 'seg');
     for (const [k, l] of [['fa', 'Available'], ['riv', 'Other teams'], ['me', 'My team']]) { const b = E('button', st.who === k ? 'on' : '', l + ' (' + d.players.filter((p) => inWho(p, k)).length + ')'); b.type = 'button'; b.setAttribute('aria-pressed', st.who === k); b.onclick = () => { st.who = k; st.all = false; dash.draw('breakouts'); }; sg.appendChild(b); }
     f.appendChild(sg);
     const lab = E('label', null, 'Position '), sel = E('select', 'dash-select'); for (const x of ['', 'PG', 'SG', 'SF', 'PF', 'C']) { const o = E('option', null, x || 'All'); o.value = x; o.selected = x === st.pos; sel.appendChild(o); } sel.onchange = () => { st.pos = sel.value; dash.draw('breakouts'); }; lab.appendChild(sel); f.appendChild(lab);
+    const l2 = E('label', null, 'Sort '), s2 = E('select', 'dash-select'); for (const [v, x] of [['jump', 'Jump chance'], ['score', 'Best player']]) { const o = E('option', null, x); o.value = v; o.selected = v === st.sort; s2.appendChild(o); } s2.onchange = () => { st.sort = s2.value; dash.draw('breakouts'); }; l2.appendChild(s2); f.appendChild(l2);
     for (const [c, l] of [['', 'Minutes, last 10 games'], ['o', 'Teammate out'], ['d', 'Season average']]) { const k = E('span', 'key'); k.appendChild(E('i', c)); k.appendChild(document.createTextNode(l)); f.appendChild(k); }
     el.appendChild(f);
-    const list = d.players.filter((p) => inWho(p, st.who) && (!st.pos || p.pos.split('/').includes(st.pos))), g = E('div', 'bkg');
+    const list = d.players.filter((p) => inWho(p, st.who) && (!st.pos || p.pos.split('/').includes(st.pos))).sort((a, b) => st.sort === 'jump' ? (b.jump || 0) - (a.jump || 0) || b.score - a.score : b.score - a.score), g = E('div', 'bkg');
     for (const p of st.all ? list : list.slice(0, 9)) g.appendChild(card(p, me));
     el.appendChild(list.length ? g : E('p', 'empty', 'Nobody fits right now.'));
     const more = (n, on) => { const b = E('button', 'mb', n); b.type = 'button'; b.onclick = on; el.appendChild(b); };
     if (list.length > 9) more(st.all ? 'Show fewer' : 'Show all ' + list.length, () => { st.all = !st.all; dash.draw('breakouts'); });
-    el.appendChild(E('p', 'sub', 'Tested on Nov 16 to Dec 18: over their next 4 games, 58% of likely free agents on this list gained 3 or more minutes, compared with 27% of those not on it. They averaged 2.2 more points.'));
+    if (d.test) el.appendChild(E('p', 'sub', 'Checked on this season, which the model did not learn from: likely free agents given a 30% or better chance made a big jump ' + d.test.hit30 + '% of the time (' + d.test.n30 + ' cases). For all likely free agents with 18+ minutes it was ' + d.test.base + '%. Production counts points, rebounds, assists, steals, blocks and turnovers.'));
     el.appendChild(E('h3', null, 'Who is out, and who is filling in'));
     el.appendChild(E('p', 'sub', 'NBA rotation players, newest absence first. Numbers are minutes a game: season, then expected now.'));
     const ol = E('div', 'ol');
