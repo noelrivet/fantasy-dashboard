@@ -30,8 +30,8 @@
 "Derrick Jones Jr.",
 "Neemias Queta"
 ],
-"base_exp": 9.45,
-"plan_exp": 9.45,
+"base_exp": 9.6,
+"plan_exp": 9.6,
 "base_games": 19.8,
 "plan_games": 19.8,
 "adds": 0,
@@ -39,7 +39,6 @@
 "MIN",
 "FGM",
 "FG%",
-"3PM",
 "STL",
 "BLK",
 "TO",
@@ -49,13 +48,13 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 48,
-"plan": 48
+"now": 51,
+"plan": 51
 },
 {
 "cat": "FGM",
-"now": 38,
-"plan": 38
+"now": 42,
+"plan": 42
 },
 {
 "cat": "FG%",
@@ -74,8 +73,8 @@
 },
 {
 "cat": "3PM",
-"now": 75,
-"plan": 75
+"now": 78,
+"plan": 78
 },
 {
 "cat": "3P%",
@@ -84,13 +83,13 @@
 },
 {
 "cat": "PTS",
-"now": 80,
-"plan": 80
+"now": 84,
+"plan": 84
 },
 {
 "cat": "REB",
-"now": 87,
-"plan": 87
+"now": 88,
+"plan": 88
 },
 {
 "cat": "AST",
@@ -99,23 +98,23 @@
 },
 {
 "cat": "STL",
-"now": 16,
-"plan": 16
+"now": 17,
+"plan": 17
 },
 {
 "cat": "BLK",
-"now": 36,
-"plan": 36
+"now": 37,
+"plan": 37
 },
 {
 "cat": "TO",
-"now": 67,
-"plan": 67
+"now": 63,
+"plan": 63
 },
 {
 "cat": "DD",
-"now": 71,
-"plan": 71
+"now": 72,
+"plan": 72
 },
 {
 "cat": "TD",
@@ -198,8 +197,8 @@
 "Neemias Queta",
 "Bones Hyland"
 ],
-"base_exp": 9.45,
-"plan_exp": 9.45,
+"base_exp": 9.6,
+"plan_exp": 9.6,
 "base_games": 19.8,
 "plan_games": 19.8,
 "adds": 0,
@@ -207,7 +206,6 @@
 "MIN",
 "FGM",
 "FG%",
-"3PM",
 "STL",
 "BLK",
 "TO",
@@ -217,13 +215,13 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 48,
-"plan": 48
+"now": 51,
+"plan": 51
 },
 {
 "cat": "FGM",
-"now": 38,
-"plan": 38
+"now": 42,
+"plan": 42
 },
 {
 "cat": "FG%",
@@ -242,8 +240,8 @@
 },
 {
 "cat": "3PM",
-"now": 75,
-"plan": 75
+"now": 78,
+"plan": 78
 },
 {
 "cat": "3P%",
@@ -252,13 +250,13 @@
 },
 {
 "cat": "PTS",
-"now": 80,
-"plan": 80
+"now": 84,
+"plan": 84
 },
 {
 "cat": "REB",
-"now": 87,
-"plan": 87
+"now": 88,
+"plan": 88
 },
 {
 "cat": "AST",
@@ -267,23 +265,23 @@
 },
 {
 "cat": "STL",
-"now": 16,
-"plan": 16
+"now": 17,
+"plan": 17
 },
 {
 "cat": "BLK",
-"now": 36,
-"plan": 36
+"now": 37,
+"plan": 37
 },
 {
 "cat": "TO",
-"now": 67,
-"plan": 67
+"now": 63,
+"plan": 63
 },
 {
 "cat": "DD",
-"now": 71,
-"plan": 71
+"now": 72,
+"plan": 72
 },
 {
 "cat": "TD",

@@ -3334,8 +3334,8 @@
 "o": "Luka & Bums Co.",
 "t": "LAL",
 "pos": "PG/SG",
-"inj": "O",
-"ret": "2026-12-27",
+"inj": "DTD",
+"ret": null,
 "start": null,
 "s": [
 34.783,
@@ -5855,8 +5855,8 @@
 "o": "Extra chromosome strength",
 "t": "HOU",
 "pos": "PF/C",
-"inj": "O",
-"ret": "2026-12-27",
+"inj": "DTD",
+"ret": null,
 "start": null,
 "s": [
 29.747,

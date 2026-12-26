@@ -2,31 +2,31 @@
 {
 "plan": "Plan B: best overall",
 "step": 1,
-"add": "Brook Lopez",
-"drop": "Matas Buzelis",
+"add": "Isaiah Joe",
+"drop": "Jaren Jackson Jr.",
 "add_status": "Waiver claim, plays from Mon Dec 28",
 "exp_gain": 0.0,
-"next_gain": 0.23,
-"later_gain": 0.24,
-"total_gain": 0.47,
+"next_gain": 0.26,
+"later_gain": 0.0,
+"total_gain": 0.26,
 "games_gain": 0.0,
 "helps": "Small boost to many categories",
-"team": "LAC",
-"pos": "C"
+"team": "DET",
+"pos": "SG/SF"
 },
 {
 "plan": "Plan B: best overall",
 "step": 2,
-"add": "John Collins",
-"drop": "Jaren Jackson Jr.",
+"add": "Tari Eason",
+"drop": "Matas Buzelis",
 "add_status": "Free agent, plays from Sat Dec 26",
-"exp_gain": 0.14,
-"next_gain": 0.11,
-"later_gain": 0.0,
-"total_gain": 0.25,
+"exp_gain": 0.05,
+"next_gain": 0.23,
+"later_gain": 0.12,
+"total_gain": 0.4,
 "games_gain": 0.0,
-"helps": "MIN +4%, 3PM +4%, TO +4%",
-"team": "DET",
-"pos": "PF/C"
+"helps": "STL +4%, TO +4%",
+"team": "HOU",
+"pos": "SG/SF/PF"
 }
 ]

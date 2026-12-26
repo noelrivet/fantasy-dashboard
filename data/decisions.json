@@ -31,7 +31,7 @@
 "drop": "Bones Hyland",
 "cost": 0.0,
 "alt": "Jared McCain",
-"alt_cost": 1.42
+"alt_cost": 1.28
 },
 {
 "player": "Dillon Brooks",
@@ -40,8 +40,8 @@
 "healthy": 19,
 "size": 15,
 "drop": "Jared McCain",
-"cost": 1.42,
-"alt": "John Collins",
+"cost": 1.28,
+"alt": "Isaiah Joe",
 "alt_cost": 0.0
 }
 ],
@@ -102,32 +102,32 @@
 {
 "plan": "Plan B: best overall",
 "step": 1,
-"add": "Brook Lopez",
-"drop": "Matas Buzelis",
+"add": "Isaiah Joe",
+"drop": "Jaren Jackson Jr.",
 "add_status": "Waiver claim, plays from Mon Dec 28",
 "exp_gain": 0.0,
-"next_gain": 0.23,
-"later_gain": 0.24,
-"total_gain": 0.47,
+"next_gain": 0.26,
+"later_gain": 0.0,
+"total_gain": 0.26,
 "games_gain": 0.0,
 "helps": "Small boost to many categories",
-"team": "LAC",
-"pos": "C"
+"team": "DET",
+"pos": "SG/SF"
 },
 {
 "plan": "Plan B: best overall",
 "step": 2,
-"add": "John Collins",
-"drop": "Jaren Jackson Jr.",
+"add": "Tari Eason",
+"drop": "Matas Buzelis",
 "add_status": "Free agent, plays from Sat Dec 26",
-"exp_gain": 0.14,
-"next_gain": 0.11,
-"later_gain": 0.0,
-"total_gain": 0.25,
+"exp_gain": 0.05,
+"next_gain": 0.23,
+"later_gain": 0.12,
+"total_gain": 0.4,
 "games_gain": 0.0,
-"helps": "MIN +4%, 3PM +4%, TO +4%",
-"team": "DET",
-"pos": "PF/C"
+"helps": "STL +4%, TO +4%",
+"team": "HOU",
+"pos": "SG/SF/PF"
 }
 ],
 "adds_left": 7,
@@ -166,7 +166,7 @@
 },
 {
 "team": "Luka & Bums Co.",
-"exp": 7.2,
+"exp": 7.3,
 "me": false
 },
 {
@@ -178,23 +178,23 @@
 "cats": [
 {
 "cat": "MIN",
-"p": 62
+"p": 60
 },
 {
 "cat": "FGM",
-"p": 58
+"p": 53
 },
 {
 "cat": "FG%",
-"p": 35
+"p": 34
 },
 {
 "cat": "FTM",
-"p": 78
+"p": 77
 },
 {
 "cat": "FT%",
-"p": 67
+"p": 66
 },
 {
 "cat": "3PM",
@@ -202,27 +202,27 @@
 },
 {
 "cat": "3P%",
-"p": 51
+"p": 50
 },
 {
 "cat": "PTS",
-"p": 66
+"p": 62
 },
 {
 "cat": "REB",
-"p": 67
+"p": 69
 },
 {
 "cat": "AST",
-"p": 26
+"p": 27
 },
 {
 "cat": "STL",
-"p": 60
+"p": 62
 },
 {
 "cat": "BLK",
-"p": 30
+"p": 33
 },
 {
 "cat": "TO",
@@ -230,7 +230,7 @@
 },
 {
 "cat": "DD",
-"p": 62
+"p": 63
 },
 {
 "cat": "TD",
