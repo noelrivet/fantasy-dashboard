@@ -28,6 +28,10 @@ Every add, drop and streamer is measured in expected category wins: this week + 
 - Tags in `data/tags.json` are respected: Core is never dropped, and Plan A only drops players tagged Drop candidate or not tagged.
 - `scripts/backtest.py` checks the forecast and the category spread against this season's game logs. It is run by hand, not hourly.
 
+## Breakout watch
+
+`scripts/boxlog.py` stores every NBA box score of the season in `state/box/` (one file per finished day). `scripts/breakout.py` lists who is out on each team, projects healthy teammates from the games that looked most like tonight's lineup, and flags players whose minutes or production should beat their season average (`data/breakout.json`, Breakouts tab). `scripts/backtest_breakout.py` checks it against past weeks; run it by hand.
+
 Between Yahoo refreshes, the current matchup totals are estimated from ESPN box scores, assuming each team started its best available lineup. Adds, drops and lineup choices made in Yahoo show up after the next Yahoo refresh. Nothing here changes the Yahoo team.
 
 Run locally: `python3 scripts/refresh_public.py` (Python 3.9+, no packages needed).
