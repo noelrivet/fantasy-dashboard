@@ -27,7 +27,7 @@
 "nba_games": 4,
 "your_starters": 3,
 "open_slots": 7,
-"best_streamers": "Jonathan Kuminga (MIN), Rui Hachimura (DEN, waiver), Sam Merrill (CLE)",
+"best_streamers": "Jonathan Kuminga (MIN), Jakob Poeltl (TOR), Rui Hachimura (DEN, waiver)",
 "verdict": "Stream",
 "best_drop": "Jaren Jackson Jr.",
 "drop_note": "or Collin Gillespie to keep your tagged players",
@@ -50,7 +50,7 @@
 "nba_games": 6,
 "your_starters": 9,
 "open_slots": 1,
-"best_streamers": "Tari Eason (HOU), Isaiah Joe (DET, waiver), John Collins (DET)",
+"best_streamers": "Tari Eason (HOU), Isaiah Joe (DET, waiver), Jakob Poeltl (TOR)",
 "verdict": "Small gap",
 "best_drop": "Jaren Jackson Jr.",
 "drop_note": "or Bones Hyland to keep your tagged players",
@@ -62,11 +62,11 @@
 "nba_games": 9,
 "your_starters": 7,
 "open_slots": 3,
-"best_streamers": "Jonathan Kuminga (MIN), Brook Lopez (LAC, waiver), De'Andre Hunter (SAC)",
+"best_streamers": "Grayson Allen (CHA), Jonathan Kuminga (MIN), Brook Lopez (LAC, waiver)",
 "verdict": "Stream",
 "best_drop": "Jaren Jackson Jr.",
 "drop_note": "or Bones Hyland to keep your tagged players",
-"add": "Jonathan Kuminga"
+"add": "Grayson Allen"
 },
 {
 "date": "2027-01-01",
@@ -97,10 +97,10 @@
 "nba_games": 8,
 "your_starters": 6,
 "open_slots": 4,
-"best_streamers": "Tari Eason (HOU), Isaiah Joe (DET, waiver), Jonathan Kuminga (MIN)",
+"best_streamers": "Grayson Allen (CHA), Tari Eason (HOU), Isaiah Joe (DET, waiver)",
 "verdict": "Stream",
 "best_drop": "Jaren Jackson Jr.",
 "drop_note": "or Bones Hyland to keep your tagged players",
-"add": "Tari Eason"
+"add": "Grayson Allen"
 }
 ]

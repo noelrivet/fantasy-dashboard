@@ -30,8 +30,8 @@
 "Derrick Jones Jr.",
 "Neemias Queta"
 ],
-"base_exp": 9.6,
-"plan_exp": 9.6,
+"base_exp": 9.57,
+"plan_exp": 9.57,
 "base_games": 19.8,
 "plan_games": 19.8,
 "adds": 0,
@@ -53,13 +53,13 @@
 },
 {
 "cat": "FGM",
-"now": 42,
-"plan": 42
+"now": 41,
+"plan": 41
 },
 {
 "cat": "FG%",
-"now": 65,
-"plan": 65
+"now": 66,
+"plan": 66
 },
 {
 "cat": "FTM",
@@ -197,8 +197,8 @@
 "Neemias Queta",
 "Bones Hyland"
 ],
-"base_exp": 9.6,
-"plan_exp": 9.6,
+"base_exp": 9.57,
+"plan_exp": 9.57,
 "base_games": 19.8,
 "plan_games": 19.8,
 "adds": 0,
@@ -220,13 +220,13 @@
 },
 {
 "cat": "FGM",
-"now": 42,
-"plan": 42
+"now": 41,
+"plan": 41
 },
 {
 "cat": "FG%",
-"now": 65,
-"plan": 65
+"now": 66,
+"plan": 66
 },
 {
 "cat": "FTM",

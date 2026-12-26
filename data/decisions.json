@@ -4,7 +4,7 @@
 "player": "Collin Gillespie",
 "date": "2026-12-26",
 "label": "Now",
-"healthy": 16,
+"healthy": 17,
 "size": 15,
 "drop": "Derrick Jones Jr.",
 "cost": 0.0,
@@ -15,7 +15,7 @@
 "player": "Trey Murphy III",
 "date": "2026-12-26",
 "label": "Now",
-"healthy": 17,
+"healthy": 18,
 "size": 15,
 "drop": "Neemias Queta",
 "cost": 0.0,
@@ -26,22 +26,22 @@
 "player": "Joel Embiid",
 "date": "2026-12-29",
 "label": "Tue Dec 29",
-"healthy": 18,
+"healthy": 19,
 "size": 15,
 "drop": "Bones Hyland",
 "cost": 0.0,
 "alt": "Jared McCain",
-"alt_cost": 1.46
+"alt_cost": 1.19
 },
 {
 "player": "Dillon Brooks",
 "date": "2026-12-30",
 "label": "Wed Dec 30",
-"healthy": 19,
+"healthy": 20,
 "size": 15,
 "drop": "Jared McCain",
-"cost": 1.46,
-"alt": "Rui Hachimura",
+"cost": 1.19,
+"alt": "Jakob Poeltl",
 "alt_cost": 0.0
 }
 ],
@@ -100,63 +100,48 @@
 "il_open": 0,
 "moves": [
 {
-"plan": "Plan B: best overall",
+"plan": "Plan A: only drops untagged players",
 "step": 1,
-"add": "Rui Hachimura",
-"drop": "Jaren Jackson Jr.",
-"add_status": "Waiver claim, plays from Mon Dec 28",
-"exp_gain": 0.0,
-"next_gain": 0.22,
-"later_gain": 0.04,
-"total_gain": 0.26,
+"add": "Jakob Poeltl",
+"drop": "Collin Gillespie",
+"add_status": "Free agent, plays from Sat Dec 26",
+"exp_gain": 0.11,
+"next_gain": 0.02,
+"later_gain": 0.0,
+"total_gain": 0.13,
 "games_gain": 0.0,
-"helps": "Small boost to many categories",
-"team": "DEN",
-"pos": "SF/PF"
-},
-{
-"plan": "Plan B: best overall",
-"step": 2,
-"add": "Brook Lopez",
-"drop": "Matas Buzelis",
-"add_status": "Waiver claim, plays from Mon Dec 28",
-"exp_gain": 0.0,
-"next_gain": 0.22,
-"later_gain": 0.19,
-"total_gain": 0.41,
-"games_gain": 0.0,
-"helps": "Small boost to many categories",
-"team": "LAC",
+"helps": "FG% +3%",
+"team": "TOR",
 "pos": "C"
 }
 ],
 "adds_left": 7,
 "later_weeks": 9,
-"season_exp": 8.2,
+"season_exp": 8.3,
 "league": [
 {
 "team": "LaOne Seed",
-"exp": 8.8,
+"exp": 8.9,
 "me": false
 },
 {
 "team": "The Truth.",
-"exp": 8.2,
+"exp": 8.3,
 "me": true
 },
 {
 "team": "Kobe wagyu w/ side of curry",
-"exp": 7.8,
+"exp": 7.9,
 "me": false
 },
 {
 "team": "Retirement Home",
-"exp": 7.8,
+"exp": 7.9,
 "me": false
 },
 {
 "team": "Extra chromosome strength",
-"exp": 7.7,
+"exp": 7.6,
 "me": false
 },
 {
@@ -166,7 +151,7 @@
 },
 {
 "team": "Luka & Bums Co.",
-"exp": 7.1,
+"exp": 7.3,
 "me": false
 },
 {
@@ -178,51 +163,51 @@
 "cats": [
 {
 "cat": "MIN",
-"p": 59
-},
-{
-"cat": "FGM",
-"p": 56
-},
-{
-"cat": "FG%",
-"p": 36
-},
-{
-"cat": "FTM",
-"p": 78
-},
-{
-"cat": "FT%",
-"p": 68
-},
-{
-"cat": "3PM",
 "p": 60
 },
 {
-"cat": "3P%",
-"p": 51
+"cat": "FGM",
+"p": 54
 },
 {
-"cat": "PTS",
-"p": 64
+"cat": "FG%",
+"p": 34
 },
 {
-"cat": "REB",
+"cat": "FTM",
+"p": 79
+},
+{
+"cat": "FT%",
 "p": 66
 },
 {
+"cat": "3PM",
+"p": 62
+},
+{
+"cat": "3P%",
+"p": 50
+},
+{
+"cat": "PTS",
+"p": 63
+},
+{
+"cat": "REB",
+"p": 67
+},
+{
 "cat": "AST",
-"p": 29
+"p": 31
 },
 {
 "cat": "STL",
-"p": 61
+"p": 63
 },
 {
 "cat": "BLK",
-"p": 29
+"p": 32
 },
 {
 "cat": "TO",
@@ -230,7 +215,7 @@
 },
 {
 "cat": "DD",
-"p": 62
+"p": 64
 },
 {
 "cat": "TD",
@@ -238,8 +223,8 @@
 }
 ],
 "odds": {
-"playoffs": 86,
-"bye": 18,
-"title": 9
+"playoffs": 88,
+"bye": 19,
+"title": 10
 }
 }
