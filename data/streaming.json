@@ -38,11 +38,11 @@
 "nba_games": 4,
 "your_starters": 1,
 "open_slots": 9,
-"best_streamers": "Neemias Queta (BOS), Sam Merrill (CLE), Derrick Jones Jr. (DEN)",
+"best_streamers": "Jonathan Kuminga (MIN), Bones Hyland (MIN), Neemias Queta (BOS)",
 "verdict": "Stream",
-"best_drop": "Jaren Jackson Jr.",
-"drop_note": "or De'Andre Hunter to keep your tagged players",
-"add": "Neemias Queta"
+"best_drop": "De'Andre Hunter",
+"drop_note": "",
+"add": "Jonathan Kuminga"
 },
 {
 "date": "2026-12-29",
@@ -97,7 +97,7 @@
 "nba_games": 10,
 "your_starters": 9,
 "open_slots": 1,
-"best_streamers": "Grayson Allen (CHA), Jrue Holiday (POR), Neemias Queta (BOS)",
+"best_streamers": "Grayson Allen (CHA), Jrue Holiday (POR), Jonathan Kuminga (MIN)",
 "verdict": "Small gap",
 "best_drop": "Matas Buzelis",
 "drop_note": "or De'Andre Hunter to keep your tagged players",

@@ -6,9 +6,9 @@
 "label": "Tue Dec 29",
 "healthy": 16,
 "size": 15,
-"drop": "Charles Bassey",
-"cost": 0.0,
-"alt": "Tristan da Silva",
+"drop": "Jared McCain",
+"cost": 1.07,
+"alt": "Anthony Black",
 "alt_cost": 0.0
 }
 ],
@@ -23,8 +23,8 @@
 "Immanuel Quickley",
 "Trey Murphy III",
 "Norman Powell",
-"Naz Reid",
 "Duncan Robinson",
+"Naz Reid",
 "AJ Dybantsa",
 "Jaren Jackson Jr."
 ],
@@ -42,11 +42,11 @@
 "Ausar Thompson",
 "Domantas Sabonis",
 "Trey Murphy III",
-"Naz Reid",
 "Duncan Robinson",
+"Naz Reid",
+"Jared McCain",
 "AJ Dybantsa",
-"De'Andre Hunter",
-"Jared McCain"
+"De'Andre Hunter"
 ],
 "sit": [
 "Jaren Jackson Jr."
@@ -63,75 +63,28 @@
 "open": 9
 }
 ],
-"stash": [
-{
-"player": "Jalen Smith",
-"team": "CHI",
-"pos": "PF/C",
-"back": "Dec 29",
-"value": -3.0,
-"beats": 2
-},
-{
-"player": "Dillon Brooks",
-"team": "PHX",
-"pos": "SF/PF",
-"back": "Dec 30",
-"value": -3.4,
-"beats": 2
-}
-],
+"stash": [],
 "il_open": 2,
 "moves": [
 {
 "plan": "Plan A: only drops untagged players",
 "step": 1,
 "add": "Anthony Black",
-"drop": "Jared McCain",
-"add_status": "Free agent, plays from Sat Dec 26",
-"exp_gain": -0.01,
-"next_gain": 0.02,
-"later_gain": 2.06,
-"total_gain": 2.07,
-"games_gain": 0.0,
-"helps": "AST +4%, STL +4%, BLK +4%",
-"team": "ORL",
-"pos": "PG/SG/SF"
-},
-{
-"plan": "Plan A: only drops untagged players",
-"step": 2,
-"add": "Tristan da Silva",
-"drop": "Duncan Robinson",
-"add_status": "Free agent, plays from Sat Dec 26",
-"exp_gain": 0.06,
-"next_gain": -0.05,
-"later_gain": 0.66,
-"total_gain": 0.67,
-"games_gain": 0.0,
-"helps": "REB +8%, DD +3%",
-"team": "ORL",
-"pos": "SF/PF"
-},
-{
-"plan": "Plan A: only drops untagged players",
-"step": 3,
-"add": "Charles Bassey",
 "drop": "De'Andre Hunter",
 "add_status": "Free agent, plays from Sat Dec 26",
-"exp_gain": 0.01,
-"next_gain": 0.26,
-"later_gain": 0.0,
-"total_gain": 0.27,
+"exp_gain": -0.01,
+"next_gain": -0.05,
+"later_gain": 1.87,
+"total_gain": 1.81,
 "games_gain": 0.0,
-"helps": "FG% +4%, REB +3%",
-"team": "GSW",
-"pos": "C"
+"helps": "AST +3%, STL +5%, BLK +3%",
+"team": "ORL",
+"pos": "PG/SG/SF"
 }
 ],
 "adds_left": 12,
 "later_weeks": 9,
-"season_exp": 8.1,
+"season_exp": 8.2,
 "league": [
 {
 "team": "LaOne Seed",
@@ -140,7 +93,7 @@
 },
 {
 "team": "The Truth.",
-"exp": 8.1,
+"exp": 8.2,
 "me": true
 },
 {
@@ -170,75 +123,75 @@
 },
 {
 "team": "Growling Carpetbaggers",
-"exp": 6.1,
+"exp": 6.2,
 "me": false
 }
 ],
 "cats": [
 {
 "cat": "MIN",
-"p": 55
+"p": 60
 },
 {
 "cat": "FGM",
-"p": 47
+"p": 52
 },
 {
 "cat": "FG%",
-"p": 32
+"p": 31
 },
 {
 "cat": "FTM",
-"p": 77
+"p": 79
 },
 {
 "cat": "FT%",
-"p": 66
+"p": 69
 },
 {
 "cat": "3PM",
-"p": 63
+"p": 68
 },
 {
 "cat": "3P%",
-"p": 53
+"p": 51
 },
 {
 "cat": "PTS",
-"p": 58
+"p": 63
 },
 {
 "cat": "REB",
-"p": 61
+"p": 57
 },
 {
 "cat": "AST",
-"p": 27
+"p": 26
 },
 {
 "cat": "STL",
-"p": 62
+"p": 61
 },
 {
 "cat": "BLK",
-"p": 33
+"p": 28
 },
 {
 "cat": "TO",
-"p": 42
+"p": 44
 },
 {
 "cat": "DD",
-"p": 62
+"p": 60
 },
 {
 "cat": "TD",
-"p": 63
+"p": 64
 }
 ],
 "odds": {
-"playoffs": 79,
-"bye": 10,
-"title": 7
+"playoffs": 81,
+"bye": 11,
+"title": 8
 }
 }
