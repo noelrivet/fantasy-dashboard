@@ -6673,6 +6673,31 @@
 ]
 },
 {
+"player": "Patrick Williams",
+"team": "CHI",
+"pos": "SF/PF",
+"owner": "FA",
+"min": 20,
+"missed": 1,
+"first": "2026-12-23",
+"injury": "Hamstring",
+"back": "2026-12-29",
+"fill": [
+{
+"player": "Noa Essengue",
+"owner": null,
+"was": 14,
+"now": 15
+},
+{
+"player": "Zach Collins",
+"owner": null,
+"was": 12,
+"now": 14
+}
+]
+},
+{
 "player": "Joel Embiid",
 "team": "PHI",
 "pos": "C",
@@ -6794,7 +6819,14 @@
 "first": "2026-12-19",
 "injury": "Calf",
 "back": "2026-12-29",
-"fill": []
+"fill": [
+{
+"player": "Zach Collins",
+"owner": null,
+"was": 12,
+"now": 14
+}
+]
 },
 {
 "player": "Aaron Wiggins",
