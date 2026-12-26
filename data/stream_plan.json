@@ -23,10 +23,10 @@
 "Duncan Robinson"
 ],
 "base_exp": 8.99,
-"plan_exp": 9.65,
+"plan_exp": 8.99,
 "base_games": 22.0,
-"plan_games": 24.0,
-"adds": 2,
+"plan_games": 22.0,
+"adds": 0,
 "swing": [
 "MIN",
 "FGM",
@@ -41,17 +41,17 @@
 {
 "cat": "MIN",
 "now": 68,
-"plan": 76
+"plan": 68
 },
 {
 "cat": "FGM",
 "now": 34,
-"plan": 44
+"plan": 34
 },
 {
 "cat": "FG%",
 "now": 38,
-"plan": 50
+"plan": 38
 },
 {
 "cat": "FTM",
@@ -66,22 +66,22 @@
 {
 "cat": "3PM",
 "now": 84,
-"plan": 77
+"plan": 84
 },
 {
 "cat": "3P%",
 "now": 94,
-"plan": 93
+"plan": 94
 },
 {
 "cat": "PTS",
 "now": 78,
-"plan": 82
+"plan": 78
 },
 {
 "cat": "REB",
 "now": 66,
-"plan": 86
+"plan": 66
 },
 {
 "cat": "AST",
@@ -91,22 +91,22 @@
 {
 "cat": "STL",
 "now": 16,
-"plan": 19
+"plan": 16
 },
 {
 "cat": "BLK",
 "now": 10,
-"plan": 30
+"plan": 10
 },
 {
 "cat": "TO",
 "now": 68,
-"plan": 60
+"plan": 68
 },
 {
 "cat": "DD",
 "now": 72,
-"plan": 78
+"plan": 72
 },
 {
 "cat": "TD",
@@ -134,173 +134,9 @@
 ],
 "starters": 2,
 "open": 8,
-"picks": [
-{
-"add": "Charles Bassey",
-"team": "GSW",
-"pos": "C",
-"opp_tonight": "vs DEN",
-"waiver": false,
-"clears": null,
-"games_left": 2,
-"drop": "De'Andre Hunter",
-"drop_is_streamer": false,
-"drop_loses": [
-"Sun"
-],
-"fills": true,
-"gain": 0.35,
-"games_added": 1.0,
-"helps": [
-[
-"MIN",
-3
-],
-[
-"FGM",
-5
-],
-[
-"FG%",
-7
-],
-[
-"PTS",
-2
-],
-[
-"REB",
-12
-],
-[
-"BLK",
-6
-],
-[
-"DD",
-5
-]
-],
-"hurts": [
-[
-"3PM",
--4
-],
-[
-"TO",
--3
-]
-],
-"line": {
-"pts": 10.4,
-"reb": 7.5,
-"ast": 1.4,
-"st": 0.5,
-"blk": 0.9,
-"tpm": 0.0,
-"ftm": 1.6,
-"dd": 0.24,
-"fg": 0.643,
-"tp": 0.0
-},
-"alts": [
-{
-"add": "Derrick Jones Jr.",
-"team": "DEN",
-"gain": 0.31
-},
-{
-"add": "Tobias Harris",
-"team": "SAS",
-"gain": 0.31
-}
-]
-},
-{
-"add": "Derrick Jones Jr.",
-"team": "DEN",
-"pos": "SF/PF",
-"opp_tonight": "@ GSW",
-"waiver": false,
-"clears": null,
-"games_left": 2,
-"drop": "Duncan Robinson",
-"drop_is_streamer": false,
-"drop_loses": [
-"Sat",
-"Sun"
-],
-"fills": true,
-"gain": 0.3,
-"games_added": 1.0,
-"helps": [
-[
-"MIN",
-5
-],
-[
-"FGM",
-5
-],
-[
-"FG%",
-5
-],
-[
-"PTS",
-2
-],
-[
-"REB",
-8
-],
-[
-"STL",
-2
-],
-[
-"BLK",
-14
-]
-],
-"hurts": [
-[
-"3PM",
--3
-],
-[
-"TO",
--6
-]
-],
-"line": {
-"pts": 10.4,
-"reb": 4.4,
-"ast": 0.9,
-"st": 1.0,
-"blk": 0.8,
-"tpm": 1.4,
-"ftm": 1.4,
-"dd": 0.0,
-"fg": 0.56,
-"tp": 0.452
-},
-"alts": [
-{
-"add": "Tobias Harris",
-"team": "SAS",
-"gain": 0.25
-},
-{
-"add": "Neemias Queta",
-"team": "BOS",
-"gain": 0.25
-}
-]
-}
-],
-"note": "",
-"open_after": 6
+"picks": [],
+"note": "locked",
+"open_after": 8
 },
 {
 "date": "2026-12-26",
@@ -377,10 +213,10 @@
 "Jared McCain"
 ],
 "base_exp": 8.99,
-"plan_exp": 9.65,
+"plan_exp": 8.99,
 "base_games": 22.0,
-"plan_games": 24.0,
-"adds": 2,
+"plan_games": 22.0,
+"adds": 0,
 "swing": [
 "MIN",
 "FGM",
@@ -395,17 +231,17 @@
 {
 "cat": "MIN",
 "now": 68,
-"plan": 76
+"plan": 68
 },
 {
 "cat": "FGM",
 "now": 34,
-"plan": 44
+"plan": 34
 },
 {
 "cat": "FG%",
 "now": 38,
-"plan": 50
+"plan": 38
 },
 {
 "cat": "FTM",
@@ -420,22 +256,22 @@
 {
 "cat": "3PM",
 "now": 84,
-"plan": 77
+"plan": 84
 },
 {
 "cat": "3P%",
 "now": 94,
-"plan": 93
+"plan": 94
 },
 {
 "cat": "PTS",
 "now": 78,
-"plan": 82
+"plan": 78
 },
 {
 "cat": "REB",
 "now": 66,
-"plan": 86
+"plan": 66
 },
 {
 "cat": "AST",
@@ -445,22 +281,22 @@
 {
 "cat": "STL",
 "now": 16,
-"plan": 19
+"plan": 16
 },
 {
 "cat": "BLK",
 "now": 10,
-"plan": 30
+"plan": 10
 },
 {
 "cat": "TO",
 "now": 68,
-"plan": 60
+"plan": 68
 },
 {
 "cat": "DD",
 "now": 72,
-"plan": 78
+"plan": 72
 },
 {
 "cat": "TD",
@@ -488,173 +324,9 @@
 ],
 "starters": 2,
 "open": 8,
-"picks": [
-{
-"add": "Charles Bassey",
-"team": "GSW",
-"pos": "C",
-"opp_tonight": "vs DEN",
-"waiver": false,
-"clears": null,
-"games_left": 2,
-"drop": "De'Andre Hunter",
-"drop_is_streamer": false,
-"drop_loses": [
-"Sun"
-],
-"fills": true,
-"gain": 0.35,
-"games_added": 1.0,
-"helps": [
-[
-"MIN",
-3
-],
-[
-"FGM",
-5
-],
-[
-"FG%",
-7
-],
-[
-"PTS",
-2
-],
-[
-"REB",
-12
-],
-[
-"BLK",
-6
-],
-[
-"DD",
-5
-]
-],
-"hurts": [
-[
-"3PM",
--4
-],
-[
-"TO",
--3
-]
-],
-"line": {
-"pts": 10.4,
-"reb": 7.5,
-"ast": 1.4,
-"st": 0.5,
-"blk": 0.9,
-"tpm": 0.0,
-"ftm": 1.6,
-"dd": 0.24,
-"fg": 0.643,
-"tp": 0.0
-},
-"alts": [
-{
-"add": "Derrick Jones Jr.",
-"team": "DEN",
-"gain": 0.31
-},
-{
-"add": "Tobias Harris",
-"team": "SAS",
-"gain": 0.31
-}
-]
-},
-{
-"add": "Derrick Jones Jr.",
-"team": "DEN",
-"pos": "SF/PF",
-"opp_tonight": "@ GSW",
-"waiver": false,
-"clears": null,
-"games_left": 2,
-"drop": "Duncan Robinson",
-"drop_is_streamer": false,
-"drop_loses": [
-"Sat",
-"Sun"
-],
-"fills": true,
-"gain": 0.3,
-"games_added": 1.0,
-"helps": [
-[
-"MIN",
-5
-],
-[
-"FGM",
-5
-],
-[
-"FG%",
-5
-],
-[
-"PTS",
-2
-],
-[
-"REB",
-8
-],
-[
-"STL",
-2
-],
-[
-"BLK",
-14
-]
-],
-"hurts": [
-[
-"3PM",
--3
-],
-[
-"TO",
--6
-]
-],
-"line": {
-"pts": 10.4,
-"reb": 4.4,
-"ast": 0.9,
-"st": 1.0,
-"blk": 0.8,
-"tpm": 1.4,
-"ftm": 1.4,
-"dd": 0.0,
-"fg": 0.56,
-"tp": 0.452
-},
-"alts": [
-{
-"add": "Tobias Harris",
-"team": "SAS",
-"gain": 0.25
-},
-{
-"add": "Neemias Queta",
-"team": "BOS",
-"gain": 0.25
-}
-]
-}
-],
-"note": "",
-"open_after": 6
+"picks": [],
+"note": "locked",
+"open_after": 8
 },
 {
 "date": "2026-12-26",

@@ -14,16 +14,6 @@
 ],
 "nights": [
 {
-"date": "2026-12-25",
-"label": "Fri Dec 25",
-"start": [
-"Bam Adebayo",
-"Jared McCain"
-],
-"sit": [],
-"open": 8
-},
-{
 "date": "2026-12-26",
 "label": "Sat Dec 26",
 "start": [
@@ -62,6 +52,15 @@
 "Jaren Jackson Jr."
 ],
 "open": 0
+},
+{
+"date": "2026-12-28",
+"label": "Mon Dec 28",
+"start": [
+"Immanuel Quickley"
+],
+"sit": [],
+"open": 9
 }
 ],
 "stash": [
@@ -70,7 +69,7 @@
 "team": "CHI",
 "pos": "PF/C",
 "back": "Dec 29",
-"value": -3.1,
+"value": -3.0,
 "beats": 2
 },
 {
@@ -88,14 +87,14 @@
 "plan": "Plan A: only drops untagged players",
 "step": 1,
 "add": "Anthony Black",
-"drop": "De'Andre Hunter",
-"add_status": "Free agent, plays from Fri Dec 25",
+"drop": "Jared McCain",
+"add_status": "Free agent, plays from Sat Dec 26",
 "exp_gain": -0.01,
 "next_gain": 0.02,
 "later_gain": 2.06,
 "total_gain": 2.07,
 "games_gain": 0.0,
-"helps": "AST +3%, STL +5%, BLK +3%",
+"helps": "AST +4%, STL +4%, BLK +4%",
 "team": "ORL",
 "pos": "PG/SG/SF"
 },
@@ -104,13 +103,13 @@
 "step": 2,
 "add": "Tristan da Silva",
 "drop": "Duncan Robinson",
-"add_status": "Free agent, plays from Fri Dec 25",
+"add_status": "Free agent, plays from Sat Dec 26",
 "exp_gain": 0.06,
 "next_gain": -0.05,
 "later_gain": 0.66,
 "total_gain": 0.67,
 "games_gain": 0.0,
-"helps": "REB +9%, DD +3%",
+"helps": "REB +8%, DD +3%",
 "team": "ORL",
 "pos": "SF/PF"
 },
@@ -118,14 +117,14 @@
 "plan": "Plan A: only drops untagged players",
 "step": 3,
 "add": "Charles Bassey",
-"drop": "Jared McCain",
-"add_status": "Free agent, plays from Fri Dec 25",
-"exp_gain": 0.0,
+"drop": "De'Andre Hunter",
+"add_status": "Free agent, plays from Sat Dec 26",
+"exp_gain": 0.01,
 "next_gain": 0.26,
 "later_gain": 0.0,
-"total_gain": 0.26,
+"total_gain": 0.27,
 "games_gain": 0.0,
-"helps": "FG% +8%, REB +10%, BLK +7%, DD +5%",
+"helps": "FG% +4%, REB +3%",
 "team": "GSW",
 "pos": "C"
 }
@@ -206,7 +205,7 @@
 },
 {
 "cat": "PTS",
-"p": 57
+"p": 58
 },
 {
 "cat": "REB",
@@ -226,7 +225,7 @@
 },
 {
 "cat": "TO",
-"p": 43
+"p": 42
 },
 {
 "cat": "DD",

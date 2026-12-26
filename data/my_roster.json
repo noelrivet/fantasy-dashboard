@@ -13,7 +13,7 @@
 "multi_year": false,
 "games_missed": 1,
 "fit_season": 13.4,
-"fit_l14": 27.2,
+"fit_l14": 27.3,
 "trend": 14.2,
 "pts_season": 27.1,
 "pts_l14": 34.2,
@@ -47,9 +47,9 @@
 "fgp_l14": null,
 "status": "Out",
 "note": "Helps FGM, PTS and 3PM, hurts TO and FT%.",
-"games_left_week": 2,
+"games_left_week": 1,
 "games_next_week": 4,
-"next_game": "Tonight vs OKC"
+"next_game": "Sun Dec 27 @ GSW"
 },
 {
 "player": "Joel Embiid",
@@ -63,7 +63,7 @@
 "gp_2025_26": 38,
 "gp_2024_25": 19,
 "multi_year": true,
-"games_missed": 8,
+"games_missed": 9,
 "fit_season": 3.6,
 "fit_l14": 4.4,
 "trend": 1.2,
@@ -73,9 +73,9 @@
 "fgp_l14": 0.5,
 "status": "Out",
 "note": "Expected back around Dec 29. Helps FTM, FT% and TD, hurts 3P% and 3PM.",
-"games_left_week": 2,
+"games_left_week": 1,
 "games_next_week": 3,
-"next_game": "Tonight @ LAL"
+"next_game": "Sun Dec 27 @ LAC"
 },
 {
 "player": "Desmond Bane",
@@ -125,9 +125,9 @@
 "fgp_l14": 0.481,
 "status": "Cold",
 "note": "Helps STL, FTM and REB, hurts FT% and 3P%. Steady: 32 minutes and 19.6 points a game.",
-"games_left_week": 2,
+"games_left_week": 1,
 "games_next_week": 3,
-"next_game": "Tonight @ BOS"
+"next_game": "Sun Dec 27 vs CHA"
 },
 {
 "player": "Ausar Thompson",
@@ -248,7 +248,7 @@
 "games_missed": 10,
 "fit_season": -2.1,
 "fit_l14": 0.5,
-"trend": 3.3,
+"trend": 3.2,
 "pts_season": 21.2,
 "pts_l14": 23.3,
 "fgp_season": 0.439,
@@ -411,9 +411,9 @@
 "fgp_l14": 0.519,
 "status": "Hot",
 "note": "Helps 3PM and TO, hurts REB and AST. Scoring 19.7 over 2 weeks (season 15.5). Shooting 52% lately vs 44% for the season, which tends to cool off.",
-"games_left_week": 2,
+"games_left_week": 1,
 "games_next_week": 4,
-"next_game": "Tonight @ MIN"
+"next_game": "Sun Dec 27 @ HOU"
 },
 {
 "player": "Jaren Jackson Jr.",
