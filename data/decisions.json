@@ -7,7 +7,7 @@
 "healthy": 16,
 "size": 15,
 "drop": "Jared McCain",
-"cost": 1.07,
+"cost": 1.05,
 "alt": "Anthony Black",
 "alt_cost": 0.0
 }
@@ -73,9 +73,9 @@
 "drop": "De'Andre Hunter",
 "add_status": "Free agent, plays from Sat Dec 26",
 "exp_gain": -0.01,
-"next_gain": -0.05,
-"later_gain": 1.87,
-"total_gain": 1.81,
+"next_gain": -0.06,
+"later_gain": 1.84,
+"total_gain": 1.78,
 "games_gain": 0.0,
 "helps": "AST +3%, STL +5%, BLK +3%",
 "team": "ORL",
@@ -88,7 +88,7 @@
 "league": [
 {
 "team": "LaOne Seed",
-"exp": 8.7,
+"exp": 8.6,
 "me": false
 },
 {
@@ -98,12 +98,12 @@
 },
 {
 "team": "Retirement Home",
-"exp": 8.0,
+"exp": 7.9,
 "me": false
 },
 {
 "team": "Kobe wagyu w/ side of curry",
-"exp": 7.9,
+"exp": 7.8,
 "me": false
 },
 {
@@ -118,12 +118,12 @@
 },
 {
 "team": "Luka & Bums Co.",
-"exp": 7.3,
+"exp": 7.4,
 "me": false
 },
 {
 "team": "Growling Carpetbaggers",
-"exp": 6.2,
+"exp": 6.1,
 "me": false
 }
 ],
@@ -182,7 +182,7 @@
 },
 {
 "cat": "DD",
-"p": 60
+"p": 61
 },
 {
 "cat": "TD",

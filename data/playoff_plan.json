@@ -12,7 +12,7 @@
   "2027-04-01",
   "2027-04-03"
  ],
- "generated": "2026-12-26T05:00",
+ "generated": "2026-12-26T05:55",
  "deadline": "2027-03-04",
  "weeks": [
   {
@@ -677,7 +677,7 @@
    "name": "Cooper Flagg",
    "team": "DAL",
    "pos": "SG/SF/PF",
-   "z": 17.0,
+   "z": 17.01,
    "tag": "core",
    "cells": [
     "S",
@@ -807,7 +807,7 @@
    "name": "Joel Embiid",
    "team": "PHI",
    "pos": "C",
-   "z": 5.07,
+   "z": 5.06,
    "tag": "core",
    "cells": [
     "S",
@@ -872,7 +872,7 @@
    "name": "Desmond Bane",
    "team": "ORL",
    "pos": "SG/SF",
-   "z": 5.01,
+   "z": 5.02,
    "tag": "core",
    "cells": [
     "S",
@@ -937,7 +937,7 @@
    "name": "Bam Adebayo",
    "team": "MIA",
    "pos": "PF/C",
-   "z": 4.5,
+   "z": 4.51,
    "tag": "core",
    "cells": [
     "",
@@ -1067,7 +1067,7 @@
    "name": "Domantas Sabonis",
    "team": "SAC",
    "pos": "PF/C",
-   "z": 1.76,
+   "z": 1.77,
    "tag": "hold",
    "cells": [
     "",
@@ -1132,7 +1132,7 @@
    "name": "Immanuel Quickley",
    "team": "TOR",
    "pos": "PG/SG",
-   "z": 1.42,
+   "z": 1.41,
    "tag": "hold",
    "cells": [
     "S",
@@ -1197,7 +1197,7 @@
    "name": "Trey Murphy III",
    "team": "BKN",
    "pos": "SG/SF",
-   "z": 1.34,
+   "z": 1.33,
    "tag": "hold",
    "cells": [
     "S",
@@ -1262,7 +1262,7 @@
    "name": "Norman Powell",
    "team": "CHI",
    "pos": "SG/SF",
-   "z": -0.57,
+   "z": -0.58,
    "tag": "hold",
    "cells": [
     "S",
@@ -1587,7 +1587,7 @@
    "name": "Matas Buzelis",
    "team": "CHI",
    "pos": "SF/PF",
-   "z": -2.6,
+   "z": -2.61,
    "tag": "trade",
    "cells": [
     "S",
@@ -2089,7 +2089,7 @@
     0,
     2
    ],
-   "gain": 8.9,
+   "gain": 9.0,
    "tq": "ORL",
    "posq": "PG/SG",
    "zq": -2.43,
@@ -2099,7 +2099,7 @@
     3
    ],
    "zg": [
-    -2.6
+    -2.61
    ],
    "tg": [
     "CHI"
@@ -2134,10 +2134,10 @@
     -1,
     2
    ],
-   "gain": 9.8,
+   "gain": 9.9,
    "tq": "IND",
    "posq": "C",
-   "zq": -1.86,
+   "zq": -1.85,
    "wq": [
     4,
     3,
@@ -2170,19 +2170,19 @@
    "kind": "2for1",
    "give": [
     "Domantas Sabonis",
-    "AJ Dybantsa"
+    "Matas Buzelis"
    ],
    "get": "Franz Wagner",
    "owner": "Panathinaikos B.C.",
-   "starts": 13,
+   "starts": 11,
    "streams": [
-    7,
     6,
+    5,
     5
    ],
    "dw": [
-    4,
-    4,
+    3,
+    3,
     5
    ],
    "gain": 22.4,
@@ -2195,12 +2195,12 @@
     3
    ],
    "zg": [
-    1.76,
-    -2.35
+    1.77,
+    -2.61
    ],
    "tg": [
     "SAC",
-    "WAS"
+    "CHI"
    ],
    "tags": [
     "hold",
@@ -2209,7 +2209,7 @@
    "plus": [
     "AST",
     "PTS",
-    "FT%"
+    "STL"
    ],
    "minus": [
     "REB",
@@ -2218,29 +2218,29 @@
    "hs": null,
    "hsg": [
     "img/5642.webp",
-    "img/10599.webp"
+    "img/10265.webp"
    ]
   },
   {
    "kind": "2for1",
    "give": [
     "Norman Powell",
-    "Matas Buzelis"
+    "AJ Dybantsa"
    ],
    "get": "Pascal Siakam",
    "owner": "Luka & Bums Co.",
-   "starts": 11,
+   "starts": 12,
    "streams": [
-    6,
+    7,
     6,
     5
    ],
    "dw": [
-    4,
+    5,
     2,
     5
    ],
-   "gain": 19.3,
+   "gain": 18.4,
    "tq": "IND",
    "posq": "PF/C",
    "zq": 0.84,
@@ -2250,12 +2250,12 @@
     4
    ],
    "zg": [
-    -0.57,
-    -2.6
+    -0.58,
+    -2.35
    ],
    "tg": [
     "CHI",
-    "CHI"
+    "WAS"
    ],
    "tags": [
     "hold",
@@ -2263,17 +2263,16 @@
    ],
    "plus": [
     "FG%",
-    "TO",
-    "AST"
+    "TO"
    ],
    "minus": [
-    "BLK",
-    "FT%"
+    "STL",
+    "DD"
    ],
    "hs": null,
    "hsg": [
     "img/5506.webp",
-    "img/10265.webp"
+    "img/10599.webp"
    ]
   }
  ],

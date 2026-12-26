@@ -1,7 +1,7 @@
 {
 "week": 9,
 "opp": "Luka & Bums Co.",
-"today": "2026-12-25",
+"today": "2026-12-26",
 "moves_used": 3,
 "move_limit": 15,
 "adds_left": 12,
@@ -22,8 +22,8 @@
 "De'Andre Hunter",
 "Duncan Robinson"
 ],
-"base_exp": 9.04,
-"plan_exp": 9.04,
+"base_exp": 9.03,
+"plan_exp": 9.03,
 "base_games": 22.0,
 "plan_games": 22.0,
 "adds": 0,
@@ -100,8 +100,8 @@
 },
 {
 "cat": "TO",
-"now": 69,
-"plan": 69
+"now": 68,
+"plan": 68
 },
 {
 "cat": "DD",
@@ -118,7 +118,7 @@
 {
 "date": "2026-12-25",
 "label": "Fri 25",
-"today": true,
+"today": false,
 "nba_games": 5,
 "teams": [
 "BOS",
@@ -141,7 +141,7 @@
 {
 "date": "2026-12-26",
 "label": "Sat 26",
-"today": false,
+"today": true,
 "nba_games": 8,
 "teams": [
 "ATL",
@@ -212,8 +212,8 @@
 "Duncan Robinson",
 "Jared McCain"
 ],
-"base_exp": 9.04,
-"plan_exp": 9.04,
+"base_exp": 9.03,
+"plan_exp": 9.03,
 "base_games": 22.0,
 "plan_games": 22.0,
 "adds": 0,
@@ -290,8 +290,8 @@
 },
 {
 "cat": "TO",
-"now": 69,
-"plan": 69
+"now": 68,
+"plan": 68
 },
 {
 "cat": "DD",
@@ -308,7 +308,7 @@
 {
 "date": "2026-12-25",
 "label": "Fri 25",
-"today": true,
+"today": false,
 "nba_games": 5,
 "teams": [
 "BOS",
@@ -331,7 +331,7 @@
 {
 "date": "2026-12-26",
 "label": "Sat 26",
-"today": false,
+"today": true,
 "nba_games": 8,
 "teams": [
 "ATL",

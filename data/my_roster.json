@@ -4,7 +4,7 @@
 "nba": "DAL",
 "early_exit": "",
 "days_since_missed": null,
-"games_next7": 2,
+"games_next7": 3,
 "headshot": "img/10468.webp",
 "injury_flag": "Healthy",
 "injury_summary": "Not on the ESPN injury report.",
@@ -23,14 +23,14 @@
 "note": "Helps FTM, STL and AST, hurts TO and 3P%. Scoring 34.2 over 2 weeks (season 27.1).",
 "games_left_week": 1,
 "games_next_week": 3,
-"next_game": "Sat Dec 26 vs PHX"
+"next_game": "Tonight vs PHX"
 },
 {
 "player": "Anthony Edwards",
 "nba": "MIN",
 "early_exit": "",
 "days_since_missed": null,
-"games_next7": 4,
+"games_next7": 3,
 "headshot": "img/6355.webp",
 "injury_flag": "Out",
 "injury_summary": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports.",
@@ -82,7 +82,7 @@
 "nba": "ORL",
 "early_exit": "",
 "days_since_missed": null,
-"games_next7": 4,
+"games_next7": 5,
 "headshot": "img/6422.webp",
 "injury_flag": "Healthy",
 "injury_summary": "Not on the ESPN injury report.",
@@ -101,14 +101,14 @@
 "note": "Helps 3P%, 3PM and MIN, hurts REB and DD. Shooting 49% lately vs 44% for the season, which tends to cool off.",
 "games_left_week": 2,
 "games_next_week": 4,
-"next_game": "Sat Dec 26 vs TOR"
+"next_game": "Tonight vs TOR"
 },
 {
 "player": "Bam Adebayo",
 "nba": "MIA",
 "early_exit": "",
 "days_since_missed": null,
-"games_next7": 4,
+"games_next7": 3,
 "headshot": "img/5827.webp",
 "injury_flag": "Healthy",
 "injury_summary": "Not on the ESPN injury report.",
@@ -134,7 +134,7 @@
 "nba": "DET",
 "early_exit": "",
 "days_since_missed": null,
-"games_next7": 3,
+"games_next7": 4,
 "headshot": "img/10096.webp",
 "injury_flag": "Healthy",
 "injury_summary": "Not on the ESPN injury report.",
@@ -153,7 +153,7 @@
 "note": "Helps TD, STL and REB, hurts 3PM and PTS. Steady: 29 minutes and 11.7 points a game.",
 "games_left_week": 2,
 "games_next_week": 3,
-"next_game": "Sat Dec 26 @ CHI"
+"next_game": "Tonight @ CHI"
 },
 {
 "player": "Domantas Sabonis",
@@ -169,7 +169,7 @@
 "multi_year": false,
 "games_missed": 1,
 "fit_season": 3.6,
-"fit_l14": 0.7,
+"fit_l14": 0.8,
 "trend": -2.8,
 "pts_season": 14.1,
 "pts_l14": 13.8,
@@ -186,7 +186,7 @@
 "nba": "TOR",
 "early_exit": "",
 "days_since_missed": null,
-"games_next7": 3,
+"games_next7": 4,
 "headshot": "img/6417.webp",
 "injury_flag": "Healthy",
 "injury_summary": "Not on the ESPN injury report.",
@@ -205,7 +205,7 @@
 "note": "Helps AST, FT% and TD, hurts FG% and BLK. Steady: 31 minutes and 19.7 points a game.",
 "games_left_week": 1,
 "games_next_week": 4,
-"next_game": "Sat Dec 26 @ ORL"
+"next_game": "Tonight @ ORL"
 },
 {
 "player": "Trey Murphy III",
@@ -231,7 +231,7 @@
 "note": "Helps 3PM, MIN and STL, hurts DD and AST. Steady: 34 minutes and 15.8 points a game.",
 "games_left_week": 2,
 "games_next_week": 3,
-"next_game": "Sat Dec 26 vs NOP"
+"next_game": "Tonight vs NOP"
 },
 {
 "player": "Norman Powell",
@@ -257,14 +257,14 @@
 "note": "Helps FTM, PTS and 3PM, hurts REB and BLK. Steady: 29 minutes and 23.3 points a game.",
 "games_left_week": 1,
 "games_next_week": 3,
-"next_game": "Sat Dec 26 vs DET"
+"next_game": "Tonight vs DET"
 },
 {
 "player": "Duncan Robinson",
 "nba": "DET",
 "early_exit": "",
 "days_since_missed": null,
-"games_next7": 3,
+"games_next7": 4,
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/3157465.png",
 "injury_flag": "Healthy",
 "injury_summary": "Not on the ESPN injury report.",
@@ -283,7 +283,7 @@
 "note": "Helps 3PM, 3P% and TO, hurts REB and BLK. Steady: 30 minutes and 14.4 points a game.",
 "games_left_week": 2,
 "games_next_week": 3,
-"next_game": "Sat Dec 26 @ CHI"
+"next_game": "Tonight @ CHI"
 },
 {
 "player": "Naz Reid",
@@ -309,14 +309,14 @@
 "note": "Helps REB, MIN and DD, hurts FG% and TO. Scoring 14.4 over 2 weeks (season 17.2).",
 "games_left_week": 2,
 "games_next_week": 4,
-"next_game": "Sat Dec 26 @ ATL"
+"next_game": "Tonight @ ATL"
 },
 {
 "player": "Jared McCain",
 "nba": "OKC",
 "early_exit": "",
 "days_since_missed": null,
-"games_next7": 4,
+"games_next7": 3,
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4683778.png",
 "injury_flag": "Healthy",
 "injury_summary": "Not on the ESPN injury report.",
@@ -342,7 +342,7 @@
 "nba": "WAS",
 "early_exit": "",
 "days_since_missed": null,
-"games_next7": 3,
+"games_next7": 4,
 "headshot": "img/10599.webp",
 "injury_flag": "Healthy",
 "injury_summary": "Not on the ESPN injury report.",
@@ -350,7 +350,7 @@
 "gp_2024_25": null,
 "multi_year": false,
 "games_missed": 4,
-"fit_season": -2.4,
+"fit_season": -2.5,
 "fit_l14": -4.4,
 "trend": -1.5,
 "pts_season": 17.1,
@@ -361,7 +361,7 @@
 "note": "Helps MIN, REB and FTM, hurts FG% and 3P%. Steady: 35 minutes and 16.4 points a game.",
 "games_left_week": 2,
 "games_next_week": 3,
-"next_game": "Sat Dec 26 vs POR"
+"next_game": "Tonight vs POR"
 },
 {
 "player": "Matas Buzelis",
@@ -376,7 +376,7 @@
 "gp_2024_25": 81,
 "multi_year": false,
 "games_missed": 0,
-"fit_season": -3.0,
+"fit_season": -3.1,
 "fit_l14": -1.7,
 "trend": 1.1,
 "pts_season": 15.6,
@@ -387,7 +387,7 @@
 "note": "Helps BLK, FT% and 3P%, hurts STL and AST. Steady: 27 minutes and 15.1 points a game.",
 "games_left_week": 1,
 "games_next_week": 3,
-"next_game": "Sat Dec 26 vs DET"
+"next_game": "Tonight vs DET"
 },
 {
 "player": "De'Andre Hunter",
@@ -420,7 +420,7 @@
 "nba": "UTA",
 "early_exit": "",
 "days_since_missed": null,
-"games_next7": 3,
+"games_next7": 4,
 "headshot": "img/6015.webp",
 "injury_flag": "Healthy",
 "injury_summary": "Not on the ESPN injury report.",
@@ -428,8 +428,8 @@
 "gp_2024_25": 77,
 "multi_year": false,
 "games_missed": 22,
-"fit_season": -6.6,
-"fit_l14": -8.8,
+"fit_season": -6.7,
+"fit_l14": -8.9,
 "trend": -2.2,
 "pts_season": 13.9,
 "pts_l14": 12.0,
@@ -439,6 +439,6 @@
 "note": "You tagged him to keep, but he rates below the best free agents right now. Hurts MIN and AST without a clear strength. Minutes down to 18 a game (season 22).",
 "games_left_week": 2,
 "games_next_week": 3,
-"next_game": "Sat Dec 26 vs IND"
+"next_game": "Tonight vs IND"
 }
 ]
