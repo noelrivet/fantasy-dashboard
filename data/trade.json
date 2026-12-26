@@ -2233,8 +2233,8 @@
 "o": "LaOne Seed",
 "t": "LAC",
 "pos": "PG",
-"inj": "DTD",
-"ret": null,
+"inj": "O",
+"ret": "2026-12-27",
 "start": null,
 "s": [
 29.269,
@@ -8908,7 +8908,7 @@
 "o": "Retirement Home",
 "t": "GSW",
 "pos": "PG",
-"inj": "DTD",
+"inj": "",
 "ret": null,
 "start": null,
 "s": [
