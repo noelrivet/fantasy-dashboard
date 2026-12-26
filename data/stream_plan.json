@@ -2,10 +2,18 @@
 "week": 9,
 "opp": "Luka & Bums Co.",
 "today": "2026-12-26",
-"moves_used": 3,
+"moves_used": 8,
 "move_limit": 15,
-"adds_left": 12,
+"adds_left": 7,
 "returns": [
+{
+"player": "Dillon Brooks",
+"label": "Wed Dec 30"
+},
+{
+"player": "Collin Gillespie",
+"label": "Sat Dec 26"
+},
 {
 "player": "Joel Embiid",
 "label": "Tue Dec 29"
@@ -19,20 +27,21 @@
 ],
 "safe": {
 "spots": [
-"De'Andre Hunter",
-"Duncan Robinson"
+"Derrick Jones Jr.",
+"Neemias Queta"
 ],
-"base_exp": 9.5,
-"plan_exp": 9.5,
-"base_games": 20.0,
-"plan_games": 20.0,
+"base_exp": 9.45,
+"plan_exp": 9.45,
+"base_games": 19.8,
+"plan_games": 19.8,
 "adds": 0,
 "swing": [
 "MIN",
 "FGM",
 "FG%",
-"REB",
+"3PM",
 "STL",
+"BLK",
 "TO",
 "DD",
 "TD"
@@ -40,18 +49,18 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 67,
-"plan": 67
+"now": 48,
+"plan": 48
 },
 {
 "cat": "FGM",
-"now": 46,
-"plan": 46
+"now": 38,
+"plan": 38
 },
 {
 "cat": "FG%",
-"now": 64,
-"plan": 64
+"now": 65,
+"plan": 65
 },
 {
 "cat": "FTM",
@@ -65,8 +74,8 @@
 },
 {
 "cat": "3PM",
-"now": 90,
-"plan": 90
+"now": 75,
+"plan": 75
 },
 {
 "cat": "3P%",
@@ -75,18 +84,18 @@
 },
 {
 "cat": "PTS",
-"now": 88,
-"plan": 88
+"now": 80,
+"plan": 80
 },
 {
 "cat": "REB",
-"now": 74,
-"plan": 74
+"now": 87,
+"plan": 87
 },
 {
 "cat": "AST",
-"now": 3,
-"plan": 3
+"now": 1,
+"plan": 1
 },
 {
 "cat": "STL",
@@ -95,18 +104,18 @@
 },
 {
 "cat": "BLK",
-"now": 7,
-"plan": 7
+"now": 36,
+"plan": 36
 },
 {
 "cat": "TO",
-"now": 63,
-"plan": 63
+"now": 67,
+"plan": 67
 },
 {
 "cat": "DD",
-"now": 70,
-"plan": 70
+"now": 71,
+"plan": 71
 },
 {
 "cat": "TD",
@@ -185,21 +194,22 @@
 },
 "bold": {
 "spots": [
-"De'Andre Hunter",
-"Duncan Robinson",
-"Jared McCain"
+"Derrick Jones Jr.",
+"Neemias Queta",
+"Bones Hyland"
 ],
-"base_exp": 9.5,
-"plan_exp": 9.5,
-"base_games": 20.0,
-"plan_games": 20.0,
+"base_exp": 9.45,
+"plan_exp": 9.45,
+"base_games": 19.8,
+"plan_games": 19.8,
 "adds": 0,
 "swing": [
 "MIN",
 "FGM",
 "FG%",
-"REB",
+"3PM",
 "STL",
+"BLK",
 "TO",
 "DD",
 "TD"
@@ -207,18 +217,18 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 67,
-"plan": 67
+"now": 48,
+"plan": 48
 },
 {
 "cat": "FGM",
-"now": 46,
-"plan": 46
+"now": 38,
+"plan": 38
 },
 {
 "cat": "FG%",
-"now": 64,
-"plan": 64
+"now": 65,
+"plan": 65
 },
 {
 "cat": "FTM",
@@ -232,8 +242,8 @@
 },
 {
 "cat": "3PM",
-"now": 90,
-"plan": 90
+"now": 75,
+"plan": 75
 },
 {
 "cat": "3P%",
@@ -242,18 +252,18 @@
 },
 {
 "cat": "PTS",
-"now": 88,
-"plan": 88
+"now": 80,
+"plan": 80
 },
 {
 "cat": "REB",
-"now": 74,
-"plan": 74
+"now": 87,
+"plan": 87
 },
 {
 "cat": "AST",
-"now": 3,
-"plan": 3
+"now": 1,
+"plan": 1
 },
 {
 "cat": "STL",
@@ -262,18 +272,18 @@
 },
 {
 "cat": "BLK",
-"now": 7,
-"plan": 7
+"now": 36,
+"plan": 36
 },
 {
 "cat": "TO",
-"now": 63,
-"plan": 63
+"now": 67,
+"plan": 67
 },
 {
 "cat": "DD",
-"now": 70,
-"plan": 70
+"now": 71,
+"plan": 71
 },
 {
 "cat": "TD",

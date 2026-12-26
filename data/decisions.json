@@ -1,14 +1,47 @@
 {
 "crunch": [
 {
+"player": "Collin Gillespie",
+"date": "2026-12-26",
+"label": "Now",
+"healthy": 16,
+"size": 15,
+"drop": "Derrick Jones Jr.",
+"cost": 0.0,
+"alt": "Neemias Queta",
+"alt_cost": 0.0
+},
+{
+"player": "Trey Murphy III",
+"date": "2026-12-26",
+"label": "Now",
+"healthy": 17,
+"size": 15,
+"drop": "Neemias Queta",
+"cost": 0.0,
+"alt": "Bones Hyland",
+"alt_cost": 0.0
+},
+{
 "player": "Joel Embiid",
 "date": "2026-12-29",
 "label": "Tue Dec 29",
-"healthy": 16,
+"healthy": 18,
+"size": 15,
+"drop": "Bones Hyland",
+"cost": 0.0,
+"alt": "Jared McCain",
+"alt_cost": 1.42
+},
+{
+"player": "Dillon Brooks",
+"date": "2026-12-30",
+"label": "Wed Dec 30",
+"healthy": 19,
 "size": 15,
 "drop": "Jared McCain",
-"cost": 1.05,
-"alt": "Anthony Black",
+"cost": 1.42,
+"alt": "John Collins",
 "alt_cost": 0.0
 }
 ],
@@ -24,12 +57,12 @@
 "Trey Murphy III",
 "Norman Powell",
 "Naz Reid",
-"Duncan Robinson",
 "AJ Dybantsa",
+"Matas Buzelis",
 "Jaren Jackson Jr."
 ],
 "sit": [
-"Matas Buzelis"
+"Collin Gillespie"
 ],
 "open": 0
 },
@@ -43,52 +76,67 @@
 "Domantas Sabonis",
 "Trey Murphy III",
 "Naz Reid",
-"Duncan Robinson",
 "Jared McCain",
 "AJ Dybantsa",
-"De'Andre Hunter"
-],
-"sit": [
+"Bones Hyland",
 "Jaren Jackson Jr."
 ],
+"sit": [],
 "open": 0
 },
 {
 "date": "2026-12-28",
 "label": "Mon Dec 28",
 "start": [
-"Immanuel Quickley"
+"Immanuel Quickley",
+"Bones Hyland",
+"Collin Gillespie"
 ],
 "sit": [],
-"open": 9
+"open": 7
 }
 ],
 "stash": [],
-"il_open": 2,
+"il_open": 0,
 "moves": [
 {
-"plan": "Plan A: only drops untagged players",
+"plan": "Plan B: best overall",
 "step": 1,
-"add": "Anthony Black",
-"drop": "De'Andre Hunter",
-"add_status": "Free agent, plays from Sat Dec 26",
-"exp_gain": -0.03,
-"next_gain": -0.06,
-"later_gain": 2.02,
-"total_gain": 1.94,
+"add": "Brook Lopez",
+"drop": "Matas Buzelis",
+"add_status": "Waiver claim, plays from Mon Dec 28",
+"exp_gain": 0.0,
+"next_gain": 0.23,
+"later_gain": 0.24,
+"total_gain": 0.47,
 "games_gain": 0.0,
-"helps": "STL +6%",
-"team": "ORL",
-"pos": "PG/SG/SF"
+"helps": "Small boost to many categories",
+"team": "LAC",
+"pos": "C"
+},
+{
+"plan": "Plan B: best overall",
+"step": 2,
+"add": "John Collins",
+"drop": "Jaren Jackson Jr.",
+"add_status": "Free agent, plays from Sat Dec 26",
+"exp_gain": 0.14,
+"next_gain": 0.11,
+"later_gain": 0.0,
+"total_gain": 0.25,
+"games_gain": 0.0,
+"helps": "MIN +4%, 3PM +4%, TO +4%",
+"team": "DET",
+"pos": "PF/C"
 }
 ],
-"adds_left": 12,
+"adds_left": 7,
 "later_weeks": 9,
 "season_exp": 8.2,
 "league": [
 {
 "team": "LaOne Seed",
-"exp": 8.7,
+"exp": 8.9,
 "me": false
 },
 {
@@ -118,7 +166,7 @@
 },
 {
 "team": "Luka & Bums Co.",
-"exp": 7.3,
+"exp": 7.2,
 "me": false
 },
 {
@@ -130,15 +178,15 @@
 "cats": [
 {
 "cat": "MIN",
-"p": 60
+"p": 62
 },
 {
 "cat": "FGM",
-"p": 52
+"p": 58
 },
 {
 "cat": "FG%",
-"p": 30
+"p": 35
 },
 {
 "cat": "FTM",
@@ -146,23 +194,23 @@
 },
 {
 "cat": "FT%",
-"p": 69
+"p": 67
 },
 {
 "cat": "3PM",
-"p": 68
+"p": 61
 },
 {
 "cat": "3P%",
-"p": 50
+"p": 51
 },
 {
 "cat": "PTS",
-"p": 63
+"p": 66
 },
 {
 "cat": "REB",
-"p": 59
+"p": 67
 },
 {
 "cat": "AST",
@@ -170,15 +218,15 @@
 },
 {
 "cat": "STL",
-"p": 61
+"p": 60
 },
 {
 "cat": "BLK",
-"p": 29
+"p": 30
 },
 {
 "cat": "TO",
-"p": 43
+"p": 39
 },
 {
 "cat": "DD",
@@ -186,12 +234,12 @@
 },
 {
 "cat": "TD",
-"p": 63
+"p": 62
 }
 ],
 "odds": {
-"playoffs": 83,
-"bye": 13,
-"title": 8
+"playoffs": 85,
+"bye": 15,
+"title": 9
 }
 }
