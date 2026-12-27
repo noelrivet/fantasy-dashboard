@@ -11,6 +11,10 @@
 "label": "Wed Dec 30"
 },
 {
+"player": "Bones Hyland",
+"label": "Mon Dec 28"
+},
+{
 "player": "Joel Embiid",
 "label": "Tue Dec 29"
 }
@@ -26,15 +30,16 @@
 "Derrick Jones Jr.",
 "Collin Gillespie"
 ],
-"base_exp": 9.58,
-"plan_exp": 9.58,
-"base_games": 19.8,
-"plan_games": 19.8,
-"adds": 0,
+"base_exp": 9.39,
+"plan_exp": 9.76,
+"base_games": 19.0,
+"plan_games": 20.0,
+"adds": 1,
 "swing": [
 "MIN",
 "FGM",
 "FG%",
+"3PM",
 "STL",
 "BLK",
 "TO",
@@ -44,18 +49,18 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 51,
-"plan": 51
+"now": 45,
+"plan": 55
 },
 {
 "cat": "FGM",
-"now": 42,
-"plan": 42
+"now": 37,
+"plan": 44
 },
 {
 "cat": "FG%",
-"now": 66,
-"plan": 66
+"now": 68,
+"plan": 69
 },
 {
 "cat": "FTM",
@@ -69,8 +74,8 @@
 },
 {
 "cat": "3PM",
-"now": 78,
-"plan": 78
+"now": 72,
+"plan": 76
 },
 {
 "cat": "3P%",
@@ -79,13 +84,13 @@
 },
 {
 "cat": "PTS",
-"now": 84,
-"plan": 84
+"now": 81,
+"plan": 85
 },
 {
 "cat": "REB",
-"now": 88,
-"plan": 88
+"now": 86,
+"plan": 90
 },
 {
 "cat": "AST",
@@ -94,23 +99,23 @@
 },
 {
 "cat": "STL",
-"now": 15,
-"plan": 15
+"now": 13,
+"plan": 16
 },
 {
 "cat": "BLK",
 "now": 35,
-"plan": 35
+"plan": 43
 },
 {
 "cat": "TO",
-"now": 64,
-"plan": 64
+"now": 68,
+"plan": 63
 },
 {
 "cat": "DD",
-"now": 72,
-"plan": 72
+"now": 71,
+"plan": 73
 },
 {
 "cat": "TD",
@@ -179,10 +184,86 @@
 "UTA",
 "WAS"
 ],
-"starters": 10,
-"open": 0,
-"picks": [],
-"note": "full",
+"starters": 9,
+"open": 1,
+"picks": [
+{
+"add": "Tari Eason",
+"team": "HOU",
+"pos": "SG/SF/PF",
+"opp_tonight": "vs OKC",
+"waiver": false,
+"clears": null,
+"games_left": 1,
+"drop": "Collin Gillespie",
+"drop_is_streamer": false,
+"drop_loses": [],
+"fills": true,
+"gain": 0.37,
+"games_added": 1.0,
+"helps": [
+[
+"MIN",
+10
+],
+[
+"FGM",
+7
+],
+[
+"3PM",
+4
+],
+[
+"PTS",
+4
+],
+[
+"REB",
+4
+],
+[
+"STL",
+3
+],
+[
+"BLK",
+8
+]
+],
+"hurts": [
+[
+"TO",
+-5
+]
+],
+"line": {
+"pts": 11.6,
+"reb": 6.0,
+"ast": 1.8,
+"st": 1.1,
+"blk": 1.1,
+"tpm": 1.4,
+"ftm": 1.0,
+"dd": 0.09,
+"fg": 0.513,
+"tp": 0.4
+},
+"alts": [
+{
+"add": "John Collins",
+"team": "DET",
+"gain": 0.33
+},
+{
+"add": "Precious Achiuwa",
+"team": "SAC",
+"gain": 0.33
+}
+]
+}
+],
+"note": "",
 "open_after": 0
 }
 ]
@@ -193,15 +274,16 @@
 "Collin Gillespie",
 "Neemias Queta"
 ],
-"base_exp": 9.58,
-"plan_exp": 9.58,
-"base_games": 19.8,
-"plan_games": 19.8,
-"adds": 0,
+"base_exp": 9.39,
+"plan_exp": 9.76,
+"base_games": 19.0,
+"plan_games": 20.0,
+"adds": 1,
 "swing": [
 "MIN",
 "FGM",
 "FG%",
+"3PM",
 "STL",
 "BLK",
 "TO",
@@ -211,18 +293,18 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 51,
-"plan": 51
+"now": 45,
+"plan": 55
 },
 {
 "cat": "FGM",
-"now": 42,
-"plan": 42
+"now": 37,
+"plan": 44
 },
 {
 "cat": "FG%",
-"now": 66,
-"plan": 66
+"now": 68,
+"plan": 69
 },
 {
 "cat": "FTM",
@@ -236,8 +318,8 @@
 },
 {
 "cat": "3PM",
-"now": 78,
-"plan": 78
+"now": 72,
+"plan": 76
 },
 {
 "cat": "3P%",
@@ -246,13 +328,13 @@
 },
 {
 "cat": "PTS",
-"now": 84,
-"plan": 84
+"now": 81,
+"plan": 85
 },
 {
 "cat": "REB",
-"now": 88,
-"plan": 88
+"now": 86,
+"plan": 90
 },
 {
 "cat": "AST",
@@ -261,23 +343,23 @@
 },
 {
 "cat": "STL",
-"now": 15,
-"plan": 15
+"now": 13,
+"plan": 16
 },
 {
 "cat": "BLK",
 "now": 35,
-"plan": 35
+"plan": 43
 },
 {
 "cat": "TO",
-"now": 64,
-"plan": 64
+"now": 68,
+"plan": 63
 },
 {
 "cat": "DD",
-"now": 72,
-"plan": 72
+"now": 71,
+"plan": 73
 },
 {
 "cat": "TD",
@@ -346,10 +428,86 @@
 "UTA",
 "WAS"
 ],
-"starters": 10,
-"open": 0,
-"picks": [],
-"note": "full",
+"starters": 9,
+"open": 1,
+"picks": [
+{
+"add": "Tari Eason",
+"team": "HOU",
+"pos": "SG/SF/PF",
+"opp_tonight": "vs OKC",
+"waiver": false,
+"clears": null,
+"games_left": 1,
+"drop": "Neemias Queta",
+"drop_is_streamer": false,
+"drop_loses": [],
+"fills": true,
+"gain": 0.37,
+"games_added": 1.0,
+"helps": [
+[
+"MIN",
+10
+],
+[
+"FGM",
+7
+],
+[
+"3PM",
+4
+],
+[
+"PTS",
+4
+],
+[
+"REB",
+4
+],
+[
+"STL",
+3
+],
+[
+"BLK",
+8
+]
+],
+"hurts": [
+[
+"TO",
+-5
+]
+],
+"line": {
+"pts": 11.6,
+"reb": 6.0,
+"ast": 1.8,
+"st": 1.1,
+"blk": 1.1,
+"tpm": 1.4,
+"ftm": 1.0,
+"dd": 0.09,
+"fg": 0.513,
+"tp": 0.4
+},
+"alts": [
+{
+"add": "John Collins",
+"team": "DET",
+"gain": 0.33
+},
+{
+"add": "Precious Achiuwa",
+"team": "SAC",
+"gain": 0.33
+}
+]
+}
+],
+"note": "",
 "open_after": 0
 }
 ]

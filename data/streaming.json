@@ -14,12 +14,13 @@
 "date": "2026-12-27",
 "week": "this",
 "nba_games": 12,
-"your_starters": 10,
-"open_slots": 0,
-"best_streamers": "",
-"verdict": "Full",
-"best_drop": "",
-"drop_note": ""
+"your_starters": 9,
+"open_slots": 1,
+"best_streamers": "Grayson Allen (CHA), Tari Eason (HOU), Jonathan Kuminga (MIN)",
+"verdict": "Small gap",
+"best_drop": "Neemias Queta",
+"drop_note": "",
+"add": "Grayson Allen"
 },
 {
 "date": "2026-12-28",
@@ -27,7 +28,7 @@
 "nba_games": 4,
 "your_starters": 3,
 "open_slots": 7,
-"best_streamers": "Jonathan Kuminga (MIN), Jakob Poeltl (TOR), Rui Hachimura (DEN, waiver)",
+"best_streamers": "Jonathan Kuminga (MIN), Rui Hachimura (DEN, waiver), Jakob Poeltl (TOR)",
 "verdict": "Stream",
 "best_drop": "Jaren Jackson Jr.",
 "drop_note": "or Bones Hyland to keep your tagged players",
@@ -53,7 +54,7 @@
 "best_streamers": "Tari Eason (HOU), Isaiah Joe (DET, waiver), Jakob Poeltl (TOR)",
 "verdict": "Small gap",
 "best_drop": "Jaren Jackson Jr.",
-"drop_note": "or Bones Hyland to keep your tagged players",
+"drop_note": "or Dillon Brooks to keep your tagged players",
 "add": "Tari Eason"
 },
 {
@@ -65,7 +66,7 @@
 "best_streamers": "Grayson Allen (CHA), Jonathan Kuminga (MIN), Brook Lopez (LAC, waiver)",
 "verdict": "Stream",
 "best_drop": "Jaren Jackson Jr.",
-"drop_note": "or Bones Hyland to keep your tagged players",
+"drop_note": "or Dillon Brooks to keep your tagged players",
 "add": "Grayson Allen"
 },
 {
@@ -77,7 +78,7 @@
 "best_streamers": "Tari Eason (HOU), Isaiah Joe (DET, waiver), Brook Lopez (LAC, waiver)",
 "verdict": "Stream",
 "best_drop": "Jaren Jackson Jr.",
-"drop_note": "or Bones Hyland to keep your tagged players",
+"drop_note": "or Dillon Brooks to keep your tagged players",
 "add": "Tari Eason"
 },
 {
@@ -100,7 +101,7 @@
 "best_streamers": "Grayson Allen (CHA), Tari Eason (HOU), Isaiah Joe (DET, waiver)",
 "verdict": "Stream",
 "best_drop": "Jaren Jackson Jr.",
-"drop_note": "or Bones Hyland to keep your tagged players",
+"drop_note": "or Dillon Brooks to keep your tagged players",
 "add": "Grayson Allen"
 }
 ]

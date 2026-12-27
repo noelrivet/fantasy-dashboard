@@ -130,7 +130,7 @@
 ],
 "jump": 1,
 "up": 4.6,
-"score": 11.8
+"score": 11.77
 },
 {
 "id": "1966",
@@ -257,7 +257,7 @@
 ],
 "jump": 1,
 "up": 3.2,
-"score": 7.36
+"score": 7.34
 },
 {
 "id": "4433083",
@@ -386,7 +386,7 @@
 ],
 "jump": 13,
 "up": 4.7,
-"score": 7.16
+"score": 7.12
 },
 {
 "id": "3992",
@@ -518,7 +518,7 @@
 ],
 "jump": 3,
 "up": 2.5,
-"score": 5.32
+"score": 5.3
 },
 {
 "id": "5093267",
@@ -649,136 +649,7 @@
 ],
 "jump": 27,
 "up": 4.4,
-"score": 5.07
-},
-{
-"id": "4066320",
-"player": "Desmond Bane",
-"team": "ORL",
-"pos": "SG/SF",
-"owner": "The Truth.",
-"kind": "Heating up",
-"new": false,
-"key": null,
-"holder": null,
-"since": "2026-12-26",
-"season": {
-"min": 34.2,
-"pts": 19.5,
-"reb": 3.5,
-"ast": 3.1,
-"st": 1.0,
-"blk": 0.5,
-"tpm": 4.3
-},
-"last3": {
-"min": 33.7,
-"pts": 26.7,
-"reb": 2.3,
-"ast": 3.3,
-"st": 0.7,
-"blk": 0.3,
-"tpm": 5.3
-},
-"expect": {
-"min": 33.5,
-"pts": 20.7,
-"reb": 3.2,
-"ast": 3.1,
-"st": 0.9,
-"blk": 0.4,
-"tpm": 4.5
-},
-"log": [
-[
-"2026-12-02",
-36,
-22,
-1,
-0
-],
-[
-"2026-12-06",
-35,
-20,
-1,
-0
-],
-[
-"2026-12-10",
-34,
-19,
-1,
-0
-],
-[
-"2026-12-12",
-36,
-20,
-1,
-0
-],
-[
-"2026-12-14",
-28,
-18,
-1,
-0
-],
-[
-"2026-12-16",
-31,
-22,
-1,
-0
-],
-[
-"2026-12-18",
-37,
-12,
-1,
-0
-],
-[
-"2026-12-19",
-35,
-22,
-1,
-0
-],
-[
-"2026-12-21",
-27,
-30,
-1,
-0
-],
-[
-"2026-12-23",
-39,
-28,
-1,
-0
-]
-],
-"gp": 28,
-"why": [
-"Producing more over his last 5: +3.3 points and +0.7 threes a game."
-],
-"caution": [],
-"back": null,
-"window": null,
-"days": [
-"2026-12-26",
-"2026-12-27",
-"2026-12-29",
-"2026-12-31",
-"2027-01-01",
-"2027-01-03"
-],
-"jump": 3,
-"up": 1.7,
-"score": 4.63
+"score": 5.04
 },
 {
 "id": "5174983",
@@ -910,7 +781,7 @@
 ],
 "jump": 29,
 "up": 5.1,
-"score": 4.0
+"score": 3.98
 },
 {
 "id": "5105623",
@@ -1043,7 +914,7 @@
 ],
 "jump": 27,
 "up": 3.5,
-"score": 3.38
+"score": 3.37
 },
 {
 "id": "4431736",
@@ -1171,7 +1042,7 @@
 ],
 "jump": 7,
 "up": 2.7,
-"score": 2.93
+"score": 2.91
 },
 {
 "id": "4396909",
@@ -1304,7 +1175,7 @@
 ],
 "jump": 8,
 "up": 3.5,
-"score": 2.76
+"score": 2.74
 },
 {
 "id": "4395651",
@@ -1437,7 +1308,7 @@
 ],
 "jump": 4,
 "up": 3.0,
-"score": 2.57
+"score": 2.56
 },
 {
 "id": "4397020",
@@ -1568,7 +1439,7 @@
 ],
 "jump": 22,
 "up": 3.9,
-"score": 2.25
+"score": 2.23
 },
 {
 "id": "5101761",
@@ -1698,7 +1569,141 @@
 ],
 "jump": 13,
 "up": 3.3,
-"score": 2.22
+"score": 2.2
+},
+{
+"id": "4432816",
+"player": "LaMelo Ball",
+"team": "MIN",
+"pos": "PG",
+"owner": "LaOne Seed",
+"kind": "Taking over",
+"new": true,
+"key": "Bones Hyland",
+"holder": "Bones Hyland",
+"since": "2026-12-26",
+"season": {
+"min": 29.8,
+"pts": 19.2,
+"reb": 4.4,
+"ast": 6.4,
+"st": 1.4,
+"blk": 0.2,
+"tpm": 3.5
+},
+"last3": {
+"min": 33.7,
+"pts": 23.7,
+"reb": 5.0,
+"ast": 6.3,
+"st": 1.0,
+"blk": 0.3,
+"tpm": 3.3
+},
+"expect": {
+"min": 33.3,
+"pts": 21.7,
+"reb": 4.9,
+"ast": 7.4,
+"st": 1.4,
+"blk": 0.2,
+"tpm": 3.9
+},
+"log": [
+[
+"2026-11-19",
+35,
+15,
+1,
+0
+],
+[
+"2026-11-21",
+32,
+12,
+1,
+0
+],
+[
+"2026-11-23",
+30,
+17,
+1,
+0
+],
+[
+"2026-11-25",
+29,
+19,
+1,
+0
+],
+[
+"2026-12-14",
+30,
+29,
+1,
+0
+],
+[
+"2026-12-16",
+39,
+22,
+1,
+1
+],
+[
+"2026-12-18",
+32,
+28,
+1,
+0
+],
+[
+"2026-12-21",
+35,
+39,
+1,
+1
+],
+[
+"2026-12-23",
+31,
+11,
+1,
+0
+],
+[
+"2026-12-25",
+35,
+21,
+1,
+1
+]
+],
+"gp": 25,
+"why": [
+"Bones Hyland (25 min a game) has missed 1 game.",
+"In 3 games without him this season: 36 min and 27.3 pts. With him: 29 and 18.0.",
+"Terrence Shannon Jr. is out too.",
+"Next in line at PG on ESPN's depth chart."
+],
+"caution": [
+"Short window: Bones Hyland could be back after 1 game.",
+"Jonathan Kuminga may return and take minutes back."
+],
+"back": "2026-12-28",
+"window": 1,
+"days": [
+"2026-12-27",
+"2026-12-28",
+"2026-12-31",
+"2027-01-02",
+"2027-01-03"
+],
+"jump": 8,
+"up": 2.9,
+"score": 2.07
 },
 {
 "id": "4591725",
@@ -1829,7 +1834,7 @@
 ],
 "jump": 21,
 "up": 3.2,
-"score": 1.92
+"score": 1.9
 },
 {
 "id": "5082206",
@@ -1958,275 +1963,7 @@
 ],
 "jump": 22,
 "up": 3.3,
-"score": 1.81
-},
-{
-"id": "6478",
-"player": "Nikola Vucevic",
-"team": "ORL",
-"pos": "C/PF",
-"owner": "W (Dec 27)",
-"kind": "Taking over",
-"new": false,
-"key": "Franz Wagner",
-"holder": "Goga Bitadze",
-"since": "2026-12-26",
-"season": {
-"min": 15.0,
-"pts": 5.2,
-"reb": 4.4,
-"ast": 1.4,
-"st": 0.2,
-"blk": 0.3,
-"tpm": 0.7
-},
-"last3": {
-"min": 27.3,
-"pts": 12.3,
-"reb": 8.0,
-"ast": 3.3,
-"st": 1.0,
-"blk": 0.7,
-"tpm": 2.0
-},
-"expect": {
-"min": 22.7,
-"pts": 8.7,
-"reb": 6.8,
-"ast": 2.2,
-"st": 0.4,
-"blk": 0.5,
-"tpm": 1.1
-},
-"log": [
-[
-"2026-12-02",
-15,
-6,
-0,
-0
-],
-[
-"2026-12-06",
-8,
-0,
-0,
-0
-],
-[
-"2026-12-10",
-10,
-0,
-0,
-0
-],
-[
-"2026-12-12",
-11,
-0,
-0,
-0
-],
-[
-"2026-12-14",
-13,
-4,
-0,
-1
-],
-[
-"2026-12-16",
-12,
-13,
-0,
-1
-],
-[
-"2026-12-18",
-33,
-6,
-1,
-1
-],
-[
-"2026-12-19",
-31,
-3,
-0,
-1
-],
-[
-"2026-12-21",
-26,
-18,
-1,
-1
-],
-[
-"2026-12-23",
-25,
-16,
-1,
-1
-]
-],
-"gp": 26,
-"why": [
-"Franz Wagner (34 min a game) has missed 6 games.",
-"In 6 games without him this season: 23 min and 10.0 pts. With him: 12 and 3.8.",
-"Goga Bitadze is out too.",
-"Started 2 of the last 3 after mostly coming off the bench."
-],
-"caution": [
-"Franz Wagner could be back soon, which would take some minutes away."
-],
-"back": "2027-10-01",
-"window": 6,
-"days": [
-"2026-12-26",
-"2026-12-27",
-"2026-12-29",
-"2026-12-31",
-"2027-01-01",
-"2027-01-03"
-],
-"jump": 60,
-"up": 5.7,
-"score": 1.45
-},
-{
-"id": "4432165",
-"player": "Jalen Suggs",
-"team": "ORL",
-"pos": "PG",
-"owner": "Extra chromosome strength",
-"kind": "Next up",
-"new": false,
-"key": "Franz Wagner",
-"holder": "Goga Bitadze",
-"since": "2026-12-26",
-"season": {
-"min": 28.9,
-"pts": 13.4,
-"reb": 5.6,
-"ast": 5.2,
-"st": 1.3,
-"blk": 0.3,
-"tpm": 1.8
-},
-"last3": {
-"min": 30.7,
-"pts": 19.3,
-"reb": 6.0,
-"ast": 7.7,
-"st": 0.7,
-"blk": 0.0,
-"tpm": 2.3
-},
-"expect": {
-"min": 29.8,
-"pts": 15.1,
-"reb": 5.7,
-"ast": 6.0,
-"st": 1.3,
-"blk": 0.3,
-"tpm": 2.0
-},
-"log": [
-[
-"2026-12-02",
-23,
-4,
-1,
-0
-],
-[
-"2026-12-06",
-27,
-13,
-1,
-0
-],
-[
-"2026-12-10",
-21,
-3,
-1,
-0
-],
-[
-"2026-12-12",
-27,
-22,
-1,
-0
-],
-[
-"2026-12-14",
-31,
-26,
-1,
-1
-],
-[
-"2026-12-16",
-26,
-11,
-1,
-1
-],
-[
-"2026-12-18",
-36,
-45,
-1,
-1
-],
-[
-"2026-12-19",
-32,
-21,
-1,
-1
-],
-[
-"2026-12-21",
-25,
-22,
-1,
-1
-],
-[
-"2026-12-23",
-35,
-15,
-1,
-1
-]
-],
-"gp": 21,
-"why": [
-"Franz Wagner (34 min a game) has missed 6 games.",
-"In 6 games without him this season: 31 min and 23.3 pts. With him: 28 and 9.5.",
-"Goga Bitadze is out too.",
-"Shooting more: 15.6 shots a game over his last 5, 11.2 for the season."
-],
-"caution": [
-"Franz Wagner could be back soon, which would take some minutes away."
-],
-"back": "2027-10-01",
-"window": 6,
-"days": [
-"2026-12-26",
-"2026-12-27",
-"2026-12-29",
-"2026-12-31",
-"2027-01-01",
-"2027-01-03"
-],
-"jump": 8,
-"up": 2.4,
-"score": 1.36
+"score": 1.8
 },
 {
 "id": "3078576",
@@ -2353,7 +2090,7 @@
 ],
 "jump": 3,
 "up": 1.5,
-"score": 1.27
+"score": 1.26
 },
 {
 "id": "4280151",
@@ -2745,7 +2482,7 @@
 ],
 "jump": 28,
 "up": 1.8,
-"score": 0.57
+"score": 0.56
 },
 {
 "id": "4280245",
@@ -2875,7 +2612,141 @@
 ],
 "jump": 50,
 "up": 5.6,
-"score": 0.47
+"score": 0.45
+},
+{
+"id": "6478",
+"player": "Nikola Vucevic",
+"team": "ORL",
+"pos": "C/PF",
+"owner": "W (Dec 27)",
+"kind": "Taking over",
+"new": false,
+"key": "Franz Wagner",
+"holder": "Goga Bitadze",
+"since": "2026-12-26",
+"season": {
+"min": 15.0,
+"pts": 5.2,
+"reb": 4.4,
+"ast": 1.4,
+"st": 0.2,
+"blk": 0.3,
+"tpm": 0.7
+},
+"last3": {
+"min": 27.3,
+"pts": 12.3,
+"reb": 8.0,
+"ast": 3.3,
+"st": 1.0,
+"blk": 0.7,
+"tpm": 2.0
+},
+"expect": {
+"min": 22.2,
+"pts": 8.3,
+"reb": 6.6,
+"ast": 2.1,
+"st": 0.4,
+"blk": 0.5,
+"tpm": 1.1
+},
+"log": [
+[
+"2026-12-02",
+15,
+6,
+0,
+0
+],
+[
+"2026-12-06",
+8,
+0,
+0,
+0
+],
+[
+"2026-12-10",
+10,
+0,
+0,
+0
+],
+[
+"2026-12-12",
+11,
+0,
+0,
+0
+],
+[
+"2026-12-14",
+13,
+4,
+0,
+1
+],
+[
+"2026-12-16",
+12,
+13,
+0,
+1
+],
+[
+"2026-12-18",
+33,
+6,
+1,
+1
+],
+[
+"2026-12-19",
+31,
+3,
+0,
+1
+],
+[
+"2026-12-21",
+26,
+18,
+1,
+1
+],
+[
+"2026-12-23",
+25,
+16,
+1,
+1
+]
+],
+"gp": 26,
+"why": [
+"Franz Wagner (34 min a game) has missed 6 games.",
+"In 6 games without him this season: 23 min and 10.0 pts. With him: 12 and 3.8.",
+"Goga Bitadze is out too.",
+"Started 2 of the last 3 after mostly coming off the bench."
+],
+"caution": [
+"Franz Wagner could be back soon, which would take some minutes away."
+],
+"back": "2027-10-01",
+"window": 6,
+"days": [
+"2026-12-26",
+"2026-12-27",
+"2026-12-29",
+"2026-12-31",
+"2027-01-01",
+"2027-01-03"
+],
+"jump": 60,
+"up": 4.9,
+"score": 0.4
 },
 {
 "id": "4066757",
@@ -3007,7 +2878,7 @@
 ],
 "jump": 14,
 "up": 2.0,
-"score": -0.07
+"score": -0.08
 },
 {
 "id": "4278049",
@@ -3138,7 +3009,7 @@
 ],
 "jump": 9,
 "up": 2.3,
-"score": -0.1
+"score": -0.12
 },
 {
 "id": "3133626",
@@ -3274,6 +3145,142 @@
 "score": -0.13
 },
 {
+"id": "4432165",
+"player": "Jalen Suggs",
+"team": "ORL",
+"pos": "PG",
+"owner": "Extra chromosome strength",
+"kind": "Next up",
+"new": true,
+"key": "Kevin Porter Jr.",
+"holder": "Franz Wagner",
+"since": "2026-12-26",
+"season": {
+"min": 28.9,
+"pts": 13.4,
+"reb": 5.6,
+"ast": 5.2,
+"st": 1.3,
+"blk": 0.3,
+"tpm": 1.8
+},
+"last3": {
+"min": 30.7,
+"pts": 19.3,
+"reb": 6.0,
+"ast": 7.7,
+"st": 0.7,
+"blk": 0.0,
+"tpm": 2.3
+},
+"expect": {
+"min": 30.2,
+"pts": 14.8,
+"reb": 5.8,
+"ast": 5.9,
+"st": 1.4,
+"blk": 0.3,
+"tpm": 2.0
+},
+"log": [
+[
+"2026-12-02",
+23,
+4,
+1,
+0
+],
+[
+"2026-12-06",
+27,
+13,
+1,
+0
+],
+[
+"2026-12-10",
+21,
+3,
+1,
+0
+],
+[
+"2026-12-12",
+27,
+22,
+1,
+0
+],
+[
+"2026-12-14",
+31,
+26,
+1,
+0
+],
+[
+"2026-12-16",
+26,
+11,
+1,
+0
+],
+[
+"2026-12-18",
+36,
+45,
+1,
+0
+],
+[
+"2026-12-19",
+32,
+21,
+1,
+0
+],
+[
+"2026-12-21",
+25,
+22,
+1,
+0
+],
+[
+"2026-12-23",
+35,
+15,
+1,
+0
+]
+],
+"gp": 21,
+"why": [
+"Kevin Porter Jr. (18 min a game) was just ruled out.",
+"Too few games to compare with and without him, so this is a projection.",
+"Franz Wagner is out too.",
+"Next in line at PG on ESPN's depth chart.",
+"Shooting more: 15.6 shots a game over his last 5, 11.2 for the season."
+],
+"caution": [
+"Short window: Franz Wagner could be back after 2 games.",
+"Kevin Porter Jr. could be back soon, which would take some minutes away."
+],
+"back": "2026-12-29",
+"window": 2,
+"days": [
+"2026-12-26",
+"2026-12-27",
+"2026-12-29",
+"2026-12-31",
+"2027-01-01",
+"2027-01-03"
+],
+"jump": 11,
+"up": 2.0,
+"score": -0.25
+},
+{
 "id": "5149077",
 "player": "Kingston Flemings",
 "team": "ATL",
@@ -3404,7 +3411,7 @@
 ],
 "jump": 20,
 "up": 2.7,
-"score": -0.51
+"score": -0.52
 },
 {
 "id": "4431679",
@@ -3536,7 +3543,7 @@
 ],
 "jump": 20,
 "up": 3.3,
-"score": -0.6
+"score": -0.62
 },
 {
 "id": "4592479",
@@ -3929,7 +3936,7 @@
 ],
 "jump": 8,
 "up": 2.5,
-"score": -0.98
+"score": -0.99
 },
 {
 "id": "4437244",
@@ -4310,7 +4317,7 @@
 ],
 "jump": 8,
 "up": 1.6,
-"score": -1.56
+"score": -1.57
 },
 {
 "id": "4873153",
@@ -4441,8 +4448,8 @@
 "2027-01-02"
 ],
 "jump": 39,
-"up": 4.0,
-"score": -1.7
+"up": 3.9,
+"score": -1.71
 },
 {
 "id": "5211175",
@@ -4574,7 +4581,7 @@
 ],
 "jump": 16,
 "up": 2.7,
-"score": -1.75
+"score": -1.76
 },
 {
 "id": "4701233",
@@ -4704,137 +4711,6 @@
 "jump": 33,
 "up": 3.7,
 "score": -2.01
-},
-{
-"id": "5105839",
-"player": "Brice Sensabaugh",
-"team": "UTA",
-"pos": "PF/SF/SG",
-"owner": "FA",
-"kind": "Next up",
-"new": false,
-"key": "Josh Green",
-"holder": "Josh Green",
-"since": "2026-12-26",
-"season": {
-"min": 21.0,
-"pts": 12.2,
-"reb": 3.8,
-"ast": 1.6,
-"st": 0.6,
-"blk": 0.3,
-"tpm": 2.1
-},
-"last3": {
-"min": 21.3,
-"pts": 12.3,
-"reb": 1.7,
-"ast": 1.0,
-"st": 1.0,
-"blk": 0.3,
-"tpm": 2.0
-},
-"expect": {
-"min": 23.0,
-"pts": 13.3,
-"reb": 4.2,
-"ast": 1.7,
-"st": 0.7,
-"blk": 0.3,
-"tpm": 2.2
-},
-"log": [
-[
-"2026-12-01",
-34,
-18,
-0,
-0
-],
-[
-"2026-12-03",
-28,
-12,
-1,
-1
-],
-[
-"2026-12-06",
-34,
-19,
-1,
-1
-],
-[
-"2026-12-10",
-24,
-13,
-0,
-1
-],
-[
-"2026-12-12",
-30,
-35,
-0,
-1
-],
-[
-"2026-12-14",
-22,
-6,
-0,
-1
-],
-[
-"2026-12-16",
-25,
-13,
-0,
-1
-],
-[
-"2026-12-18",
-21,
-20,
-0,
-1
-],
-[
-"2026-12-20",
-19,
-9,
-0,
-1
-],
-[
-"2026-12-23",
-24,
-8,
-1,
-1
-]
-],
-"gp": 31,
-"why": [
-"Josh Green (20 min a game) has missed 9 games.",
-"In 9 games without him this season: 25 min and 15.0 pts. With him: 20 and 11.5."
-],
-"caution": [
-"Short window: Josh Green could be back after 2 games."
-],
-"back": "2026-12-30",
-"window": 2,
-"days": [
-"2026-12-26",
-"2026-12-27",
-"2026-12-30",
-"2027-01-01",
-"2027-01-02"
-],
-"jump": 12,
-"up": 1.5,
-"score": -2.04
 },
 {
 "id": "5106262",
@@ -4970,6 +4846,137 @@
 "score": -2.05
 },
 {
+"id": "5105839",
+"player": "Brice Sensabaugh",
+"team": "UTA",
+"pos": "PF/SF/SG",
+"owner": "FA",
+"kind": "Next up",
+"new": false,
+"key": "Josh Green",
+"holder": "Josh Green",
+"since": "2026-12-26",
+"season": {
+"min": 21.0,
+"pts": 12.2,
+"reb": 3.8,
+"ast": 1.6,
+"st": 0.6,
+"blk": 0.3,
+"tpm": 2.1
+},
+"last3": {
+"min": 21.3,
+"pts": 12.3,
+"reb": 1.7,
+"ast": 1.0,
+"st": 1.0,
+"blk": 0.3,
+"tpm": 2.0
+},
+"expect": {
+"min": 23.0,
+"pts": 13.3,
+"reb": 4.2,
+"ast": 1.7,
+"st": 0.7,
+"blk": 0.3,
+"tpm": 2.2
+},
+"log": [
+[
+"2026-12-01",
+34,
+18,
+0,
+0
+],
+[
+"2026-12-03",
+28,
+12,
+1,
+1
+],
+[
+"2026-12-06",
+34,
+19,
+1,
+1
+],
+[
+"2026-12-10",
+24,
+13,
+0,
+1
+],
+[
+"2026-12-12",
+30,
+35,
+0,
+1
+],
+[
+"2026-12-14",
+22,
+6,
+0,
+1
+],
+[
+"2026-12-16",
+25,
+13,
+0,
+1
+],
+[
+"2026-12-18",
+21,
+20,
+0,
+1
+],
+[
+"2026-12-20",
+19,
+9,
+0,
+1
+],
+[
+"2026-12-23",
+24,
+8,
+1,
+1
+]
+],
+"gp": 31,
+"why": [
+"Josh Green (20 min a game) has missed 9 games.",
+"In 9 games without him this season: 25 min and 15.0 pts. With him: 20 and 11.5."
+],
+"caution": [
+"Short window: Josh Green could be back after 2 games."
+],
+"back": "2026-12-30",
+"window": 2,
+"days": [
+"2026-12-26",
+"2026-12-27",
+"2026-12-30",
+"2027-01-01",
+"2027-01-02"
+],
+"jump": 12,
+"up": 1.5,
+"score": -2.05
+},
+{
 "id": "4594326",
 "player": "Kris Murray",
 "team": "MEM",
@@ -5094,7 +5101,7 @@
 ],
 "jump": 17,
 "up": 2.6,
-"score": -2.12
+"score": -2.13
 },
 {
 "id": "4277843",
@@ -5224,7 +5231,7 @@
 ],
 "jump": 34,
 "up": 2.9,
-"score": -2.26
+"score": -2.27
 },
 {
 "id": "4683678",
@@ -5616,7 +5623,7 @@
 ],
 "jump": 12,
 "up": 1.7,
-"score": -2.75
+"score": -2.76
 },
 {
 "id": "5144126",
@@ -5746,7 +5753,7 @@
 "2027-01-03"
 ],
 "jump": 26,
-"up": 3.1,
+"up": 3.0,
 "score": -3.14
 },
 {
@@ -5826,7 +5833,7 @@
 ],
 "jump": null,
 "up": 2.7,
-"score": -3.78
+"score": -3.77
 },
 {
 "id": "5061568",
@@ -6087,6 +6094,139 @@
 "jump": 24,
 "up": 2.8,
 "score": -4.05
+},
+{
+"id": "3136196",
+"player": "Trey Lyles",
+"team": "MIN",
+"pos": "PF/C",
+"owner": "FA",
+"kind": "Next up",
+"new": true,
+"key": "Bones Hyland",
+"holder": "Bones Hyland",
+"since": "2026-12-26",
+"season": {
+"min": 20.9,
+"pts": 7.5,
+"reb": 4.8,
+"ast": 1.2,
+"st": 0.4,
+"blk": 0.4,
+"tpm": 1.3
+},
+"last3": {
+"min": 23.0,
+"pts": 8.0,
+"reb": 4.7,
+"ast": 1.3,
+"st": 0.0,
+"blk": 0.3,
+"tpm": 1.3
+},
+"expect": {
+"min": 23.4,
+"pts": 8.6,
+"reb": 5.3,
+"ast": 1.4,
+"st": 0.4,
+"blk": 0.5,
+"tpm": 1.5
+},
+"log": [
+[
+"2026-12-02",
+20,
+5,
+0,
+0
+],
+[
+"2026-12-06",
+36,
+17,
+1,
+0
+],
+[
+"2026-12-10",
+23,
+10,
+0,
+0
+],
+[
+"2026-12-12",
+29,
+2,
+0,
+0
+],
+[
+"2026-12-14",
+18,
+11,
+0,
+0
+],
+[
+"2026-12-16",
+26,
+21,
+0,
+1
+],
+[
+"2026-12-18",
+17,
+2,
+0,
+0
+],
+[
+"2026-12-21",
+22,
+7,
+0,
+1
+],
+[
+"2026-12-23",
+20,
+8,
+0,
+0
+],
+[
+"2026-12-25",
+27,
+9,
+0,
+1
+]
+],
+"gp": 32,
+"why": [
+"Bones Hyland (25 min a game) has missed 1 game.",
+"In 3 games without him this season: 25 min and 12.3 pts. With him: 20 and 7.0.",
+"Joan Beringer is out too."
+],
+"caution": [
+"Short window: Bones Hyland could be back after 1 game.",
+"Jonathan Kuminga may return and take minutes back."
+],
+"back": "2026-12-28",
+"window": 1,
+"days": [
+"2026-12-27",
+"2026-12-28",
+"2026-12-31",
+"2027-01-02",
+"2027-01-03"
+],
+"jump": 18,
+"up": 1.8,
+"score": -4.42
 },
 {
 "id": "4888725",
@@ -6481,7 +6621,7 @@
 ],
 "jump": 26,
 "up": 1.6,
-"score": -5.39
+"score": -5.38
 },
 {
 "id": "4702384",
@@ -6876,7 +7016,7 @@
 ],
 "jump": 26,
 "up": 1.5,
-"score": -6.38
+"score": -6.37
 },
 {
 "id": "5254165",
@@ -7009,7 +7149,7 @@
 ],
 "jump": 14,
 "up": 0.3,
-"score": -6.64
+"score": -6.62
 },
 {
 "id": "4432185",
@@ -7140,7 +7280,7 @@
 ],
 "jump": 31,
 "up": 0.9,
-"score": -8.33
+"score": -8.32
 },
 {
 "id": "5105800",
@@ -7271,7 +7411,7 @@
 ],
 "jump": 41,
 "up": 0.7,
-"score": -9.89
+"score": -9.87
 }
 ],
 "out": [
@@ -7419,6 +7559,25 @@
 ]
 },
 {
+"player": "Jaylen Clark",
+"team": "MIN",
+"pos": "SG/SF",
+"owner": null,
+"min": 16,
+"missed": 0,
+"first": "2026-12-27",
+"injury": "Hamstring",
+"back": "2026-12-28",
+"fill": [
+{
+"player": "Trey Lyles",
+"owner": "FA",
+"was": 21,
+"now": 23
+}
+]
+},
+{
 "player": "Darius Garland",
 "team": "LAC",
 "pos": "PG",
@@ -7450,6 +7609,37 @@
 ]
 },
 {
+"player": "John Collins",
+"team": "DET",
+"pos": "PF/C",
+"owner": "FA",
+"min": 27,
+"missed": 0,
+"first": "2026-12-26",
+"injury": "Ankle",
+"back": "2026-12-27",
+"fill": [
+{
+"player": "Tolu Smith",
+"owner": null,
+"was": 10,
+"now": 14
+},
+{
+"player": "Ebuka Okorie",
+"owner": null,
+"was": 12,
+"now": 15
+},
+{
+"player": "Elijah Harkless",
+"owner": null,
+"was": 11,
+"now": 14
+}
+]
+},
+{
 "player": "Jusuf Nurkic",
 "team": "UTA",
 "pos": "C",
@@ -7460,6 +7650,49 @@
 "injury": "Foot",
 "back": "2026-12-27",
 "fill": []
+},
+{
+"player": "Kevin Porter Jr.",
+"team": "ORL",
+"pos": "SG/PG",
+"owner": null,
+"min": 18,
+"missed": 0,
+"first": "2026-12-26",
+"injury": "Hip",
+"back": "2026-12-27",
+"fill": []
+},
+{
+"player": "Bones Hyland",
+"team": "MIN",
+"pos": "SG/PG",
+"owner": "The Truth.",
+"min": 25,
+"missed": 1,
+"first": "2026-12-25",
+"injury": "Ankle",
+"back": "2026-12-28",
+"fill": [
+{
+"player": "Zyon Pullin",
+"owner": null,
+"was": 12,
+"now": 18
+},
+{
+"player": "LaMelo Ball",
+"owner": "LaOne Seed",
+"was": 30,
+"now": 33
+},
+{
+"player": "Trey Lyles",
+"owner": "FA",
+"was": 21,
+"now": 23
+}
+]
 },
 {
 "player": "DeMar DeRozan",
@@ -7477,6 +7710,37 @@
 "owner": null,
 "was": 13,
 "now": 14
+}
+]
+},
+{
+"player": "Terrence Shannon Jr.",
+"team": "MIN",
+"pos": "PG/SG/PF",
+"owner": "FA",
+"min": 27,
+"missed": 2,
+"first": "2026-12-23",
+"injury": "Wrist",
+"back": "2026-12-28",
+"fill": [
+{
+"player": "Ayo Dosunmu",
+"owner": "Growling Carpetbaggers",
+"was": 33,
+"now": 35
+},
+{
+"player": "LaMelo Ball",
+"owner": "LaOne Seed",
+"was": 30,
+"now": 33
+},
+{
+"player": "Zyon Pullin",
+"owner": null,
+"was": 12,
+"now": 18
 }
 ]
 },
@@ -7601,7 +7865,7 @@
 "player": "Nikola Vucevic",
 "owner": "W (Dec 27)",
 "was": 15,
-"now": 23
+"now": 22
 },
 {
 "player": "Tristan da Silva",
@@ -8115,6 +8379,37 @@
 ]
 },
 {
+"player": "Joan Beringer",
+"team": "MIN",
+"pos": "C",
+"owner": null,
+"min": 18,
+"missed": 5,
+"first": "2026-12-16",
+"injury": "Knee",
+"back": "2026-12-28",
+"fill": [
+{
+"player": "LaMelo Ball",
+"owner": "LaOne Seed",
+"was": 30,
+"now": 33
+},
+{
+"player": "Zyon Pullin",
+"owner": null,
+"was": 12,
+"now": 18
+},
+{
+"player": "Trey Lyles",
+"owner": "FA",
+"was": 21,
+"now": 23
+}
+]
+},
+{
 "player": "Franz Wagner",
 "team": "ORL",
 "pos": "SF/PF",
@@ -8129,7 +8424,7 @@
 "player": "Nikola Vucevic",
 "owner": "W (Dec 27)",
 "was": 15,
-"now": 23
+"now": 22
 },
 {
 "player": "Tristan da Silva",
@@ -8471,7 +8766,7 @@
 "player": "Tolu Smith",
 "owner": null,
 "was": 10,
-"now": 12
+"now": 14
 }
 ]
 },
@@ -8562,10 +8857,16 @@
 "back": "2027-01-18",
 "fill": [
 {
-"player": "Bones Hyland",
-"owner": "The Truth.",
-"was": 18,
-"now": 20
+"player": "Ayo Dosunmu",
+"owner": "Growling Carpetbaggers",
+"was": 33,
+"now": 35
+},
+{
+"player": "LaMelo Ball",
+"owner": "LaOne Seed",
+"was": 30,
+"now": 33
 }
 ]
 },

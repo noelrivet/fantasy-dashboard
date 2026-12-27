@@ -4,11 +4,22 @@
 "player": "Trey Murphy III",
 "date": "2026-12-26",
 "label": "Now",
+"healthy": 16,
+"size": 15,
+"drop": "Collin Gillespie",
+"cost": 0.0,
+"alt": "Neemias Queta",
+"alt_cost": 0.0
+},
+{
+"player": "Bones Hyland",
+"date": "2026-12-28",
+"label": "Mon Dec 28",
 "healthy": 17,
 "size": 15,
-"drop": "Derrick Jones Jr.",
+"drop": "Neemias Queta",
 "cost": 0.0,
-"alt": "Collin Gillespie",
+"alt": "Derrick Jones Jr.",
 "alt_cost": 0.0
 },
 {
@@ -17,10 +28,10 @@
 "label": "Tue Dec 29",
 "healthy": 18,
 "size": 15,
-"drop": "Collin Gillespie",
+"drop": "Derrick Jones Jr.",
 "cost": 0.0,
-"alt": "Neemias Queta",
-"alt_cost": 0.0
+"alt": "Jared McCain",
+"alt_cost": 1.22
 },
 {
 "player": "Dillon Brooks",
@@ -28,8 +39,8 @@
 "label": "Wed Dec 30",
 "healthy": 19,
 "size": 15,
-"drop": "Neemias Queta",
-"cost": 0.0,
+"drop": "Jared McCain",
+"cost": 1.22,
 "alt": "Sam Merrill",
 "alt_cost": 0.0
 }
@@ -42,16 +53,15 @@
 "Desmond Bane",
 "Bam Adebayo",
 "Ausar Thompson",
-"Domantas Sabonis",
 "Trey Murphy III",
+"Domantas Sabonis",
 "Naz Reid",
 "AJ Dybantsa",
 "Jared McCain",
-"Bones Hyland",
 "Jaren Jackson Jr."
 ],
 "sit": [],
-"open": 0
+"open": 1
 },
 {
 "date": "2026-12-28",
@@ -69,11 +79,11 @@
 "label": "Tue Dec 29",
 "start": [
 "Cooper Flagg",
-"Joel Embiid",
 "Desmond Bane",
+"Joel Embiid",
 "Bam Adebayo",
-"Domantas Sabonis",
 "Trey Murphy III",
+"Domantas Sabonis",
 "Norman Powell",
 "Naz Reid",
 "Jared McCain",
@@ -84,36 +94,51 @@
 }
 ],
 "stash": [],
-"il_open": 1,
+"il_open": 0,
 "moves": [
 {
-"plan": "Plan A: only drops untagged players",
+"plan": "Plan B: best overall",
 "step": 1,
-"add": "Sam Merrill",
-"drop": "Bones Hyland",
+"add": "Tari Eason",
+"drop": "Matas Buzelis",
 "add_status": "Free agent, plays from Sun Dec 27",
-"exp_gain": 0.08,
-"next_gain": 0.05,
+"exp_gain": 0.37,
+"next_gain": 0.26,
 "later_gain": 0.0,
-"total_gain": 0.13,
-"games_gain": 0.2,
-"helps": "MIN +5%",
+"total_gain": 0.63,
+"games_gain": 1.0,
+"helps": "MIN +10%, FGM +7%, 3PM +4%, PTS +4%, REB +4%, STL +3%, BLK +8%",
+"team": "HOU",
+"pos": "SG/SF/PF"
+},
+{
+"plan": "Plan B: best overall",
+"step": 2,
+"add": "Sam Merrill",
+"drop": "Jaren Jackson Jr.",
+"add_status": "Free agent, plays from Sun Dec 27",
+"exp_gain": 0.04,
+"next_gain": 0.36,
+"later_gain": 0.0,
+"total_gain": 0.4,
+"games_gain": 1.0,
+"helps": "3PM +3%, TO +4%",
 "team": "CLE",
 "pos": "SG/SF"
 }
 ],
 "adds_left": 7,
 "later_weeks": 9,
-"season_exp": 8.3,
+"season_exp": 8.4,
 "league": [
 {
 "team": "LaOne Seed",
-"exp": 8.9,
+"exp": 9.0,
 "me": false
 },
 {
 "team": "The Truth.",
-"exp": 8.3,
+"exp": 8.4,
 "me": true
 },
 {
@@ -128,7 +153,7 @@
 },
 {
 "team": "Extra chromosome strength",
-"exp": 7.6,
+"exp": 7.7,
 "me": false
 },
 {
@@ -150,39 +175,39 @@
 "cats": [
 {
 "cat": "MIN",
-"p": 60
+"p": 61
 },
 {
 "cat": "FGM",
-"p": 54
+"p": 56
 },
 {
 "cat": "FG%",
-"p": 35
+"p": 36
 },
 {
 "cat": "FTM",
-"p": 78
+"p": 80
 },
 {
 "cat": "FT%",
-"p": 65
+"p": 66
 },
 {
 "cat": "3PM",
-"p": 62
+"p": 59
 },
 {
 "cat": "3P%",
-"p": 50
+"p": 47
 },
 {
 "cat": "PTS",
-"p": 63
+"p": 64
 },
 {
 "cat": "REB",
-"p": 67
+"p": 69
 },
 {
 "cat": "AST",
@@ -190,15 +215,15 @@
 },
 {
 "cat": "STL",
-"p": 63
+"p": 65
 },
 {
 "cat": "BLK",
-"p": 33
+"p": 35
 },
 {
 "cat": "TO",
-"p": 38
+"p": 35
 },
 {
 "cat": "DD",
