@@ -102,12 +102,12 @@
 "add": "Tari Eason",
 "drop": "Bones Hyland",
 "add_status": "Free agent, plays from Sun Dec 27",
-"exp_gain": 0.49,
+"exp_gain": 0.48,
 "next_gain": -0.19,
 "later_gain": 0.0,
 "total_gain": 0.29,
 "games_gain": 1.0,
-"helps": "MIN +14%, FGM +10%, 3PM +7%, REB +10%, BLK +11%",
+"helps": "MIN +14%, FGM +10%, 3PM +7%, REB +9%, BLK +11%",
 "team": "HOU",
 "pos": "SG/SF/PF"
 }
@@ -221,7 +221,7 @@
 ],
 "odds": {
 "playoffs": 84,
-"bye": 17,
+"bye": 18,
 "title": 9
 }
 }

@@ -30,8 +30,8 @@
 "Derrick Jones Jr.",
 "Collin Gillespie"
 ],
-"base_exp": 8.67,
-"plan_exp": 9.16,
+"base_exp": 8.69,
+"plan_exp": 9.17,
 "base_games": 9.0,
 "plan_games": 10.0,
 "adds": 1,
@@ -88,8 +88,8 @@
 },
 {
 "cat": "REB",
-"now": 70,
-"plan": 80
+"now": 72,
+"plan": 81
 },
 {
 "cat": "AST",
@@ -169,7 +169,7 @@
 "drop_is_streamer": false,
 "drop_loses": [],
 "fills": true,
-"gain": 0.49,
+"gain": 0.48,
 "games_added": 1.0,
 "helps": [
 [
@@ -186,7 +186,7 @@
 ],
 [
 "REB",
-10
+9
 ],
 [
 "BLK",
@@ -219,7 +219,7 @@
 {
 "add": "John Collins",
 "team": "DET",
-"gain": 0.45
+"gain": 0.44
 },
 {
 "add": "De'Andre Hunter",
@@ -240,8 +240,8 @@
 "Collin Gillespie",
 "Neemias Queta"
 ],
-"base_exp": 8.67,
-"plan_exp": 9.16,
+"base_exp": 8.69,
+"plan_exp": 9.17,
 "base_games": 9.0,
 "plan_games": 10.0,
 "adds": 1,
@@ -298,8 +298,8 @@
 },
 {
 "cat": "REB",
-"now": 70,
-"plan": 80
+"now": 72,
+"plan": 81
 },
 {
 "cat": "AST",
@@ -379,7 +379,7 @@
 "drop_is_streamer": false,
 "drop_loses": [],
 "fills": true,
-"gain": 0.49,
+"gain": 0.48,
 "games_added": 1.0,
 "helps": [
 [
@@ -396,7 +396,7 @@
 ],
 [
 "REB",
-10
+9
 ],
 [
 "BLK",
@@ -429,7 +429,7 @@
 {
 "add": "John Collins",
 "team": "DET",
-"gain": 0.45
+"gain": 0.44
 },
 {
 "add": "De'Andre Hunter",
