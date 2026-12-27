@@ -387,135 +387,6 @@
 "score": 5.61
 },
 {
-"id": "1966",
-"player": "LeBron James",
-"team": "PHI",
-"pos": "PF/SF",
-"owner": "Retirement Home",
-"kind": "Heating up",
-"new": false,
-"key": null,
-"holder": null,
-"since": "2026-12-26",
-"season": {
-"min": 32.8,
-"pts": 18.1,
-"reb": 6.6,
-"ast": 6.5,
-"st": 1.0,
-"blk": 0.5,
-"tpm": 1.8
-},
-"last3": {
-"min": 34.7,
-"pts": 22.0,
-"reb": 8.0,
-"ast": 7.0,
-"st": 1.0,
-"blk": 0.3,
-"tpm": 3.3
-},
-"expect": {
-"min": 33.7,
-"pts": 18.9,
-"reb": 6.9,
-"ast": 6.6,
-"st": 1.0,
-"blk": 0.5,
-"tpm": 2.1
-},
-"log": [
-[
-"2026-11-25",
-35,
-25,
-1,
-0
-],
-[
-"2026-11-27",
-27,
-21,
-1,
-0
-],
-[
-"2026-12-01",
-38,
-20,
-1,
-0
-],
-[
-"2026-12-04",
-36,
-28,
-1,
-0
-],
-[
-"2026-12-10",
-32,
-12,
-1,
-0
-],
-[
-"2026-12-12",
-33,
-16,
-1,
-0
-],
-[
-"2026-12-14",
-29,
-14,
-1,
-0
-],
-[
-"2026-12-17",
-38,
-21,
-1,
-0
-],
-[
-"2026-12-21",
-34,
-21,
-1,
-0
-],
-[
-"2026-12-25",
-32,
-24,
-1,
-0
-]
-],
-"gp": 24,
-"why": [
-"Producing more over his last 5: +1.2 threes a game."
-],
-"caution": [
-"Joel Embiid may return and take minutes back."
-],
-"back": null,
-"window": null,
-"days": [
-"2026-12-27",
-"2026-12-29",
-"2026-12-30",
-"2027-01-01"
-],
-"jump": 1,
-"up": 1.9,
-"score": 5.37
-},
-{
 "id": "3992",
 "player": "James Harden",
 "team": "CLE",
@@ -1425,6 +1296,136 @@
 "score": 2.28
 },
 {
+"id": "3147657",
+"player": "Mikal Bridges",
+"team": "NYK",
+"pos": "SF",
+"owner": "Extra chromosome strength",
+"kind": "Taking over",
+"new": false,
+"key": "Landry Shamet",
+"holder": "Landry Shamet",
+"since": "2026-12-26",
+"season": {
+"min": 30.5,
+"pts": 11.4,
+"reb": 3.7,
+"ast": 3.0,
+"st": 1.1,
+"blk": 0.6,
+"tpm": 1.7
+},
+"last3": {
+"min": 38.0,
+"pts": 13.7,
+"reb": 4.3,
+"ast": 4.7,
+"st": 1.7,
+"blk": 1.0,
+"tpm": 3.0
+},
+"expect": {
+"min": 35.8,
+"pts": 13.6,
+"reb": 4.2,
+"ast": 3.7,
+"st": 1.3,
+"blk": 0.7,
+"tpm": 2.4
+},
+"log": [
+[
+"2026-12-02",
+35,
+16,
+1,
+0
+],
+[
+"2026-12-06",
+31,
+11,
+1,
+0
+],
+[
+"2026-12-10",
+33,
+20,
+1,
+0
+],
+[
+"2026-12-12",
+38,
+16,
+1,
+0
+],
+[
+"2026-12-14",
+41,
+30,
+1,
+0
+],
+[
+"2026-12-16",
+32,
+5,
+1,
+0
+],
+[
+"2026-12-18",
+35,
+18,
+1,
+1
+],
+[
+"2026-12-21",
+36,
+14,
+1,
+1
+],
+[
+"2026-12-23",
+40,
+27,
+1,
+1
+],
+[
+"2026-12-25",
+38,
+0,
+1,
+1
+]
+],
+"gp": 31,
+"why": [
+"Landry Shamet (31 min a game) has missed 4 games.",
+"In 4 games without him this season: 37 min and 14.8 pts. With him: 29 and 10.9.",
+"Miles McBride is out too.",
+"Next in line at SF on ESPN's depth chart."
+],
+"caution": [],
+"back": null,
+"window": null,
+"days": [
+"2026-12-27",
+"2026-12-30",
+"2026-12-31",
+"2027-01-02"
+],
+"jump": 12,
+"up": 3.3,
+"score": 2.18
+},
+{
 "id": "4591725",
 "player": "Ryan Rollins",
 "team": "MIL",
@@ -2203,6 +2204,137 @@
 ],
 "jump": 5,
 "up": 1.9,
+"score": 1.29
+},
+{
+"id": "5093267",
+"player": "Collin Murray-Boyles",
+"team": "TOR",
+"pos": "C/PF",
+"owner": "Extra chromosome strength",
+"kind": "Taking over",
+"new": false,
+"key": "Scottie Barnes",
+"holder": "Scottie Barnes",
+"since": "2026-12-27",
+"season": {
+"min": 24.6,
+"pts": 11.4,
+"reb": 5.7,
+"ast": 2.1,
+"st": 1.8,
+"blk": 1.4,
+"tpm": 0.6
+},
+"last3": {
+"min": 29.0,
+"pts": 16.0,
+"reb": 8.7,
+"ast": 3.3,
+"st": 3.7,
+"blk": 1.3,
+"tpm": 1.0
+},
+"expect": {
+"min": 27.1,
+"pts": 12.8,
+"reb": 6.3,
+"ast": 2.5,
+"st": 2.2,
+"blk": 1.6,
+"tpm": 0.6
+},
+"log": [
+[
+"2026-11-27",
+25,
+19,
+0,
+0
+],
+[
+"2026-11-29",
+27,
+18,
+0,
+0
+],
+[
+"2026-12-01",
+25,
+6,
+0,
+0
+],
+[
+"2026-12-07",
+14,
+6,
+0,
+0
+],
+[
+"2026-12-10",
+25,
+15,
+0,
+0
+],
+[
+"2026-12-18",
+28,
+17,
+0,
+1
+],
+[
+"2026-12-20",
+31,
+20,
+1,
+1
+],
+[
+"2026-12-22",
+35,
+22,
+1,
+1
+],
+[
+"2026-12-23",
+25,
+14,
+1,
+1
+],
+[
+"2026-12-26",
+27,
+12,
+1,
+1
+]
+],
+"gp": 25,
+"why": [
+"Scottie Barnes (36 min a game) has missed 5 games.",
+"In 9 games without him this season: 26 min and 13.8 pts. With him: 24 and 10.1."
+],
+"caution": [
+"Short window: Scottie Barnes could be back after 1 game.",
+"Jamison Battle may return and take minutes back."
+],
+"back": "2026-12-30",
+"window": 1,
+"days": [
+"2026-12-28",
+"2026-12-30",
+"2027-01-01",
+"2027-01-03"
+],
+"jump": 19,
+"up": 3.1,
 "score": 1.29
 },
 {
@@ -4169,268 +4301,6 @@
 "score": -0.93
 },
 {
-"id": "3147657",
-"player": "Mikal Bridges",
-"team": "NYK",
-"pos": "SF",
-"owner": "Extra chromosome strength",
-"kind": "Taking over",
-"new": false,
-"key": "Miles McBride",
-"holder": "Miles McBride",
-"since": "2026-12-26",
-"season": {
-"min": 30.5,
-"pts": 11.4,
-"reb": 3.7,
-"ast": 3.0,
-"st": 1.1,
-"blk": 0.6,
-"tpm": 1.7
-},
-"last3": {
-"min": 38.0,
-"pts": 13.7,
-"reb": 4.3,
-"ast": 4.7,
-"st": 1.7,
-"blk": 1.0,
-"tpm": 3.0
-},
-"expect": {
-"min": 34.5,
-"pts": 13.3,
-"reb": 4.1,
-"ast": 3.4,
-"st": 1.2,
-"blk": 0.7,
-"tpm": 2.2
-},
-"log": [
-[
-"2026-12-02",
-35,
-16,
-1,
-0
-],
-[
-"2026-12-06",
-31,
-11,
-1,
-0
-],
-[
-"2026-12-10",
-33,
-20,
-1,
-0
-],
-[
-"2026-12-12",
-38,
-16,
-1,
-1
-],
-[
-"2026-12-14",
-41,
-30,
-1,
-1
-],
-[
-"2026-12-16",
-32,
-5,
-1,
-1
-],
-[
-"2026-12-18",
-35,
-18,
-1,
-1
-],
-[
-"2026-12-21",
-36,
-14,
-1,
-1
-],
-[
-"2026-12-23",
-40,
-27,
-1,
-1
-],
-[
-"2026-12-25",
-38,
-0,
-1,
-1
-]
-],
-"gp": 31,
-"why": [
-"Miles McBride (17 min a game) has missed 7 games.",
-"In 10 games without him this season: 36 min and 15.3 pts. With him: 28 and 9.5."
-],
-"caution": [
-"Short window: Miles McBride could be back after 1 game.",
-"Landry Shamet may return and take minutes back."
-],
-"back": "2026-12-30",
-"window": 1,
-"days": [
-"2026-12-27",
-"2026-12-30",
-"2026-12-31",
-"2027-01-02"
-],
-"jump": 8,
-"up": 2.5,
-"score": -1.03
-},
-{
-"id": "5075626",
-"player": "Baba Miller",
-"team": "LAC",
-"pos": "C/PF",
-"owner": null,
-"kind": "Bigger role",
-"new": false,
-"key": null,
-"holder": null,
-"since": "2026-12-27",
-"season": {
-"min": 12.9,
-"pts": 5.4,
-"reb": 3.0,
-"ast": 1.2,
-"st": 0.4,
-"blk": 0.7,
-"tpm": 0.3
-},
-"last3": {
-"min": 26.7,
-"pts": 9.3,
-"reb": 7.0,
-"ast": 2.3,
-"st": 0.7,
-"blk": 1.0,
-"tpm": 0.7
-},
-"expect": {
-"min": 19.1,
-"pts": 8.0,
-"reb": 4.5,
-"ast": 1.7,
-"st": 0.5,
-"blk": 1.0,
-"tpm": 0.4
-},
-"log": [
-[
-"2026-11-25",
-5,
-9,
-0,
-0
-],
-[
-"2026-12-01",
-12,
-0,
-0,
-0
-],
-[
-"2026-12-02",
-18,
-4,
-0,
-0
-],
-[
-"2026-12-10",
-14,
-16,
-0,
-0
-],
-[
-"2026-12-16",
-16,
-4,
-0,
-0
-],
-[
-"2026-12-18",
-31,
-7,
-0,
-0
-],
-[
-"2026-12-20",
-26,
-15,
-1,
-0
-],
-[
-"2026-12-21",
-23,
-7,
-0,
-0
-],
-[
-"2026-12-23",
-27,
-11,
-1,
-0
-],
-[
-"2026-12-26",
-30,
-10,
-1,
-0
-]
-],
-"gp": 24,
-"why": [
-"Minutes are up with no injury behind it: 27 over his last 3, 13 for the season.",
-"Started 2 of the last 3 after mostly coming off the bench."
-],
-"caution": [
-"Darius Garland may return and take minutes back."
-],
-"back": null,
-"window": null,
-"days": [
-"2026-12-27",
-"2026-12-29",
-"2026-12-31",
-"2027-01-01",
-"2027-01-03"
-],
-"jump": 34,
-"up": 3.9,
-"score": -1.27
-},
-{
 "id": "5106262",
 "player": "Zuby Ejiofor",
 "team": "ATL",
@@ -5216,6 +5086,139 @@
 "score": -2.68
 },
 {
+"id": "5075626",
+"player": "Baba Miller",
+"team": "LAC",
+"pos": "C/PF",
+"owner": null,
+"kind": "Taking over",
+"new": true,
+"key": "Darius Garland",
+"holder": "Darius Garland",
+"since": "2026-12-27",
+"season": {
+"min": 12.9,
+"pts": 5.4,
+"reb": 3.0,
+"ast": 1.2,
+"st": 0.4,
+"blk": 0.7,
+"tpm": 0.3
+},
+"last3": {
+"min": 26.7,
+"pts": 9.3,
+"reb": 7.0,
+"ast": 2.3,
+"st": 0.7,
+"blk": 1.0,
+"tpm": 0.7
+},
+"expect": {
+"min": 19.6,
+"pts": 8.1,
+"reb": 4.6,
+"ast": 1.7,
+"st": 0.6,
+"blk": 1.0,
+"tpm": 0.4
+},
+"log": [
+[
+"2026-11-25",
+5,
+9,
+0,
+0
+],
+[
+"2026-12-01",
+12,
+0,
+0,
+0
+],
+[
+"2026-12-02",
+18,
+4,
+0,
+0
+],
+[
+"2026-12-10",
+14,
+16,
+0,
+0
+],
+[
+"2026-12-16",
+16,
+4,
+0,
+0
+],
+[
+"2026-12-18",
+31,
+7,
+0,
+0
+],
+[
+"2026-12-20",
+26,
+15,
+1,
+0
+],
+[
+"2026-12-21",
+23,
+7,
+0,
+1
+],
+[
+"2026-12-23",
+27,
+11,
+1,
+0
+],
+[
+"2026-12-26",
+30,
+10,
+1,
+1
+]
+],
+"gp": 24,
+"why": [
+"Darius Garland (29 min a game) has missed 1 game.",
+"In 2 games without him this season: 26 min and 8.5 pts. With him: 12 and 5.1.",
+"Started 2 of the last 3 after mostly coming off the bench."
+],
+"caution": [
+"Short window: Darius Garland could be back after 1 game.",
+"He is on the injury report himself (foot)."
+],
+"back": "2026-12-29",
+"window": 1,
+"days": [
+"2026-12-27",
+"2026-12-29",
+"2026-12-31",
+"2027-01-01",
+"2027-01-03"
+],
+"jump": 49,
+"up": 4.1,
+"score": -2.87
+},
+{
 "id": "4594326",
 "player": "Kris Murray",
 "team": "MEM",
@@ -5329,7 +5332,9 @@
 "why": [
 "Minutes are up with no injury behind it: 25 over his last 3, 20 for the season."
 ],
-"caution": [],
+"caution": [
+"He is on the injury report himself (back)."
+],
 "back": null,
 "window": null,
 "days": [
@@ -5455,7 +5460,9 @@
 "why": [
 "Producing more over his last 5: +2.9 points a game."
 ],
-"caution": [],
+"caution": [
+"He is on the injury report himself (back)."
+],
 "back": null,
 "window": null,
 "days": [
@@ -5466,6 +5473,137 @@
 "jump": 12,
 "up": 1.7,
 "score": -3.63
+},
+{
+"id": "4431893",
+"player": "Jamison Battle",
+"team": "TOR",
+"pos": "SF/PF/C",
+"owner": "FA",
+"kind": "Taking over",
+"new": false,
+"key": "Scottie Barnes",
+"holder": "Scottie Barnes",
+"since": "2026-12-27",
+"season": {
+"min": 20.4,
+"pts": 9.8,
+"reb": 3.1,
+"ast": 0.5,
+"st": 0.5,
+"blk": 0.0,
+"tpm": 2.1
+},
+"last3": {
+"min": 25.3,
+"pts": 12.0,
+"reb": 6.7,
+"ast": 1.0,
+"st": 1.0,
+"blk": 0.0,
+"tpm": 2.3
+},
+"expect": {
+"min": 22.5,
+"pts": 10.9,
+"reb": 3.4,
+"ast": 0.5,
+"st": 0.6,
+"blk": 0.0,
+"tpm": 2.4
+},
+"log": [
+[
+"2026-11-27",
+23,
+9,
+0,
+0
+],
+[
+"2026-11-29",
+21,
+2,
+0,
+0
+],
+[
+"2026-12-01",
+24,
+6,
+0,
+0
+],
+[
+"2026-12-02",
+31,
+10,
+1,
+1
+],
+[
+"2026-12-07",
+25,
+14,
+0,
+0
+],
+[
+"2026-12-10",
+22,
+23,
+0,
+0
+],
+[
+"2026-12-13",
+17,
+7,
+0,
+0
+],
+[
+"2026-12-14",
+30,
+15,
+1,
+0
+],
+[
+"2026-12-20",
+22,
+10,
+0,
+1
+],
+[
+"2026-12-22",
+24,
+11,
+0,
+1
+]
+],
+"gp": 27,
+"why": [
+"Scottie Barnes (36 min a game) has missed 5 games.",
+"In 8 games without him this season: 26 min and 12.4 pts. With him: 18 and 8.7."
+],
+"caution": [
+"Short window: Scottie Barnes could be back after 1 game.",
+"He is on the injury report himself (ankle)."
+],
+"back": "2026-12-30",
+"window": 1,
+"days": [
+"2026-12-28",
+"2026-12-30",
+"2027-01-01",
+"2027-01-03"
+],
+"jump": 17,
+"up": 1.5,
+"score": -3.83
 },
 {
 "id": "2530530",
@@ -6869,6 +7007,138 @@
 "score": -5.87
 },
 {
+"id": "5149115",
+"player": "Allen Graves",
+"team": "TOR",
+"pos": "PF/SF",
+"owner": null,
+"kind": "Taking over",
+"new": false,
+"key": "Scottie Barnes",
+"holder": "Scottie Barnes",
+"since": "2026-12-27",
+"season": {
+"min": 20.8,
+"pts": 6.2,
+"reb": 4.3,
+"ast": 0.7,
+"st": 0.7,
+"blk": 0.3,
+"tpm": 0.8
+},
+"last3": {
+"min": 27.3,
+"pts": 4.7,
+"reb": 6.3,
+"ast": 0.3,
+"st": 0.7,
+"blk": 0.0,
+"tpm": 0.3
+},
+"expect": {
+"min": 24.4,
+"pts": 7.0,
+"reb": 5.2,
+"ast": 0.8,
+"st": 0.8,
+"blk": 0.3,
+"tpm": 0.9
+},
+"log": [
+[
+"2026-12-07",
+20,
+0,
+1,
+0
+],
+[
+"2026-12-10",
+16,
+2,
+1,
+0
+],
+[
+"2026-12-13",
+13,
+0,
+0,
+0
+],
+[
+"2026-12-14",
+15,
+7,
+0,
+0
+],
+[
+"2026-12-16",
+32,
+4,
+1,
+0
+],
+[
+"2026-12-18",
+27,
+12,
+1,
+1
+],
+[
+"2026-12-20",
+30,
+4,
+1,
+1
+],
+[
+"2026-12-22",
+24,
+2,
+1,
+1
+],
+[
+"2026-12-23",
+29,
+3,
+1,
+1
+],
+[
+"2026-12-26",
+29,
+9,
+0,
+1
+]
+],
+"gp": 31,
+"why": [
+"Scottie Barnes (36 min a game) has missed 5 games.",
+"In 11 games without him this season: 24 min and 7.5 pts. With him: 19 and 5.5.",
+"Next in line at PF on ESPN's depth chart."
+],
+"caution": [
+"Short window: Scottie Barnes could be back after 1 game.",
+"Jamison Battle may return and take minutes back."
+],
+"back": "2026-12-30",
+"window": 1,
+"days": [
+"2026-12-28",
+"2026-12-30",
+"2027-01-01",
+"2027-01-03"
+],
+"jump": 16,
+"up": 1.2,
+"score": -5.99
+},
+{
 "id": "4432185",
 "player": "Micah Peavy",
 "team": "OKC",
@@ -7226,6 +7496,18 @@
 ]
 },
 {
+"player": "LeBron James",
+"team": "PHI",
+"pos": "PF/SF",
+"owner": "Retirement Home",
+"min": 33,
+"missed": 0,
+"first": "2026-12-27",
+"injury": "Back",
+"back": "2026-12-29",
+"fill": []
+},
+{
 "player": "Pascal Siakam",
 "team": "IND",
 "pos": "PF/C",
@@ -7315,6 +7597,37 @@
 "owner": null,
 "was": 21,
 "now": 24
+}
+]
+},
+{
+"player": "Brandon Ingram",
+"team": "LAC",
+"pos": "SG/SF",
+"owner": "Kobe wagyu w/ side of curry",
+"min": 30,
+"missed": 0,
+"first": "2026-12-27",
+"injury": "Heel",
+"back": "2026-12-29",
+"fill": [
+{
+"player": "Zeke Nnaji",
+"owner": null,
+"was": 4,
+"now": 6
+},
+{
+"player": "Baba Miller",
+"owner": null,
+"was": 13,
+"now": 20
+},
+{
+"player": "Nick Martinelli",
+"owner": null,
+"was": 6,
+"now": 7
 }
 ]
 },
@@ -7540,6 +7853,37 @@
 "owner": null,
 "was": 21,
 "now": 24
+}
+]
+},
+{
+"player": "Darius Garland",
+"team": "LAC",
+"pos": "PG",
+"owner": "LaOne Seed",
+"min": 29,
+"missed": 1,
+"first": "2026-12-26",
+"injury": "Ankle",
+"back": "2026-12-29",
+"fill": [
+{
+"player": "Jalen Pickett",
+"owner": null,
+"was": 10,
+"now": 16
+},
+{
+"player": "Baba Miller",
+"owner": null,
+"was": 13,
+"now": 20
+},
+{
+"player": "Gradey Dick",
+"owner": null,
+"was": 15,
+"now": 18
 }
 ]
 },
@@ -7885,6 +8229,37 @@
 "fill": []
 },
 {
+"player": "Scottie Barnes",
+"team": "TOR",
+"pos": "SF/PF/PG",
+"owner": "Extra chromosome strength",
+"min": 36,
+"missed": 5,
+"first": "2026-12-18",
+"injury": "Knee",
+"back": "2026-12-30",
+"fill": [
+{
+"player": "Jamison Battle",
+"owner": "FA",
+"was": 20,
+"now": 23
+},
+{
+"player": "Alijah Martin",
+"owner": null,
+"was": 14,
+"now": 15
+},
+{
+"player": "Allen Graves",
+"owner": null,
+"was": 21,
+"now": 24
+}
+]
+},
+{
 "player": "Tyler Herro",
 "team": "MIL",
 "pos": "SG",
@@ -7931,6 +8306,37 @@
 "owner": "FA",
 "was": 25,
 "now": 31
+}
+]
+},
+{
+"player": "Landry Shamet",
+"team": "NYK",
+"pos": "SF/PF/SG",
+"owner": "FA",
+"min": 31,
+"missed": 4,
+"first": "2026-12-18",
+"injury": "Not playing",
+"back": null,
+"fill": [
+{
+"player": "Jose Alvarado",
+"owner": null,
+"was": 13,
+"now": 17
+},
+{
+"player": "Mikal Bridges",
+"owner": "Extra chromosome strength",
+"was": 30,
+"now": 36
+},
+{
+"player": "Dalton Knecht",
+"owner": null,
+"was": 9,
+"now": 13
 }
 ]
 },
@@ -8247,6 +8653,18 @@
 "player": "Mikal Bridges",
 "owner": "Extra chromosome strength",
 "was": 30,
+"now": 36
+},
+{
+"player": "Jose Alvarado",
+"owner": null,
+"was": 13,
+"now": 17
+},
+{
+"player": "Josh Hart",
+"owner": "Growling Carpetbaggers",
+"was": 32,
 "now": 34
 }
 ]
