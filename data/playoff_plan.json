@@ -12,7 +12,7 @@
   "2027-04-01",
   "2027-04-03"
  ],
- "generated": "2026-12-27T17:47",
+ "generated": "2026-12-27T18:49",
  "deadline": "2027-03-04",
  "weeks": [
   {
@@ -675,7 +675,7 @@
    "name": "Cooper Flagg",
    "team": "DAL",
    "pos": "SG/SF/PF",
-   "z": 17.22,
+   "z": 17.08,
    "tag": "core",
    "cells": [
     "S",
@@ -740,7 +740,7 @@
    "name": "Anthony Edwards",
    "team": "MIN",
    "pos": "PG/SG",
-   "z": 11.66,
+   "z": 11.55,
    "tag": "core",
    "cells": [
     "",
@@ -805,7 +805,7 @@
    "name": "Desmond Bane",
    "team": "ORL",
    "pos": "SG/SF",
-   "z": 5.0,
+   "z": 4.91,
    "tag": "core",
    "cells": [
     "S",
@@ -870,7 +870,7 @@
    "name": "Bam Adebayo",
    "team": "MIA",
    "pos": "PF/C",
-   "z": 4.64,
+   "z": 4.53,
    "tag": "core",
    "cells": [
     "",
@@ -935,7 +935,7 @@
    "name": "Joel Embiid",
    "team": "PHI",
    "pos": "C",
-   "z": 4.62,
+   "z": 4.46,
    "tag": "core",
    "cells": [
     "S",
@@ -1000,7 +1000,7 @@
    "name": "Trey Murphy III",
    "team": "BKN",
    "pos": "SG/SF",
-   "z": 2.38,
+   "z": 2.28,
    "tag": "hold",
    "cells": [
     "S",
@@ -1065,7 +1065,7 @@
    "name": "Ausar Thompson",
    "team": "DET",
    "pos": "SG/SF/PF",
-   "z": 2.31,
+   "z": 2.17,
    "tag": "core",
    "cells": [
     "",
@@ -1130,7 +1130,7 @@
    "name": "Domantas Sabonis",
    "team": "SAC",
    "pos": "PF/C",
-   "z": 1.42,
+   "z": 1.33,
    "tag": "hold",
    "cells": [
     "",
@@ -1195,7 +1195,7 @@
    "name": "Immanuel Quickley",
    "team": "TOR",
    "pos": "PG/SG",
-   "z": 0.49,
+   "z": 0.33,
    "tag": "hold",
    "cells": [
     "S",
@@ -1260,7 +1260,7 @@
    "name": "Naz Reid",
    "team": "CHA",
    "pos": "PF/C",
-   "z": -0.56,
+   "z": -0.65,
    "tag": "trade",
    "cells": [
     "",
@@ -1325,7 +1325,7 @@
    "name": "Norman Powell",
    "team": "CHI",
    "pos": "SG/SF",
-   "z": -0.72,
+   "z": -0.86,
    "tag": "hold",
    "cells": [
     "S",
@@ -1390,7 +1390,7 @@
    "name": "AJ Dybantsa",
    "team": "WAS",
    "pos": "SF",
-   "z": -1.74,
+   "z": -1.84,
    "tag": "trade",
    "cells": [
     "",
@@ -1455,7 +1455,7 @@
    "name": "Jared McCain",
    "team": "OKC",
    "pos": "PG/SG",
-   "z": -2.35,
+   "z": -2.47,
    "tag": "",
    "cells": [
     "",
@@ -1520,7 +1520,7 @@
    "name": "Matas Buzelis",
    "team": "CHI",
    "pos": "SF/PF",
-   "z": -2.77,
+   "z": -2.9,
    "tag": "trade",
    "cells": [
     "S",
@@ -1585,7 +1585,7 @@
    "name": "Neemias Queta",
    "team": "BOS",
    "pos": "C",
-   "z": -3.86,
+   "z": -3.97,
    "tag": "",
    "cells": [
     "",
@@ -1728,7 +1728,7 @@
    "team": "Kobe wagyu w/ side of curry",
    "me": false,
    "weeks": [
-    49,
+    48,
     55,
     47
    ],
@@ -1738,7 +1738,7 @@
     55
    ],
    "rank": [
-    5,
+    8,
     2,
     7
    ]
@@ -1757,7 +1757,7 @@
     59
    ],
    "rank": [
-    8,
+    7,
     8,
     1
    ]
@@ -1776,7 +1776,7 @@
     51
    ],
    "rank": [
-    6,
+    5,
     4,
     8
    ]
@@ -1795,7 +1795,7 @@
     54
    ],
    "rank": [
-    7,
+    6,
     6,
     6
    ]
@@ -2077,51 +2077,6 @@
   {
    "kind": "1for1",
    "give": [
-    "AJ Dybantsa"
-   ],
-   "get": "Anthony Black",
-   "owner": "LaOne Seed",
-   "starts": 2,
-   "dw": [
-    1,
-    0,
-    1
-   ],
-   "gain": 0.1,
-   "tq": "ORL",
-   "posq": "PG/SG/SF",
-   "zq": -2.32,
-   "wq": [
-    4,
-    4,
-    3
-   ],
-   "zg": [
-    -1.74
-   ],
-   "tg": [
-    "WAS"
-   ],
-   "tags": [
-    "trade"
-   ],
-   "plus": [
-    "STL",
-    "3P%",
-    "AST"
-   ],
-   "minus": [
-    "DD",
-    "REB"
-   ],
-   "hs": null,
-   "hsg": [
-    "img/10599.webp"
-   ]
-  },
-  {
-   "kind": "1for1",
-   "give": [
     "Norman Powell"
    ],
    "get": "Ja Morant",
@@ -2132,17 +2087,17 @@
     0,
     0
    ],
-   "gain": 11.0,
+   "gain": 11.1,
    "tq": "POR",
    "posq": "PG",
-   "zq": 0.08,
+   "zq": -0.04,
    "wq": [
     4,
     3,
     4
    ],
    "zg": [
-    -0.72
+    -0.86
    ],
    "tg": [
     "CHI"
@@ -2165,6 +2120,51 @@
    ]
   },
   {
+   "kind": "1for1",
+   "give": [
+    "Matas Buzelis"
+   ],
+   "get": "Jrue Holiday",
+   "owner": "Luka & Bums Co.",
+   "starts": 1,
+   "dw": [
+    1,
+    0,
+    0
+   ],
+   "gain": 9.7,
+   "tq": "POR",
+   "posq": "PG/SG",
+   "zq": -2.06,
+   "wq": [
+    4,
+    3,
+    4
+   ],
+   "zg": [
+    -2.9
+   ],
+   "tg": [
+    "CHI"
+   ],
+   "tags": [
+    "trade"
+   ],
+   "plus": [
+    "STL",
+    "AST",
+    "3PM"
+   ],
+   "minus": [
+    "BLK",
+    "FG%"
+   ],
+   "hs": null,
+   "hsg": [
+    "img/10265.webp"
+   ]
+  },
+  {
    "kind": "2for1",
    "give": [
     "Norman Powell",
@@ -2183,18 +2183,18 @@
     1,
     3
    ],
-   "gain": 17.8,
+   "gain": 19.2,
    "tq": "PHX",
    "posq": "PF",
-   "zq": 0.57,
+   "zq": 0.46,
    "wq": [
     4,
     4,
     4
    ],
    "zg": [
-    -0.72,
-    -2.77
+    -0.86,
+    -2.9
    ],
    "tg": [
     "CHI",
@@ -2238,18 +2238,18 @@
     2,
     4
    ],
-   "gain": 7.4,
+   "gain": 7.8,
    "tq": "IND",
    "posq": "PF/C",
-   "zq": 0.74,
+   "zq": 0.63,
    "wq": [
     4,
     3,
     4
    ],
    "zg": [
-    -0.56,
-    -1.74
+    -0.65,
+    -1.84
    ],
    "tg": [
     "CHA",

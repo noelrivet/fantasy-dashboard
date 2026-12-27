@@ -1,21 +1,10 @@
 {
 "crunch": [
 {
-"player": "Trey Murphy III",
-"date": "2026-12-27",
-"label": "Now",
-"healthy": 17,
-"size": 15,
-"drop": "Collin Gillespie",
-"cost": 0.0,
-"alt": "Neemias Queta",
-"alt_cost": 0.0
-},
-{
 "player": "Bones Hyland",
 "date": "2026-12-28",
 "label": "Mon Dec 28",
-"healthy": 18,
+"healthy": 16,
 "size": 15,
 "drop": "Neemias Queta",
 "cost": 0.0,
@@ -26,22 +15,33 @@
 "player": "Joel Embiid",
 "date": "2026-12-29",
 "label": "Tue Dec 29",
-"healthy": 19,
+"healthy": 17,
 "size": 15,
 "drop": "Derrick Jones Jr.",
 "cost": 0.0,
 "alt": "Jared McCain",
-"alt_cost": 1.15
+"alt_cost": 1.12
+},
+{
+"player": "Naz Reid",
+"date": "2026-12-29",
+"label": "Tue Dec 29",
+"healthy": 18,
+"size": 15,
+"drop": "Jared McCain",
+"cost": 1.12,
+"alt": "Brayden Burries",
+"alt_cost": 0.0
 },
 {
 "player": "Dillon Brooks",
 "date": "2026-12-30",
 "label": "Wed Dec 30",
-"healthy": 20,
+"healthy": 19,
 "size": 15,
-"drop": "Jared McCain",
-"cost": 1.15,
-"alt": "Tari Eason",
+"drop": "Brayden Burries",
+"cost": 0.0,
+"alt": "Jaren Jackson Jr.",
 "alt_cost": 0.0
 }
 ],
@@ -55,9 +55,9 @@
 "Trey Murphy III",
 "Ausar Thompson",
 "Domantas Sabonis",
-"Naz Reid",
 "AJ Dybantsa",
 "Jared McCain",
+"Derrick Jones Jr.",
 "Jaren Jackson Jr."
 ],
 "sit": [],
@@ -69,10 +69,11 @@
 "start": [
 "Immanuel Quickley",
 "Neemias Queta",
+"Collin Gillespie",
 "Bones Hyland"
 ],
 "sit": [],
-"open": 7
+"open": 6
 },
 {
 "date": "2026-12-29",
@@ -93,86 +94,95 @@
 "open": 0
 }
 ],
-"stash": [],
+"stash": [
+{
+"player": "Jalen Smith",
+"team": "CHI",
+"pos": "PF/C",
+"back": "Jan 4",
+"value": -3.4,
+"beats": 4
+}
+],
 "il_open": 0,
 "moves": [
 {
 "plan": "Plan A: only drops untagged players",
 "step": 1,
-"add": "Tari Eason",
-"drop": "Bones Hyland",
+"add": "Brayden Burries",
+"drop": "Collin Gillespie",
 "add_status": "Free agent, plays from Sun Dec 27",
-"exp_gain": 0.48,
-"next_gain": -0.19,
+"exp_gain": 0.41,
+"next_gain": -0.21,
 "later_gain": 0.0,
-"total_gain": 0.29,
+"total_gain": 0.2,
 "games_gain": 1.0,
-"helps": "MIN +14%, FGM +10%, 3PM +7%, REB +9%, BLK +11%",
-"team": "HOU",
-"pos": "SG/SF/PF"
+"helps": "MIN +15%, FGM +11%, 3PM +6%, REB +11%",
+"team": "MIL",
+"pos": "PG/SG"
 }
 ],
 "adds_left": 7,
 "later_weeks": 9,
-"season_exp": 8.2,
+"season_exp": 8.4,
 "league": [
 {
 "team": "LaOne Seed",
-"exp": 8.8,
+"exp": 9.0,
 "me": false
 },
 {
 "team": "The Truth.",
-"exp": 8.2,
+"exp": 8.4,
 "me": true
 },
 {
-"team": "Kobe wagyu w/ side of curry",
-"exp": 7.6,
+"team": "Retirement Home",
+"exp": 7.9,
 "me": false
 },
 {
-"team": "Retirement Home",
+"team": "Extra chromosome strength",
+"exp": 7.7,
+"me": false
+},
+{
+"team": "Kobe wagyu w/ side of curry",
+"exp": 7.7,
+"me": false
+},
+{
+"team": "Luka & Bums Co.",
 "exp": 7.6,
 "me": false
 },
 {
 "team": "Panathinaikos B.C.",
-"exp": 7.5,
-"me": false
-},
-{
-"team": "Extra chromosome strength",
-"exp": 7.4,
-"me": false
-},
-{
-"team": "Luka & Bums Co.",
 "exp": 7.4,
 "me": false
 },
 {
 "team": "Growling Carpetbaggers",
-"exp": 5.9,
+"exp": 6.1,
 "me": false
 }
 ],
 "cats": [
 {
 "cat": "MIN",
-"p": 57
+"p": 60
 },
 {
 "cat": "FGM",
-"p": 56
+"p": 58
 },
 {
 "cat": "FG%",
-"p": 35
+"p": 36
 },
 {
 "cat": "FTM",
-"p": 80
+"p": 81
 },
 {
 "cat": "FT%",
@@ -188,40 +198,40 @@
 },
 {
 "cat": "PTS",
-"p": 64
+"p": 66
 },
 {
 "cat": "REB",
-"p": 63
+"p": 66
 },
 {
 "cat": "AST",
-"p": 34
+"p": 36
 },
 {
 "cat": "STL",
-"p": 65
+"p": 66
 },
 {
 "cat": "BLK",
-"p": 35
+"p": 37
 },
 {
 "cat": "TO",
-"p": 35
+"p": 34
 },
 {
 "cat": "DD",
-"p": 64
+"p": 65
 },
 {
 "cat": "TD",
-"p": 62
+"p": 63
 }
 ],
 "odds": {
-"playoffs": 84,
-"bye": 18,
-"title": 9
+"playoffs": 88,
+"bye": 20,
+"title": 10
 }
 }

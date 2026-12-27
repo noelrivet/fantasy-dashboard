@@ -17,6 +17,10 @@
 {
 "player": "Joel Embiid",
 "label": "Tue Dec 29"
+},
+{
+"player": "Naz Reid",
+"label": "Tue Dec 29"
 }
 ],
 "next_light": [
@@ -30,8 +34,8 @@
 "Derrick Jones Jr.",
 "Collin Gillespie"
 ],
-"base_exp": 8.69,
-"plan_exp": 9.17,
+"base_exp": 8.5,
+"plan_exp": 9.0,
 "base_games": 9.0,
 "plan_games": 10.0,
 "adds": 1,
@@ -48,18 +52,18 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 37,
-"plan": 52
+"now": 33,
+"plan": 47
 },
 {
 "cat": "FGM",
-"now": 46,
-"plan": 56
+"now": 40,
+"plan": 50
 },
 {
 "cat": "FG%",
-"now": 97,
-"plan": 97
+"now": 98,
+"plan": 98
 },
 {
 "cat": "FTM",
@@ -73,23 +77,23 @@
 },
 {
 "cat": "3PM",
-"now": 42,
-"plan": 48
+"now": 37,
+"plan": 43
 },
 {
 "cat": "3P%",
-"now": 98,
-"plan": 98
+"now": 99,
+"plan": 99
 },
 {
 "cat": "PTS",
-"now": 97,
-"plan": 98
+"now": 96,
+"plan": 97
 },
 {
 "cat": "REB",
-"now": 72,
-"plan": 81
+"now": 64,
+"plan": 75
 },
 {
 "cat": "AST",
@@ -103,18 +107,18 @@
 },
 {
 "cat": "BLK",
-"now": 26,
-"plan": 38
+"now": 28,
+"plan": 40
 },
 {
 "cat": "TO",
-"now": 41,
-"plan": 34
+"now": 52,
+"plan": 44
 },
 {
 "cat": "DD",
-"now": 53,
-"plan": 55
+"now": 45,
+"plan": 47
 },
 {
 "cat": "TD",
@@ -169,7 +173,7 @@
 "drop_is_streamer": false,
 "drop_loses": [],
 "fills": true,
-"gain": 0.48,
+"gain": 0.5,
 "games_added": 1.0,
 "helps": [
 [
@@ -185,8 +189,12 @@
 7
 ],
 [
+"PTS",
+2
+],
+[
 "REB",
-9
+11
 ],
 [
 "BLK",
@@ -200,7 +208,7 @@
 "hurts": [
 [
 "TO",
--7
+-8
 ]
 ],
 "line": {
@@ -217,14 +225,14 @@
 },
 "alts": [
 {
-"add": "John Collins",
-"team": "DET",
+"add": "De'Andre Hunter",
+"team": "SAC",
 "gain": 0.44
 },
 {
-"add": "De'Andre Hunter",
+"add": "Precious Achiuwa",
 "team": "SAC",
-"gain": 0.43
+"gain": 0.44
 }
 ]
 }
@@ -240,8 +248,8 @@
 "Collin Gillespie",
 "Neemias Queta"
 ],
-"base_exp": 8.69,
-"plan_exp": 9.17,
+"base_exp": 8.5,
+"plan_exp": 9.0,
 "base_games": 9.0,
 "plan_games": 10.0,
 "adds": 1,
@@ -258,18 +266,18 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 37,
-"plan": 52
+"now": 33,
+"plan": 47
 },
 {
 "cat": "FGM",
-"now": 46,
-"plan": 56
+"now": 40,
+"plan": 50
 },
 {
 "cat": "FG%",
-"now": 97,
-"plan": 97
+"now": 98,
+"plan": 98
 },
 {
 "cat": "FTM",
@@ -283,23 +291,23 @@
 },
 {
 "cat": "3PM",
-"now": 42,
-"plan": 48
+"now": 37,
+"plan": 43
 },
 {
 "cat": "3P%",
-"now": 98,
-"plan": 98
+"now": 99,
+"plan": 99
 },
 {
 "cat": "PTS",
-"now": 97,
-"plan": 98
+"now": 96,
+"plan": 97
 },
 {
 "cat": "REB",
-"now": 72,
-"plan": 81
+"now": 64,
+"plan": 75
 },
 {
 "cat": "AST",
@@ -313,18 +321,18 @@
 },
 {
 "cat": "BLK",
-"now": 26,
-"plan": 38
+"now": 28,
+"plan": 40
 },
 {
 "cat": "TO",
-"now": 41,
-"plan": 34
+"now": 52,
+"plan": 44
 },
 {
 "cat": "DD",
-"now": 53,
-"plan": 55
+"now": 45,
+"plan": 47
 },
 {
 "cat": "TD",
@@ -379,7 +387,7 @@
 "drop_is_streamer": false,
 "drop_loses": [],
 "fills": true,
-"gain": 0.48,
+"gain": 0.5,
 "games_added": 1.0,
 "helps": [
 [
@@ -395,8 +403,12 @@
 7
 ],
 [
+"PTS",
+2
+],
+[
 "REB",
-9
+11
 ],
 [
 "BLK",
@@ -410,7 +422,7 @@
 "hurts": [
 [
 "TO",
--7
+-8
 ]
 ],
 "line": {
@@ -427,14 +439,14 @@
 },
 "alts": [
 {
-"add": "John Collins",
-"team": "DET",
+"add": "De'Andre Hunter",
+"team": "SAC",
 "gain": 0.44
 },
 {
-"add": "De'Andre Hunter",
+"add": "Precious Achiuwa",
 "team": "SAC",
-"gain": 0.43
+"gain": 0.44
 }
 ]
 }

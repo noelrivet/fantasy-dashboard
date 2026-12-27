@@ -1,16 +1,14 @@
 [
 {
-"updated": "Sun Dec 27, 10:47 AM PT",
-"updated_iso": "2026-12-27T12:47-05:00",
-"league_as_of": "Sat Dec 26, 7:22 AM PT",
-"league_as_of_iso": "2026-12-26T07:22-07:00",
+"updated": "Sun Dec 27, 11:49 AM PT",
+"updated_iso": "2026-12-27T13:49-05:00",
+"league_as_of": "Sun Dec 27, 10:50 AM PT",
+"league_as_of_iso": "2026-12-27T10:50-07:00",
 "stale": false,
 "through": "2026-12-26",
-"est_days": [
-"2026-12-26"
-],
-"logs_ok": 221,
-"nplayers": 224,
+"est_days": [],
+"logs_ok": 216,
+"nplayers": 219,
 "inj_ok": true,
 "box_ok": true
 }
