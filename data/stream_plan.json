@@ -34,8 +34,8 @@
 "Derrick Jones Jr.",
 "Collin Gillespie"
 ],
-"base_exp": 8.65,
-"plan_exp": 9.14,
+"base_exp": 8.67,
+"plan_exp": 9.16,
 "base_games": 9.0,
 "plan_games": 10.0,
 "adds": 1,
@@ -57,8 +57,8 @@
 },
 {
 "cat": "FGM",
-"now": 46,
-"plan": 55
+"now": 54,
+"plan": 63
 },
 {
 "cat": "FG%",
@@ -77,8 +77,8 @@
 },
 {
 "cat": "3PM",
-"now": 33,
-"plan": 39
+"now": 36,
+"plan": 43
 },
 {
 "cat": "3P%",
@@ -87,13 +87,13 @@
 },
 {
 "cat": "PTS",
-"now": 97,
-"plan": 98
+"now": 98,
+"plan": 99
 },
 {
 "cat": "REB",
-"now": 71,
-"plan": 81
+"now": 65,
+"plan": 75
 },
 {
 "cat": "AST",
@@ -107,18 +107,18 @@
 },
 {
 "cat": "BLK",
-"now": 29,
-"plan": 41
+"now": 27,
+"plan": 38
 },
 {
 "cat": "TO",
-"now": 43,
-"plan": 36
+"now": 41,
+"plan": 34
 },
 {
 "cat": "DD",
-"now": 55,
-"plan": 57
+"now": 53,
+"plan": 55
 },
 {
 "cat": "TD",
@@ -173,7 +173,7 @@
 "drop_is_streamer": false,
 "drop_loses": [],
 "fills": true,
-"gain": 0.48,
+"gain": 0.49,
 "games_added": 1.0,
 "helps": [
 [
@@ -182,7 +182,7 @@
 ],
 [
 "FGM",
-10
+9
 ],
 [
 "3PM",
@@ -190,11 +190,11 @@
 ],
 [
 "REB",
-9
+11
 ],
 [
 "BLK",
-12
+11
 ],
 [
 "DD",
@@ -226,8 +226,8 @@
 "gain": 0.43
 },
 {
-"add": "Isaiah Joe",
-"team": "DET",
+"add": "Precious Achiuwa",
+"team": "SAC",
 "gain": 0.42
 }
 ]
@@ -244,8 +244,8 @@
 "Collin Gillespie",
 "Neemias Queta"
 ],
-"base_exp": 8.65,
-"plan_exp": 9.14,
+"base_exp": 8.67,
+"plan_exp": 9.16,
 "base_games": 9.0,
 "plan_games": 10.0,
 "adds": 1,
@@ -267,8 +267,8 @@
 },
 {
 "cat": "FGM",
-"now": 46,
-"plan": 55
+"now": 54,
+"plan": 63
 },
 {
 "cat": "FG%",
@@ -287,8 +287,8 @@
 },
 {
 "cat": "3PM",
-"now": 33,
-"plan": 39
+"now": 36,
+"plan": 43
 },
 {
 "cat": "3P%",
@@ -297,13 +297,13 @@
 },
 {
 "cat": "PTS",
-"now": 97,
-"plan": 98
+"now": 98,
+"plan": 99
 },
 {
 "cat": "REB",
-"now": 71,
-"plan": 81
+"now": 65,
+"plan": 75
 },
 {
 "cat": "AST",
@@ -317,18 +317,18 @@
 },
 {
 "cat": "BLK",
-"now": 29,
-"plan": 41
+"now": 27,
+"plan": 38
 },
 {
 "cat": "TO",
-"now": 43,
-"plan": 36
+"now": 41,
+"plan": 34
 },
 {
 "cat": "DD",
-"now": 55,
-"plan": 57
+"now": 53,
+"plan": 55
 },
 {
 "cat": "TD",
@@ -383,7 +383,7 @@
 "drop_is_streamer": false,
 "drop_loses": [],
 "fills": true,
-"gain": 0.48,
+"gain": 0.49,
 "games_added": 1.0,
 "helps": [
 [
@@ -392,7 +392,7 @@
 ],
 [
 "FGM",
-10
+9
 ],
 [
 "3PM",
@@ -400,11 +400,11 @@
 ],
 [
 "REB",
-9
+11
 ],
 [
 "BLK",
-12
+11
 ],
 [
 "DD",
@@ -436,8 +436,8 @@
 "gain": 0.43
 },
 {
-"add": "Isaiah Joe",
-"team": "DET",
+"add": "Precious Achiuwa",
+"team": "SAC",
 "gain": 0.42
 }
 ]

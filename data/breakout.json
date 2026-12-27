@@ -1039,137 +1039,6 @@
 "score": 3.82
 },
 {
-"id": "4396909",
-"player": "Aaron Nesmith",
-"team": "IND",
-"pos": "SG/SF",
-"owner": "Panathinaikos B.C.",
-"kind": "Next up",
-"new": false,
-"key": "Quenton Jackson",
-"holder": "Quenton Jackson",
-"since": "2026-12-26",
-"season": {
-"min": 29.0,
-"pts": 13.6,
-"reb": 3.4,
-"ast": 2.4,
-"st": 0.8,
-"blk": 0.3,
-"tpm": 2.0
-},
-"last3": {
-"min": 31.0,
-"pts": 21.7,
-"reb": 2.7,
-"ast": 3.3,
-"st": 1.0,
-"blk": 0.0,
-"tpm": 3.7
-},
-"expect": {
-"min": 30.9,
-"pts": 16.0,
-"reb": 3.5,
-"ast": 2.6,
-"st": 0.8,
-"blk": 0.2,
-"tpm": 2.5
-},
-"log": [
-[
-"2026-12-02",
-32,
-16,
-1,
-0
-],
-[
-"2026-12-07",
-30,
-17,
-1,
-1
-],
-[
-"2026-12-10",
-33,
-10,
-1,
-1
-],
-[
-"2026-12-13",
-34,
-32,
-1,
-1
-],
-[
-"2026-12-16",
-23,
-13,
-1,
-1
-],
-[
-"2026-12-17",
-33,
-22,
-1,
-1
-],
-[
-"2026-12-20",
-31,
-16,
-1,
-1
-],
-[
-"2026-12-21",
-33,
-23,
-1,
-1
-],
-[
-"2026-12-23",
-26,
-24,
-1,
-1
-],
-[
-"2026-12-26",
-34,
-18,
-1,
-1
-]
-],
-"gp": 28,
-"why": [
-"Quenton Jackson (20 min a game) has missed 9 games.",
-"In 10 games without him this season: 31 min and 19.4 pts. With him: 28 and 10.4.",
-"Next in line at SG on ESPN's depth chart."
-],
-"caution": [
-"Hitting 55% over his last 5 (season 43%), which should cool off."
-],
-"back": "2027-03-02",
-"window": 4,
-"days": [
-"2026-12-27",
-"2026-12-29",
-"2026-12-31",
-"2027-01-02"
-],
-"jump": 9,
-"up": 4.0,
-"score": 3.6
-},
-{
 "id": "4431680",
 "player": "Onyeka Okongwu",
 "team": "ATL",
@@ -1949,134 +1818,6 @@
 "score": 1.8
 },
 {
-"id": "4017837",
-"player": "Ivica Zubac",
-"team": "IND",
-"pos": "C",
-"owner": "Extra chromosome strength",
-"kind": "Next up",
-"new": false,
-"key": "Quenton Jackson",
-"holder": "Quenton Jackson",
-"since": "2026-12-26",
-"season": {
-"min": 26.3,
-"pts": 12.0,
-"reb": 10.3,
-"ast": 1.8,
-"st": 0.2,
-"blk": 0.5,
-"tpm": 0.0
-},
-"last3": {
-"min": 28.7,
-"pts": 11.7,
-"reb": 10.3,
-"ast": 1.0,
-"st": 0.3,
-"blk": 0.3,
-"tpm": 0.0
-},
-"expect": {
-"min": 28.8,
-"pts": 13.4,
-"reb": 11.3,
-"ast": 1.9,
-"st": 0.3,
-"blk": 0.4,
-"tpm": 0.0
-},
-"log": [
-[
-"2026-12-02",
-19,
-12,
-1,
-0
-],
-[
-"2026-12-07",
-24,
-16,
-1,
-1
-],
-[
-"2026-12-10",
-32,
-14,
-1,
-1
-],
-[
-"2026-12-13",
-36,
-28,
-1,
-1
-],
-[
-"2026-12-16",
-24,
-7,
-1,
-1
-],
-[
-"2026-12-17",
-28,
-16,
-1,
-1
-],
-[
-"2026-12-20",
-29,
-16,
-1,
-1
-],
-[
-"2026-12-21",
-25,
-8,
-1,
-1
-],
-[
-"2026-12-23",
-27,
-13,
-1,
-1
-],
-[
-"2026-12-26",
-34,
-14,
-1,
-1
-]
-],
-"gp": 26,
-"why": [
-"Quenton Jackson (20 min a game) has missed 9 games.",
-"In 10 games without him this season: 29 min and 14.6 pts. With him: 24 and 10.3."
-],
-"caution": [],
-"back": "2027-03-02",
-"window": 4,
-"days": [
-"2026-12-27",
-"2026-12-29",
-"2026-12-31",
-"2027-01-02"
-],
-"jump": 6,
-"up": 2.2,
-"score": 1.78
-},
-{
 "id": "6478",
 "player": "Nikola Vucevic",
 "team": "ORL",
@@ -2590,6 +2331,135 @@
 "jump": 3,
 "up": 1.5,
 "score": 1.2
+},
+{
+"id": "4017837",
+"player": "Ivica Zubac",
+"team": "IND",
+"pos": "C",
+"owner": "Extra chromosome strength",
+"kind": "Next up",
+"new": false,
+"key": "Quenton Jackson",
+"holder": "Quenton Jackson",
+"since": "2026-12-26",
+"season": {
+"min": 26.3,
+"pts": 12.0,
+"reb": 10.3,
+"ast": 1.8,
+"st": 0.2,
+"blk": 0.5,
+"tpm": 0.0
+},
+"last3": {
+"min": 28.7,
+"pts": 11.7,
+"reb": 10.3,
+"ast": 1.0,
+"st": 0.3,
+"blk": 0.3,
+"tpm": 0.0
+},
+"expect": {
+"min": 28.4,
+"pts": 13.0,
+"reb": 11.1,
+"ast": 2.0,
+"st": 0.2,
+"blk": 0.5,
+"tpm": 0.0
+},
+"log": [
+[
+"2026-12-02",
+19,
+12,
+1,
+0
+],
+[
+"2026-12-07",
+24,
+16,
+1,
+1
+],
+[
+"2026-12-10",
+32,
+14,
+1,
+1
+],
+[
+"2026-12-13",
+36,
+28,
+1,
+1
+],
+[
+"2026-12-16",
+24,
+7,
+1,
+1
+],
+[
+"2026-12-17",
+28,
+16,
+1,
+1
+],
+[
+"2026-12-20",
+29,
+16,
+1,
+1
+],
+[
+"2026-12-21",
+25,
+8,
+1,
+1
+],
+[
+"2026-12-23",
+27,
+13,
+1,
+1
+],
+[
+"2026-12-26",
+34,
+14,
+1,
+1
+]
+],
+"gp": 26,
+"why": [
+"Quenton Jackson (20 min a game) has missed 9 games.",
+"In 10 games without him this season: 29 min and 14.6 pts. With him: 24 and 10.3.",
+"Pascal Siakam is out too."
+],
+"caution": [],
+"back": "2027-03-02",
+"window": 4,
+"days": [
+"2026-12-27",
+"2026-12-29",
+"2026-12-31",
+"2027-01-02"
+],
+"jump": 9,
+"up": 1.7,
+"score": 1.02
 },
 {
 "id": "4431736",
@@ -5598,6 +5468,137 @@
 "score": -3.63
 },
 {
+"id": "2530530",
+"player": "T.J. McConnell",
+"team": "IND",
+"pos": "PG",
+"owner": null,
+"kind": "Next up",
+"new": true,
+"key": "Aaron Nesmith",
+"holder": "Aaron Nesmith",
+"since": "2026-12-27",
+"season": {
+"min": 15.4,
+"pts": 7.7,
+"reb": 2.2,
+"ast": 4.6,
+"st": 1.2,
+"blk": 0.2,
+"tpm": 0.1
+},
+"last3": {
+"min": 18.0,
+"pts": 9.7,
+"reb": 3.0,
+"ast": 6.0,
+"st": 1.3,
+"blk": 0.3,
+"tpm": 0.0
+},
+"expect": {
+"min": 18.5,
+"pts": 9.2,
+"reb": 2.7,
+"ast": 5.5,
+"st": 1.5,
+"blk": 0.3,
+"tpm": 0.1
+},
+"log": [
+[
+"2026-11-28",
+12,
+8,
+0,
+0
+],
+[
+"2026-12-01",
+18,
+14,
+0,
+0
+],
+[
+"2026-12-07",
+17,
+5,
+0,
+0
+],
+[
+"2026-12-10",
+15,
+4,
+0,
+0
+],
+[
+"2026-12-13",
+18,
+8,
+0,
+0
+],
+[
+"2026-12-16",
+16,
+8,
+0,
+0
+],
+[
+"2026-12-17",
+16,
+6,
+0,
+0
+],
+[
+"2026-12-20",
+16,
+13,
+0,
+0
+],
+[
+"2026-12-23",
+21,
+6,
+0,
+0
+],
+[
+"2026-12-26",
+17,
+10,
+0,
+0
+]
+],
+"gp": 17,
+"why": [
+"Aaron Nesmith (31 min a game) was just ruled out.",
+"Too few games to compare with and without him, so this is a projection."
+],
+"caution": [
+"Short window: Aaron Nesmith could be back after 1 game.",
+"He is on the injury report himself (hamstring)."
+],
+"back": "2026-12-29",
+"window": 1,
+"days": [
+"2026-12-27",
+"2026-12-29",
+"2026-12-31",
+"2027-01-02"
+],
+"jump": 20,
+"up": 2.3,
+"score": -3.94
+},
+{
 "id": "4683678",
 "player": "Scoot Henderson",
 "team": "POR",
@@ -5725,91 +5726,6 @@
 "jump": 12,
 "up": 1.7,
 "score": -3.95
-},
-{
-"id": "4683935",
-"player": "Blake Wesley",
-"team": "IND",
-"pos": "PG/SG",
-"owner": null,
-"kind": "Bigger role",
-"new": false,
-"key": null,
-"holder": null,
-"since": "2026-12-26",
-"season": {
-"min": 14.2,
-"pts": 3.2,
-"reb": 2.2,
-"ast": 2.2,
-"st": 0.3,
-"blk": 0.3,
-"tpm": 0.5
-},
-"last3": {
-"min": 20.0,
-"pts": 3.3,
-"reb": 2.7,
-"ast": 4.0,
-"st": 0.7,
-"blk": 0.3,
-"tpm": 0.7
-},
-"expect": {
-"min": 18.3,
-"pts": 4.1,
-"reb": 2.7,
-"ast": 2.8,
-"st": 0.4,
-"blk": 0.4,
-"tpm": 0.7
-},
-"log": [
-[
-"2026-12-20",
-16,
-7,
-0,
-0
-],
-[
-"2026-12-21",
-19,
-3,
-0,
-0
-],
-[
-"2026-12-23",
-27,
-2,
-0,
-0
-],
-[
-"2026-12-26",
-14,
-5,
-0,
-0
-]
-],
-"gp": 6,
-"why": [
-"Minutes are up with no injury behind it: 20 over his last 3, 14 for the season."
-],
-"caution": [],
-"back": null,
-"window": null,
-"days": [
-"2026-12-27",
-"2026-12-29",
-"2026-12-31",
-"2027-01-02"
-],
-"jump": 21,
-"up": 2.3,
-"score": -4.08
 },
 {
 "id": "3136196",
@@ -6865,6 +6781,94 @@
 "score": -5.86
 },
 {
+"id": "4683935",
+"player": "Blake Wesley",
+"team": "IND",
+"pos": "PG/SG",
+"owner": null,
+"kind": "Next up",
+"new": true,
+"key": "Aaron Nesmith",
+"holder": "Aaron Nesmith",
+"since": "2026-12-26",
+"season": {
+"min": 14.2,
+"pts": 3.2,
+"reb": 2.2,
+"ast": 2.2,
+"st": 0.3,
+"blk": 0.3,
+"tpm": 0.5
+},
+"last3": {
+"min": 20.0,
+"pts": 3.3,
+"reb": 2.7,
+"ast": 4.0,
+"st": 0.7,
+"blk": 0.3,
+"tpm": 0.7
+},
+"expect": {
+"min": 18.7,
+"pts": 4.2,
+"reb": 2.8,
+"ast": 2.9,
+"st": 0.4,
+"blk": 0.4,
+"tpm": 0.7
+},
+"log": [
+[
+"2026-12-20",
+16,
+7,
+0,
+0
+],
+[
+"2026-12-21",
+19,
+3,
+0,
+0
+],
+[
+"2026-12-23",
+27,
+2,
+0,
+0
+],
+[
+"2026-12-26",
+14,
+5,
+0,
+0
+]
+],
+"gp": 6,
+"why": [
+"Aaron Nesmith (31 min a game) was just ruled out.",
+"Too few games to compare with and without him, so this is a projection."
+],
+"caution": [
+"Short window: Aaron Nesmith could be back after 1 game."
+],
+"back": "2026-12-29",
+"window": 1,
+"days": [
+"2026-12-27",
+"2026-12-29",
+"2026-12-31",
+"2027-01-02"
+],
+"jump": 35,
+"up": 2.4,
+"score": -5.87
+},
+{
 "id": "4432185",
 "player": "Micah Peavy",
 "team": "OKC",
@@ -7218,6 +7222,68 @@
 "owner": "FA",
 "was": 16,
 "now": 22
+}
+]
+},
+{
+"player": "Pascal Siakam",
+"team": "IND",
+"pos": "PF/C",
+"owner": "Luka & Bums Co.",
+"min": 31,
+"missed": 0,
+"first": "2026-12-27",
+"injury": "Personal",
+"back": "2026-12-29",
+"fill": [
+{
+"player": "Blake Wesley",
+"owner": null,
+"was": 14,
+"now": 19
+},
+{
+"player": "Ivica Zubac",
+"owner": "Extra chromosome strength",
+"was": 26,
+"now": 28
+},
+{
+"player": "Kelly Oubre Jr.",
+"owner": "Panathinaikos B.C.",
+"was": 26,
+"now": 28
+}
+]
+},
+{
+"player": "Aaron Nesmith",
+"team": "IND",
+"pos": "SG/SF",
+"owner": "Panathinaikos B.C.",
+"min": 31,
+"missed": 0,
+"first": "2026-12-27",
+"injury": "Ankle",
+"back": "2026-12-29",
+"fill": [
+{
+"player": "Blake Wesley",
+"owner": null,
+"was": 14,
+"now": 19
+},
+{
+"player": "T.J. McConnell",
+"owner": null,
+"was": 15,
+"now": 18
+},
+{
+"player": "Kelly Oubre Jr.",
+"owner": "Panathinaikos B.C.",
+"was": 26,
+"now": 28
 }
 ]
 },
@@ -7959,14 +8025,7 @@
 "first": "2026-12-17",
 "injury": "Hamstring",
 "back": "2027-01-09",
-"fill": [
-{
-"player": "Aaron Nesmith",
-"owner": "Panathinaikos B.C.",
-"was": 29,
-"now": 31
-}
-]
+"fill": []
 },
 {
 "player": "Darryn Peterson",
@@ -8260,16 +8319,16 @@
 "now": 28
 },
 {
-"player": "Aaron Nesmith",
-"owner": "Panathinaikos B.C.",
-"was": 29,
-"now": 31
-},
-{
 "player": "Ivica Zubac",
 "owner": "Extra chromosome strength",
 "was": 26,
-"now": 29
+"now": 28
+},
+{
+"player": "T.J. McConnell",
+"owner": null,
+"was": 15,
+"now": 18
 }
 ]
 },
