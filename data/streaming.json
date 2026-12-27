@@ -1,22 +1,11 @@
 [
 {
-"date": "2026-12-26",
-"week": "this",
-"nba_games": 8,
-"your_starters": 10,
-"open_slots": 0,
-"best_streamers": "",
-"verdict": "Full",
-"best_drop": "",
-"drop_note": ""
-},
-{
 "date": "2026-12-27",
 "week": "this",
 "nba_games": 12,
 "your_starters": 9,
 "open_slots": 1,
-"best_streamers": "Grayson Allen (CHA), Tari Eason (HOU), Jonathan Kuminga (MIN)",
+"best_streamers": "Grayson Allen (CHA), Tari Eason (HOU), De'Andre Hunter (SAC)",
 "verdict": "Small gap",
 "best_drop": "Neemias Queta",
 "drop_note": "",
@@ -28,11 +17,11 @@
 "nba_games": 4,
 "your_starters": 3,
 "open_slots": 7,
-"best_streamers": "Jonathan Kuminga (MIN), Rui Hachimura (DEN, waiver), Jakob Poeltl (TOR)",
+"best_streamers": "Rui Hachimura (DEN, waiver), Jonathan Kuminga (MIN), Sam Merrill (CLE)",
 "verdict": "Stream",
 "best_drop": "Jaren Jackson Jr.",
 "drop_note": "or Bones Hyland to keep your tagged players",
-"add": "Jonathan Kuminga"
+"add": "Rui Hachimura"
 },
 {
 "date": "2026-12-29",
@@ -54,7 +43,7 @@
 "best_streamers": "Isaiah Joe (DET, waiver), Tari Eason (HOU), Jakob Poeltl (TOR)",
 "verdict": "Small gap",
 "best_drop": "Jaren Jackson Jr.",
-"drop_note": "or Dillon Brooks to keep your tagged players",
+"drop_note": "or Bones Hyland to keep your tagged players",
 "add": "Isaiah Joe"
 },
 {
@@ -63,7 +52,7 @@
 "nba_games": 9,
 "your_starters": 7,
 "open_slots": 3,
-"best_streamers": "Grayson Allen (CHA), Jonathan Kuminga (MIN), Brook Lopez (LAC, waiver)",
+"best_streamers": "Grayson Allen (CHA), Brook Lopez (LAC, waiver), De'Andre Hunter (SAC)",
 "verdict": "Stream",
 "best_drop": "Jaren Jackson Jr.",
 "drop_note": "or Dillon Brooks to keep your tagged players",
@@ -78,7 +67,7 @@
 "best_streamers": "Isaiah Joe (DET, waiver), Tari Eason (HOU), Brook Lopez (LAC, waiver)",
 "verdict": "Stream",
 "best_drop": "Jaren Jackson Jr.",
-"drop_note": "or Dillon Brooks to keep your tagged players",
+"drop_note": "or Bones Hyland to keep your tagged players",
 "add": "Isaiah Joe"
 },
 {
@@ -98,10 +87,10 @@
 "nba_games": 8,
 "your_starters": 7,
 "open_slots": 3,
-"best_streamers": "Isaiah Joe (DET, waiver), Grayson Allen (CHA), Tari Eason (HOU)",
+"best_streamers": "Grayson Allen (CHA), Isaiah Joe (DET, waiver), Tari Eason (HOU)",
 "verdict": "Stream",
 "best_drop": "Jaren Jackson Jr.",
-"drop_note": "or Dillon Brooks to keep your tagged players",
-"add": "Isaiah Joe"
+"drop_note": "or Bones Hyland to keep your tagged players",
+"add": "Grayson Allen"
 }
 ]
