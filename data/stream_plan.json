@@ -11,10 +11,6 @@
 "label": "Wed Dec 30"
 },
 {
-"player": "Collin Gillespie",
-"label": "Sat Dec 26"
-},
-{
 "player": "Joel Embiid",
 "label": "Tue Dec 29"
 }
@@ -28,10 +24,10 @@
 "safe": {
 "spots": [
 "Derrick Jones Jr.",
-"Neemias Queta"
+"Collin Gillespie"
 ],
-"base_exp": 9.57,
-"plan_exp": 9.57,
+"base_exp": 9.58,
+"plan_exp": 9.58,
 "base_games": 19.8,
 "plan_games": 19.8,
 "adds": 0,
@@ -53,8 +49,8 @@
 },
 {
 "cat": "FGM",
-"now": 41,
-"plan": 41
+"now": 42,
+"plan": 42
 },
 {
 "cat": "FG%",
@@ -103,13 +99,13 @@
 },
 {
 "cat": "BLK",
-"now": 37,
-"plan": 37
+"now": 35,
+"plan": 35
 },
 {
 "cat": "TO",
-"now": 62,
-"plan": 62
+"now": 64,
+"plan": 64
 },
 {
 "cat": "DD",
@@ -194,11 +190,11 @@
 "bold": {
 "spots": [
 "Derrick Jones Jr.",
-"Neemias Queta",
-"Bones Hyland"
+"Collin Gillespie",
+"Neemias Queta"
 ],
-"base_exp": 9.57,
-"plan_exp": 9.57,
+"base_exp": 9.58,
+"plan_exp": 9.58,
 "base_games": 19.8,
 "plan_games": 19.8,
 "adds": 0,
@@ -220,8 +216,8 @@
 },
 {
 "cat": "FGM",
-"now": 41,
-"plan": 41
+"now": 42,
+"plan": 42
 },
 {
 "cat": "FG%",
@@ -270,13 +266,13 @@
 },
 {
 "cat": "BLK",
-"now": 37,
-"plan": 37
+"now": 35,
+"plan": 35
 },
 {
 "cat": "TO",
-"now": 62,
-"plan": 62
+"now": 64,
+"plan": 64
 },
 {
 "cat": "DD",

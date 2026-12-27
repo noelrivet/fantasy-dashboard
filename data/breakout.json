@@ -130,136 +130,7 @@
 ],
 "jump": 1,
 "up": 4.6,
-"score": 11.81
-},
-{
-"id": "3975",
-"player": "Stephen Curry",
-"team": "GSW",
-"pos": "PG",
-"owner": "Retirement Home",
-"kind": "Heating up",
-"new": false,
-"key": null,
-"holder": null,
-"since": "2026-12-26",
-"season": {
-"min": 28.4,
-"pts": 28.7,
-"reb": 3.9,
-"ast": 3.9,
-"st": 0.8,
-"blk": 0.3,
-"tpm": 4.8
-},
-"last3": {
-"min": 30.7,
-"pts": 28.7,
-"reb": 5.0,
-"ast": 3.7,
-"st": 1.0,
-"blk": 0.7,
-"tpm": 5.0
-},
-"expect": {
-"min": 29.5,
-"pts": 29.9,
-"reb": 4.1,
-"ast": 3.9,
-"st": 0.7,
-"blk": 0.3,
-"tpm": 5.0
-},
-"log": [
-[
-"2026-11-09",
-21,
-25,
-1,
-0
-],
-[
-"2026-11-11",
-6,
-3,
-1,
-0
-],
-[
-"2026-12-07",
-31,
-47,
-1,
-0
-],
-[
-"2026-12-10",
-27,
-23,
-1,
-0
-],
-[
-"2026-12-12",
-30,
-24,
-1,
-0
-],
-[
-"2026-12-14",
-33,
-40,
-1,
-0
-],
-[
-"2026-12-18",
-34,
-19,
-1,
-0
-],
-[
-"2026-12-20",
-31,
-31,
-1,
-0
-],
-[
-"2026-12-23",
-31,
-32,
-1,
-0
-],
-[
-"2026-12-25",
-30,
-23,
-1,
-0
-]
-],
-"gp": 18,
-"why": [
-"Producing more over his last 5: +1.3 rebounds a game."
-],
-"caution": [
-"De'Anthony Melton may return and take minutes back."
-],
-"back": null,
-"window": null,
-"days": [
-"2026-12-27",
-"2026-12-28",
-"2026-12-30",
-"2027-01-02"
-],
-"jump": 1,
-"up": 1.6,
-"score": 8.89
+"score": 11.8
 },
 {
 "id": "1966",
@@ -386,7 +257,7 @@
 ],
 "jump": 1,
 "up": 3.2,
-"score": 7.37
+"score": 7.36
 },
 {
 "id": "4433083",
@@ -647,7 +518,7 @@
 ],
 "jump": 3,
 "up": 2.5,
-"score": 5.33
+"score": 5.32
 },
 {
 "id": "5093267",
@@ -778,7 +649,7 @@
 ],
 "jump": 27,
 "up": 4.4,
-"score": 5.08
+"score": 5.07
 },
 {
 "id": "4066320",
@@ -907,7 +778,7 @@
 ],
 "jump": 3,
 "up": 1.7,
-"score": 4.64
+"score": 4.63
 },
 {
 "id": "5174983",
@@ -1172,7 +1043,7 @@
 ],
 "jump": 27,
 "up": 3.5,
-"score": 3.39
+"score": 3.38
 },
 {
 "id": "4431736",
@@ -1433,7 +1304,7 @@
 ],
 "jump": 8,
 "up": 3.5,
-"score": 2.77
+"score": 2.76
 },
 {
 "id": "4395651",
@@ -1566,7 +1437,7 @@
 ],
 "jump": 4,
 "up": 3.0,
-"score": 2.58
+"score": 2.57
 },
 {
 "id": "4397020",
@@ -1827,7 +1698,7 @@
 ],
 "jump": 13,
 "up": 3.3,
-"score": 2.23
+"score": 2.22
 },
 {
 "id": "4591725",
@@ -2612,7 +2483,7 @@
 ],
 "jump": 26,
 "up": 4.1,
-"score": 1.18
+"score": 1.17
 },
 {
 "id": "4017837",
@@ -2741,7 +2612,7 @@
 ],
 "jump": 5,
 "up": 1.6,
-"score": 0.9
+"score": 0.89
 },
 {
 "id": "4683778",
@@ -2877,6 +2748,136 @@
 "score": 0.57
 },
 {
+"id": "4280245",
+"player": "Jamaree Bouyea",
+"team": "PHX",
+"pos": "PG/SG",
+"owner": null,
+"kind": "Taking over",
+"new": false,
+"key": "Collin Gillespie",
+"holder": "Collin Gillespie",
+"since": "2026-12-26",
+"season": {
+"min": 9.6,
+"pts": 3.8,
+"reb": 0.9,
+"ast": 1.7,
+"st": 0.4,
+"blk": 0.2,
+"tpm": 0.2
+},
+"last3": {
+"min": 20.7,
+"pts": 7.3,
+"reb": 1.7,
+"ast": 2.0,
+"st": 1.0,
+"blk": 0.0,
+"tpm": 0.7
+},
+"expect": {
+"min": 18.2,
+"pts": 7.0,
+"reb": 1.8,
+"ast": 3.0,
+"st": 0.7,
+"blk": 0.3,
+"tpm": 0.5
+},
+"log": [
+[
+"2026-12-02",
+3,
+0,
+0,
+0
+],
+[
+"2026-12-06",
+12,
+0,
+0,
+0
+],
+[
+"2026-12-10",
+1,
+0,
+0,
+0
+],
+[
+"2026-12-12",
+3,
+7,
+0,
+0
+],
+[
+"2026-12-14",
+3,
+0,
+0,
+0
+],
+[
+"2026-12-16",
+23,
+6,
+0,
+1
+],
+[
+"2026-12-18",
+21,
+10,
+0,
+1
+],
+[
+"2026-12-20",
+16,
+5,
+0,
+1
+],
+[
+"2026-12-21",
+15,
+6,
+0,
+1
+],
+[
+"2026-12-23",
+31,
+11,
+0,
+1
+]
+],
+"gp": 17,
+"why": [
+"Collin Gillespie (28 min a game) has missed 5 games.",
+"In 5 games without him this season: 21 min and 7.6 pts. With him: 5 and 2.2.",
+"Dillon Brooks is out too."
+],
+"caution": [],
+"back": null,
+"window": null,
+"days": [
+"2026-12-26",
+"2026-12-28",
+"2026-12-30",
+"2026-12-31",
+"2027-01-02"
+],
+"jump": 50,
+"up": 5.6,
+"score": 0.47
+},
+{
 "id": "4066757",
 "player": "Sam Merrill",
 "team": "CLE",
@@ -3006,7 +3007,7 @@
 ],
 "jump": 14,
 "up": 2.0,
-"score": -0.06
+"score": -0.07
 },
 {
 "id": "4278049",
@@ -3270,7 +3271,7 @@
 ],
 "jump": 38,
 "up": 2.6,
-"score": -0.12
+"score": -0.13
 },
 {
 "id": "5149077",
@@ -3797,7 +3798,7 @@
 ],
 "jump": 44,
 "up": 3.5,
-"score": -0.72
+"score": -0.73
 },
 {
 "id": "3147657",
@@ -4702,7 +4703,7 @@
 ],
 "jump": 33,
 "up": 3.7,
-"score": -2.0
+"score": -2.01
 },
 {
 "id": "5105839",
@@ -4833,7 +4834,7 @@
 ],
 "jump": 12,
 "up": 1.5,
-"score": -2.03
+"score": -2.04
 },
 {
 "id": "5106262",
@@ -5351,7 +5352,7 @@
 ],
 "jump": 14,
 "up": 2.0,
-"score": -2.31
+"score": -2.32
 },
 {
 "id": "5241364",
@@ -5484,7 +5485,7 @@
 ],
 "jump": 37,
 "up": 2.5,
-"score": -2.63
+"score": -2.64
 },
 {
 "id": "3138160",
@@ -5745,8 +5746,8 @@
 "2027-01-03"
 ],
 "jump": 26,
-"up": 3.0,
-"score": -3.13
+"up": 3.1,
+"score": -3.14
 },
 {
 "id": "4683935",
@@ -6086,6 +6087,269 @@
 "jump": 24,
 "up": 2.8,
 "score": -4.05
+},
+{
+"id": "4888725",
+"player": "Ryan Dunn",
+"team": "PHX",
+"pos": "PF/SF",
+"owner": null,
+"kind": "Taking over",
+"new": false,
+"key": "Dillon Brooks",
+"holder": "Collin Gillespie",
+"since": "2026-12-26",
+"season": {
+"min": 16.4,
+"pts": 4.1,
+"reb": 3.9,
+"ast": 1.1,
+"st": 0.6,
+"blk": 0.4,
+"tpm": 0.6
+},
+"last3": {
+"min": 19.7,
+"pts": 4.0,
+"reb": 4.0,
+"ast": 0.7,
+"st": 1.7,
+"blk": 0.0,
+"tpm": 0.0
+},
+"expect": {
+"min": 19.4,
+"pts": 4.7,
+"reb": 4.5,
+"ast": 1.2,
+"st": 0.8,
+"blk": 0.4,
+"tpm": 0.6
+},
+"log": [
+[
+"2026-12-02",
+12,
+10,
+0,
+0
+],
+[
+"2026-12-06",
+19,
+2,
+0,
+0
+],
+[
+"2026-12-10",
+20,
+5,
+0,
+0
+],
+[
+"2026-12-12",
+19,
+0,
+0,
+0
+],
+[
+"2026-12-14",
+24,
+4,
+0,
+0
+],
+[
+"2026-12-16",
+16,
+2,
+0,
+0
+],
+[
+"2026-12-18",
+24,
+5,
+0,
+0
+],
+[
+"2026-12-20",
+20,
+2,
+1,
+1
+],
+[
+"2026-12-21",
+18,
+4,
+1,
+1
+],
+[
+"2026-12-23",
+21,
+6,
+1,
+1
+]
+],
+"gp": 30,
+"why": [
+"Dillon Brooks (29 min a game) has missed 3 games.",
+"In 3 games without him this season: 20 min and 4.0 pts. With him: 16 and 4.1.",
+"Collin Gillespie is out too.",
+"Started 3 of the last 3 after mostly coming off the bench."
+],
+"caution": [
+"Dillon Brooks could be back soon, which would take some minutes away."
+],
+"back": null,
+"window": null,
+"days": [
+"2026-12-26",
+"2026-12-28",
+"2026-12-30",
+"2026-12-31",
+"2027-01-02"
+],
+"jump": 22,
+"up": 1.3,
+"score": -4.45
+},
+{
+"id": "4997536",
+"player": "Gui Santos",
+"team": "GSW",
+"pos": "SF/PF/SG",
+"owner": "FA",
+"kind": "Taking over",
+"new": false,
+"key": "De'Anthony Melton",
+"holder": "De'Anthony Melton",
+"since": "2026-12-26",
+"season": {
+"min": 21.1,
+"pts": 8.7,
+"reb": 3.7,
+"ast": 2.1,
+"st": 0.6,
+"blk": 0.3,
+"tpm": 0.9
+},
+"last3": {
+"min": 26.7,
+"pts": 12.3,
+"reb": 3.3,
+"ast": 2.7,
+"st": 0.7,
+"blk": 0.7,
+"tpm": 1.7
+},
+"expect": {
+"min": 24.4,
+"pts": 9.9,
+"reb": 4.0,
+"ast": 2.5,
+"st": 0.6,
+"blk": 0.4,
+"tpm": 1.0
+},
+"log": [
+[
+"2026-12-07",
+22,
+13,
+1,
+0
+],
+[
+"2026-12-10",
+24,
+16,
+1,
+1
+],
+[
+"2026-12-12",
+25,
+6,
+1,
+0
+],
+[
+"2026-12-14",
+22,
+6,
+1,
+0
+],
+[
+"2026-12-16",
+25,
+16,
+1,
+1
+],
+[
+"2026-12-18",
+27,
+12,
+1,
+1
+],
+[
+"2026-12-20",
+24,
+2,
+1,
+1
+],
+[
+"2026-12-22",
+27,
+18,
+1,
+1
+],
+[
+"2026-12-23",
+23,
+2,
+1,
+1
+],
+[
+"2026-12-25",
+30,
+17,
+1,
+1
+]
+],
+"gp": 28,
+"why": [
+"De'Anthony Melton (25 min a game) has missed 6 games.",
+"In 7 games without him this season: 26 min and 11.9 pts. With him: 20 and 7.6."
+],
+"caution": [
+"Short window: De'Anthony Melton could be back after 1 game."
+],
+"back": "2026-12-28",
+"window": 1,
+"days": [
+"2026-12-27",
+"2026-12-28",
+"2026-12-30",
+"2027-01-02"
+],
+"jump": 11,
+"up": 1.7,
+"score": -4.62
 },
 {
 "id": "5149115",
@@ -6481,139 +6745,6 @@
 "jump": 27,
 "up": 1.7,
 "score": -5.71
-},
-{
-"id": "4888725",
-"player": "Ryan Dunn",
-"team": "PHX",
-"pos": "PF/SF",
-"owner": null,
-"kind": "Taking over",
-"new": false,
-"key": "Dillon Brooks",
-"holder": "Dillon Brooks",
-"since": "2026-12-26",
-"season": {
-"min": 16.4,
-"pts": 4.1,
-"reb": 3.9,
-"ast": 1.1,
-"st": 0.6,
-"blk": 0.4,
-"tpm": 0.6
-},
-"last3": {
-"min": 19.7,
-"pts": 4.0,
-"reb": 4.0,
-"ast": 0.7,
-"st": 1.7,
-"blk": 0.0,
-"tpm": 0.0
-},
-"expect": {
-"min": 18.7,
-"pts": 4.6,
-"reb": 4.4,
-"ast": 1.2,
-"st": 0.7,
-"blk": 0.4,
-"tpm": 0.6
-},
-"log": [
-[
-"2026-12-02",
-12,
-10,
-0,
-0
-],
-[
-"2026-12-06",
-19,
-2,
-0,
-0
-],
-[
-"2026-12-10",
-20,
-5,
-0,
-0
-],
-[
-"2026-12-12",
-19,
-0,
-0,
-0
-],
-[
-"2026-12-14",
-24,
-4,
-0,
-0
-],
-[
-"2026-12-16",
-16,
-2,
-0,
-0
-],
-[
-"2026-12-18",
-24,
-5,
-0,
-0
-],
-[
-"2026-12-20",
-20,
-2,
-1,
-1
-],
-[
-"2026-12-21",
-18,
-4,
-1,
-1
-],
-[
-"2026-12-23",
-21,
-6,
-1,
-1
-]
-],
-"gp": 30,
-"why": [
-"Dillon Brooks (29 min a game) has missed 3 games.",
-"In 3 games without him this season: 20 min and 4.0 pts. With him: 16 and 4.1.",
-"Started 3 of the last 3 after mostly coming off the bench."
-],
-"caution": [
-"Short window: Dillon Brooks could be back after 2 games.",
-"Collin Gillespie may return and take minutes back."
-],
-"back": "2026-12-30",
-"window": 2,
-"days": [
-"2026-12-26",
-"2026-12-28",
-"2026-12-30",
-"2026-12-31",
-"2027-01-02"
-],
-"jump": 20,
-"up": 1.1,
-"score": -5.77
 },
 {
 "id": "5164559",
@@ -7340,7 +7471,14 @@
 "first": "2026-12-25",
 "injury": "Personal",
 "back": "2027-01-02",
-"fill": []
+"fill": [
+{
+"player": "Marvin Bagley III",
+"owner": null,
+"was": 13,
+"now": 14
+}
+]
 },
 {
 "player": "Jamison Battle",
@@ -7519,19 +7657,19 @@
 "player": "Rasheer Fleming",
 "owner": null,
 "was": 8,
-"now": 11
+"now": 14
 },
 {
 "player": "Jamaree Bouyea",
 "owner": null,
 "was": 10,
-"now": 14
+"now": 18
 },
 {
 "player": "Miles Bridges",
 "owner": "Extra chromosome strength",
 "was": 30,
-"now": 31
+"now": 32
 }
 ]
 },
@@ -7606,7 +7744,7 @@
 "missed": 3,
 "first": "2026-12-19",
 "injury": "Calf",
-"back": "2026-12-29",
+"back": "2027-01-04",
 "fill": [
 {
 "player": "Zach Collins",
@@ -7650,6 +7788,25 @@
 "owner": "Luka & Bums Co.",
 "was": 26,
 "now": 29
+}
+]
+},
+{
+"player": "Trevon Brazile",
+"team": "DEN",
+"pos": "C/PF",
+"owner": "FA",
+"min": 18,
+"missed": 4,
+"first": "2026-12-19",
+"injury": "Thumb",
+"back": "2026-12-28",
+"fill": [
+{
+"player": "Marvin Bagley III",
+"owner": null,
+"was": 13,
+"now": 14
 }
 ]
 },
@@ -7898,6 +8055,62 @@
 "owner": "W (Dec 27)",
 "was": 25,
 "now": 28
+}
+]
+},
+{
+"player": "Collin Gillespie",
+"team": "PHX",
+"pos": "PG/SG",
+"owner": "The Truth.",
+"min": 28,
+"missed": 5,
+"first": "2026-12-16",
+"injury": "Not playing",
+"back": null,
+"fill": [
+{
+"player": "Jamaree Bouyea",
+"owner": null,
+"was": 10,
+"now": 18
+},
+{
+"player": "Rasheer Fleming",
+"owner": null,
+"was": 8,
+"now": 14
+},
+{
+"player": "Jordan Goodwin",
+"owner": "FA",
+"was": 21,
+"now": 23
+}
+]
+},
+{
+"player": "De'Anthony Melton",
+"team": "GSW",
+"pos": "SG/PG",
+"owner": "FA",
+"min": 25,
+"missed": 6,
+"first": "2026-12-16",
+"injury": "Knee",
+"back": "2026-12-28",
+"fill": [
+{
+"player": "Gui Santos",
+"owner": "FA",
+"was": 21,
+"now": 24
+},
+{
+"player": "Stephen Curry",
+"owner": "Retirement Home",
+"was": 28,
+"now": 30
 }
 ]
 },

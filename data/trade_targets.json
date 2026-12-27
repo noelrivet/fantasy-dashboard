@@ -54,7 +54,7 @@
 "multi_year": null,
 "games_missed": 7,
 "fit_season": -0.8,
-"fit_l14": 6.6,
+"fit_l14": 6.5,
 "trend": 7.0,
 "pts_season": 19.2,
 "pts_l14": 25.0,
@@ -118,8 +118,8 @@
 "my_gain": 0.5,
 "their_gain": 0.7,
 "note": "Worth about +0.5 category wins to you over the rest of the season and +0.7 to them. Shooting 48% lately vs 58% for the season, which tends to recover.",
-"next_game": "Tonight @ BKN",
-"games_left_week": 1,
+"next_game": "Mon Dec 28 @ TOR",
+"games_left_week": 0,
 "games_next_week": 4
 }
 ]

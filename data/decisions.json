@@ -1,71 +1,40 @@
 {
 "crunch": [
 {
-"player": "Collin Gillespie",
+"player": "Trey Murphy III",
 "date": "2026-12-26",
 "label": "Now",
 "healthy": 17,
 "size": 15,
 "drop": "Derrick Jones Jr.",
 "cost": 0.0,
-"alt": "Neemias Queta",
-"alt_cost": 0.0
-},
-{
-"player": "Trey Murphy III",
-"date": "2026-12-26",
-"label": "Now",
-"healthy": 18,
-"size": 15,
-"drop": "Neemias Queta",
-"cost": 0.0,
-"alt": "Bones Hyland",
+"alt": "Collin Gillespie",
 "alt_cost": 0.0
 },
 {
 "player": "Joel Embiid",
 "date": "2026-12-29",
 "label": "Tue Dec 29",
-"healthy": 19,
+"healthy": 18,
 "size": 15,
-"drop": "Bones Hyland",
+"drop": "Collin Gillespie",
 "cost": 0.0,
-"alt": "Jared McCain",
-"alt_cost": 1.19
+"alt": "Neemias Queta",
+"alt_cost": 0.0
 },
 {
 "player": "Dillon Brooks",
 "date": "2026-12-30",
 "label": "Wed Dec 30",
-"healthy": 20,
+"healthy": 19,
 "size": 15,
-"drop": "Jared McCain",
-"cost": 1.19,
-"alt": "Jakob Poeltl",
+"drop": "Neemias Queta",
+"cost": 0.0,
+"alt": "Sam Merrill",
 "alt_cost": 0.0
 }
 ],
 "nights": [
-{
-"date": "2026-12-26",
-"label": "Sat Dec 26",
-"start": [
-"Cooper Flagg",
-"Desmond Bane",
-"Ausar Thompson",
-"Immanuel Quickley",
-"Trey Murphy III",
-"Norman Powell",
-"Naz Reid",
-"AJ Dybantsa",
-"Matas Buzelis",
-"Jaren Jackson Jr."
-],
-"sit": [
-"Collin Gillespie"
-],
-"open": 0
-},
 {
 "date": "2026-12-27",
 "label": "Sun Dec 27",
@@ -90,29 +59,47 @@
 "start": [
 "Immanuel Quickley",
 "Bones Hyland",
-"Collin Gillespie"
+"Neemias Queta"
 ],
 "sit": [],
 "open": 7
+},
+{
+"date": "2026-12-29",
+"label": "Tue Dec 29",
+"start": [
+"Cooper Flagg",
+"Joel Embiid",
+"Desmond Bane",
+"Bam Adebayo",
+"Domantas Sabonis",
+"Trey Murphy III",
+"Norman Powell",
+"Naz Reid",
+"Jared McCain",
+"Matas Buzelis"
+],
+"sit": [],
+"open": 0
 }
 ],
 "stash": [],
-"il_open": 0,
+"il_open": 1,
 "moves": [
 {
 "plan": "Plan A: only drops untagged players",
 "step": 1,
-"add": "Jakob Poeltl",
-"drop": "Collin Gillespie",
-"add_status": "Free agent, plays from Sat Dec 26",
-"exp_gain": 0.11,
-"next_gain": 0.02,
+"add": "Sam Merrill",
+"drop": "Bones Hyland",
+"add_status": "Free agent, plays from Sun Dec 27",
+"exp_gain": 0.08,
+"next_gain": 0.05,
 "later_gain": 0.0,
 "total_gain": 0.13,
-"games_gain": 0.0,
-"helps": "FG% +3%",
-"team": "TOR",
-"pos": "C"
+"games_gain": 0.2,
+"helps": "MIN +5%",
+"team": "CLE",
+"pos": "SG/SF"
 }
 ],
 "adds_left": 7,
@@ -171,15 +158,15 @@
 },
 {
 "cat": "FG%",
-"p": 34
+"p": 35
 },
 {
 "cat": "FTM",
-"p": 79
+"p": 78
 },
 {
 "cat": "FT%",
-"p": 66
+"p": 65
 },
 {
 "cat": "3PM",
@@ -207,7 +194,7 @@
 },
 {
 "cat": "BLK",
-"p": 32
+"p": 33
 },
 {
 "cat": "TO",
