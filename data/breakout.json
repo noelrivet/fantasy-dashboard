@@ -259,6 +259,138 @@
 "score": 7.41
 },
 {
+"id": "4278073",
+"player": "Shai Gilgeous-Alexander",
+"team": "OKC",
+"pos": "PG",
+"owner": "Extra chromosome strength",
+"kind": "Next up",
+"new": false,
+"key": "Ajay Mitchell",
+"holder": "Ajay Mitchell",
+"since": "2026-12-27",
+"season": {
+"min": 34.6,
+"pts": 30.7,
+"reb": 4.1,
+"ast": 5.2,
+"st": 1.0,
+"blk": 1.0,
+"tpm": 2.2
+},
+"last3": {
+"min": 36.3,
+"pts": 29.7,
+"reb": 3.3,
+"ast": 5.0,
+"st": 2.0,
+"blk": 2.3,
+"tpm": 2.0
+},
+"expect": {
+"min": 35.8,
+"pts": 31.5,
+"reb": 4.3,
+"ast": 5.4,
+"st": 1.2,
+"blk": 1.2,
+"tpm": 2.2
+},
+"log": [
+[
+"2026-12-02",
+36,
+33,
+1,
+0
+],
+[
+"2026-12-06",
+38,
+23,
+1,
+0
+],
+[
+"2026-12-10",
+33,
+25,
+1,
+0
+],
+[
+"2026-12-13",
+36,
+32,
+1,
+0
+],
+[
+"2026-12-16",
+30,
+27,
+1,
+0
+],
+[
+"2026-12-18",
+35,
+20,
+1,
+0
+],
+[
+"2026-12-20",
+38,
+34,
+1,
+1
+],
+[
+"2026-12-22",
+36,
+31,
+1,
+1
+],
+[
+"2026-12-23",
+35,
+20,
+1,
+1
+],
+[
+"2026-12-25",
+38,
+38,
+1,
+1
+]
+],
+"gp": 30,
+"why": [
+"Ajay Mitchell (31 min a game) has missed 4 games.",
+"In 6 games without him this season: 37 min and 32.3 pts. With him: 34 and 30.3.",
+"Next in line at PG on ESPN's depth chart."
+],
+"caution": [
+"He is on the injury report himself (ankle)."
+],
+"back": "2027-10-01",
+"window": 5,
+"days": [
+"2026-12-27",
+"2026-12-29",
+"2026-12-31",
+"2027-01-02",
+"2027-01-03"
+],
+"jump": 1,
+"up": 1.9,
+"score": 7.28
+},
+{
 "id": "4066320",
 "player": "Desmond Bane",
 "team": "ORL",
@@ -384,7 +516,7 @@
 ],
 "jump": 4,
 "up": 2.3,
-"score": 5.61
+"score": 5.6
 },
 {
 "id": "3992",
@@ -516,139 +648,7 @@
 ],
 "jump": 3,
 "up": 2.5,
-"score": 5.25
-},
-{
-"id": "5174983",
-"player": "Aday Mara",
-"team": "OKC",
-"pos": "C/PF",
-"owner": "Panathinaikos B.C.",
-"kind": "Next up",
-"new": true,
-"key": "Isaiah Hartenstein",
-"holder": "Isaiah Hartenstein",
-"since": "2026-12-26",
-"season": {
-"min": 24.3,
-"pts": 11.8,
-"reb": 7.8,
-"ast": 2.2,
-"st": 0.4,
-"blk": 1.7,
-"tpm": 0.0
-},
-"last3": {
-"min": 28.7,
-"pts": 18.0,
-"reb": 8.0,
-"ast": 4.3,
-"st": 1.0,
-"blk": 2.0,
-"tpm": 0.0
-},
-"expect": {
-"min": 30.7,
-"pts": 15.0,
-"reb": 9.7,
-"ast": 2.8,
-"st": 0.6,
-"blk": 2.2,
-"tpm": 0.0
-},
-"log": [
-[
-"2026-12-02",
-21,
-12,
-0,
-0
-],
-[
-"2026-12-06",
-26,
-14,
-0,
-0
-],
-[
-"2026-12-10",
-25,
-10,
-0,
-0
-],
-[
-"2026-12-13",
-33,
-17,
-1,
-1
-],
-[
-"2026-12-16",
-31,
-21,
-1,
-1
-],
-[
-"2026-12-18",
-26,
-6,
-0,
-0
-],
-[
-"2026-12-20",
-25,
-12,
-0,
-0
-],
-[
-"2026-12-22",
-30,
-16,
-0,
-0
-],
-[
-"2026-12-23",
-31,
-25,
-0,
-0
-],
-[
-"2026-12-25",
-25,
-13,
-0,
-0
-]
-],
-"gp": 26,
-"why": [
-"Isaiah Hartenstein (31 min a game) was just ruled out.",
-"In 2 games without him this season: 32 min and 19.0 pts. With him: 24 and 11.2.",
-"Next in line at C on ESPN's depth chart."
-],
-"caution": [
-"Short window: Isaiah Hartenstein could be back after 1 game."
-],
-"back": "2026-12-29",
-"window": 1,
-"days": [
-"2026-12-27",
-"2026-12-29",
-"2026-12-31",
-"2027-01-02",
-"2027-01-03"
-],
-"jump": 29,
-"up": 5.1,
-"score": 3.95
+"score": 5.24
 },
 {
 "id": "4066336",
@@ -776,7 +776,7 @@
 ],
 "jump": 6,
 "up": 2.5,
-"score": 3.86
+"score": 3.85
 },
 {
 "id": "5105623",
@@ -907,7 +907,7 @@
 ],
 "jump": 29,
 "up": 3.9,
-"score": 3.82
+"score": 3.81
 },
 {
 "id": "4431680",
@@ -1034,7 +1034,139 @@
 ],
 "jump": 5,
 "up": 1.9,
-"score": 3.11
+"score": 3.1
+},
+{
+"id": "4683778",
+"player": "Jared McCain",
+"team": "OKC",
+"pos": "SG/PG",
+"owner": "The Truth.",
+"kind": "Taking over",
+"new": false,
+"key": "Ajay Mitchell",
+"holder": "Ajay Mitchell",
+"since": "2026-12-26",
+"season": {
+"min": 29.0,
+"pts": 16.0,
+"reb": 3.0,
+"ast": 1.7,
+"st": 0.8,
+"blk": 0.2,
+"tpm": 2.5
+},
+"last3": {
+"min": 33.0,
+"pts": 22.7,
+"reb": 4.7,
+"ast": 2.0,
+"st": 1.0,
+"blk": 0.0,
+"tpm": 3.7
+},
+"expect": {
+"min": 31.5,
+"pts": 18.3,
+"reb": 3.4,
+"ast": 1.9,
+"st": 0.9,
+"blk": 0.2,
+"tpm": 3.0
+},
+"log": [
+[
+"2026-12-02",
+27,
+12,
+0,
+0
+],
+[
+"2026-12-06",
+33,
+21,
+1,
+0
+],
+[
+"2026-12-10",
+34,
+20,
+1,
+0
+],
+[
+"2026-12-13",
+30,
+17,
+1,
+0
+],
+[
+"2026-12-16",
+29,
+16,
+1,
+0
+],
+[
+"2026-12-18",
+31,
+23,
+1,
+0
+],
+[
+"2026-12-20",
+30,
+25,
+1,
+1
+],
+[
+"2026-12-22",
+31,
+15,
+1,
+1
+],
+[
+"2026-12-23",
+34,
+22,
+1,
+1
+],
+[
+"2026-12-25",
+34,
+31,
+1,
+1
+]
+],
+"gp": 31,
+"why": [
+"Ajay Mitchell (31 min a game) has missed 4 games.",
+"In 6 games without him this season: 32 min and 21.0 pts. With him: 28 and 14.8.",
+"Next in line at SG on ESPN's depth chart."
+],
+"caution": [
+"Hitting 52% over his last 5 (season 45%), which should cool off."
+],
+"back": "2027-10-01",
+"window": 5,
+"days": [
+"2026-12-27",
+"2026-12-29",
+"2026-12-31",
+"2027-01-02",
+"2027-01-03"
+],
+"jump": 17,
+"up": 3.1,
+"score": 2.54
 },
 {
 "id": "5101761",
@@ -1293,7 +1425,7 @@
 ],
 "jump": 26,
 "up": 3.7,
-"score": 2.28
+"score": 2.27
 },
 {
 "id": "3147657",
@@ -1423,7 +1555,139 @@
 ],
 "jump": 12,
 "up": 3.3,
-"score": 2.18
+"score": 2.17
+},
+{
+"id": "4222252",
+"player": "Isaiah Hartenstein",
+"team": "OKC",
+"pos": "C",
+"owner": "Growling Carpetbaggers",
+"kind": "Taking over",
+"new": false,
+"key": "Ajay Mitchell",
+"holder": "Ajay Mitchell",
+"since": "2026-12-27",
+"season": {
+"min": 27.4,
+"pts": 8.6,
+"reb": 11.0,
+"ast": 3.5,
+"st": 1.0,
+"blk": 0.6,
+"tpm": 0.2
+},
+"last3": {
+"min": 32.7,
+"pts": 13.3,
+"reb": 10.7,
+"ast": 3.3,
+"st": 1.0,
+"blk": 1.0,
+"tpm": 1.7
+},
+"expect": {
+"min": 30.0,
+"pts": 9.5,
+"reb": 11.9,
+"ast": 3.7,
+"st": 1.1,
+"blk": 0.7,
+"tpm": 0.4
+},
+"log": [
+[
+"2026-11-28",
+32,
+2,
+1,
+0
+],
+[
+"2026-11-30",
+33,
+6,
+1,
+0
+],
+[
+"2026-12-02",
+26,
+2,
+1,
+0
+],
+[
+"2026-12-06",
+30,
+8,
+1,
+0
+],
+[
+"2026-12-10",
+29,
+10,
+1,
+0
+],
+[
+"2026-12-18",
+30,
+11,
+1,
+0
+],
+[
+"2026-12-20",
+30,
+10,
+1,
+1
+],
+[
+"2026-12-22",
+34,
+19,
+1,
+1
+],
+[
+"2026-12-23",
+32,
+13,
+1,
+1
+],
+[
+"2026-12-25",
+32,
+8,
+1,
+1
+]
+],
+"gp": 29,
+"why": [
+"Ajay Mitchell (31 min a game) has missed 4 games.",
+"In 6 games without him this season: 32 min and 15.2 pts. With him: 26 and 6.8."
+],
+"caution": [
+"Hitting 68% over his last 5 (season 56%), which should cool off.",
+"He is on the injury report himself (back)."
+],
+"back": "2027-10-01",
+"window": 5,
+"days": [
+"2026-12-27",
+"2026-12-29",
+"2026-12-31",
+"2027-01-02",
+"2027-01-03"
+],
+"jump": 8,
+"up": 2.4,
+"score": 2.03
 },
 {
 "id": "4591725",
@@ -1554,7 +1818,7 @@
 ],
 "jump": 22,
 "up": 3.3,
-"score": 2.02
+"score": 2.01
 },
 {
 "id": "4432816",
@@ -1688,7 +1952,7 @@
 ],
 "jump": 8,
 "up": 2.9,
-"score": 2.01
+"score": 2.0
 },
 {
 "id": "6478",
@@ -1948,7 +2212,7 @@
 ],
 "jump": 23,
 "up": 3.2,
-"score": 1.67
+"score": 1.66
 },
 {
 "id": "4395702",
@@ -2077,6 +2341,136 @@
 "jump": 11,
 "up": 2.0,
 "score": 1.63
+},
+{
+"id": "5174983",
+"player": "Aday Mara",
+"team": "OKC",
+"pos": "C/PF",
+"owner": "Panathinaikos B.C.",
+"kind": "Taking over",
+"new": false,
+"key": "Ajay Mitchell",
+"holder": "Ajay Mitchell",
+"since": "2026-12-26",
+"season": {
+"min": 24.3,
+"pts": 11.8,
+"reb": 7.8,
+"ast": 2.2,
+"st": 0.4,
+"blk": 1.7,
+"tpm": 0.0
+},
+"last3": {
+"min": 28.7,
+"pts": 18.0,
+"reb": 8.0,
+"ast": 4.3,
+"st": 1.0,
+"blk": 2.0,
+"tpm": 0.0
+},
+"expect": {
+"min": 26.3,
+"pts": 13.2,
+"reb": 8.4,
+"ast": 2.4,
+"st": 0.5,
+"blk": 1.8,
+"tpm": 0.0
+},
+"log": [
+[
+"2026-12-02",
+21,
+12,
+0,
+0
+],
+[
+"2026-12-06",
+26,
+14,
+0,
+0
+],
+[
+"2026-12-10",
+25,
+10,
+0,
+0
+],
+[
+"2026-12-13",
+33,
+17,
+1,
+0
+],
+[
+"2026-12-16",
+31,
+21,
+1,
+0
+],
+[
+"2026-12-18",
+26,
+6,
+0,
+0
+],
+[
+"2026-12-20",
+25,
+12,
+0,
+1
+],
+[
+"2026-12-22",
+30,
+16,
+0,
+1
+],
+[
+"2026-12-23",
+31,
+25,
+0,
+1
+],
+[
+"2026-12-25",
+25,
+13,
+0,
+1
+]
+],
+"gp": 26,
+"why": [
+"Ajay Mitchell (31 min a game) has missed 4 games.",
+"In 6 games without him this season: 27 min and 14.5 pts. With him: 23 and 10.9.",
+"Chet Holmgren is out too."
+],
+"caution": [],
+"back": "2027-10-01",
+"window": 5,
+"days": [
+"2026-12-27",
+"2026-12-29",
+"2026-12-31",
+"2027-01-02",
+"2027-01-03"
+],
+"jump": 8,
+"up": 2.0,
+"score": 1.34
 },
 {
 "id": "4278049",
@@ -2335,7 +2729,7 @@
 ],
 "jump": 19,
 "up": 3.1,
-"score": 1.29
+"score": 1.28
 },
 {
 "id": "3078576",
@@ -2720,140 +3114,7 @@
 ],
 "jump": 7,
 "up": 2.2,
-"score": 0.96
-},
-{
-"id": "4683778",
-"player": "Jared McCain",
-"team": "OKC",
-"pos": "SG/PG",
-"owner": "The Truth.",
-"kind": "Next up",
-"new": true,
-"key": "Shai Gilgeous-Alexander",
-"holder": "Ajay Mitchell",
-"since": "2026-12-26",
-"season": {
-"min": 29.0,
-"pts": 16.0,
-"reb": 3.0,
-"ast": 1.7,
-"st": 0.8,
-"blk": 0.2,
-"tpm": 2.5
-},
-"last3": {
-"min": 33.0,
-"pts": 22.7,
-"reb": 4.7,
-"ast": 2.0,
-"st": 1.0,
-"blk": 0.0,
-"tpm": 3.7
-},
-"expect": {
-"min": 31.4,
-"pts": 17.5,
-"reb": 3.3,
-"ast": 1.9,
-"st": 0.9,
-"blk": 0.2,
-"tpm": 2.8
-},
-"log": [
-[
-"2026-12-02",
-27,
-12,
-0,
-0
-],
-[
-"2026-12-06",
-33,
-21,
-1,
-0
-],
-[
-"2026-12-10",
-34,
-20,
-1,
-0
-],
-[
-"2026-12-13",
-30,
-17,
-1,
-0
-],
-[
-"2026-12-16",
-29,
-16,
-1,
-0
-],
-[
-"2026-12-18",
-31,
-23,
-1,
-0
-],
-[
-"2026-12-20",
-30,
-25,
-1,
-0
-],
-[
-"2026-12-22",
-31,
-15,
-1,
-0
-],
-[
-"2026-12-23",
-34,
-22,
-1,
-0
-],
-[
-"2026-12-25",
-34,
-31,
-1,
-0
-]
-],
-"gp": 31,
-"why": [
-"Shai Gilgeous-Alexander (36 min a game) was just ruled out.",
-"Too few games to compare with and without him, so this is a projection.",
-"Ajay Mitchell is out too."
-],
-"caution": [
-"Shai Gilgeous-Alexander could be back soon, which would take some minutes away.",
-"Hitting 52% over his last 5 (season 45%), which should cool off."
-],
-"back": "2027-10-01",
-"window": 5,
-"days": [
-"2026-12-27",
-"2026-12-29",
-"2026-12-31",
-"2027-01-02",
-"2027-01-03"
-],
-"jump": 28,
-"up": 1.8,
-"score": 0.52
+"score": 0.95
 },
 {
 "id": "4066383",
@@ -3115,7 +3376,7 @@
 ],
 "jump": 8,
 "up": 1.7,
-"score": 0.09
+"score": 0.08
 },
 {
 "id": "4066757",
@@ -3248,139 +3509,6 @@
 "jump": 14,
 "up": 2.0,
 "score": -0.1
-},
-{
-"id": "3133626",
-"player": "Kenrich Williams",
-"team": "OKC",
-"pos": "SF/C/PF",
-"owner": "W (Dec 28)",
-"kind": "Taking over",
-"new": false,
-"key": "Ajay Mitchell",
-"holder": "Ajay Mitchell",
-"since": "2026-12-26",
-"season": {
-"min": 23.4,
-"pts": 8.7,
-"reb": 4.2,
-"ast": 1.7,
-"st": 0.7,
-"blk": 0.3,
-"tpm": 1.5
-},
-"last3": {
-"min": 28.7,
-"pts": 8.7,
-"reb": 5.3,
-"ast": 2.7,
-"st": 0.3,
-"blk": 0.0,
-"tpm": 1.3
-},
-"expect": {
-"min": 27.6,
-"pts": 10.2,
-"reb": 4.9,
-"ast": 2.0,
-"st": 0.8,
-"blk": 0.3,
-"tpm": 1.8
-},
-"log": [
-[
-"2026-12-02",
-23,
-10,
-1,
-0
-],
-[
-"2026-12-06",
-27,
-9,
-0,
-0
-],
-[
-"2026-12-10",
-24,
-8,
-0,
-0
-],
-[
-"2026-12-13",
-25,
-6,
-0,
-0
-],
-[
-"2026-12-16",
-29,
-6,
-0,
-0
-],
-[
-"2026-12-18",
-30,
-12,
-1,
-0
-],
-[
-"2026-12-20",
-28,
-14,
-1,
-1
-],
-[
-"2026-12-22",
-26,
-14,
-1,
-1
-],
-[
-"2026-12-23",
-32,
-10,
-1,
-1
-],
-[
-"2026-12-25",
-28,
-2,
-1,
-1
-]
-],
-"gp": 31,
-"why": [
-"Ajay Mitchell (31 min a game) has missed 4 games.",
-"In 6 games without him this season: 29 min and 9.8 pts. With him: 22 and 8.4.",
-"Shai Gilgeous-Alexander is out too.",
-"Next in line at SF on ESPN's depth chart."
-],
-"caution": [
-"Hitting 58% over his last 5 (season 46%), which should cool off."
-],
-"back": "2027-10-01",
-"window": 5,
-"days": [
-"2026-12-27",
-"2026-12-29",
-"2026-12-31",
-"2027-01-02",
-"2027-01-03"
-],
-"jump": 38,
-"up": 2.6,
-"score": -0.17
 },
 {
 "id": "5149077",
@@ -4167,7 +4295,7 @@
 ],
 "jump": 50,
 "up": 4.1,
-"score": -0.76
+"score": -0.77
 },
 {
 "id": "4278067",
@@ -4301,6 +4429,270 @@
 "score": -0.93
 },
 {
+"id": "2991350",
+"player": "Alex Caruso",
+"team": "OKC",
+"pos": "PF/SF/SG",
+"owner": null,
+"kind": "Next up",
+"new": false,
+"key": "Ajay Mitchell",
+"holder": "Ajay Mitchell",
+"since": "2026-12-27",
+"season": {
+"min": 21.9,
+"pts": 8.8,
+"reb": 3.5,
+"ast": 2.9,
+"st": 1.1,
+"blk": 0.6,
+"tpm": 1.5
+},
+"last3": {
+"min": 22.7,
+"pts": 7.3,
+"reb": 4.0,
+"ast": 3.3,
+"st": 0.7,
+"blk": 0.0,
+"tpm": 0.3
+},
+"expect": {
+"min": 25.4,
+"pts": 9.9,
+"reb": 3.9,
+"ast": 3.4,
+"st": 1.2,
+"blk": 0.6,
+"tpm": 1.6
+},
+"log": [
+[
+"2026-11-18",
+9,
+5,
+0,
+0
+],
+[
+"2026-11-25",
+26,
+11,
+0,
+0
+],
+[
+"2026-11-28",
+24,
+13,
+0,
+0
+],
+[
+"2026-11-30",
+25,
+16,
+0,
+0
+],
+[
+"2026-12-02",
+27,
+19,
+0,
+0
+],
+[
+"2026-12-06",
+30,
+9,
+1,
+0
+],
+[
+"2026-12-10",
+28,
+5,
+1,
+0
+],
+[
+"2026-12-13",
+30,
+11,
+1,
+0
+],
+[
+"2026-12-16",
+8,
+4,
+1,
+0
+],
+[
+"2026-12-25",
+30,
+7,
+1,
+1
+]
+],
+"gp": 21,
+"why": [
+"Ajay Mitchell (31 min a game) has missed 4 games.",
+"In 3 games without him this season: 29 min and 8.7 pts. With him: 21 and 8.8.",
+"Started 3 of the last 3 after mostly coming off the bench."
+],
+"caution": [
+"He is on the injury report himself (ankle)."
+],
+"back": "2027-10-01",
+"window": 5,
+"days": [
+"2026-12-27",
+"2026-12-29",
+"2026-12-31",
+"2027-01-02",
+"2027-01-03"
+],
+"jump": 18,
+"up": 1.5,
+"score": -1.19
+},
+{
+"id": "3133626",
+"player": "Kenrich Williams",
+"team": "OKC",
+"pos": "SF/C/PF",
+"owner": "W (Dec 28)",
+"kind": "Taking over",
+"new": false,
+"key": "Ajay Mitchell",
+"holder": "Ajay Mitchell",
+"since": "2026-12-26",
+"season": {
+"min": 23.4,
+"pts": 8.7,
+"reb": 4.2,
+"ast": 1.7,
+"st": 0.7,
+"blk": 0.3,
+"tpm": 1.5
+},
+"last3": {
+"min": 28.7,
+"pts": 8.7,
+"reb": 5.3,
+"ast": 2.7,
+"st": 0.3,
+"blk": 0.0,
+"tpm": 1.3
+},
+"expect": {
+"min": 27.0,
+"pts": 9.7,
+"reb": 4.8,
+"ast": 2.0,
+"st": 0.8,
+"blk": 0.3,
+"tpm": 1.7
+},
+"log": [
+[
+"2026-12-02",
+23,
+10,
+1,
+0
+],
+[
+"2026-12-06",
+27,
+9,
+0,
+0
+],
+[
+"2026-12-10",
+24,
+8,
+0,
+0
+],
+[
+"2026-12-13",
+25,
+6,
+0,
+0
+],
+[
+"2026-12-16",
+29,
+6,
+0,
+0
+],
+[
+"2026-12-18",
+30,
+12,
+1,
+0
+],
+[
+"2026-12-20",
+28,
+14,
+1,
+1
+],
+[
+"2026-12-22",
+26,
+14,
+1,
+1
+],
+[
+"2026-12-23",
+32,
+10,
+1,
+1
+],
+[
+"2026-12-25",
+28,
+2,
+1,
+1
+]
+],
+"gp": 31,
+"why": [
+"Ajay Mitchell (31 min a game) has missed 4 games.",
+"In 6 games without him this season: 29 min and 9.8 pts. With him: 22 and 8.4.",
+"Next in line at SF on ESPN's depth chart."
+],
+"caution": [
+"Hitting 58% over his last 5 (season 46%), which should cool off."
+],
+"back": "2027-10-01",
+"window": 5,
+"days": [
+"2026-12-27",
+"2026-12-29",
+"2026-12-31",
+"2027-01-02",
+"2027-01-03"
+],
+"jump": 21,
+"up": 1.8,
+"score": -1.26
+},
+{
 "id": "5106262",
 "player": "Zuby Ejiofor",
 "team": "ATL",
@@ -4431,7 +4823,7 @@
 ],
 "jump": 33,
 "up": 3.4,
-"score": -1.36
+"score": -1.37
 },
 {
 "id": "5061568",
@@ -4821,6 +5213,135 @@
 "score": -2.05
 },
 {
+"id": "4432181",
+"player": "Julian Strawther",
+"team": "DEN",
+"pos": "SG/SF",
+"owner": null,
+"kind": "Next up",
+"new": true,
+"key": "DeMar DeRozan",
+"holder": "DeMar DeRozan",
+"since": "2026-12-27",
+"season": {
+"min": 18.5,
+"pts": 11.2,
+"reb": 3.2,
+"ast": 2.0,
+"st": 0.6,
+"blk": 0.0,
+"tpm": 1.6
+},
+"last3": {
+"min": 21.0,
+"pts": 15.7,
+"reb": 4.0,
+"ast": 1.7,
+"st": 1.0,
+"blk": 0.0,
+"tpm": 2.0
+},
+"expect": {
+"min": 21.0,
+"pts": 12.9,
+"reb": 3.5,
+"ast": 2.2,
+"st": 0.7,
+"blk": 0.0,
+"tpm": 1.8
+},
+"log": [
+[
+"2026-12-02",
+17,
+4,
+0,
+0
+],
+[
+"2026-12-06",
+14,
+7,
+0,
+0
+],
+[
+"2026-12-10",
+23,
+17,
+0,
+0
+],
+[
+"2026-12-12",
+16,
+17,
+0,
+0
+],
+[
+"2026-12-15",
+16,
+10,
+0,
+0
+],
+[
+"2026-12-17",
+22,
+10,
+0,
+0
+],
+[
+"2026-12-19",
+9,
+0,
+0,
+0
+],
+[
+"2026-12-21",
+17,
+13,
+0,
+0
+],
+[
+"2026-12-23",
+21,
+15,
+0,
+0
+],
+[
+"2026-12-25",
+25,
+19,
+0,
+1
+]
+],
+"gp": 13,
+"why": [
+"DeMar DeRozan (18 min a game) has missed 1 game.",
+"In 2 games without him this season: 26 min and 17.5 pts. With him: 17 and 10.0."
+],
+"caution": [],
+"back": "2027-01-02",
+"window": 3,
+"days": [
+"2026-12-27",
+"2026-12-28",
+"2026-12-31",
+"2027-01-02",
+"2027-01-03"
+],
+"jump": 12,
+"up": 1.9,
+"score": -2.11
+},
+{
 "id": "5144126",
 "player": "Will Riley",
 "team": "WAS",
@@ -4950,139 +5471,6 @@
 "jump": 53,
 "up": 4.5,
 "score": -2.36
-},
-{
-"id": "5241364",
-"player": "Bennett Stirtz",
-"team": "OKC",
-"pos": "SG/PG",
-"owner": null,
-"kind": "Next up",
-"new": true,
-"key": "Shai Gilgeous-Alexander",
-"holder": "Shai Gilgeous-Alexander",
-"since": "2026-12-26",
-"season": {
-"min": 20.5,
-"pts": 8.5,
-"reb": 1.9,
-"ast": 1.7,
-"st": 0.7,
-"blk": 0.2,
-"tpm": 1.9
-},
-"last3": {
-"min": 22.3,
-"pts": 5.7,
-"reb": 2.7,
-"ast": 2.7,
-"st": 0.0,
-"blk": 0.3,
-"tpm": 1.0
-},
-"expect": {
-"min": 24.4,
-"pts": 10.1,
-"reb": 2.3,
-"ast": 2.1,
-"st": 0.9,
-"blk": 0.2,
-"tpm": 2.2
-},
-"log": [
-[
-"2026-12-02",
-20,
-6,
-1,
-0
-],
-[
-"2026-12-06",
-10,
-12,
-0,
-0
-],
-[
-"2026-12-10",
-23,
-20,
-0,
-0
-],
-[
-"2026-12-13",
-24,
-11,
-0,
-0
-],
-[
-"2026-12-16",
-24,
-6,
-0,
-0
-],
-[
-"2026-12-18",
-26,
-7,
-0,
-0
-],
-[
-"2026-12-20",
-29,
-13,
-1,
-0
-],
-[
-"2026-12-22",
-25,
-5,
-1,
-0
-],
-[
-"2026-12-23",
-24,
-10,
-1,
-0
-],
-[
-"2026-12-25",
-18,
-2,
-0,
-0
-]
-],
-"gp": 31,
-"why": [
-"Shai Gilgeous-Alexander (36 min a game) was just ruled out.",
-"Too few games to compare with and without him, so this is a projection.",
-"Alex Caruso is out too.",
-"Started 2 of the last 3 after mostly coming off the bench."
-],
-"caution": [
-"Short window: Shai Gilgeous-Alexander could be back after 1 game."
-],
-"back": "2026-12-29",
-"window": 1,
-"days": [
-"2026-12-27",
-"2026-12-29",
-"2026-12-31",
-"2027-01-02",
-"2027-01-03"
-],
-"jump": 37,
-"up": 2.5,
-"score": -2.68
 },
 {
 "id": "5075626",
@@ -5215,7 +5603,7 @@
 ],
 "jump": 49,
 "up": 4.1,
-"score": -2.87
+"score": -2.88
 },
 {
 "id": "4594326",
@@ -5862,7 +6250,7 @@
 ],
 "jump": 12,
 "up": 1.7,
-"score": -3.95
+"score": -3.96
 },
 {
 "id": "3136196",
@@ -6655,137 +7043,6 @@
 "score": -5.6
 },
 {
-"id": "4702384",
-"player": "Nique Clifford",
-"team": "OKC",
-"pos": "SF/SG/PF",
-"owner": null,
-"kind": "Next up",
-"new": true,
-"key": "Shai Gilgeous-Alexander",
-"holder": "Shai Gilgeous-Alexander",
-"since": "2026-12-26",
-"season": {
-"min": 12.6,
-"pts": 3.7,
-"reb": 2.0,
-"ast": 0.6,
-"st": 0.3,
-"blk": 0.1,
-"tpm": 0.3
-},
-"last3": {
-"min": 16.7,
-"pts": 6.0,
-"reb": 1.3,
-"ast": 1.3,
-"st": 0.0,
-"blk": 0.3,
-"tpm": 0.7
-},
-"expect": {
-"min": 18.8,
-"pts": 5.6,
-"reb": 3.0,
-"ast": 1.0,
-"st": 0.5,
-"blk": 0.1,
-"tpm": 0.5
-},
-"log": [
-[
-"2026-11-30",
-17,
-2,
-0,
-0
-],
-[
-"2026-12-02",
-11,
-2,
-0,
-0
-],
-[
-"2026-12-10",
-8,
-0,
-0,
-0
-],
-[
-"2026-12-13",
-3,
-0,
-0,
-0
-],
-[
-"2026-12-16",
-23,
-11,
-0,
-0
-],
-[
-"2026-12-18",
-8,
-0,
-0,
-0
-],
-[
-"2026-12-20",
-24,
-9,
-0,
-0
-],
-[
-"2026-12-22",
-20,
-12,
-0,
-0
-],
-[
-"2026-12-23",
-23,
-6,
-0,
-0
-],
-[
-"2026-12-25",
-7,
-0,
-0,
-0
-]
-],
-"gp": 28,
-"why": [
-"Shai Gilgeous-Alexander (36 min a game) was just ruled out.",
-"Too few games to compare with and without him, so this is a projection."
-],
-"caution": [
-"Short window: Shai Gilgeous-Alexander could be back after 1 game."
-],
-"back": "2026-12-29",
-"window": 1,
-"days": [
-"2026-12-27",
-"2026-12-29",
-"2026-12-31",
-"2027-01-02",
-"2027-01-03"
-],
-"jump": 50,
-"up": 3.0,
-"score": -5.66
-},
-{
 "id": "4888725",
 "player": "Ryan Dunn",
 "team": "PHX",
@@ -6914,7 +7171,7 @@
 ],
 "jump": 22,
 "up": 1.8,
-"score": -5.66
+"score": -5.65
 },
 {
 "id": "5164559",
@@ -7267,268 +7524,6 @@
 "jump": 16,
 "up": 1.2,
 "score": -5.99
-},
-{
-"id": "4432185",
-"player": "Micah Peavy",
-"team": "OKC",
-"pos": "SF/PF",
-"owner": null,
-"kind": "Next up",
-"new": true,
-"key": "Shai Gilgeous-Alexander",
-"holder": "Shai Gilgeous-Alexander",
-"since": "2026-12-26",
-"season": {
-"min": 16.2,
-"pts": 3.2,
-"reb": 3.4,
-"ast": 0.5,
-"st": 0.6,
-"blk": 0.2,
-"tpm": 0.6
-},
-"last3": {
-"min": 7.0,
-"pts": 2.3,
-"reb": 1.0,
-"ast": 0.3,
-"st": 0.3,
-"blk": 0.0,
-"tpm": 0.7
-},
-"expect": {
-"min": 18.1,
-"pts": 3.6,
-"reb": 3.8,
-"ast": 0.6,
-"st": 0.7,
-"blk": 0.2,
-"tpm": 0.6
-},
-"log": [
-[
-"2026-11-22",
-31,
-9,
-1,
-1
-],
-[
-"2026-11-23",
-24,
-7,
-1,
-0
-],
-[
-"2026-11-25",
-25,
-2,
-1,
-0
-],
-[
-"2026-11-28",
-24,
-6,
-1,
-0
-],
-[
-"2026-11-30",
-15,
-0,
-1,
-0
-],
-[
-"2026-12-02",
-17,
-0,
-0,
-0
-],
-[
-"2026-12-06",
-10,
-0,
-0,
-0
-],
-[
-"2026-12-10",
-1,
-0,
-0,
-0
-],
-[
-"2026-12-23",
-4,
-0,
-0,
-0
-],
-[
-"2026-12-25",
-16,
-7,
-0,
-0
-]
-],
-"gp": 20,
-"why": [
-"Shai Gilgeous-Alexander (36 min a game) was just ruled out.",
-"Too few games to compare with and without him, so this is a projection."
-],
-"caution": [
-"Short window: Shai Gilgeous-Alexander could be back after 1 game."
-],
-"back": "2026-12-29",
-"window": 1,
-"days": [
-"2026-12-27",
-"2026-12-29",
-"2026-12-31",
-"2027-01-02",
-"2027-01-03"
-],
-"jump": 31,
-"up": 0.9,
-"score": -8.36
-},
-{
-"id": "5105800",
-"player": "Josh Dix",
-"team": "OKC",
-"pos": "SF/SG",
-"owner": null,
-"kind": "Next up",
-"new": true,
-"key": "Shai Gilgeous-Alexander",
-"holder": "Shai Gilgeous-Alexander",
-"since": "2026-12-26",
-"season": {
-"min": 15.5,
-"pts": 2.3,
-"reb": 1.7,
-"ast": 0.9,
-"st": 0.3,
-"blk": 0.1,
-"tpm": 0.4
-},
-"last3": {
-"min": 13.7,
-"pts": 0.0,
-"reb": 2.0,
-"ast": 1.0,
-"st": 0.3,
-"blk": 0.3,
-"tpm": 0.0
-},
-"expect": {
-"min": 18.1,
-"pts": 2.7,
-"reb": 2.0,
-"ast": 1.1,
-"st": 0.3,
-"blk": 0.2,
-"tpm": 0.5
-},
-"log": [
-[
-"2026-11-06",
-15,
-5,
-0,
-0
-],
-[
-"2026-11-07",
-21,
-2,
-0,
-0
-],
-[
-"2026-11-13",
-17,
-0,
-0,
-0
-],
-[
-"2026-11-22",
-32,
-13,
-0,
-1
-],
-[
-"2026-11-23",
-16,
-0,
-0,
-0
-],
-[
-"2026-11-28",
-5,
-3,
-0,
-0
-],
-[
-"2026-12-16",
-3,
-0,
-0,
-0
-],
-[
-"2026-12-20",
-14,
-0,
-0,
-0
-],
-[
-"2026-12-22",
-16,
-0,
-0,
-0
-],
-[
-"2026-12-23",
-11,
-0,
-0,
-0
-]
-],
-"gp": 14,
-"why": [
-"Shai Gilgeous-Alexander (36 min a game) was just ruled out.",
-"Too few games to compare with and without him, so this is a projection."
-],
-"caution": [
-"Short window: Shai Gilgeous-Alexander could be back after 1 game."
-],
-"back": "2026-12-29",
-"window": 1,
-"days": [
-"2026-12-27",
-"2026-12-29",
-"2026-12-31",
-"2027-01-02",
-"2027-01-03"
-],
-"jump": 41,
-"up": 0.7,
-"score": -9.91
 }
 ],
 "out": [
@@ -7560,37 +7555,6 @@
 "owner": "FA",
 "was": 13,
 "now": 16
-}
-]
-},
-{
-"player": "Shai Gilgeous-Alexander",
-"team": "OKC",
-"pos": "PG",
-"owner": "Extra chromosome strength",
-"min": 36,
-"missed": 0,
-"first": "2026-12-27",
-"injury": "Ankle",
-"back": "2026-12-29",
-"fill": [
-{
-"player": "Nikola Topic",
-"owner": null,
-"was": 13,
-"now": 17
-},
-{
-"player": "Bennett Stirtz",
-"owner": null,
-"was": 21,
-"now": 24
-},
-{
-"player": "Jared McCain",
-"owner": "The Truth.",
-"was": 29,
-"now": 31
 }
 ]
 },
@@ -7700,37 +7664,6 @@
 ]
 },
 {
-"player": "Isaiah Hartenstein",
-"team": "OKC",
-"pos": "C",
-"owner": "Growling Carpetbaggers",
-"min": 31,
-"missed": 0,
-"first": "2026-12-27",
-"injury": "Back",
-"back": "2026-12-29",
-"fill": [
-{
-"player": "Aday Mara",
-"owner": "Panathinaikos B.C.",
-"was": 24,
-"now": 31
-},
-{
-"player": "Kenrich Williams",
-"owner": "W (Dec 28)",
-"was": 23,
-"now": 28
-},
-{
-"player": "Bennett Stirtz",
-"owner": null,
-"was": 21,
-"now": 24
-}
-]
-},
-{
 "player": "Brandon Ingram",
 "team": "LAC",
 "pos": "SG/SF",
@@ -7820,37 +7753,6 @@
 "owner": null,
 "was": 11,
 "now": 14
-}
-]
-},
-{
-"player": "Alex Caruso",
-"team": "OKC",
-"pos": "PF/SF/SG",
-"owner": null,
-"min": 24,
-"missed": 0,
-"first": "2026-12-27",
-"injury": "Ankle",
-"back": "2026-12-29",
-"fill": [
-{
-"player": "Nikola Topic",
-"owner": null,
-"was": 13,
-"now": 17
-},
-{
-"player": "Bennett Stirtz",
-"owner": null,
-"was": 21,
-"now": 24
-},
-{
-"player": "Kenrich Williams",
-"owner": "W (Dec 28)",
-"was": 23,
-"now": 28
 }
 ]
 },
@@ -8056,6 +7958,18 @@
 ]
 },
 {
+"player": "Rui Hachimura",
+"team": "DEN",
+"pos": "PF",
+"owner": "FA",
+"min": 28,
+"missed": 1,
+"first": "2026-12-25",
+"injury": "Illness",
+"back": "2026-12-28",
+"fill": []
+},
+{
 "player": "Bones Hyland",
 "team": "MIN",
 "pos": "SG/PG",
@@ -8096,7 +8010,14 @@
 "first": "2026-12-25",
 "injury": "Personal",
 "back": "2027-01-02",
-"fill": []
+"fill": [
+{
+"player": "Julian Strawther",
+"owner": null,
+"was": 18,
+"now": 21
+}
+]
 },
 {
 "player": "Spencer Jones",
@@ -8234,22 +8155,22 @@
 "back": "2027-10-01",
 "fill": [
 {
+"player": "Alex Caruso",
+"owner": null,
+"was": 22,
+"now": 25
+},
+{
 "player": "Kenrich Williams",
 "owner": "W (Dec 28)",
 "was": 23,
-"now": 28
+"now": 27
 },
 {
 "player": "Jared McCain",
 "owner": "The Truth.",
 "was": 29,
-"now": 31
-},
-{
-"player": "Nikola Topic",
-"owner": null,
-"was": 13,
-"now": 17
+"now": 32
 }
 ]
 },
@@ -8296,22 +8217,22 @@
 "back": "2026-12-29",
 "fill": [
 {
+"player": "Alex Caruso",
+"owner": null,
+"was": 22,
+"now": 25
+},
+{
 "player": "Kenrich Williams",
 "owner": "W (Dec 28)",
 "was": 23,
-"now": 28
+"now": 27
 },
 {
-"player": "Bennett Stirtz",
-"owner": null,
-"was": 21,
-"now": 24
-},
-{
-"player": "Micah Peavy",
-"owner": null,
-"was": 16,
-"now": 18
+"player": "Aday Mara",
+"owner": "Panathinaikos B.C.",
+"was": 24,
+"now": 26
 }
 ]
 },
@@ -9113,19 +9034,13 @@
 "player": "Kenrich Williams",
 "owner": "W (Dec 28)",
 "was": 23,
-"now": 28
-},
-{
-"player": "Bennett Stirtz",
-"owner": null,
-"was": 21,
-"now": 24
+"now": 27
 },
 {
 "player": "Jared McCain",
 "owner": "The Truth.",
 "was": 29,
-"now": 31
+"now": 32
 }
 ]
 },
@@ -9144,19 +9059,13 @@
 "player": "Aday Mara",
 "owner": "Panathinaikos B.C.",
 "was": 24,
-"now": 31
+"now": 26
 },
 {
 "player": "Kenrich Williams",
 "owner": "W (Dec 28)",
 "was": 23,
-"now": 28
-},
-{
-"player": "Bennett Stirtz",
-"owner": null,
-"was": 21,
-"now": 24
+"now": 27
 }
 ]
 },
@@ -9175,19 +9084,13 @@
 "player": "Kenrich Williams",
 "owner": "W (Dec 28)",
 "was": 23,
-"now": 28
-},
-{
-"player": "Bennett Stirtz",
-"owner": null,
-"was": 21,
-"now": 24
+"now": 27
 },
 {
 "player": "Jared McCain",
 "owner": "The Truth.",
 "was": 29,
-"now": 31
+"now": 32
 }
 ]
 }

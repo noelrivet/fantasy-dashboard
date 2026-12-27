@@ -20,7 +20,7 @@
 "drop": "Neemias Queta",
 "cost": 0.0,
 "alt": "Jared McCain",
-"alt_cost": 1.12
+"alt_cost": 1.39
 },
 {
 "player": "Bones Hyland",
@@ -29,7 +29,7 @@
 "healthy": 18,
 "size": 15,
 "drop": "Jared McCain",
-"cost": 1.12,
+"cost": 1.39,
 "alt": "Grayson Allen",
 "alt_cost": 0.0
 },
@@ -67,8 +67,8 @@
 "Trey Murphy III",
 "Ausar Thompson",
 "Domantas Sabonis",
-"AJ Dybantsa",
 "Jared McCain",
+"AJ Dybantsa",
 "Jaren Jackson Jr."
 ],
 "sit": [],
@@ -124,8 +124,8 @@
 "add_status": "Free agent, plays from Sun Dec 27",
 "exp_gain": 0.39,
 "next_gain": -0.29,
-"later_gain": 0.31,
-"total_gain": 0.41,
+"later_gain": 0.25,
+"total_gain": 0.35,
 "games_gain": 1.0,
 "helps": "MIN +16%, FGM +9%, 3PM +13%, REB +6%",
 "team": "CHA",
@@ -139,8 +139,8 @@
 "add_status": "Waiver claim, plays from Wed Dec 30",
 "exp_gain": 0.0,
 "next_gain": 0.27,
-"later_gain": 0.35,
-"total_gain": 0.62,
+"later_gain": 0.39,
+"total_gain": 0.67,
 "games_gain": 1.0,
 "helps": "Small boost to many categories",
 "team": "DET",
@@ -149,16 +149,16 @@
 ],
 "adds_left": 7,
 "later_weeks": 9,
-"season_exp": 8.4,
+"season_exp": 8.5,
 "league": [
 {
 "team": "LaOne Seed",
-"exp": 9.0,
+"exp": 9.1,
 "me": false
 },
 {
 "team": "The Truth.",
-"exp": 8.4,
+"exp": 8.5,
 "me": true
 },
 {
@@ -167,13 +167,13 @@
 "me": false
 },
 {
-"team": "Kobe wagyu w/ side of curry",
+"team": "Extra chromosome strength",
 "exp": 7.7,
 "me": false
 },
 {
-"team": "Extra chromosome strength",
-"exp": 7.6,
+"team": "Kobe wagyu w/ side of curry",
+"exp": 7.7,
 "me": false
 },
 {
@@ -195,43 +195,43 @@
 "cats": [
 {
 "cat": "MIN",
-"p": 60
+"p": 61
 },
 {
 "cat": "FGM",
-"p": 58
+"p": 59
 },
 {
 "cat": "FG%",
-"p": 35
+"p": 36
 },
 {
 "cat": "FTM",
-"p": 82
+"p": 81
 },
 {
 "cat": "FT%",
-"p": 68
-},
-{
-"cat": "3PM",
-"p": 57
-},
-{
-"cat": "3P%",
-"p": 43
-},
-{
-"cat": "PTS",
 "p": 66
 },
 {
+"cat": "3PM",
+"p": 59
+},
+{
+"cat": "3P%",
+"p": 46
+},
+{
+"cat": "PTS",
+"p": 67
+},
+{
 "cat": "REB",
-"p": 69
+"p": 68
 },
 {
 "cat": "AST",
-"p": 38
+"p": 37
 },
 {
 "cat": "STL",
@@ -243,7 +243,7 @@
 },
 {
 "cat": "TO",
-"p": 32
+"p": 33
 },
 {
 "cat": "DD",
@@ -251,12 +251,12 @@
 },
 {
 "cat": "TD",
-"p": 64
+"p": 63
 }
 ],
 "odds": {
-"playoffs": 88,
-"bye": 20,
+"playoffs": 89,
+"bye": 21,
 "title": 10
 }
 }

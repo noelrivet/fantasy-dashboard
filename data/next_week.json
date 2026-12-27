@@ -8,21 +8,21 @@
 },
 {
 "category": "FGM",
-"proj_you": 311.5,
+"proj_you": 311.7,
 "proj_opp": 286.6,
 "win_pct": 72,
 "projection": "Likely win"
 },
 {
 "category": "FG%",
-"proj_you": 0.463,
+"proj_you": 0.464,
 "proj_opp": 0.463,
-"win_pct": 50,
+"win_pct": 51,
 "projection": "Toss-up"
 },
 {
 "category": "FTM",
-"proj_you": 192.3,
+"proj_you": 192.4,
 "proj_opp": 160.0,
 "win_pct": 83,
 "projection": "Likely win"
@@ -36,7 +36,7 @@
 },
 {
 "category": "3PM",
-"proj_you": 94.6,
+"proj_you": 94.7,
 "proj_opp": 85.1,
 "win_pct": 69,
 "projection": "Lean win"
@@ -50,21 +50,21 @@
 },
 {
 "category": "PTS",
-"proj_you": 909.9,
+"proj_you": 910.6,
 "proj_opp": 818.3,
 "win_pct": 78,
 "projection": "Likely win"
 },
 {
 "category": "REB",
-"proj_you": 308.0,
+"proj_you": 308.1,
 "proj_opp": 327.2,
 "win_pct": 33,
 "projection": "Lean loss"
 },
 {
 "category": "AST",
-"proj_you": 193.5,
+"proj_you": 193.7,
 "proj_opp": 192.9,
 "win_pct": 51,
 "projection": "Toss-up"
@@ -78,7 +78,7 @@
 },
 {
 "category": "BLK",
-"proj_you": 29.1,
+"proj_you": 29.0,
 "proj_opp": 49.8,
 "win_pct": 2,
 "projection": "Likely loss"

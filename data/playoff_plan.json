@@ -12,7 +12,7 @@
   "2027-04-01",
   "2027-04-03"
  ],
- "generated": "2026-12-27T22:51",
+ "generated": "2026-12-27T23:47",
  "deadline": "2027-03-04",
  "weeks": [
   {
@@ -675,7 +675,7 @@
    "name": "Cooper Flagg",
    "team": "DAL",
    "pos": "SG/SF/PF",
-   "z": 17.08,
+   "z": 17.07,
    "tag": "core",
    "cells": [
     "S",
@@ -740,7 +740,7 @@
    "name": "Anthony Edwards",
    "team": "MIN",
    "pos": "PG/SG",
-   "z": 11.55,
+   "z": 11.53,
    "tag": "core",
    "cells": [
     "",
@@ -805,7 +805,7 @@
    "name": "Desmond Bane",
    "team": "ORL",
    "pos": "SG/SF",
-   "z": 4.91,
+   "z": 4.9,
    "tag": "core",
    "cells": [
     "S",
@@ -870,7 +870,7 @@
    "name": "Bam Adebayo",
    "team": "MIA",
    "pos": "PF/C",
-   "z": 4.53,
+   "z": 4.52,
    "tag": "core",
    "cells": [
     "",
@@ -935,7 +935,7 @@
    "name": "Joel Embiid",
    "team": "PHI",
    "pos": "C",
-   "z": 4.46,
+   "z": 4.45,
    "tag": "core",
    "cells": [
     "S",
@@ -1000,7 +1000,7 @@
    "name": "Trey Murphy III",
    "team": "BKN",
    "pos": "SG/SF",
-   "z": 2.28,
+   "z": 2.27,
    "tag": "hold",
    "cells": [
     "S",
@@ -1065,7 +1065,7 @@
    "name": "Ausar Thompson",
    "team": "DET",
    "pos": "SG/SF/PF",
-   "z": 2.17,
+   "z": 2.18,
    "tag": "core",
    "cells": [
     "",
@@ -1260,7 +1260,7 @@
    "name": "Naz Reid",
    "team": "CHA",
    "pos": "PF/C",
-   "z": -0.65,
+   "z": -0.66,
    "tag": "trade",
    "cells": [
     "",
@@ -1325,7 +1325,7 @@
    "name": "Norman Powell",
    "team": "CHI",
    "pos": "SG/SF",
-   "z": -0.86,
+   "z": -0.87,
    "tag": "hold",
    "cells": [
     "S",
@@ -1387,75 +1387,10 @@
    "hs": "img/5506.webp"
   },
   {
-   "name": "AJ Dybantsa",
-   "team": "WAS",
-   "pos": "SF",
-   "z": -1.84,
-   "tag": "trade",
-   "cells": [
-    "",
-    "S",
-    "",
-    "S",
-    "",
-    "S",
-    "",
-    "S",
-    "",
-    "S",
-    "",
-    "",
-    "S",
-    "S",
-    "",
-    "",
-    "S",
-    "",
-    "B",
-    "S",
-    ""
-   ],
-   "opp": [
-    "",
-    "vs NYK",
-    "",
-    "vs PHI",
-    "",
-    "@ NYK",
-    "",
-    "@ MIL",
-    "",
-    "vs DEN",
-    "",
-    "",
-    "vs GSW",
-    "vs DAL",
-    "",
-    "",
-    "vs CHI",
-    "",
-    "vs PHI",
-    "@ ORL",
-    ""
-   ],
-   "wk": [
-    3,
-    4,
-    3
-   ],
-   "starts": [
-    3,
-    4,
-    2
-   ],
-   "b2b": 2,
-   "hs": "img/10599.webp"
-  },
-  {
    "name": "Jared McCain",
    "team": "OKC",
    "pos": "PG/SG",
-   "z": -2.47,
+   "z": -1.8,
    "tag": "",
    "cells": [
     "",
@@ -1515,6 +1450,71 @@
    ],
    "b2b": 2,
    "hs": "https://a.espncdn.com/i/headshots/nba/players/full/4683778.png"
+  },
+  {
+   "name": "AJ Dybantsa",
+   "team": "WAS",
+   "pos": "SF",
+   "z": -1.85,
+   "tag": "trade",
+   "cells": [
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "",
+    "S",
+    "S",
+    "",
+    "",
+    "S",
+    "",
+    "B",
+    "S",
+    ""
+   ],
+   "opp": [
+    "",
+    "vs NYK",
+    "",
+    "vs PHI",
+    "",
+    "@ NYK",
+    "",
+    "@ MIL",
+    "",
+    "vs DEN",
+    "",
+    "",
+    "vs GSW",
+    "vs DAL",
+    "",
+    "",
+    "vs CHI",
+    "",
+    "vs PHI",
+    "@ ORL",
+    ""
+   ],
+   "wk": [
+    3,
+    4,
+    3
+   ],
+   "starts": [
+    3,
+    4,
+    2
+   ],
+   "b2b": 2,
+   "hs": "img/10599.webp"
   },
   {
    "name": "Matas Buzelis",
@@ -2087,7 +2087,7 @@
     0,
     0
    ],
-   "gain": 11.1,
+   "gain": 11.2,
    "tq": "POR",
    "posq": "PG",
    "zq": -0.04,
@@ -2097,7 +2097,7 @@
     4
    ],
    "zg": [
-    -0.86
+    -0.87
    ],
    "tg": [
     "CHI"
@@ -2183,17 +2183,17 @@
     1,
     3
    ],
-   "gain": 19.2,
+   "gain": 19.1,
    "tq": "PHX",
    "posq": "PF",
-   "zq": 0.46,
+   "zq": 0.45,
    "wq": [
     4,
     4,
     4
    ],
    "zg": [
-    -0.86,
+    -0.87,
     -2.9
    ],
    "tg": [
@@ -2238,18 +2238,18 @@
     2,
     4
    ],
-   "gain": 7.8,
+   "gain": 7.9,
    "tq": "IND",
    "posq": "PF/C",
-   "zq": 0.63,
+   "zq": 0.62,
    "wq": [
     4,
     3,
     4
    ],
    "zg": [
-    -0.65,
-    -1.84
+    -0.66,
+    -1.85
    ],
    "tg": [
     "CHA",
