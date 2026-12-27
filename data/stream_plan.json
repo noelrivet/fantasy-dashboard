@@ -30,17 +30,16 @@
 "Derrick Jones Jr.",
 "Collin Gillespie"
 ],
-"base_exp": 9.42,
-"plan_exp": 9.8,
-"base_games": 19.0,
-"plan_games": 20.0,
+"base_exp": 8.67,
+"plan_exp": 9.16,
+"base_games": 9.0,
+"plan_games": 10.0,
 "adds": 1,
 "swing": [
 "MIN",
 "FGM",
-"FG%",
 "3PM",
-"STL",
+"REB",
 "BLK",
 "TO",
 "DD",
@@ -49,18 +48,18 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 45,
-"plan": 55
+"now": 37,
+"plan": 52
 },
 {
 "cat": "FGM",
-"now": 38,
-"plan": 45
+"now": 46,
+"plan": 56
 },
 {
 "cat": "FG%",
-"now": 69,
-"plan": 70
+"now": 97,
+"plan": 97
 },
 {
 "cat": "FTM",
@@ -74,85 +73,56 @@
 },
 {
 "cat": "3PM",
-"now": 72,
-"plan": 76
+"now": 42,
+"plan": 48
 },
 {
 "cat": "3P%",
-"now": 99,
-"plan": 99
+"now": 98,
+"plan": 98
 },
 {
 "cat": "PTS",
-"now": 82,
-"plan": 85
+"now": 97,
+"plan": 98
 },
 {
 "cat": "REB",
-"now": 85,
-"plan": 89
+"now": 70,
+"plan": 80
 },
 {
 "cat": "AST",
-"now": 1,
-"plan": 1
+"now": 0,
+"plan": 0
 },
 {
 "cat": "STL",
-"now": 13,
-"plan": 17
+"now": 1,
+"plan": 2
 },
 {
 "cat": "BLK",
-"now": 35,
-"plan": 43
+"now": 26,
+"plan": 38
 },
 {
 "cat": "TO",
-"now": 69,
-"plan": 64
+"now": 41,
+"plan": 34
 },
 {
 "cat": "DD",
-"now": 72,
-"plan": 73
+"now": 53,
+"plan": 55
 },
 {
 "cat": "TD",
-"now": 64,
-"plan": 64
+"now": 58,
+"plan": 58
 }
 ],
 "days": [
-{
-"date": "2026-12-26",
-"label": "Sat 26",
-"today": false,
-"nba_games": 8,
-"teams": [
-"ATL",
-"BKN",
-"CHA",
-"CHI",
-"DAL",
-"DET",
-"IND",
-"LAC",
-"MEM",
-"NOP",
-"ORL",
-"PHX",
-"POR",
-"TOR",
-"UTA",
-"WAS"
-],
-"starters": 10,
-"open": 0,
-"picks": [],
-"note": "full",
-"open_after": 0
-},
 {
 "date": "2026-12-27",
 "label": "Sun 27",
@@ -199,42 +169,38 @@
 "drop_is_streamer": false,
 "drop_loses": [],
 "fills": true,
-"gain": 0.38,
+"gain": 0.49,
 "games_added": 1.0,
 "helps": [
 [
 "MIN",
-10
+14
 ],
 [
 "FGM",
-7
+10
 ],
 [
 "3PM",
-4
-],
-[
-"PTS",
-4
+7
 ],
 [
 "REB",
-5
-],
-[
-"STL",
-3
+10
 ],
 [
 "BLK",
-8
+11
+],
+[
+"DD",
+2
 ]
 ],
 "hurts": [
 [
 "TO",
--5
+-7
 ]
 ],
 "line": {
@@ -253,12 +219,12 @@
 {
 "add": "John Collins",
 "team": "DET",
-"gain": 0.34
+"gain": 0.45
 },
 {
-"add": "Precious Achiuwa",
+"add": "De'Andre Hunter",
 "team": "SAC",
-"gain": 0.33
+"gain": 0.43
 }
 ]
 }
@@ -274,17 +240,16 @@
 "Collin Gillespie",
 "Neemias Queta"
 ],
-"base_exp": 9.42,
-"plan_exp": 9.8,
-"base_games": 19.0,
-"plan_games": 20.0,
+"base_exp": 8.67,
+"plan_exp": 9.16,
+"base_games": 9.0,
+"plan_games": 10.0,
 "adds": 1,
 "swing": [
 "MIN",
 "FGM",
-"FG%",
 "3PM",
-"STL",
+"REB",
 "BLK",
 "TO",
 "DD",
@@ -293,18 +258,18 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 45,
-"plan": 55
+"now": 37,
+"plan": 52
 },
 {
 "cat": "FGM",
-"now": 38,
-"plan": 45
+"now": 46,
+"plan": 56
 },
 {
 "cat": "FG%",
-"now": 69,
-"plan": 70
+"now": 97,
+"plan": 97
 },
 {
 "cat": "FTM",
@@ -318,85 +283,56 @@
 },
 {
 "cat": "3PM",
-"now": 72,
-"plan": 76
+"now": 42,
+"plan": 48
 },
 {
 "cat": "3P%",
-"now": 99,
-"plan": 99
+"now": 98,
+"plan": 98
 },
 {
 "cat": "PTS",
-"now": 82,
-"plan": 85
+"now": 97,
+"plan": 98
 },
 {
 "cat": "REB",
-"now": 85,
-"plan": 89
+"now": 70,
+"plan": 80
 },
 {
 "cat": "AST",
-"now": 1,
-"plan": 1
+"now": 0,
+"plan": 0
 },
 {
 "cat": "STL",
-"now": 13,
-"plan": 17
+"now": 1,
+"plan": 2
 },
 {
 "cat": "BLK",
-"now": 35,
-"plan": 43
+"now": 26,
+"plan": 38
 },
 {
 "cat": "TO",
-"now": 69,
-"plan": 64
+"now": 41,
+"plan": 34
 },
 {
 "cat": "DD",
-"now": 72,
-"plan": 73
+"now": 53,
+"plan": 55
 },
 {
 "cat": "TD",
-"now": 64,
-"plan": 64
+"now": 58,
+"plan": 58
 }
 ],
 "days": [
-{
-"date": "2026-12-26",
-"label": "Sat 26",
-"today": false,
-"nba_games": 8,
-"teams": [
-"ATL",
-"BKN",
-"CHA",
-"CHI",
-"DAL",
-"DET",
-"IND",
-"LAC",
-"MEM",
-"NOP",
-"ORL",
-"PHX",
-"POR",
-"TOR",
-"UTA",
-"WAS"
-],
-"starters": 10,
-"open": 0,
-"picks": [],
-"note": "full",
-"open_after": 0
-},
 {
 "date": "2026-12-27",
 "label": "Sun 27",
@@ -443,42 +379,38 @@
 "drop_is_streamer": false,
 "drop_loses": [],
 "fills": true,
-"gain": 0.38,
+"gain": 0.49,
 "games_added": 1.0,
 "helps": [
 [
 "MIN",
-10
+14
 ],
 [
 "FGM",
-7
+10
 ],
 [
 "3PM",
-4
-],
-[
-"PTS",
-4
+7
 ],
 [
 "REB",
-5
-],
-[
-"STL",
-3
+10
 ],
 [
 "BLK",
-8
+11
+],
+[
+"DD",
+2
 ]
 ],
 "hurts": [
 [
 "TO",
--5
+-7
 ]
 ],
 "line": {
@@ -497,12 +429,12 @@
 {
 "add": "John Collins",
 "team": "DET",
-"gain": 0.34
+"gain": 0.45
 },
 {
-"add": "Precious Achiuwa",
+"add": "De'Andre Hunter",
 "team": "SAC",
-"gain": 0.33
+"gain": 0.43
 }
 ]
 }
