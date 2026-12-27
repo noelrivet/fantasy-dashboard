@@ -12,7 +12,7 @@
   "2027-04-01",
   "2027-04-03"
  ],
- "generated": "2026-12-27T05:57",
+ "generated": "2026-12-27T07:18",
  "deadline": "2027-03-04",
  "weeks": [
   {
@@ -805,7 +805,7 @@
    "name": "Desmond Bane",
    "team": "ORL",
    "pos": "SG/SF",
-   "z": 4.98,
+   "z": 4.99,
    "tag": "core",
    "cells": [
     "S",
@@ -1130,7 +1130,7 @@
    "name": "Domantas Sabonis",
    "team": "SAC",
    "pos": "PF/C",
-   "z": 1.41,
+   "z": 1.42,
    "tag": "hold",
    "cells": [
     "",
@@ -1195,7 +1195,7 @@
    "name": "Immanuel Quickley",
    "team": "TOR",
    "pos": "PG/SG",
-   "z": 0.48,
+   "z": 0.49,
    "tag": "hold",
    "cells": [
     "S",
@@ -1260,7 +1260,7 @@
    "name": "Naz Reid",
    "team": "CHA",
    "pos": "PF/C",
-   "z": -0.57,
+   "z": -0.56,
    "tag": "trade",
    "cells": [
     "",
@@ -1520,7 +1520,7 @@
    "name": "Matas Buzelis",
    "team": "CHI",
    "pos": "SF/PF",
-   "z": -2.8,
+   "z": -2.79,
    "tag": "trade",
    "cells": [
     "S",
@@ -1585,7 +1585,7 @@
    "name": "Neemias Queta",
    "team": "BOS",
    "pos": "C",
-   "z": -3.87,
+   "z": -3.86,
    "tag": "",
    "cells": [
     "",
@@ -2087,10 +2087,10 @@
     0,
     1
    ],
-   "gain": 0.0,
+   "gain": 0.1,
    "tq": "ORL",
    "posq": "PG/SG/SF",
-   "zq": -2.33,
+   "zq": -2.32,
    "wq": [
     4,
     4,
@@ -2132,10 +2132,10 @@
     0,
     0
    ],
-   "gain": 11.0,
+   "gain": 11.1,
    "tq": "POR",
    "posq": "PG",
-   "zq": 0.07,
+   "zq": 0.08,
    "wq": [
     4,
     3,
@@ -2183,18 +2183,18 @@
     2,
     4
    ],
-   "gain": 18.0,
+   "gain": 17.9,
    "tq": "IND",
    "posq": "PF/C",
-   "zq": 0.73,
+   "zq": 0.74,
    "wq": [
     4,
     3,
     4
    ],
    "zg": [
-    -0.57,
-    -2.8
+    -0.56,
+    -2.79
    ],
    "tg": [
     "CHA",
