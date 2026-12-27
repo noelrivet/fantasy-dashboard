@@ -126,7 +126,7 @@
 ],
 "jump": 1,
 "up": 1.6,
-"score": 9.5
+"score": 9.51
 },
 {
 "id": "4433083",
@@ -643,7 +643,7 @@
 ],
 "jump": 3,
 "up": 2.4,
-"score": 5.28
+"score": 5.29
 },
 {
 "id": "5174983",
@@ -908,7 +908,7 @@
 ],
 "jump": 29,
 "up": 3.8,
-"score": 3.85
+"score": 3.86
 },
 {
 "id": "4396909",
@@ -1039,7 +1039,7 @@
 ],
 "jump": 9,
 "up": 3.9,
-"score": 3.62
+"score": 3.63
 },
 {
 "id": "4431680",
@@ -2078,7 +2078,7 @@
 "2027-01-03"
 ],
 "jump": 63,
-"up": 5.7,
+"up": 5.8,
 "score": 1.8
 },
 {
@@ -2337,137 +2337,6 @@
 "jump": 8,
 "up": 1.9,
 "score": 1.55
-},
-{
-"id": "4395651",
-"player": "Coby White",
-"team": "CHA",
-"pos": "PG/SG",
-"owner": "Extra chromosome strength",
-"kind": "Heating up",
-"new": false,
-"key": null,
-"holder": null,
-"since": "2026-12-26",
-"season": {
-"min": 25.5,
-"pts": 18.1,
-"reb": 2.5,
-"ast": 4.2,
-"st": 0.8,
-"blk": 0.3,
-"tpm": 2.4
-},
-"last3": {
-"min": 24.7,
-"pts": 18.3,
-"reb": 1.0,
-"ast": 3.7,
-"st": 0.7,
-"blk": 0.0,
-"tpm": 2.7
-},
-"expect": {
-"min": 27.8,
-"pts": 19.8,
-"reb": 2.6,
-"ast": 4.6,
-"st": 0.8,
-"blk": 0.3,
-"tpm": 2.7
-},
-"log": [
-[
-"2026-11-30",
-31,
-32,
-1,
-0
-],
-[
-"2026-12-02",
-30,
-25,
-1,
-0
-],
-[
-"2026-12-07",
-31,
-20,
-1,
-0
-],
-[
-"2026-12-10",
-33,
-21,
-1,
-0
-],
-[
-"2026-12-12",
-33,
-16,
-1,
-0
-],
-[
-"2026-12-14",
-30,
-21,
-1,
-0
-],
-[
-"2026-12-16",
-28,
-21,
-1,
-0
-],
-[
-"2026-12-19",
-36,
-30,
-1,
-0
-],
-[
-"2026-12-21",
-25,
-18,
-1,
-0
-],
-[
-"2026-12-23",
-13,
-7,
-1,
-0
-]
-],
-"gp": 21,
-"why": [
-"Small gains across the board without more minutes."
-],
-"caution": [
-"Moussa Diabate and Grayson Allen may return and take minutes back.",
-"He is on the injury report himself (groin)."
-],
-"back": null,
-"window": null,
-"days": [
-"2026-12-27",
-"2026-12-29",
-"2026-12-31",
-"2027-01-02",
-"2027-01-03"
-],
-"jump": 3,
-"up": 2.3,
-"score": 1.54
 },
 {
 "id": "4278049",
@@ -3111,7 +2980,7 @@
 ],
 "jump": 28,
 "up": 1.8,
-"score": 0.56
+"score": 0.57
 },
 {
 "id": "4066383",
@@ -4034,6 +3903,140 @@
 "jump": 20,
 "up": 3.2,
 "score": -0.64
+},
+{
+"id": "3135045",
+"player": "Grayson Allen",
+"team": "CHA",
+"pos": "SG/SF",
+"owner": "FA",
+"kind": "Next up",
+"new": true,
+"key": "Coby White",
+"holder": "Coby White",
+"since": "2026-12-27",
+"season": {
+"min": 28.2,
+"pts": 14.0,
+"reb": 3.2,
+"ast": 3.0,
+"st": 1.1,
+"blk": 0.2,
+"tpm": 2.9
+},
+"last3": {
+"min": 27.7,
+"pts": 10.0,
+"reb": 3.7,
+"ast": 2.3,
+"st": 2.7,
+"blk": 0.0,
+"tpm": 1.7
+},
+"expect": {
+"min": 30.3,
+"pts": 15.1,
+"reb": 3.3,
+"ast": 3.2,
+"st": 1.2,
+"blk": 0.2,
+"tpm": 3.1
+},
+"log": [
+[
+"2026-12-02",
+27,
+10,
+1,
+0
+],
+[
+"2026-12-07",
+35,
+13,
+1,
+0
+],
+[
+"2026-12-10",
+34,
+15,
+1,
+0
+],
+[
+"2026-12-12",
+27,
+10,
+1,
+0
+],
+[
+"2026-12-14",
+29,
+16,
+1,
+0
+],
+[
+"2026-12-16",
+28,
+7,
+1,
+0
+],
+[
+"2026-12-18",
+36,
+28,
+1,
+1
+],
+[
+"2026-12-19",
+39,
+8,
+1,
+0
+],
+[
+"2026-12-21",
+36,
+22,
+1,
+0
+],
+[
+"2026-12-23",
+8,
+0,
+1,
+0
+]
+],
+"gp": 25,
+"why": [
+"Coby White (29 min a game) has missed 1 game.",
+"Too few games to compare with and without him, so this is a projection.",
+"Next in line at SG on ESPN's depth chart."
+],
+"caution": [
+"Short window: Coby White could be back after 1 game.",
+"Moussa Diabate may return and take minutes back.",
+"He is on the injury report himself (knee)."
+],
+"back": "2026-12-29",
+"window": 1,
+"days": [
+"2026-12-27",
+"2026-12-29",
+"2026-12-31",
+"2027-01-02",
+"2027-01-03"
+],
+"jump": 6,
+"up": 1.6,
+"score": -0.67
 },
 {
 "id": "4592479",
@@ -6895,6 +6898,37 @@
 ]
 },
 {
+"player": "Coby White",
+"team": "CHA",
+"pos": "PG/SG",
+"owner": "Extra chromosome strength",
+"min": 29,
+"missed": 1,
+"first": "2026-12-26",
+"injury": "Groin",
+"back": "2026-12-29",
+"fill": [
+{
+"player": "Christian Anderson",
+"owner": "FA",
+"was": 17,
+"now": 19
+},
+{
+"player": "Ryan Kalkbrenner",
+"owner": "Kobe wagyu w/ side of curry",
+"was": 19,
+"now": 20
+},
+{
+"player": "Grayson Allen",
+"owner": "FA",
+"was": 28,
+"now": 30
+}
+]
+},
+{
 "player": "Bones Hyland",
 "team": "MIN",
 "pos": "SG/PG",
@@ -6935,14 +6969,19 @@
 "first": "2026-12-25",
 "injury": "Personal",
 "back": "2027-01-02",
-"fill": [
+"fill": []
+},
 {
-"player": "Marvin Bagley III",
+"player": "Spencer Jones",
+"team": "DEN",
+"pos": "SF/SG/PF",
 "owner": null,
-"was": 13,
-"now": 14
-}
-]
+"min": 16,
+"missed": 1,
+"first": "2026-12-25",
+"injury": "Thumb",
+"back": "2026-12-28",
+"fill": []
 },
 {
 "player": "Terrence Shannon Jr.",
@@ -7197,14 +7236,7 @@
 "first": "2026-12-19",
 "injury": "Thumb",
 "back": "2026-12-28",
-"fill": [
-{
-"player": "Marvin Bagley III",
-"owner": null,
-"was": 13,
-"now": 14
-}
-]
+"fill": []
 },
 {
 "player": "Tyler Herro",
