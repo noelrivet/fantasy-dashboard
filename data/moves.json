@@ -1,5 +1,20 @@
 [
 {
+"plan": "Plan A: only drops untagged players",
+"step": 1,
+"add": "Tari Eason",
+"drop": "Bones Hyland",
+"add_status": "Free agent, plays from Sun Dec 27",
+"exp_gain": 0.37,
+"next_gain": -0.27,
+"later_gain": 0.0,
+"total_gain": 0.1,
+"games_gain": 1.0,
+"helps": "MIN +10%, FGM +7%, 3PM +4%, PTS +4%, REB +4%, STL +3%, BLK +8%",
+"team": "HOU",
+"pos": "SG/SF/PF"
+},
+{
 "plan": "Plan B: best overall",
 "step": 1,
 "add": "Tari Eason",
@@ -17,16 +32,16 @@
 {
 "plan": "Plan B: best overall",
 "step": 2,
-"add": "Sam Merrill",
+"add": "Isaiah Joe",
 "drop": "Jaren Jackson Jr.",
-"add_status": "Free agent, plays from Sun Dec 27",
-"exp_gain": 0.04,
-"next_gain": 0.36,
-"later_gain": 0.0,
-"total_gain": 0.4,
+"add_status": "Waiver claim, plays from Mon Dec 28",
+"exp_gain": 0.0,
+"next_gain": 0.26,
+"later_gain": 0.31,
+"total_gain": 0.57,
 "games_gain": 1.0,
-"helps": "3PM +3%, TO +4%",
-"team": "CLE",
+"helps": "Small boost to many categories",
+"team": "DET",
 "pos": "SG/SF"
 }
 ]

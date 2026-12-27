@@ -4,7 +4,7 @@
 "player": "Trey Murphy III",
 "date": "2026-12-26",
 "label": "Now",
-"healthy": 16,
+"healthy": 17,
 "size": 15,
 "drop": "Collin Gillespie",
 "cost": 0.0,
@@ -15,7 +15,7 @@
 "player": "Bones Hyland",
 "date": "2026-12-28",
 "label": "Mon Dec 28",
-"healthy": 17,
+"healthy": 18,
 "size": 15,
 "drop": "Neemias Queta",
 "cost": 0.0,
@@ -26,22 +26,22 @@
 "player": "Joel Embiid",
 "date": "2026-12-29",
 "label": "Tue Dec 29",
-"healthy": 18,
+"healthy": 19,
 "size": 15,
 "drop": "Derrick Jones Jr.",
 "cost": 0.0,
 "alt": "Jared McCain",
-"alt_cost": 1.22
+"alt_cost": 1.17
 },
 {
 "player": "Dillon Brooks",
 "date": "2026-12-30",
 "label": "Wed Dec 30",
-"healthy": 19,
+"healthy": 20,
 "size": 15,
 "drop": "Jared McCain",
-"cost": 1.22,
-"alt": "Sam Merrill",
+"cost": 1.17,
+"alt": "Tari Eason",
 "alt_cost": 0.0
 }
 ],
@@ -52,8 +52,8 @@
 "start": [
 "Desmond Bane",
 "Bam Adebayo",
-"Ausar Thompson",
 "Trey Murphy III",
+"Ausar Thompson",
 "Domantas Sabonis",
 "Naz Reid",
 "AJ Dybantsa",
@@ -97,34 +97,19 @@
 "il_open": 0,
 "moves": [
 {
-"plan": "Plan B: best overall",
+"plan": "Plan A: only drops untagged players",
 "step": 1,
 "add": "Tari Eason",
-"drop": "Matas Buzelis",
+"drop": "Bones Hyland",
 "add_status": "Free agent, plays from Sun Dec 27",
 "exp_gain": 0.37,
-"next_gain": 0.26,
+"next_gain": -0.27,
 "later_gain": 0.0,
-"total_gain": 0.63,
+"total_gain": 0.1,
 "games_gain": 1.0,
 "helps": "MIN +10%, FGM +7%, 3PM +4%, PTS +4%, REB +4%, STL +3%, BLK +8%",
 "team": "HOU",
 "pos": "SG/SF/PF"
-},
-{
-"plan": "Plan B: best overall",
-"step": 2,
-"add": "Sam Merrill",
-"drop": "Jaren Jackson Jr.",
-"add_status": "Free agent, plays from Sun Dec 27",
-"exp_gain": 0.04,
-"next_gain": 0.36,
-"later_gain": 0.0,
-"total_gain": 0.4,
-"games_gain": 1.0,
-"helps": "3PM +3%, TO +4%",
-"team": "CLE",
-"pos": "SG/SF"
 }
 ],
 "adds_left": 7,
@@ -148,12 +133,12 @@
 },
 {
 "team": "Retirement Home",
-"exp": 7.9,
+"exp": 7.8,
 "me": false
 },
 {
 "team": "Extra chromosome strength",
-"exp": 7.7,
+"exp": 7.6,
 "me": false
 },
 {
@@ -175,11 +160,11 @@
 "cats": [
 {
 "cat": "MIN",
-"p": 61
+"p": 60
 },
 {
 "cat": "FGM",
-"p": 56
+"p": 57
 },
 {
 "cat": "FG%",
@@ -191,43 +176,43 @@
 },
 {
 "cat": "FT%",
-"p": 66
+"p": 67
 },
 {
 "cat": "3PM",
-"p": 59
+"p": 58
 },
 {
 "cat": "3P%",
-"p": 47
+"p": 45
 },
 {
 "cat": "PTS",
-"p": 64
-},
-{
-"cat": "REB",
-"p": 69
-},
-{
-"cat": "AST",
-"p": 31
-},
-{
-"cat": "STL",
 "p": 65
 },
 {
+"cat": "REB",
+"p": 67
+},
+{
+"cat": "AST",
+"p": 36
+},
+{
+"cat": "STL",
+"p": 66
+},
+{
 "cat": "BLK",
-"p": 35
+"p": 36
 },
 {
 "cat": "TO",
-"p": 35
+"p": 34
 },
 {
 "cat": "DD",
-"p": 64
+"p": 66
 },
 {
 "cat": "TD",
@@ -235,8 +220,8 @@
 }
 ],
 "odds": {
-"playoffs": 88,
-"bye": 19,
+"playoffs": 89,
+"bye": 20,
 "title": 10
 }
 }
