@@ -15,10 +15,6 @@
 "label": "Mon Dec 28"
 },
 {
-"player": "Joel Embiid",
-"label": "Sun Dec 27"
-},
-{
 "player": "Naz Reid",
 "label": "Tue Dec 29"
 }
@@ -34,8 +30,8 @@
 "Derrick Jones Jr.",
 "Collin Gillespie"
 ],
-"base_exp": 8.82,
-"plan_exp": 8.82,
+"base_exp": 9.08,
+"plan_exp": 9.08,
 "base_games": 9.0,
 "plan_games": 9.0,
 "adds": 0,
@@ -52,13 +48,13 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 35,
-"plan": 35
+"now": 39,
+"plan": 39
 },
 {
 "cat": "FGM",
-"now": 60,
-"plan": 60
+"now": 63,
+"plan": 63
 },
 {
 "cat": "FG%",
@@ -77,13 +73,13 @@
 },
 {
 "cat": "3PM",
-"now": 43,
-"plan": 43
+"now": 44,
+"plan": 44
 },
 {
 "cat": "3P%",
-"now": 98,
-"plan": 98
+"now": 99,
+"plan": 99
 },
 {
 "cat": "PTS",
@@ -92,8 +88,8 @@
 },
 {
 "cat": "REB",
-"now": 65,
-"plan": 65
+"now": 72,
+"plan": 72
 },
 {
 "cat": "AST",
@@ -107,18 +103,18 @@
 },
 {
 "cat": "BLK",
-"now": 26,
-"plan": 26
+"now": 30,
+"plan": 30
 },
 {
 "cat": "TO",
-"now": 36,
-"plan": 36
+"now": 37,
+"plan": 37
 },
 {
 "cat": "DD",
-"now": 58,
-"plan": 58
+"now": 63,
+"plan": 63
 },
 {
 "cat": "TD",
@@ -172,8 +168,8 @@
 "Collin Gillespie",
 "Neemias Queta"
 ],
-"base_exp": 8.82,
-"plan_exp": 8.82,
+"base_exp": 9.08,
+"plan_exp": 9.08,
 "base_games": 9.0,
 "plan_games": 9.0,
 "adds": 0,
@@ -190,13 +186,13 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 35,
-"plan": 35
+"now": 39,
+"plan": 39
 },
 {
 "cat": "FGM",
-"now": 60,
-"plan": 60
+"now": 63,
+"plan": 63
 },
 {
 "cat": "FG%",
@@ -215,13 +211,13 @@
 },
 {
 "cat": "3PM",
-"now": 43,
-"plan": 43
+"now": 44,
+"plan": 44
 },
 {
 "cat": "3P%",
-"now": 98,
-"plan": 98
+"now": 99,
+"plan": 99
 },
 {
 "cat": "PTS",
@@ -230,8 +226,8 @@
 },
 {
 "cat": "REB",
-"now": 65,
-"plan": 65
+"now": 72,
+"plan": 72
 },
 {
 "cat": "AST",
@@ -245,18 +241,18 @@
 },
 {
 "cat": "BLK",
-"now": 26,
-"plan": 26
+"now": 30,
+"plan": 30
 },
 {
 "cat": "TO",
-"now": 36,
-"plan": 36
+"now": 37,
+"plan": 37
 },
 {
 "cat": "DD",
-"now": 58,
-"plan": 58
+"now": 63,
+"plan": 63
 },
 {
 "cat": "TD",

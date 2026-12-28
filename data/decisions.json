@@ -6,10 +6,10 @@
 "label": "Now",
 "healthy": 16,
 "size": 15,
-"drop": "Neemias Queta",
+"drop": "Collin Gillespie",
 "cost": 0.0,
-"alt": "Jared McCain",
-"alt_cost": 1.39
+"alt": "Neemias Queta",
+"alt_cost": 0.0
 },
 {
 "player": "Trey Murphy III",
@@ -17,10 +17,10 @@
 "label": "Now",
 "healthy": 17,
 "size": 15,
-"drop": "Jared McCain",
-"cost": 1.39,
-"alt": "Brayden Burries",
-"alt_cost": 0.0
+"drop": "Neemias Queta",
+"cost": 0.0,
+"alt": "Jared McCain",
+"alt_cost": 1.43
 },
 {
 "player": "Bones Hyland",
@@ -28,9 +28,9 @@
 "label": "Mon Dec 28",
 "healthy": 18,
 "size": 15,
-"drop": "Brayden Burries",
-"cost": 0.0,
-"alt": "Grayson Allen",
+"drop": "Jared McCain",
+"cost": 1.43,
+"alt": "Duncan Robinson",
 "alt_cost": 0.0
 },
 {
@@ -39,9 +39,9 @@
 "label": "Tue Dec 29",
 "healthy": 19,
 "size": 15,
-"drop": "Grayson Allen",
+"drop": "Duncan Robinson",
 "cost": 0.0,
-"alt": "Duncan Robinson",
+"alt": "Grayson Allen",
 "alt_cost": 0.0
 },
 {
@@ -50,7 +50,7 @@
 "label": "Wed Dec 30",
 "healthy": 20,
 "size": 15,
-"drop": "Duncan Robinson",
+"drop": "Grayson Allen",
 "cost": 0.0,
 "alt": "Jaren Jackson Jr.",
 "alt_cost": 0.0
@@ -73,11 +73,11 @@
 "label": "Tue Dec 29",
 "start": [
 "Cooper Flagg",
-"Desmond Bane",
 "Bam Adebayo",
+"Desmond Bane",
 "Joel Embiid",
-"Trey Murphy III",
 "Domantas Sabonis",
+"Trey Murphy III",
 "Naz Reid",
 "Norman Powell",
 "Jared McCain",
@@ -118,28 +118,13 @@
 {
 "plan": "Plan A: only drops untagged players",
 "step": 1,
-"add": "Duncan Robinson",
-"drop": "Bones Hyland",
-"add_status": "Waiver claim, plays from Wed Dec 30",
-"exp_gain": 0.0,
-"next_gain": 0.12,
-"later_gain": 0.0,
-"total_gain": 0.12,
-"games_gain": 0.0,
-"helps": "Small boost to many categories",
-"team": "DET",
-"pos": "SG/SF"
-},
-{
-"plan": "Plan A: only drops untagged players",
-"step": 2,
 "add": "Grayson Allen",
-"drop": "Derrick Jones Jr.",
+"drop": "Bones Hyland",
 "add_status": "Free agent, plays from Mon Dec 28",
 "exp_gain": 0.0,
-"next_gain": -0.42,
-"later_gain": 0.66,
-"total_gain": 0.24,
+"next_gain": -0.27,
+"later_gain": 0.47,
+"total_gain": 0.2,
 "games_gain": 0.0,
 "helps": "Small boost to many categories",
 "team": "CHA",
@@ -147,18 +132,18 @@
 },
 {
 "plan": "Plan A: only drops untagged players",
-"step": 3,
-"add": "Brayden Burries",
-"drop": "Collin Gillespie",
-"add_status": "Free agent, plays from Mon Dec 28",
+"step": 2,
+"add": "Duncan Robinson",
+"drop": "Derrick Jones Jr.",
+"add_status": "Waiver claim, plays from Wed Dec 30",
 "exp_gain": 0.0,
-"next_gain": 0.25,
-"later_gain": 0.0,
-"total_gain": 0.25,
+"next_gain": 0.27,
+"later_gain": 0.35,
+"total_gain": 0.62,
 "games_gain": 0.0,
 "helps": "Small boost to many categories",
-"team": "MIL",
-"pos": "PG/SG"
+"team": "DET",
+"pos": "SG/SF"
 }
 ],
 "adds_left": 7,
@@ -186,18 +171,18 @@
 "me": false
 },
 {
-"team": "Extra chromosome strength",
-"exp": 7.6,
-"me": false
-},
-{
 "team": "Luka & Bums Co.",
 "exp": 7.5,
 "me": false
 },
 {
-"team": "Panathinaikos B.C.",
+"team": "Extra chromosome strength",
 "exp": 7.4,
+"me": false
+},
+{
+"team": "Panathinaikos B.C.",
+"exp": 7.3,
 "me": false
 },
 {
@@ -209,7 +194,7 @@
 "cats": [
 {
 "cat": "MIN",
-"p": 61
+"p": 60
 },
 {
 "cat": "FGM",
@@ -217,7 +202,7 @@
 },
 {
 "cat": "FG%",
-"p": 37
+"p": 38
 },
 {
 "cat": "FTM",
@@ -233,7 +218,7 @@
 },
 {
 "cat": "3P%",
-"p": 45
+"p": 46
 },
 {
 "cat": "PTS",
@@ -257,11 +242,11 @@
 },
 {
 "cat": "TO",
-"p": 33
+"p": 34
 },
 {
 "cat": "DD",
-"p": 65
+"p": 67
 },
 {
 "cat": "TD",
@@ -270,7 +255,7 @@
 ],
 "odds": {
 "playoffs": 89,
-"bye": 21,
-"title": 10
+"bye": 22,
+"title": 11
 }
 }

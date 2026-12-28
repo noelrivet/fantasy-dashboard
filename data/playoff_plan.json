@@ -12,7 +12,7 @@
   "2027-04-01",
   "2027-04-03"
  ],
- "generated": "2026-12-28T01:30",
+ "generated": "2026-12-28T03:05",
  "deadline": "2027-03-04",
  "weeks": [
   {
@@ -675,7 +675,7 @@
    "name": "Cooper Flagg",
    "team": "DAL",
    "pos": "SG/SF/PF",
-   "z": 17.06,
+   "z": 17.08,
    "tag": "core",
    "cells": [
     "S",
@@ -740,7 +740,7 @@
    "name": "Anthony Edwards",
    "team": "MIN",
    "pos": "PG/SG",
-   "z": 11.56,
+   "z": 11.61,
    "tag": "core",
    "cells": [
     "",
@@ -800,6 +800,71 @@
    ],
    "b2b": 1,
    "hs": "img/6355.webp"
+  },
+  {
+   "name": "Bam Adebayo",
+   "team": "MIA",
+   "pos": "PF/C",
+   "z": 5.21,
+   "tag": "core",
+   "cells": [
+    "",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "S",
+    "",
+    "",
+    "S",
+    "",
+    "S"
+   ],
+   "opp": [
+    "",
+    "",
+    "@ POR",
+    "",
+    "@ PHX",
+    "",
+    "vs DEN",
+    "",
+    "vs LAL",
+    "",
+    "vs UTA",
+    "",
+    "vs BOS",
+    "",
+    "@ CLE",
+    "@ CHA",
+    "",
+    "",
+    "@ BOS",
+    "",
+    "@ DET"
+   ],
+   "wk": [
+    3,
+    3,
+    4
+   ],
+   "starts": [
+    3,
+    3,
+    4
+   ],
+   "b2b": 1,
+   "hs": "img/5827.webp"
   },
   {
    "name": "Desmond Bane",
@@ -867,75 +932,10 @@
    "hs": "img/6422.webp"
   },
   {
-   "name": "Bam Adebayo",
-   "team": "MIA",
-   "pos": "PF/C",
-   "z": 4.52,
-   "tag": "core",
-   "cells": [
-    "",
-    "",
-    "S",
-    "",
-    "S",
-    "",
-    "S",
-    "",
-    "S",
-    "",
-    "S",
-    "",
-    "S",
-    "",
-    "S",
-    "S",
-    "",
-    "",
-    "S",
-    "",
-    "S"
-   ],
-   "opp": [
-    "",
-    "",
-    "@ POR",
-    "",
-    "@ PHX",
-    "",
-    "vs DEN",
-    "",
-    "vs LAL",
-    "",
-    "vs UTA",
-    "",
-    "vs BOS",
-    "",
-    "@ CLE",
-    "@ CHA",
-    "",
-    "",
-    "@ BOS",
-    "",
-    "@ DET"
-   ],
-   "wk": [
-    3,
-    3,
-    4
-   ],
-   "starts": [
-    3,
-    3,
-    4
-   ],
-   "b2b": 1,
-   "hs": "img/5827.webp"
-  },
-  {
    "name": "Joel Embiid",
    "team": "PHI",
    "pos": "C",
-   "z": 4.43,
+   "z": 4.42,
    "tag": "core",
    "cells": [
     "S",
@@ -997,26 +997,26 @@
    "hs": "img/5294.webp"
   },
   {
-   "name": "Trey Murphy III",
-   "team": "BKN",
-   "pos": "SG/SF",
-   "z": 2.29,
+   "name": "Domantas Sabonis",
+   "team": "SAC",
+   "pos": "PF/C",
+   "z": 2.43,
    "tag": "hold",
    "cells": [
+    "",
+    "S",
+    "S",
+    "",
     "S",
     "",
     "S",
     "S",
     "",
-    "",
-    "S",
-    "",
-    "S",
-    "",
     "S",
     "",
     "",
     "S",
+    "",
     "S",
     "",
     "S",
@@ -1026,27 +1026,27 @@
     "S"
    ],
    "opp": [
-    "vs IND",
     "",
-    "@ HOU",
-    "@ SAS",
+    "@ BOS",
+    "@ NYK",
+    "",
+    "@ TOR",
+    "",
+    "@ BKN",
+    "@ CHI",
+    "",
+    "vs ATL",
     "",
     "",
-    "vs SAC",
-    "",
-    "vs BOS",
+    "vs TOR",
     "",
     "vs DEN",
     "",
+    "@ MIN",
     "",
-    "vs MEM",
-    "vs GSW",
+    "@ DAL",
     "",
-    "vs CLE",
-    "",
-    "vs NYK",
-    "",
-    "@ MIL"
+    "vs GSW"
    ],
    "wk": [
     4,
@@ -1059,13 +1059,13 @@
     4
    ],
    "b2b": 2,
-   "hs": "img/6559.webp"
+   "hs": "img/5642.webp"
   },
   {
    "name": "Ausar Thompson",
    "team": "DET",
    "pos": "SG/SF/PF",
-   "z": 2.17,
+   "z": 2.42,
    "tag": "core",
    "cells": [
     "",
@@ -1127,26 +1127,26 @@
    "hs": "img/10096.webp"
   },
   {
-   "name": "Domantas Sabonis",
-   "team": "SAC",
-   "pos": "PF/C",
-   "z": 1.32,
+   "name": "Trey Murphy III",
+   "team": "BKN",
+   "pos": "SG/SF",
+   "z": 0.87,
    "tag": "hold",
    "cells": [
-    "",
-    "S",
-    "S",
-    "",
     "S",
     "",
     "S",
     "S",
     "",
+    "",
+    "S",
+    "",
+    "S",
+    "",
     "S",
     "",
     "",
     "S",
-    "",
     "S",
     "",
     "S",
@@ -1156,27 +1156,27 @@
     "S"
    ],
    "opp": [
+    "vs IND",
     "",
-    "@ BOS",
-    "@ NYK",
-    "",
-    "@ TOR",
-    "",
-    "@ BKN",
-    "@ CHI",
-    "",
-    "vs ATL",
+    "@ HOU",
+    "@ SAS",
     "",
     "",
-    "vs TOR",
+    "vs SAC",
+    "",
+    "vs BOS",
     "",
     "vs DEN",
     "",
-    "@ MIN",
     "",
-    "@ DAL",
+    "vs MEM",
+    "vs GSW",
     "",
-    "vs GSW"
+    "vs CLE",
+    "",
+    "vs NYK",
+    "",
+    "@ MIL"
    ],
    "wk": [
     4,
@@ -1189,7 +1189,7 @@
     4
    ],
    "b2b": 2,
-   "hs": "img/5642.webp"
+   "hs": "img/6559.webp"
   },
   {
    "name": "Immanuel Quickley",
@@ -1260,7 +1260,7 @@
    "name": "Naz Reid",
    "team": "CHA",
    "pos": "PF/C",
-   "z": -0.65,
+   "z": -0.63,
    "tag": "trade",
    "cells": [
     "",
@@ -1325,7 +1325,7 @@
    "name": "Norman Powell",
    "team": "CHI",
    "pos": "SG/SF",
-   "z": -0.85,
+   "z": -0.84,
    "tag": "hold",
    "cells": [
     "S",
@@ -1455,7 +1455,7 @@
    "name": "AJ Dybantsa",
    "team": "WAS",
    "pos": "SF",
-   "z": -2.41,
+   "z": -2.4,
    "tag": "trade",
    "cells": [
     "",
@@ -1520,7 +1520,7 @@
    "name": "Matas Buzelis",
    "team": "CHI",
    "pos": "SF/PF",
-   "z": -2.89,
+   "z": -2.91,
    "tag": "trade",
    "cells": [
     "S",
@@ -1585,7 +1585,7 @@
    "name": "Neemias Queta",
    "team": "BOS",
    "pos": "C",
-   "z": -3.97,
+   "z": -3.98,
    "tag": "",
    "cells": [
     "",
@@ -2087,17 +2087,17 @@
     0,
     1
    ],
-   "gain": 9.2,
+   "gain": 9.6,
    "tq": "ORL",
    "posq": "PG/SG/SF",
-   "zq": -2.04,
+   "zq": -2.0,
    "wq": [
     4,
     4,
     3
    ],
    "zg": [
-    -2.41
+    -2.4
    ],
    "tg": [
     "WAS"
@@ -2122,46 +2122,46 @@
   {
    "kind": "1for1",
    "give": [
-    "Norman Powell"
+    "Matas Buzelis"
    ],
-   "get": "Ja Morant",
-   "owner": "LaOne Seed",
+   "get": "Jrue Holiday",
+   "owner": "Luka & Bums Co.",
    "starts": 1,
    "dw": [
     1,
     0,
     0
    ],
-   "gain": 11.0,
+   "gain": 10.4,
    "tq": "POR",
-   "posq": "PG",
-   "zq": -0.04,
+   "posq": "PG/SG",
+   "zq": -1.99,
    "wq": [
     4,
     3,
     4
    ],
    "zg": [
-    -0.85
+    -2.91
    ],
    "tg": [
     "CHI"
    ],
    "tags": [
-    "hold"
+    "trade"
    ],
    "plus": [
+    "STL",
     "AST",
-    "FG%",
-    "DD"
+    "3PM"
    ],
    "minus": [
-    "TO",
-    "3PM"
+    "BLK",
+    "FG%"
    ],
    "hs": null,
    "hsg": [
-    "img/5506.webp"
+    "img/10265.webp"
    ]
   },
   {
@@ -2183,7 +2183,7 @@
     1,
     3
    ],
-   "gain": 18.8,
+   "gain": 18.9,
    "tq": "PHX",
    "posq": "PF",
    "zq": 0.45,
@@ -2193,8 +2193,8 @@
     4
    ],
    "zg": [
-    -0.85,
-    -2.89
+    -0.84,
+    -2.91
    ],
    "tg": [
     "CHI",
@@ -2225,31 +2225,31 @@
     "Naz Reid",
     "AJ Dybantsa"
    ],
-   "get": "Pascal Siakam",
-   "owner": "Luka & Bums Co.",
-   "starts": 11,
+   "get": "Julius Randle",
+   "owner": "LaOne Seed",
+   "starts": 10,
    "streams": [
     7,
     6,
-    5
+    4
    ],
    "dw": [
     5,
-    2,
-    4
+    3,
+    2
    ],
-   "gain": 13.0,
-   "tq": "IND",
-   "posq": "PF/C",
-   "zq": 0.63,
+   "gain": 12.7,
+   "tq": "BKN",
+   "posq": "PF",
+   "zq": 0.82,
    "wq": [
     4,
     3,
     4
    ],
    "zg": [
-    -0.65,
-    -2.41
+    -0.63,
+    -2.4
    ],
    "tg": [
     "CHA",
@@ -2261,12 +2261,12 @@
    ],
    "plus": [
     "FG%",
-    "TO",
-    "PTS"
+    "PTS",
+    "AST"
    ],
    "minus": [
-    "REB",
-    "DD"
+    "BLK",
+    "TO"
    ],
    "hs": null,
    "hsg": [
