@@ -110,7 +110,7 @@
 ],
 "adds_left": 15,
 "later_weeks": 8,
-"season_exp": 8.6,
+"season_exp": 8.7,
 "league": [
 {
 "team": "LaOne Seed",
@@ -119,7 +119,7 @@
 },
 {
 "team": "The Truth.",
-"exp": 8.6,
+"exp": 8.7,
 "me": true
 },
 {
@@ -128,23 +128,23 @@
 "me": false
 },
 {
+"team": "Kobe wagyu w/ side of curry",
+"exp": 7.8,
+"me": false
+},
+{
 "team": "Retirement Home",
 "exp": 7.8,
 "me": false
 },
 {
-"team": "Kobe wagyu w/ side of curry",
-"exp": 7.7,
-"me": false
-},
-{
 "team": "Panathinaikos B.C.",
-"exp": 7.3,
+"exp": 7.1,
 "me": false
 },
 {
 "team": "Extra chromosome strength",
-"exp": 7.3,
+"exp": 7.1,
 "me": false
 },
 {
@@ -156,15 +156,15 @@
 "cats": [
 {
 "cat": "MIN",
-"p": 64
+"p": 65
 },
 {
 "cat": "FGM",
-"p": 59
+"p": 60
 },
 {
 "cat": "FG%",
-"p": 38
+"p": 39
 },
 {
 "cat": "FTM",
@@ -172,7 +172,7 @@
 },
 {
 "cat": "FT%",
-"p": 63
+"p": 62
 },
 {
 "cat": "3PM",
@@ -204,7 +204,7 @@
 },
 {
 "cat": "TO",
-"p": 35
+"p": 34
 },
 {
 "cat": "DD",
@@ -216,7 +216,7 @@
 }
 ],
 "odds": {
-"playoffs": 89,
+"playoffs": 90,
 "bye": 21,
 "title": 11
 }
