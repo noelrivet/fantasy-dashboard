@@ -26,13 +26,14 @@
 "Derrick Jones Jr.",
 "Collin Gillespie"
 ],
-"base_exp": 8.58,
-"plan_exp": 9.33,
+"base_exp": 8.36,
+"plan_exp": 9.16,
 "base_games": 50.0,
 "plan_games": 53.0,
 "adds": 5,
 "swing": [
 "MIN",
+"FGM",
 "FG%",
 "FT%",
 "3PM",
@@ -46,33 +47,33 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 64,
-"plan": 84
+"now": 57,
+"plan": 80
 },
 {
 "cat": "FGM",
-"now": 77,
-"plan": 83
+"now": 73,
+"plan": 80
 },
 {
 "cat": "FG%",
-"now": 53,
-"plan": 49
+"now": 55,
+"plan": 50
 },
 {
 "cat": "FTM",
-"now": 88,
-"plan": 92
+"now": 85,
+"plan": 90
 },
 {
 "cat": "FT%",
-"now": 52,
-"plan": 58
+"now": 50,
+"plan": 57
 },
 {
 "cat": "3PM",
-"now": 65,
-"plan": 80
+"now": 62,
+"plan": 78
 },
 {
 "cat": "3P%",
@@ -81,23 +82,23 @@
 },
 {
 "cat": "PTS",
-"now": 82,
-"plan": 89
+"now": 78,
+"plan": 86
 },
 {
 "cat": "REB",
-"now": 40,
-"plan": 51
+"now": 36,
+"plan": 47
 },
 {
 "cat": "AST",
-"now": 53,
-"plan": 61
+"now": 49,
+"plan": 57
 },
 {
 "cat": "STL",
-"now": 85,
-"plan": 92
+"now": 83,
+"plan": 91
 },
 {
 "cat": "BLK",
@@ -106,8 +107,8 @@
 },
 {
 "cat": "TO",
-"now": 40,
-"plan": 33
+"now": 47,
+"plan": 39
 },
 {
 "cat": "DD",
@@ -156,12 +157,12 @@
 "Sat"
 ],
 "fills": false,
-"gain": 0.18,
+"gain": 0.19,
 "games_added": 1.0,
 "helps": [
 [
 "MIN",
-4
+5
 ],
 [
 "FT%",
@@ -169,7 +170,7 @@
 ],
 [
 "3PM",
-5
+6
 ],
 [
 "REB",
@@ -177,7 +178,7 @@
 ],
 [
 "STL",
-2
+3
 ]
 ],
 "hurts": [
@@ -202,12 +203,12 @@
 {
 "add": "Jordan Goodwin",
 "team": "PHX",
-"gain": 0.18
+"gain": 0.19
 },
 {
 "add": "Jalen Green",
 "team": "NOP",
-"gain": 0.16
+"gain": 0.18
 }
 ]
 }
@@ -466,7 +467,7 @@
 {
 "add": "Tari Eason",
 "team": "HOU",
-"gain": 0.02
+"gain": 0.01
 }
 ]
 },
@@ -485,20 +486,24 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.26,
+"gain": 0.28,
 "games_added": 1.0,
 "helps": [
 [
 "MIN",
-6
+7
 ],
 [
 "FGM",
 2
 ],
 [
+"FTM",
+2
+],
+[
 "3PM",
-8
+9
 ],
 [
 "3P%",
@@ -510,7 +515,7 @@
 ],
 [
 "AST",
-3
+4
 ],
 [
 "STL",
@@ -543,7 +548,7 @@
 {
 "add": "Tari Eason",
 "team": "HOU",
-"gain": 0.24
+"gain": 0.25
 }
 ]
 }
@@ -595,12 +600,12 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.22,
+"gain": 0.23,
 "games_added": 1.0,
 "helps": [
 [
 "MIN",
-4
+5
 ],
 [
 "FGM",
@@ -612,7 +617,7 @@
 ],
 [
 "PTS",
-2
+3
 ],
 [
 "REB",
@@ -649,7 +654,7 @@
 {
 "add": "De'Andre Hunter",
 "team": "SAC",
-"gain": 0.17
+"gain": 0.18
 },
 {
 "add": "Rui Hachimura",
@@ -703,13 +708,14 @@
 "Collin Gillespie",
 "Neemias Queta"
 ],
-"base_exp": 8.58,
-"plan_exp": 9.33,
+"base_exp": 8.36,
+"plan_exp": 9.16,
 "base_games": 50.0,
 "plan_games": 53.0,
 "adds": 5,
 "swing": [
 "MIN",
+"FGM",
 "FG%",
 "FT%",
 "3PM",
@@ -723,33 +729,33 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 64,
-"plan": 84
+"now": 57,
+"plan": 80
 },
 {
 "cat": "FGM",
-"now": 77,
-"plan": 83
+"now": 73,
+"plan": 80
 },
 {
 "cat": "FG%",
-"now": 53,
-"plan": 49
+"now": 55,
+"plan": 50
 },
 {
 "cat": "FTM",
-"now": 88,
-"plan": 92
+"now": 85,
+"plan": 90
 },
 {
 "cat": "FT%",
-"now": 52,
-"plan": 58
+"now": 50,
+"plan": 57
 },
 {
 "cat": "3PM",
-"now": 65,
-"plan": 80
+"now": 62,
+"plan": 78
 },
 {
 "cat": "3P%",
@@ -758,23 +764,23 @@
 },
 {
 "cat": "PTS",
-"now": 82,
-"plan": 89
+"now": 78,
+"plan": 86
 },
 {
 "cat": "REB",
-"now": 40,
-"plan": 51
+"now": 36,
+"plan": 47
 },
 {
 "cat": "AST",
-"now": 53,
-"plan": 61
+"now": 49,
+"plan": 57
 },
 {
 "cat": "STL",
-"now": 85,
-"plan": 92
+"now": 83,
+"plan": 91
 },
 {
 "cat": "BLK",
@@ -783,8 +789,8 @@
 },
 {
 "cat": "TO",
-"now": 40,
-"plan": 33
+"now": 47,
+"plan": 39
 },
 {
 "cat": "DD",
@@ -833,12 +839,12 @@
 "Sat"
 ],
 "fills": false,
-"gain": 0.18,
+"gain": 0.19,
 "games_added": 1.0,
 "helps": [
 [
 "MIN",
-4
+5
 ],
 [
 "FT%",
@@ -846,7 +852,7 @@
 ],
 [
 "3PM",
-5
+6
 ],
 [
 "REB",
@@ -854,7 +860,7 @@
 ],
 [
 "STL",
-2
+3
 ]
 ],
 "hurts": [
@@ -879,12 +885,12 @@
 {
 "add": "Jordan Goodwin",
 "team": "PHX",
-"gain": 0.18
+"gain": 0.19
 },
 {
 "add": "Jalen Green",
 "team": "NOP",
-"gain": 0.16
+"gain": 0.18
 }
 ]
 }
@@ -1142,7 +1148,7 @@
 {
 "add": "Tari Eason",
 "team": "HOU",
-"gain": 0.02
+"gain": 0.01
 }
 ]
 },
@@ -1161,20 +1167,24 @@
 "Sat"
 ],
 "fills": true,
-"gain": 0.26,
+"gain": 0.28,
 "games_added": 1.0,
 "helps": [
 [
 "MIN",
-6
+7
 ],
 [
 "FGM",
 2
 ],
 [
+"FTM",
+2
+],
+[
 "3PM",
-8
+9
 ],
 [
 "3P%",
@@ -1186,7 +1196,7 @@
 ],
 [
 "AST",
-3
+4
 ],
 [
 "STL",
@@ -1219,7 +1229,7 @@
 {
 "add": "Tari Eason",
 "team": "HOU",
-"gain": 0.24
+"gain": 0.25
 }
 ]
 }
@@ -1271,12 +1281,12 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.22,
+"gain": 0.23,
 "games_added": 1.0,
 "helps": [
 [
 "MIN",
-4
+5
 ],
 [
 "FGM",
@@ -1288,7 +1298,7 @@
 ],
 [
 "PTS",
-2
+3
 ],
 [
 "REB",
@@ -1325,7 +1335,7 @@
 {
 "add": "De'Andre Hunter",
 "team": "SAC",
-"gain": 0.17
+"gain": 0.18
 },
 {
 "add": "Rui Hachimura",

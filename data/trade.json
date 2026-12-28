@@ -3595,7 +3595,7 @@
 "t": "ATL",
 "pos": "SF/PF",
 "inj": "O",
-"ret": "2026-12-29",
+"ret": "2026-12-31",
 "start": null,
 "s": [
 33.048,
@@ -5236,7 +5236,7 @@
 "o": "Panathinaikos B.C.",
 "t": "IND",
 "pos": "SG/SF",
-"inj": "DTD",
+"inj": "",
 "ret": null,
 "start": null,
 "s": [
@@ -5355,8 +5355,8 @@
 "o": "Extra chromosome strength",
 "t": "CHA",
 "pos": "PG/SG",
-"inj": "DTD",
-"ret": null,
+"inj": "O",
+"ret": "2026-12-31",
 "start": null,
 "s": [
 25.905,
@@ -7568,7 +7568,7 @@
 "o": "Kobe wagyu w/ side of curry",
 "t": "LAC",
 "pos": "SG/SF/PF",
-"inj": "DTD",
+"inj": "",
 "ret": null,
 "start": null,
 "s": [

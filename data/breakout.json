@@ -797,7 +797,7 @@
 "id": "5093267",
 "player": "Collin Murray-Boyles",
 "team": "TOR",
-"pos": "C/PF",
+"pos": "PF/C",
 "owner": "Extra chromosome strength",
 "kind": "Taking over",
 "new": false,
@@ -906,7 +906,8 @@
 "gp": 25,
 "why": [
 "Scottie Barnes (36 min a game) has missed 5 games.",
-"In 9 games without him this season: 26 min and 13.8 pts. With him: 24 and 10.1."
+"In 9 games without him this season: 26 min and 13.8 pts. With him: 24 and 10.1.",
+"Next in line at PF on ESPN's depth chart."
 ],
 "caution": [
 "Jamison Battle may return and take minutes back."
@@ -1045,8 +1046,7 @@
 ],
 "caution": [
 "Pascal Siakam may return and take minutes back.",
-"Hitting 55% over his last 5 (season 43%), which should cool off.",
-"He is on the injury report himself (ankle)."
+"Hitting 55% over his last 5 (season 43%), which should cool off."
 ],
 "back": "2027-03-02",
 "window": 7,
@@ -1330,140 +1330,6 @@
 "jump": 14,
 "up": 2.4,
 "score": 1.62
-},
-{
-"id": "4395651",
-"player": "Coby White",
-"team": "CHA",
-"pos": "PG/SG",
-"owner": "Extra chromosome strength",
-"kind": "Heating up",
-"new": false,
-"key": null,
-"holder": null,
-"since": "2026-12-28",
-"season": {
-"min": 25.5,
-"pts": 18.1,
-"reb": 2.5,
-"ast": 4.2,
-"st": 0.8,
-"blk": 0.3,
-"tpm": 2.4
-},
-"last3": {
-"min": 24.7,
-"pts": 18.3,
-"reb": 1.0,
-"ast": 3.7,
-"st": 0.7,
-"blk": 0.0,
-"tpm": 2.7
-},
-"expect": {
-"min": 27.9,
-"pts": 19.8,
-"reb": 2.6,
-"ast": 4.6,
-"st": 0.8,
-"blk": 0.3,
-"tpm": 2.7
-},
-"log": [
-[
-"2026-11-30",
-31,
-32,
-1,
-0
-],
-[
-"2026-12-02",
-30,
-25,
-1,
-0
-],
-[
-"2026-12-07",
-31,
-20,
-1,
-0
-],
-[
-"2026-12-10",
-33,
-21,
-1,
-0
-],
-[
-"2026-12-12",
-33,
-16,
-1,
-0
-],
-[
-"2026-12-14",
-30,
-21,
-1,
-0
-],
-[
-"2026-12-16",
-28,
-21,
-1,
-0
-],
-[
-"2026-12-19",
-36,
-30,
-1,
-0
-],
-[
-"2026-12-21",
-25,
-18,
-1,
-0
-],
-[
-"2026-12-23",
-13,
-7,
-1,
-0
-]
-],
-"gp": 21,
-"why": [
-"Small gains across the board without more minutes."
-],
-"caution": [
-"Moussa Diabate may return and take minutes back.",
-"He is on the injury report himself (groin)."
-],
-"back": null,
-"window": null,
-"days": [
-"2026-12-29",
-"2026-12-31",
-"2027-01-02",
-"2027-01-03",
-"2027-01-05",
-"2027-01-07",
-"2027-01-09",
-"2027-01-10"
-],
-"jump": 3,
-"up": 2.4,
-"score": 1.61
 },
 {
 "id": "4017837",
@@ -2398,7 +2264,7 @@
 "id": "4873138",
 "player": "Ace Bailey",
 "team": "UTA",
-"pos": "SF/SG/PF",
+"pos": "SF/PF/SG",
 "owner": "Panathinaikos B.C.",
 "kind": "Heating up",
 "new": false,
@@ -3198,6 +3064,141 @@
 "score": 0.26
 },
 {
+"id": "4397020",
+"player": "Luguentz Dort",
+"team": "ATL",
+"pos": "SF/PF/SG",
+"owner": "Luka & Bums Co.",
+"kind": "Next up",
+"new": false,
+"key": "Aaron Wiggins",
+"holder": "Aaron Wiggins",
+"since": "2026-12-28",
+"season": {
+"min": 25.8,
+"pts": 10.4,
+"reb": 3.4,
+"ast": 1.4,
+"st": 1.2,
+"blk": 0.2,
+"tpm": 1.7
+},
+"last3": {
+"min": 28.3,
+"pts": 16.0,
+"reb": 4.7,
+"ast": 1.7,
+"st": 0.7,
+"blk": 0.3,
+"tpm": 2.7
+},
+"expect": {
+"min": 28.8,
+"pts": 12.0,
+"reb": 3.9,
+"ast": 1.5,
+"st": 1.3,
+"blk": 0.2,
+"tpm": 2.0
+},
+"log": [
+[
+"2026-12-01",
+32,
+17,
+0,
+0
+],
+[
+"2026-12-02",
+24,
+7,
+0,
+0
+],
+[
+"2026-12-04",
+4,
+3,
+0,
+0
+],
+[
+"2026-12-14",
+29,
+5,
+1,
+0
+],
+[
+"2026-12-17",
+33,
+11,
+1,
+0
+],
+[
+"2026-12-19",
+30,
+6,
+1,
+1
+],
+[
+"2026-12-20",
+33,
+15,
+1,
+1
+],
+[
+"2026-12-23",
+29,
+27,
+1,
+1
+],
+[
+"2026-12-26",
+33,
+19,
+1,
+1
+],
+[
+"2026-12-27",
+23,
+2,
+1,
+1
+]
+],
+"gp": 29,
+"why": [
+"Aaron Wiggins (25 min a game) has missed 5 games.",
+"In 5 games without him this season: 30 min and 13.8 pts. With him: 25 and 9.7.",
+"Jalen Johnson is out too.",
+"Started 3 of the last 3 after mostly coming off the bench."
+],
+"caution": [
+"CJ McCollum and Corey Kispert may return and take minutes back."
+],
+"back": "2027-01-10",
+"window": 6,
+"days": [
+"2026-12-29",
+"2026-12-31",
+"2027-01-02",
+"2027-01-04",
+"2027-01-05",
+"2027-01-07",
+"2027-01-10"
+],
+"jump": 15,
+"up": 2.6,
+"score": 0.22
+},
+{
 "id": "4397886",
 "player": "Charles Bassey",
 "team": "GSW",
@@ -3464,6 +3465,142 @@
 "score": -0.29
 },
 {
+"id": "3135045",
+"player": "Grayson Allen",
+"team": "CHA",
+"pos": "SG/SF",
+"owner": "FA",
+"kind": "Next up",
+"new": true,
+"key": "Coby White",
+"holder": "Coby White",
+"since": "2026-12-28",
+"season": {
+"min": 28.4,
+"pts": 14.4,
+"reb": 3.3,
+"ast": 3.0,
+"st": 1.0,
+"blk": 0.2,
+"tpm": 2.9
+},
+"last3": {
+"min": 26.0,
+"pts": 15.3,
+"reb": 4.3,
+"ast": 2.3,
+"st": 0.7,
+"blk": 0.0,
+"tpm": 3.0
+},
+"expect": {
+"min": 30.6,
+"pts": 15.6,
+"reb": 3.5,
+"ast": 3.2,
+"st": 1.2,
+"blk": 0.2,
+"tpm": 3.1
+},
+"log": [
+[
+"2026-12-07",
+35,
+13,
+1,
+0
+],
+[
+"2026-12-10",
+34,
+15,
+1,
+0
+],
+[
+"2026-12-12",
+27,
+10,
+1,
+0
+],
+[
+"2026-12-14",
+29,
+16,
+1,
+0
+],
+[
+"2026-12-16",
+28,
+7,
+1,
+0
+],
+[
+"2026-12-18",
+36,
+28,
+1,
+1
+],
+[
+"2026-12-19",
+39,
+8,
+1,
+0
+],
+[
+"2026-12-21",
+36,
+22,
+1,
+0
+],
+[
+"2026-12-23",
+8,
+0,
+1,
+0
+],
+[
+"2026-12-27",
+34,
+24,
+1,
+1
+]
+],
+"gp": 26,
+"why": [
+"Coby White (29 min a game) has missed 2 games.",
+"In 2 games without him this season: 35 min and 26.0 pts. With him: 28 and 12.6.",
+"Next in line at SG on ESPN's depth chart."
+],
+"caution": [
+"Short window: Coby White could be back after 1 game.",
+"Moussa Diabate may return and take minutes back."
+],
+"back": "2026-12-31",
+"window": 1,
+"days": [
+"2026-12-29",
+"2026-12-31",
+"2027-01-02",
+"2027-01-03",
+"2027-01-05",
+"2027-01-07",
+"2027-01-09",
+"2027-01-10"
+],
+"jump": 10,
+"up": 1.7,
+"score": -0.45
+},
+{
 "id": "4278585",
 "player": "Collin Gillespie",
 "team": "PHX",
@@ -3593,6 +3730,141 @@
 "jump": 8,
 "up": 1.5,
 "score": -0.54
+},
+{
+"id": "5149077",
+"player": "Kingston Flemings",
+"team": "ATL",
+"pos": "PG",
+"owner": "Luka & Bums Co.",
+"kind": "Taking over",
+"new": false,
+"key": "Aaron Wiggins",
+"holder": "Aaron Wiggins",
+"since": "2026-12-26",
+"season": {
+"min": 26.3,
+"pts": 9.1,
+"reb": 2.9,
+"ast": 5.2,
+"st": 0.9,
+"blk": 0.2,
+"tpm": 0.6
+},
+"last3": {
+"min": 30.3,
+"pts": 12.0,
+"reb": 1.3,
+"ast": 6.0,
+"st": 2.0,
+"blk": 0.0,
+"tpm": 0.0
+},
+"expect": {
+"min": 30.7,
+"pts": 11.0,
+"reb": 3.3,
+"ast": 6.1,
+"st": 1.0,
+"blk": 0.2,
+"tpm": 0.6
+},
+"log": [
+[
+"2026-12-04",
+31,
+4,
+1,
+0
+],
+[
+"2026-12-08",
+25,
+5,
+1,
+0
+],
+[
+"2026-12-12",
+39,
+16,
+1,
+0
+],
+[
+"2026-12-14",
+34,
+18,
+1,
+0
+],
+[
+"2026-12-17",
+35,
+19,
+1,
+0
+],
+[
+"2026-12-19",
+33,
+12,
+1,
+1
+],
+[
+"2026-12-20",
+36,
+14,
+1,
+1
+],
+[
+"2026-12-23",
+26,
+11,
+1,
+1
+],
+[
+"2026-12-26",
+35,
+12,
+1,
+1
+],
+[
+"2026-12-27",
+30,
+13,
+1,
+1
+]
+],
+"gp": 27,
+"why": [
+"Aaron Wiggins (25 min a game) has missed 5 games.",
+"In 5 games without him this season: 32 min and 12.4 pts. With him: 25 and 8.4.",
+"Jalen Johnson is out too.",
+"Next in line at PG on ESPN's depth chart."
+],
+"caution": [
+"CJ McCollum and Corey Kispert may return and take minutes back."
+],
+"back": "2027-01-10",
+"window": 6,
+"days": [
+"2026-12-29",
+"2026-12-31",
+"2027-01-02",
+"2027-01-04",
+"2027-01-05",
+"2027-01-07",
+"2027-01-10"
+],
+"jump": 15,
+"up": 2.4,
+"score": -0.77
 },
 {
 "id": "4278067",
@@ -3734,7 +4006,7 @@
 "id": "5075626",
 "player": "Baba Miller",
 "team": "LAC",
-"pos": "C/PF",
+"pos": "PF/C",
 "owner": null,
 "kind": "Bigger role",
 "new": false,
@@ -3846,7 +4118,7 @@
 "Started 2 of the last 3 after mostly coming off the bench."
 ],
 "caution": [
-"Darius Garland and Brandon Ingram may return and take minutes back.",
+"Darius Garland may return and take minutes back.",
 "He is on the injury report himself (foot)."
 ],
 "back": null,
@@ -3998,6 +4270,141 @@
 "jump": 15,
 "up": 1.7,
 "score": -1.41
+},
+{
+"id": "4280151",
+"player": "Corey Kispert",
+"team": "ATL",
+"pos": "SG/SF/PF",
+"owner": null,
+"kind": "Taking over",
+"new": false,
+"key": "Aaron Wiggins",
+"holder": "Aaron Wiggins",
+"since": "2026-12-28",
+"season": {
+"min": 17.0,
+"pts": 9.5,
+"reb": 2.9,
+"ast": 1.3,
+"st": 0.2,
+"blk": 0.1,
+"tpm": 1.8
+},
+"last3": {
+"min": 22.7,
+"pts": 8.3,
+"reb": 3.0,
+"ast": 1.3,
+"st": 0.7,
+"blk": 0.0,
+"tpm": 1.7
+},
+"expect": {
+"min": 21.9,
+"pts": 11.8,
+"reb": 3.6,
+"ast": 1.6,
+"st": 0.3,
+"blk": 0.1,
+"tpm": 2.2
+},
+"log": [
+[
+"2026-12-02",
+15,
+16,
+0,
+0
+],
+[
+"2026-12-04",
+19,
+7,
+0,
+0
+],
+[
+"2026-12-08",
+24,
+11,
+0,
+0
+],
+[
+"2026-12-12",
+20,
+10,
+0,
+0
+],
+[
+"2026-12-14",
+19,
+7,
+0,
+0
+],
+[
+"2026-12-17",
+25,
+16,
+0,
+0
+],
+[
+"2026-12-19",
+31,
+15,
+0,
+1
+],
+[
+"2026-12-20",
+21,
+9,
+0,
+1
+],
+[
+"2026-12-23",
+29,
+16,
+0,
+1
+],
+[
+"2026-12-26",
+18,
+0,
+0,
+1
+]
+],
+"gp": 23,
+"why": [
+"Aaron Wiggins (25 min a game) has missed 5 games.",
+"In 4 games without him this season: 25 min and 10.0 pts. With him: 15 and 9.4.",
+"Jalen Johnson is out too."
+],
+"caution": [
+"CJ McCollum may return and take minutes back.",
+"He is on the injury report himself (personal)."
+],
+"back": "2027-01-10",
+"window": 6,
+"days": [
+"2026-12-29",
+"2026-12-31",
+"2027-01-02",
+"2027-01-04",
+"2027-01-05",
+"2027-01-07",
+"2027-01-10"
+],
+"jump": 15,
+"up": 2.5,
+"score": -1.75
 },
 {
 "id": "3136196",
@@ -4402,144 +4809,10 @@
 "score": -2.01
 },
 {
-"id": "5149077",
-"player": "Kingston Flemings",
-"team": "ATL",
-"pos": "PG",
-"owner": "Luka & Bums Co.",
-"kind": "Taking over",
-"new": false,
-"key": "Aaron Wiggins",
-"holder": "Aaron Wiggins",
-"since": "2026-12-26",
-"season": {
-"min": 26.3,
-"pts": 9.1,
-"reb": 2.9,
-"ast": 5.2,
-"st": 0.9,
-"blk": 0.2,
-"tpm": 0.6
-},
-"last3": {
-"min": 30.3,
-"pts": 12.0,
-"reb": 1.3,
-"ast": 6.0,
-"st": 2.0,
-"blk": 0.0,
-"tpm": 0.0
-},
-"expect": {
-"min": 29.3,
-"pts": 10.2,
-"reb": 3.2,
-"ast": 5.8,
-"st": 1.0,
-"blk": 0.2,
-"tpm": 0.6
-},
-"log": [
-[
-"2026-12-04",
-31,
-4,
-1,
-0
-],
-[
-"2026-12-08",
-25,
-5,
-1,
-0
-],
-[
-"2026-12-12",
-39,
-16,
-1,
-0
-],
-[
-"2026-12-14",
-34,
-18,
-1,
-0
-],
-[
-"2026-12-17",
-35,
-19,
-1,
-0
-],
-[
-"2026-12-19",
-33,
-12,
-1,
-1
-],
-[
-"2026-12-20",
-36,
-14,
-1,
-1
-],
-[
-"2026-12-23",
-26,
-11,
-1,
-1
-],
-[
-"2026-12-26",
-35,
-12,
-1,
-1
-],
-[
-"2026-12-27",
-30,
-13,
-1,
-1
-]
-],
-"gp": 27,
-"why": [
-"Aaron Wiggins (25 min a game) has missed 5 games.",
-"In 5 games without him this season: 32 min and 12.4 pts. With him: 25 and 8.4.",
-"Next in line at PG on ESPN's depth chart."
-],
-"caution": [
-"Jalen Johnson and CJ McCollum may return and take minutes back."
-],
-"back": "2027-01-10",
-"window": 6,
-"days": [
-"2026-12-29",
-"2026-12-31",
-"2027-01-02",
-"2027-01-04",
-"2027-01-05",
-"2027-01-07",
-"2027-01-10"
-],
-"jump": 11,
-"up": 1.6,
-"score": -2.06
-},
-{
 "id": "4397475",
 "player": "AJ Green",
 "team": "MIL",
-"pos": "SG/SF",
+"pos": "SF/SG",
 "owner": null,
 "kind": "Taking over",
 "new": false,
@@ -4934,6 +5207,141 @@
 "score": -2.75
 },
 {
+"id": "5106262",
+"player": "Zuby Ejiofor",
+"team": "ATL",
+"pos": "PF/C",
+"owner": null,
+"kind": "Taking over",
+"new": false,
+"key": "Aaron Wiggins",
+"holder": "Aaron Wiggins",
+"since": "2026-12-28",
+"season": {
+"min": 16.2,
+"pts": 6.3,
+"reb": 4.0,
+"ast": 1.2,
+"st": 0.4,
+"blk": 0.4,
+"tpm": 0.7
+},
+"last3": {
+"min": 23.3,
+"pts": 9.7,
+"reb": 7.3,
+"ast": 1.3,
+"st": 0.3,
+"blk": 0.7,
+"tpm": 1.0
+},
+"expect": {
+"min": 19.7,
+"pts": 7.8,
+"reb": 4.9,
+"ast": 1.4,
+"st": 0.4,
+"blk": 0.5,
+"tpm": 0.9
+},
+"log": [
+[
+"2026-12-04",
+20,
+2,
+0,
+0
+],
+[
+"2026-12-08",
+11,
+1,
+0,
+0
+],
+[
+"2026-12-12",
+27,
+13,
+0,
+0
+],
+[
+"2026-12-14",
+19,
+7,
+0,
+0
+],
+[
+"2026-12-17",
+20,
+9,
+0,
+0
+],
+[
+"2026-12-19",
+18,
+8,
+0,
+1
+],
+[
+"2026-12-20",
+18,
+12,
+0,
+1
+],
+[
+"2026-12-23",
+21,
+13,
+0,
+1
+],
+[
+"2026-12-26",
+20,
+6,
+0,
+1
+],
+[
+"2026-12-27",
+29,
+10,
+0,
+1
+]
+],
+"gp": 25,
+"why": [
+"Aaron Wiggins (25 min a game) has missed 5 games.",
+"In 5 games without him this season: 21 min and 9.8 pts. With him: 15 and 5.4.",
+"Jalen Johnson is out too.",
+"Next in line at PF on ESPN's depth chart."
+],
+"caution": [
+"CJ McCollum and Corey Kispert may return and take minutes back."
+],
+"back": "2027-01-10",
+"window": 6,
+"days": [
+"2026-12-29",
+"2026-12-31",
+"2027-01-02",
+"2027-01-04",
+"2027-01-05",
+"2027-01-07",
+"2027-01-10"
+],
+"jump": 20,
+"up": 2.3,
+"score": -2.81
+},
+{
 "id": "4594326",
 "player": "Kris Murray",
 "team": "MEM",
@@ -5196,140 +5604,6 @@
 "jump": 43,
 "up": 4.2,
 "score": -3.07
-},
-{
-"id": "4280151",
-"player": "Corey Kispert",
-"team": "ATL",
-"pos": "SG/SF/PF",
-"owner": null,
-"kind": "Taking over",
-"new": false,
-"key": "Aaron Wiggins",
-"holder": "Aaron Wiggins",
-"since": "2026-12-28",
-"season": {
-"min": 17.0,
-"pts": 9.5,
-"reb": 2.9,
-"ast": 1.3,
-"st": 0.2,
-"blk": 0.1,
-"tpm": 1.8
-},
-"last3": {
-"min": 22.7,
-"pts": 8.3,
-"reb": 3.0,
-"ast": 1.3,
-"st": 0.7,
-"blk": 0.0,
-"tpm": 1.7
-},
-"expect": {
-"min": 19.8,
-"pts": 10.9,
-"reb": 3.4,
-"ast": 1.5,
-"st": 0.3,
-"blk": 0.1,
-"tpm": 2.0
-},
-"log": [
-[
-"2026-12-02",
-15,
-16,
-0,
-0
-],
-[
-"2026-12-04",
-19,
-7,
-0,
-0
-],
-[
-"2026-12-08",
-24,
-11,
-0,
-0
-],
-[
-"2026-12-12",
-20,
-10,
-0,
-0
-],
-[
-"2026-12-14",
-19,
-7,
-0,
-0
-],
-[
-"2026-12-17",
-25,
-16,
-0,
-0
-],
-[
-"2026-12-19",
-31,
-15,
-0,
-1
-],
-[
-"2026-12-20",
-21,
-9,
-0,
-1
-],
-[
-"2026-12-23",
-29,
-16,
-0,
-1
-],
-[
-"2026-12-26",
-18,
-0,
-0,
-1
-]
-],
-"gp": 23,
-"why": [
-"Aaron Wiggins (25 min a game) has missed 5 games.",
-"In 4 games without him this season: 25 min and 10.0 pts. With him: 15 and 9.4."
-],
-"caution": [
-"Jalen Johnson and CJ McCollum may return and take minutes back.",
-"He is on the injury report himself (personal)."
-],
-"back": "2027-01-10",
-"window": 6,
-"days": [
-"2026-12-29",
-"2026-12-31",
-"2027-01-02",
-"2027-01-04",
-"2027-01-05",
-"2027-01-07",
-"2027-01-10"
-],
-"jump": 10,
-"up": 1.5,
-"score": -3.14
 },
 {
 "id": "4997526",
@@ -5711,8 +5985,7 @@
 "gp": 31,
 "why": [
 "Scottie Barnes (36 min a game) has missed 5 games.",
-"In 11 games without him this season: 24 min and 7.5 pts. With him: 19 and 5.5.",
-"Next in line at PF on ESPN's depth chart."
+"In 11 games without him this season: 24 min and 7.5 pts. With him: 19 and 5.5."
 ],
 "caution": [
 "Jamison Battle may return and take minutes back."
@@ -6217,7 +6490,7 @@
 "Minutes are up with no injury behind it: 20 over his last 3, 15 for the season."
 ],
 "caution": [
-"Pascal Siakam and Aaron Nesmith may return and take minutes back."
+"Pascal Siakam may return and take minutes back."
 ],
 "back": null,
 "window": null,
@@ -6556,6 +6829,37 @@
 ]
 },
 {
+"player": "Coby White",
+"team": "CHA",
+"pos": "PG/SG",
+"owner": "Extra chromosome strength",
+"min": 29,
+"missed": 2,
+"first": "2026-12-26",
+"injury": "Groin",
+"back": "2026-12-31",
+"fill": [
+{
+"player": "Grayson Allen",
+"owner": "FA",
+"was": 28,
+"now": 31
+},
+{
+"player": "Christian Anderson",
+"owner": null,
+"was": 17,
+"now": 19
+},
+{
+"player": "Ryan Kalkbrenner",
+"owner": "Kobe wagyu w/ side of curry",
+"was": 19,
+"now": 21
+}
+]
+},
+{
 "player": "Bones Hyland",
 "team": "MIN",
 "pos": "PG/SG",
@@ -6595,7 +6899,7 @@
 "missed": 2,
 "first": "2026-12-25",
 "injury": "Thumb",
-"back": "2026-12-31",
+"back": "2027-01-05",
 "fill": []
 },
 {
@@ -6756,19 +7060,19 @@
 "player": "Kingston Flemings",
 "owner": "Luka & Bums Co.",
 "was": 26,
-"now": 29
+"now": 31
 },
 {
 "player": "Corey Kispert",
 "owner": null,
 "was": 17,
-"now": 20
+"now": 22
 },
 {
 "player": "RayJ Dennis",
 "owner": null,
 "was": 12,
-"now": 13
+"now": 14
 }
 ]
 },
@@ -7000,6 +7304,37 @@
 "owner": null,
 "was": 6,
 "now": 10
+}
+]
+},
+{
+"player": "Jalen Johnson",
+"team": "ATL",
+"pos": "PF",
+"owner": "Luka & Bums Co.",
+"min": 32,
+"missed": 7,
+"first": "2026-12-14",
+"injury": "Ankle",
+"back": "2026-12-31",
+"fill": [
+{
+"player": "Corey Kispert",
+"owner": null,
+"was": 17,
+"now": 22
+},
+{
+"player": "Luguentz Dort",
+"owner": "Luka & Bums Co.",
+"was": 26,
+"now": 29
+},
+{
+"player": "Kingston Flemings",
+"owner": "Luka & Bums Co.",
+"was": 26,
+"now": 31
 }
 ]
 },

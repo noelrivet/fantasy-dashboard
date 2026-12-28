@@ -110,9 +110,9 @@
 "drop": "Derrick Jones Jr.",
 "add_status": "Free agent, plays from Mon Dec 28",
 "exp_gain": -0.16,
-"next_gain": 0.47,
+"next_gain": 0.48,
 "later_gain": 0.0,
-"total_gain": 0.31,
+"total_gain": 0.32,
 "games_gain": -1.0,
 "helps": "FT% +5%, TO +12%",
 "team": "NOP",
@@ -124,12 +124,12 @@
 "add": "Duncan Robinson",
 "drop": "Dillon Brooks",
 "add_status": "Waiver claim, plays from Wed Dec 30",
-"exp_gain": 0.27,
+"exp_gain": 0.28,
 "next_gain": -0.15,
 "later_gain": 0.0,
-"total_gain": 0.12,
+"total_gain": 0.13,
 "games_gain": 0.0,
-"helps": "MIN +6%, 3PM +10%, AST +3%, STL +3%",
+"helps": "MIN +7%, 3PM +11%, AST +3%, STL +3%",
 "team": "DET",
 "pos": "SG/SF"
 }
@@ -164,12 +164,12 @@
 "me": false
 },
 {
-"team": "Panathinaikos B.C.",
-"exp": 7.1,
+"team": "Extra chromosome strength",
+"exp": 7.2,
 "me": false
 },
 {
-"team": "Extra chromosome strength",
+"team": "Panathinaikos B.C.",
 "exp": 7.1,
 "me": false
 },
@@ -186,7 +186,7 @@
 },
 {
 "cat": "FGM",
-"p": 60
+"p": 61
 },
 {
 "cat": "FG%",
@@ -210,7 +210,7 @@
 },
 {
 "cat": "PTS",
-"p": 68
+"p": 69
 },
 {
 "cat": "REB",
@@ -242,8 +242,8 @@
 }
 ],
 "odds": {
-"playoffs": 90,
-"bye": 20,
-"title": 10
+"playoffs": 89,
+"bye": 19,
+"title": 11
 }
 }
