@@ -6,10 +6,10 @@
 "team": "DAL",
 "pos": "SF/PG/PF",
 "owner": "The Truth.",
-"kind": "Heating up",
+"kind": "Taking over",
 "new": false,
-"key": null,
-"holder": null,
+"key": "P.J. Washington",
+"holder": "P.J. Washington",
 "since": "2026-12-26",
 "season": {
 "min": 35.3,
@@ -30,13 +30,13 @@
 "tpm": 1.7
 },
 "expect": {
-"min": 36.2,
-"pts": 28.6,
-"reb": 7.1,
-"ast": 8.7,
-"st": 2.1,
-"blk": 1.0,
-"tpm": 1.5
+"min": 37.2,
+"pts": 31.0,
+"reb": 7.5,
+"ast": 9.5,
+"st": 2.0,
+"blk": 1.2,
+"tpm": 1.6
 },
 "log": [
 [
@@ -72,53 +72,54 @@
 41,
 35,
 1,
-0
+1
 ],
 [
 "2026-12-17",
 39,
 19,
 1,
-0
+1
 ],
 [
 "2026-12-19",
 33,
 48,
 1,
-0
+1
 ],
 [
 "2026-12-22",
 37,
 29,
 1,
-0
+1
 ],
 [
 "2026-12-23",
 38,
 39,
 1,
-0
+1
 ],
 [
 "2026-12-26",
 40,
 41,
 1,
-0
+1
 ]
 ],
 "gp": 29,
 "why": [
-"Producing more over his last 5: +7.6 points, +1.5 rebounds, +3.4 assists and +0.6 blocks a game."
+"P.J. Washington (28 min a game) has missed 6 games.",
+"In 8 games without him this season: 37 min and 32.6 pts. With him: 35 and 25.7.",
+"Kyrie Irving is out too.",
+"Next in line at SF on ESPN's depth chart."
 ],
-"caution": [
-"P.J. Washington and Kyrie Irving may return and take minutes back."
-],
-"back": null,
-"window": null,
+"caution": [],
+"back": "2027-01-04",
+"window": 3,
 "days": [
 "2026-12-29",
 "2027-01-01",
@@ -128,9 +129,141 @@
 "2027-01-08",
 "2027-01-10"
 ],
+"jump": 2,
+"up": 4.9,
+"score": 14.41
+},
+{
+"id": "4278073",
+"player": "Shai Gilgeous-Alexander",
+"team": "OKC",
+"pos": "PG",
+"owner": "Extra chromosome strength",
+"kind": "Next up",
+"new": false,
+"key": "Ajay Mitchell",
+"holder": "Ajay Mitchell",
+"since": "2026-12-28",
+"season": {
+"min": 34.6,
+"pts": 30.7,
+"reb": 4.1,
+"ast": 5.2,
+"st": 1.0,
+"blk": 1.0,
+"tpm": 2.2
+},
+"last3": {
+"min": 36.3,
+"pts": 29.7,
+"reb": 3.3,
+"ast": 5.0,
+"st": 2.0,
+"blk": 2.3,
+"tpm": 2.0
+},
+"expect": {
+"min": 35.8,
+"pts": 31.5,
+"reb": 4.3,
+"ast": 5.4,
+"st": 1.2,
+"blk": 1.2,
+"tpm": 2.2
+},
+"log": [
+[
+"2026-12-02",
+36,
+33,
+1,
+0
+],
+[
+"2026-12-06",
+38,
+23,
+1,
+0
+],
+[
+"2026-12-10",
+33,
+25,
+1,
+0
+],
+[
+"2026-12-13",
+36,
+32,
+1,
+0
+],
+[
+"2026-12-16",
+30,
+27,
+1,
+0
+],
+[
+"2026-12-18",
+35,
+20,
+1,
+0
+],
+[
+"2026-12-20",
+38,
+34,
+1,
+1
+],
+[
+"2026-12-22",
+36,
+31,
+1,
+1
+],
+[
+"2026-12-23",
+35,
+20,
+1,
+1
+],
+[
+"2026-12-25",
+38,
+38,
+1,
+1
+]
+],
+"gp": 30,
+"why": [
+"Ajay Mitchell (31 min a game) has missed 5 games.",
+"In 6 games without him this season: 37 min and 32.3 pts. With him: 34 and 30.3.",
+"Next in line at PG on ESPN's depth chart."
+],
+"caution": [],
+"back": "2027-10-01",
+"window": 7,
+"days": [
+"2026-12-29",
+"2026-12-31",
+"2027-01-02",
+"2027-01-03",
+"2027-01-06",
+"2027-01-07",
+"2027-01-10"
+],
 "jump": 1,
-"up": 1.6,
-"score": 9.46
+"up": 1.8,
+"score": 7.28
 },
 {
 "id": "4433083",
@@ -909,9 +1042,7 @@
 "In 9 games without him this season: 26 min and 13.8 pts. With him: 24 and 10.1.",
 "Next in line at PF on ESPN's depth chart."
 ],
-"caution": [
-"Jamison Battle may return and take minutes back."
-],
+"caution": [],
 "back": "2027-01-05",
 "window": 4,
 "days": [
@@ -1226,13 +1357,13 @@
 "tpm": 4.7
 },
 "expect": {
-"min": 31.2,
-"pts": 18.2,
+"min": 31.5,
+"pts": 18.6,
 "reb": 3.4,
 "ast": 2.0,
-"st": 0.8,
+"st": 0.9,
 "blk": 0.2,
-"tpm": 2.9
+"tpm": 3.0
 },
 "log": [
 [
@@ -1313,7 +1444,6 @@
 "Next in line at SG on ESPN's depth chart."
 ],
 "caution": [
-"Shai Gilgeous-Alexander and Jaylin Williams may return and take minutes back.",
 "Hitting 55% over his last 5 (season 46%), which should cool off."
 ],
 "back": "2027-10-01",
@@ -1327,9 +1457,274 @@
 "2027-01-07",
 "2027-01-10"
 ],
-"jump": 14,
+"jump": 16,
+"up": 3.0,
+"score": 2.53
+},
+{
+"id": "4222252",
+"player": "Isaiah Hartenstein",
+"team": "OKC",
+"pos": "C",
+"owner": "Growling Carpetbaggers",
+"kind": "Taking over",
+"new": false,
+"key": "Ajay Mitchell",
+"holder": "Ajay Mitchell",
+"since": "2026-12-27",
+"season": {
+"min": 27.4,
+"pts": 8.6,
+"reb": 11.0,
+"ast": 3.5,
+"st": 1.0,
+"blk": 0.6,
+"tpm": 0.2
+},
+"last3": {
+"min": 32.7,
+"pts": 13.3,
+"reb": 10.7,
+"ast": 3.3,
+"st": 1.0,
+"blk": 1.0,
+"tpm": 1.7
+},
+"expect": {
+"min": 30.0,
+"pts": 9.6,
+"reb": 11.9,
+"ast": 3.7,
+"st": 1.1,
+"blk": 0.7,
+"tpm": 0.4
+},
+"log": [
+[
+"2026-11-28",
+32,
+2,
+1,
+0
+],
+[
+"2026-11-30",
+33,
+6,
+1,
+0
+],
+[
+"2026-12-02",
+26,
+2,
+1,
+0
+],
+[
+"2026-12-06",
+30,
+8,
+1,
+0
+],
+[
+"2026-12-10",
+29,
+10,
+1,
+0
+],
+[
+"2026-12-18",
+30,
+11,
+1,
+0
+],
+[
+"2026-12-20",
+30,
+10,
+1,
+1
+],
+[
+"2026-12-22",
+34,
+19,
+1,
+1
+],
+[
+"2026-12-23",
+32,
+13,
+1,
+1
+],
+[
+"2026-12-25",
+32,
+8,
+1,
+1
+]
+],
+"gp": 29,
+"why": [
+"Ajay Mitchell (31 min a game) has missed 5 games.",
+"In 6 games without him this season: 32 min and 15.2 pts. With him: 26 and 6.8."
+],
+"caution": [
+"Hitting 68% over his last 5 (season 56%), which should cool off."
+],
+"back": "2027-10-01",
+"window": 7,
+"days": [
+"2026-12-29",
+"2026-12-31",
+"2027-01-02",
+"2027-01-03",
+"2027-01-06",
+"2027-01-07",
+"2027-01-10"
+],
+"jump": 8,
 "up": 2.4,
-"score": 1.62
+"score": 2.05
+},
+{
+"id": "4278049",
+"player": "Daniel Gafford",
+"team": "DAL",
+"pos": "C",
+"owner": "LaOne Seed",
+"kind": "Taking over",
+"new": false,
+"key": "P.J. Washington",
+"holder": "P.J. Washington",
+"since": "2026-12-26",
+"season": {
+"min": 24.9,
+"pts": 10.5,
+"reb": 6.4,
+"ast": 2.1,
+"st": 1.0,
+"blk": 1.4,
+"tpm": 0.3
+},
+"last3": {
+"min": 33.7,
+"pts": 12.0,
+"reb": 9.0,
+"ast": 3.7,
+"st": 0.7,
+"blk": 1.0,
+"tpm": 0.3
+},
+"expect": {
+"min": 28.9,
+"pts": 12.1,
+"reb": 7.6,
+"ast": 2.3,
+"st": 1.0,
+"blk": 1.4,
+"tpm": 0.4
+},
+"log": [
+[
+"2026-12-02",
+33,
+5,
+1,
+0
+],
+[
+"2026-12-04",
+33,
+32,
+1,
+0
+],
+[
+"2026-12-10",
+31,
+22,
+1,
+0
+],
+[
+"2026-12-14",
+29,
+16,
+1,
+0
+],
+[
+"2026-12-16",
+30,
+9,
+1,
+1
+],
+[
+"2026-12-17",
+27,
+18,
+1,
+1
+],
+[
+"2026-12-19",
+20,
+7,
+1,
+1
+],
+[
+"2026-12-22",
+33,
+13,
+1,
+1
+],
+[
+"2026-12-23",
+34,
+12,
+1,
+1
+],
+[
+"2026-12-26",
+34,
+11,
+1,
+1
+]
+],
+"gp": 30,
+"why": [
+"P.J. Washington (28 min a game) has missed 6 games.",
+"In 8 games without him this season: 30 min and 11.2 pts. With him: 23 and 10.3.",
+"Next in line at C on ESPN's depth chart."
+],
+"caution": [],
+"back": "2027-01-04",
+"window": 3,
+"days": [
+"2026-12-29",
+"2027-01-01",
+"2027-01-02",
+"2027-01-04",
+"2027-01-07",
+"2027-01-08",
+"2027-01-10"
+],
+"jump": 9,
+"up": 2.4,
+"score": 2.0
 },
 {
 "id": "4017837",
@@ -1463,273 +1858,6 @@
 "jump": 5,
 "up": 2.0,
 "score": 1.49
-},
-{
-"id": "4222252",
-"player": "Isaiah Hartenstein",
-"team": "OKC",
-"pos": "C",
-"owner": "Growling Carpetbaggers",
-"kind": "Taking over",
-"new": false,
-"key": "Ajay Mitchell",
-"holder": "Ajay Mitchell",
-"since": "2026-12-27",
-"season": {
-"min": 27.4,
-"pts": 8.6,
-"reb": 11.0,
-"ast": 3.5,
-"st": 1.0,
-"blk": 0.6,
-"tpm": 0.2
-},
-"last3": {
-"min": 32.7,
-"pts": 13.3,
-"reb": 10.7,
-"ast": 3.3,
-"st": 1.0,
-"blk": 1.0,
-"tpm": 1.7
-},
-"expect": {
-"min": 29.7,
-"pts": 9.4,
-"reb": 11.8,
-"ast": 3.7,
-"st": 1.1,
-"blk": 0.6,
-"tpm": 0.3
-},
-"log": [
-[
-"2026-11-28",
-32,
-2,
-1,
-0
-],
-[
-"2026-11-30",
-33,
-6,
-1,
-0
-],
-[
-"2026-12-02",
-26,
-2,
-1,
-0
-],
-[
-"2026-12-06",
-30,
-8,
-1,
-0
-],
-[
-"2026-12-10",
-29,
-10,
-1,
-0
-],
-[
-"2026-12-18",
-30,
-11,
-1,
-0
-],
-[
-"2026-12-20",
-30,
-10,
-1,
-1
-],
-[
-"2026-12-22",
-34,
-19,
-1,
-1
-],
-[
-"2026-12-23",
-32,
-13,
-1,
-1
-],
-[
-"2026-12-25",
-32,
-8,
-1,
-1
-]
-],
-"gp": 29,
-"why": [
-"Ajay Mitchell (31 min a game) has missed 5 games.",
-"In 6 games without him this season: 32 min and 15.2 pts. With him: 26 and 6.8."
-],
-"caution": [
-"Jaylin Williams may return and take minutes back.",
-"Hitting 68% over his last 5 (season 56%), which should cool off.",
-"He is on the injury report himself (back)."
-],
-"back": "2027-10-01",
-"window": 7,
-"days": [
-"2026-12-29",
-"2026-12-31",
-"2027-01-02",
-"2027-01-03",
-"2027-01-06",
-"2027-01-07",
-"2027-01-10"
-],
-"jump": 7,
-"up": 2.0,
-"score": 1.48
-},
-{
-"id": "4278049",
-"player": "Daniel Gafford",
-"team": "DAL",
-"pos": "C",
-"owner": "LaOne Seed",
-"kind": "Heating up",
-"new": false,
-"key": null,
-"holder": null,
-"since": "2026-12-26",
-"season": {
-"min": 24.9,
-"pts": 10.5,
-"reb": 6.4,
-"ast": 2.1,
-"st": 1.0,
-"blk": 1.4,
-"tpm": 0.3
-},
-"last3": {
-"min": 33.7,
-"pts": 12.0,
-"reb": 9.0,
-"ast": 3.7,
-"st": 0.7,
-"blk": 1.0,
-"tpm": 0.3
-},
-"expect": {
-"min": 26.9,
-"pts": 11.6,
-"reb": 6.9,
-"ast": 2.2,
-"st": 1.1,
-"blk": 1.5,
-"tpm": 0.4
-},
-"log": [
-[
-"2026-12-02",
-33,
-5,
-1,
-0
-],
-[
-"2026-12-04",
-33,
-32,
-1,
-0
-],
-[
-"2026-12-10",
-31,
-22,
-1,
-0
-],
-[
-"2026-12-14",
-29,
-16,
-1,
-0
-],
-[
-"2026-12-16",
-30,
-9,
-1,
-0
-],
-[
-"2026-12-17",
-27,
-18,
-1,
-0
-],
-[
-"2026-12-19",
-20,
-7,
-1,
-0
-],
-[
-"2026-12-22",
-33,
-13,
-1,
-0
-],
-[
-"2026-12-23",
-34,
-12,
-1,
-0
-],
-[
-"2026-12-26",
-34,
-11,
-1,
-0
-]
-],
-"gp": 30,
-"why": [
-"Producing more over his last 5: +1.7 points and +1.6 rebounds a game."
-],
-"caution": [
-"P.J. Washington and Kyrie Irving may return and take minutes back."
-],
-"back": null,
-"window": null,
-"days": [
-"2026-12-29",
-"2027-01-01",
-"2027-01-02",
-"2027-01-04",
-"2027-01-07",
-"2027-01-08",
-"2027-01-10"
-],
-"jump": 5,
-"up": 1.9,
-"score": 1.32
 },
 {
 "id": "3078576",
@@ -1993,6 +2121,139 @@
 "jump": 7,
 "up": 1.7,
 "score": 1.19
+},
+{
+"id": "5174983",
+"player": "Aday Mara",
+"team": "OKC",
+"pos": "C/PF",
+"owner": "Panathinaikos B.C.",
+"kind": "Taking over",
+"new": false,
+"key": "Ajay Mitchell",
+"holder": "Ajay Mitchell",
+"since": "2026-12-26",
+"season": {
+"min": 24.5,
+"pts": 11.8,
+"reb": 7.7,
+"ast": 2.2,
+"st": 0.4,
+"blk": 1.8,
+"tpm": 0.1
+},
+"last3": {
+"min": 28.3,
+"pts": 17.0,
+"reb": 7.7,
+"ast": 3.0,
+"st": 0.7,
+"blk": 2.3,
+"tpm": 0.3
+},
+"expect": {
+"min": 26.4,
+"pts": 13.1,
+"reb": 8.3,
+"ast": 2.4,
+"st": 0.5,
+"blk": 1.9,
+"tpm": 0.1
+},
+"log": [
+[
+"2026-12-06",
+26,
+14,
+0,
+0
+],
+[
+"2026-12-10",
+25,
+10,
+0,
+0
+],
+[
+"2026-12-13",
+33,
+17,
+1,
+0
+],
+[
+"2026-12-16",
+31,
+21,
+1,
+0
+],
+[
+"2026-12-18",
+26,
+6,
+0,
+0
+],
+[
+"2026-12-20",
+25,
+12,
+0,
+1
+],
+[
+"2026-12-22",
+30,
+16,
+0,
+1
+],
+[
+"2026-12-23",
+31,
+25,
+0,
+1
+],
+[
+"2026-12-25",
+25,
+13,
+0,
+1
+],
+[
+"2026-12-27",
+29,
+13,
+1,
+1
+]
+],
+"gp": 27,
+"why": [
+"Ajay Mitchell (31 min a game) has missed 5 games.",
+"In 7 games without him this season: 28 min and 14.3 pts. With him: 23 and 10.9.",
+"Chet Holmgren is out too.",
+"Shooting more: 11.6 shots a game over his last 5, 8.3 for the season."
+],
+"caution": [],
+"back": "2027-10-01",
+"window": 7,
+"days": [
+"2026-12-29",
+"2026-12-31",
+"2027-01-02",
+"2027-01-03",
+"2027-01-06",
+"2027-01-07",
+"2027-01-10"
+],
+"jump": 11,
+"up": 1.9,
+"score": 1.07
 },
 {
 "id": "6478",
@@ -2528,141 +2789,6 @@
 "score": 0.86
 },
 {
-"id": "5174983",
-"player": "Aday Mara",
-"team": "OKC",
-"pos": "C/PF",
-"owner": "Panathinaikos B.C.",
-"kind": "Taking over",
-"new": false,
-"key": "Ajay Mitchell",
-"holder": "Ajay Mitchell",
-"since": "2026-12-26",
-"season": {
-"min": 24.5,
-"pts": 11.8,
-"reb": 7.7,
-"ast": 2.2,
-"st": 0.4,
-"blk": 1.8,
-"tpm": 0.1
-},
-"last3": {
-"min": 28.3,
-"pts": 17.0,
-"reb": 7.7,
-"ast": 3.0,
-"st": 0.7,
-"blk": 2.3,
-"tpm": 0.3
-},
-"expect": {
-"min": 26.3,
-"pts": 13.0,
-"reb": 8.3,
-"ast": 2.4,
-"st": 0.5,
-"blk": 1.9,
-"tpm": 0.1
-},
-"log": [
-[
-"2026-12-06",
-26,
-14,
-0,
-0
-],
-[
-"2026-12-10",
-25,
-10,
-0,
-0
-],
-[
-"2026-12-13",
-33,
-17,
-1,
-0
-],
-[
-"2026-12-16",
-31,
-21,
-1,
-0
-],
-[
-"2026-12-18",
-26,
-6,
-0,
-0
-],
-[
-"2026-12-20",
-25,
-12,
-0,
-1
-],
-[
-"2026-12-22",
-30,
-16,
-0,
-1
-],
-[
-"2026-12-23",
-31,
-25,
-0,
-1
-],
-[
-"2026-12-25",
-25,
-13,
-0,
-1
-],
-[
-"2026-12-27",
-29,
-13,
-1,
-1
-]
-],
-"gp": 27,
-"why": [
-"Ajay Mitchell (31 min a game) has missed 5 games.",
-"In 7 games without him this season: 28 min and 14.3 pts. With him: 23 and 10.9.",
-"Chet Holmgren is out too.",
-"Shooting more: 11.6 shots a game over his last 5, 8.3 for the season."
-],
-"caution": [
-"Isaiah Hartenstein and Jaylin Williams may return and take minutes back."
-],
-"back": "2027-10-01",
-"window": 7,
-"days": [
-"2026-12-29",
-"2026-12-31",
-"2027-01-02",
-"2027-01-03",
-"2027-01-06",
-"2027-01-07",
-"2027-01-10"
-],
-"jump": 10,
-"up": 1.7,
-"score": 0.8
-},
-{
 "id": "4432816",
 "player": "LaMelo Ball",
 "team": "MIN",
@@ -2798,6 +2924,138 @@
 "score": 0.66
 },
 {
+"id": "3138160",
+"player": "Caleb Martin",
+"team": "DAL",
+"pos": "SG/PF/SF",
+"owner": "FA",
+"kind": "Taking over",
+"new": false,
+"key": "P.J. Washington",
+"holder": "P.J. Washington",
+"since": "2026-12-28",
+"season": {
+"min": 23.9,
+"pts": 8.0,
+"reb": 3.4,
+"ast": 2.8,
+"st": 1.2,
+"blk": 0.3,
+"tpm": 1.5
+},
+"last3": {
+"min": 29.3,
+"pts": 18.3,
+"reb": 3.7,
+"ast": 2.3,
+"st": 0.7,
+"blk": 1.0,
+"tpm": 3.3
+},
+"expect": {
+"min": 27.4,
+"pts": 9.8,
+"reb": 3.8,
+"ast": 3.2,
+"st": 1.2,
+"blk": 0.5,
+"tpm": 1.8
+},
+"log": [
+[
+"2026-11-24",
+30,
+13,
+1,
+0
+],
+[
+"2026-11-27",
+14,
+5,
+1,
+0
+],
+[
+"2026-12-10",
+16,
+7,
+1,
+0
+],
+[
+"2026-12-14",
+28,
+4,
+1,
+0
+],
+[
+"2026-12-16",
+36,
+11,
+1,
+1
+],
+[
+"2026-12-17",
+24,
+2,
+1,
+1
+],
+[
+"2026-12-19",
+28,
+7,
+1,
+1
+],
+[
+"2026-12-22",
+26,
+16,
+1,
+1
+],
+[
+"2026-12-23",
+28,
+26,
+1,
+1
+],
+[
+"2026-12-26",
+34,
+13,
+1,
+1
+]
+],
+"gp": 23,
+"why": [
+"P.J. Washington (28 min a game) has missed 6 games.",
+"In 8 games without him this season: 28 min and 11.0 pts. With him: 22 and 6.4.",
+"Shooting more: 10.2 shots a game over his last 5, 6.3 for the season."
+],
+"caution": [],
+"back": "2027-01-04",
+"window": 3,
+"days": [
+"2026-12-29",
+"2027-01-01",
+"2027-01-02",
+"2027-01-04",
+"2027-01-07",
+"2027-01-08",
+"2027-01-10"
+],
+"jump": 15,
+"up": 2.4,
+"score": 0.47
+},
+{
 "id": "4066383",
 "player": "Miles Bridges",
 "team": "PHX",
@@ -2931,6 +3189,140 @@
 "jump": 5,
 "up": 1.8,
 "score": 0.45
+},
+{
+"id": "4873153",
+"player": "Morez Johnson Jr.",
+"team": "DAL",
+"pos": "PF/C",
+"owner": "FA",
+"kind": "Taking over",
+"new": false,
+"key": "P.J. Washington",
+"holder": "P.J. Washington",
+"since": "2026-12-28",
+"season": {
+"min": 20.0,
+"pts": 7.4,
+"reb": 5.4,
+"ast": 1.6,
+"st": 0.7,
+"blk": 0.3,
+"tpm": 0.2
+},
+"last3": {
+"min": 31.3,
+"pts": 12.7,
+"reb": 9.3,
+"ast": 2.0,
+"st": 0.7,
+"blk": 0.3,
+"tpm": 0.0
+},
+"expect": {
+"min": 25.9,
+"pts": 9.6,
+"reb": 7.2,
+"ast": 2.1,
+"st": 0.8,
+"blk": 0.5,
+"tpm": 0.2
+},
+"log": [
+[
+"2026-12-02",
+15,
+10,
+0,
+0
+],
+[
+"2026-12-04",
+14,
+4,
+0,
+0
+],
+[
+"2026-12-10",
+18,
+9,
+0,
+0
+],
+[
+"2026-12-14",
+22,
+2,
+0,
+0
+],
+[
+"2026-12-16",
+30,
+12,
+1,
+1
+],
+[
+"2026-12-17",
+8,
+3,
+1,
+1
+],
+[
+"2026-12-19",
+35,
+14,
+1,
+1
+],
+[
+"2026-12-22",
+31,
+16,
+1,
+1
+],
+[
+"2026-12-23",
+33,
+14,
+1,
+1
+],
+[
+"2026-12-26",
+30,
+8,
+1,
+1
+]
+],
+"gp": 29,
+"why": [
+"P.J. Washington (28 min a game) has missed 6 games.",
+"In 8 games without him this season: 26 min and 10.4 pts. With him: 18 and 6.2.",
+"Started 3 of the last 3 after mostly coming off the bench."
+],
+"caution": [
+"Hitting 59% over his last 5 (season 47%), which should cool off."
+],
+"back": "2027-01-04",
+"window": 3,
+"days": [
+"2026-12-29",
+"2027-01-01",
+"2027-01-02",
+"2027-01-04",
+"2027-01-07",
+"2027-01-08",
+"2027-01-10"
+],
+"jump": 37,
+"up": 4.0,
+"score": 0.43
 },
 {
 "id": "3147657",
@@ -3183,8 +3575,8 @@
 "caution": [
 "CJ McCollum and Corey Kispert may return and take minutes back."
 ],
-"back": "2027-01-10",
-"window": 6,
+"back": "2027-01-07",
+"window": 5,
 "days": [
 "2026-12-29",
 "2026-12-31",
@@ -3732,6 +4124,138 @@
 "score": -0.54
 },
 {
+"id": "4593125",
+"player": "Santi Aldama",
+"team": "DAL",
+"pos": "PF/C/SF",
+"owner": "FA",
+"kind": "Taking over",
+"new": false,
+"key": "P.J. Washington",
+"holder": "P.J. Washington",
+"since": "2026-12-28",
+"season": {
+"min": 17.4,
+"pts": 7.6,
+"reb": 3.6,
+"ast": 1.4,
+"st": 0.5,
+"blk": 0.2,
+"tpm": 1.0
+},
+"last3": {
+"min": 23.0,
+"pts": 8.7,
+"reb": 3.7,
+"ast": 2.3,
+"st": 0.7,
+"blk": 0.3,
+"tpm": 1.0
+},
+"expect": {
+"min": 23.0,
+"pts": 10.1,
+"reb": 4.6,
+"ast": 2.1,
+"st": 0.6,
+"blk": 0.3,
+"tpm": 1.3
+},
+"log": [
+[
+"2026-12-02",
+2,
+0,
+0,
+0
+],
+[
+"2026-12-04",
+32,
+5,
+0,
+0
+],
+[
+"2026-12-10",
+21,
+10,
+0,
+0
+],
+[
+"2026-12-14",
+15,
+3,
+1,
+0
+],
+[
+"2026-12-16",
+15,
+10,
+0,
+1
+],
+[
+"2026-12-17",
+39,
+23,
+0,
+1
+],
+[
+"2026-12-19",
+25,
+7,
+0,
+1
+],
+[
+"2026-12-22",
+19,
+6,
+0,
+1
+],
+[
+"2026-12-23",
+24,
+2,
+0,
+1
+],
+[
+"2026-12-26",
+26,
+18,
+0,
+1
+]
+],
+"gp": 21,
+"why": [
+"P.J. Washington (28 min a game) has missed 6 games.",
+"In 8 games without him this season: 22 min and 9.4 pts. With him: 15 and 6.5.",
+"Kyrie Irving is out too."
+],
+"caution": [],
+"back": "2027-01-04",
+"window": 3,
+"days": [
+"2026-12-29",
+"2027-01-01",
+"2027-01-02",
+"2027-01-04",
+"2027-01-07",
+"2027-01-08",
+"2027-01-10"
+],
+"jump": 24,
+"up": 3.5,
+"score": -0.67
+},
+{
 "id": "5149077",
 "player": "Kingston Flemings",
 "team": "ATL",
@@ -3851,8 +4375,8 @@
 "caution": [
 "CJ McCollum and Corey Kispert may return and take minutes back."
 ],
-"back": "2027-01-10",
-"window": 6,
+"back": "2027-01-07",
+"window": 5,
 "days": [
 "2026-12-29",
 "2026-12-31",
@@ -4001,6 +4525,138 @@
 "jump": 19,
 "up": 2.0,
 "score": -0.93
+},
+{
+"id": "2991350",
+"player": "Alex Caruso",
+"team": "OKC",
+"pos": "PF/SF/SG",
+"owner": null,
+"kind": "Next up",
+"new": false,
+"key": "Ajay Mitchell",
+"holder": "Ajay Mitchell",
+"since": "2026-12-28",
+"season": {
+"min": 21.9,
+"pts": 8.8,
+"reb": 3.5,
+"ast": 2.9,
+"st": 1.1,
+"blk": 0.6,
+"tpm": 1.5
+},
+"last3": {
+"min": 22.7,
+"pts": 7.3,
+"reb": 4.0,
+"ast": 3.3,
+"st": 0.7,
+"blk": 0.0,
+"tpm": 0.3
+},
+"expect": {
+"min": 25.3,
+"pts": 9.9,
+"reb": 3.9,
+"ast": 3.4,
+"st": 1.2,
+"blk": 0.6,
+"tpm": 1.6
+},
+"log": [
+[
+"2026-11-18",
+9,
+5,
+0,
+0
+],
+[
+"2026-11-25",
+26,
+11,
+0,
+0
+],
+[
+"2026-11-28",
+24,
+13,
+0,
+0
+],
+[
+"2026-11-30",
+25,
+16,
+0,
+0
+],
+[
+"2026-12-02",
+27,
+19,
+0,
+0
+],
+[
+"2026-12-06",
+30,
+9,
+1,
+0
+],
+[
+"2026-12-10",
+28,
+5,
+1,
+0
+],
+[
+"2026-12-13",
+30,
+11,
+1,
+0
+],
+[
+"2026-12-16",
+8,
+4,
+1,
+0
+],
+[
+"2026-12-25",
+30,
+7,
+1,
+1
+]
+],
+"gp": 21,
+"why": [
+"Ajay Mitchell (31 min a game) has missed 5 games.",
+"In 3 games without him this season: 29 min and 8.7 pts. With him: 21 and 8.8.",
+"Started 3 of the last 3 after mostly coming off the bench."
+],
+"caution": [],
+"back": "2027-10-01",
+"window": 7,
+"days": [
+"2026-12-29",
+"2026-12-31",
+"2027-01-02",
+"2027-01-03",
+"2027-01-06",
+"2027-01-07",
+"2027-01-10"
+],
+"jump": 18,
+"up": 1.5,
+"score": -1.17
 },
 {
 "id": "5075626",
@@ -4166,7 +4822,7 @@
 "tpm": 1.0
 },
 "expect": {
-"min": 26.6,
+"min": 26.9,
 "pts": 9.7,
 "reb": 4.7,
 "ast": 2.0,
@@ -4253,7 +4909,6 @@
 "Next in line at SF on ESPN's depth chart."
 ],
 "caution": [
-"Shai Gilgeous-Alexander and Jaylin Williams may return and take minutes back.",
 "Hitting 54% over his last 5 (season 46%), which should cool off."
 ],
 "back": "2027-10-01",
@@ -4267,9 +4922,141 @@
 "2027-01-07",
 "2027-01-10"
 ],
-"jump": 15,
-"up": 1.7,
-"score": -1.41
+"jump": 17,
+"up": 1.8,
+"score": -1.26
+},
+{
+"id": "5211175",
+"player": "Zaccharie Risacher",
+"team": "DAL",
+"pos": "SF/SG",
+"owner": "FA",
+"kind": "Taking over",
+"new": false,
+"key": "P.J. Washington",
+"holder": "P.J. Washington",
+"since": "2026-12-28",
+"season": {
+"min": 24.6,
+"pts": 9.6,
+"reb": 4.3,
+"ast": 1.1,
+"st": 1.0,
+"blk": 0.9,
+"tpm": 1.0
+},
+"last3": {
+"min": 28.0,
+"pts": 12.3,
+"reb": 3.7,
+"ast": 1.0,
+"st": 0.3,
+"blk": 1.7,
+"tpm": 1.0
+},
+"expect": {
+"min": 26.6,
+"pts": 10.8,
+"reb": 4.4,
+"ast": 1.2,
+"st": 0.9,
+"blk": 0.9,
+"tpm": 1.1
+},
+"log": [
+[
+"2026-12-02",
+22,
+6,
+1,
+0
+],
+[
+"2026-12-04",
+23,
+6,
+1,
+0
+],
+[
+"2026-12-10",
+15,
+3,
+0,
+0
+],
+[
+"2026-12-14",
+28,
+18,
+0,
+0
+],
+[
+"2026-12-16",
+26,
+13,
+0,
+1
+],
+[
+"2026-12-17",
+22,
+12,
+1,
+1
+],
+[
+"2026-12-19",
+33,
+15,
+1,
+1
+],
+[
+"2026-12-22",
+29,
+20,
+1,
+1
+],
+[
+"2026-12-23",
+35,
+14,
+1,
+1
+],
+[
+"2026-12-26",
+20,
+3,
+1,
+1
+]
+],
+"gp": 30,
+"why": [
+"P.J. Washington (28 min a game) has missed 6 games.",
+"In 8 games without him this season: 28 min and 12.9 pts. With him: 23 and 8.4.",
+"Kyrie Irving is out too."
+],
+"caution": [],
+"back": "2027-01-04",
+"window": 3,
+"days": [
+"2026-12-29",
+"2027-01-01",
+"2027-01-02",
+"2027-01-04",
+"2027-01-07",
+"2027-01-08",
+"2027-01-10"
+],
+"jump": 10,
+"up": 1.6,
+"score": -1.65
 },
 {
 "id": "4280151",
@@ -4391,8 +5178,8 @@
 "CJ McCollum may return and take minutes back.",
 "He is on the injury report himself (personal)."
 ],
-"back": "2027-01-10",
-"window": 6,
+"back": "2027-01-07",
+"window": 5,
 "days": [
 "2026-12-29",
 "2026-12-31",
@@ -4653,9 +5440,7 @@
 "Scottie Barnes (36 min a game) has missed 5 games.",
 "In 8 games without him this season: 26 min and 12.4 pts. With him: 18 and 8.7."
 ],
-"caution": [
-"He is on the injury report himself (ankle)."
-],
+"caution": [],
 "back": "2027-01-05",
 "window": 4,
 "days": [
@@ -5326,8 +6111,8 @@
 "caution": [
 "CJ McCollum and Corey Kispert may return and take minutes back."
 ],
-"back": "2027-01-10",
-"window": 6,
+"back": "2027-01-07",
+"window": 5,
 "days": [
 "2026-12-29",
 "2026-12-31",
@@ -5768,7 +6553,7 @@
 },
 "expect": {
 "min": 22.4,
-"pts": 9.3,
+"pts": 9.2,
 "reb": 2.2,
 "ast": 2.1,
 "st": 0.7,
@@ -5854,9 +6639,7 @@
 "Cason Wallace is out too.",
 "Started 2 of the last 3 after mostly coming off the bench."
 ],
-"caution": [
-"Shai Gilgeous-Alexander and Jaylin Williams may return and take minutes back."
-],
+"caution": [],
 "back": "2027-10-01",
 "window": 7,
 "days": [
@@ -5868,9 +6651,9 @@
 "2027-01-07",
 "2027-01-10"
 ],
-"jump": 20,
-"up": 0.5,
-"score": -3.41
+"jump": 21,
+"up": 0.3,
+"score": -3.71
 },
 {
 "id": "5149115",
@@ -5987,9 +6770,7 @@
 "Scottie Barnes (36 min a game) has missed 5 games.",
 "In 11 games without him this season: 24 min and 7.5 pts. With him: 19 and 5.5."
 ],
-"caution": [
-"Jamison Battle may return and take minutes back."
-],
+"caution": [],
 "back": "2027-01-05",
 "window": 4,
 "days": [
@@ -6274,6 +7055,140 @@
 "jump": 28,
 "up": 2.3,
 "score": -4.13
+},
+{
+"id": "4432582",
+"player": "Max Christie",
+"team": "DAL",
+"pos": "SG/SF",
+"owner": null,
+"kind": "Taking over",
+"new": false,
+"key": "Kyrie Irving",
+"holder": "Kyrie Irving",
+"since": "2026-12-28",
+"season": {
+"min": 17.1,
+"pts": 6.7,
+"reb": 2.3,
+"ast": 0.8,
+"st": 0.3,
+"blk": 0.3,
+"tpm": 1.6
+},
+"last3": {
+"min": 25.0,
+"pts": 14.0,
+"reb": 2.3,
+"ast": 1.0,
+"st": 0.0,
+"blk": 0.0,
+"tpm": 4.0
+},
+"expect": {
+"min": 18.6,
+"pts": 7.7,
+"reb": 2.4,
+"ast": 0.8,
+"st": 0.3,
+"blk": 0.3,
+"tpm": 1.9
+},
+"log": [
+[
+"2026-12-02",
+16,
+7,
+0,
+0
+],
+[
+"2026-12-04",
+17,
+3,
+0,
+0
+],
+[
+"2026-12-10",
+14,
+3,
+0,
+0
+],
+[
+"2026-12-14",
+12,
+6,
+0,
+1
+],
+[
+"2026-12-16",
+4,
+0,
+0,
+0
+],
+[
+"2026-12-17",
+12,
+3,
+0,
+1
+],
+[
+"2026-12-19",
+12,
+3,
+0,
+1
+],
+[
+"2026-12-22",
+30,
+22,
+0,
+1
+],
+[
+"2026-12-23",
+23,
+9,
+0,
+1
+],
+[
+"2026-12-26",
+22,
+11,
+0,
+1
+]
+],
+"gp": 27,
+"why": [
+"Kyrie Irving (31 min a game) has missed 5 games.",
+"In 9 games without him this season: 18 min and 8.3 pts. With him: 16 and 5.9."
+],
+"caution": [
+"Short window: Kyrie Irving could be back after 1 game.",
+"Hitting 59% over his last 5 (season 44%), which should cool off."
+],
+"back": "2027-01-01",
+"window": 1,
+"days": [
+"2026-12-29",
+"2027-01-01",
+"2027-01-02",
+"2027-01-04",
+"2027-01-07",
+"2027-01-08",
+"2027-01-10"
+],
+"jump": 14,
+"up": 1.7,
+"score": -5.61
 },
 {
 "id": "4888725",
@@ -6979,7 +7894,7 @@
 "player": "Alex Caruso",
 "owner": null,
 "was": 22,
-"now": 24
+"now": 25
 },
 {
 "player": "Kenrich Williams",
@@ -7027,6 +7942,37 @@
 ]
 },
 {
+"player": "Jaylin Williams",
+"team": "OKC",
+"pos": "C/PF",
+"owner": null,
+"min": 18,
+"missed": 5,
+"first": "2026-12-20",
+"injury": "Illness",
+"back": "2027-01-06",
+"fill": [
+{
+"player": "Alex Caruso",
+"owner": null,
+"was": 22,
+"now": 25
+},
+{
+"player": "Kenrich Williams",
+"owner": "W (Dec 28)",
+"was": 23,
+"now": 27
+},
+{
+"player": "Aday Mara",
+"owner": "Panathinaikos B.C.",
+"was": 24,
+"now": 26
+}
+]
+},
+{
 "player": "Jalen Smith",
 "team": "CHI",
 "pos": "C/PF",
@@ -7054,7 +8000,7 @@
 "missed": 5,
 "first": "2026-12-19",
 "injury": "Achilles",
-"back": "2027-01-10",
+"back": "2027-01-07",
 "fill": [
 {
 "player": "Kingston Flemings",
@@ -7177,6 +8123,37 @@
 ]
 },
 {
+"player": "Kyrie Irving",
+"team": "DAL",
+"pos": "PG",
+"owner": "Panathinaikos B.C.",
+"min": 31,
+"missed": 5,
+"first": "2026-12-17",
+"injury": "Knee",
+"back": "2027-01-01",
+"fill": [
+{
+"player": "Santi Aldama",
+"owner": "FA",
+"was": 17,
+"now": 23
+},
+{
+"player": "Morez Johnson Jr.",
+"owner": "FA",
+"was": 20,
+"now": 26
+},
+{
+"player": "Zaccharie Risacher",
+"owner": "FA",
+"was": 25,
+"now": 27
+}
+]
+},
+{
 "player": "Tyrese Haliburton",
 "team": "IND",
 "pos": "PG",
@@ -7211,6 +8188,37 @@
 "owner": "Retirement Home",
 "was": 32,
 "now": 34
+}
+]
+},
+{
+"player": "P.J. Washington",
+"team": "DAL",
+"pos": "C/SF/PF",
+"owner": "Growling Carpetbaggers",
+"min": 28,
+"missed": 6,
+"first": "2026-12-16",
+"injury": "Finger",
+"back": "2027-01-04",
+"fill": [
+{
+"player": "Morez Johnson Jr.",
+"owner": "FA",
+"was": 20,
+"now": 26
+},
+{
+"player": "Daniel Gafford",
+"owner": "LaOne Seed",
+"was": 25,
+"now": 29
+},
+{
+"player": "Caleb Martin",
+"owner": "FA",
+"was": 24,
+"now": 27
 }
 ]
 },
@@ -7316,7 +8324,7 @@
 "missed": 7,
 "first": "2026-12-14",
 "injury": "Ankle",
-"back": "2026-12-31",
+"back": "2027-01-07",
 "fill": [
 {
 "player": "Corey Kispert",
@@ -7643,12 +8651,6 @@
 "now": 27
 },
 {
-"player": "Jaylin Williams",
-"owner": null,
-"was": 17,
-"now": 19
-},
-{
 "player": "Jared McCain",
 "owner": "The Truth.",
 "was": 29,
@@ -7674,12 +8676,6 @@
 "now": 26
 },
 {
-"player": "Jaylin Williams",
-"owner": null,
-"was": 17,
-"now": 19
-},
-{
 "player": "Kenrich Williams",
 "owner": "W (Dec 28)",
 "was": 23,
@@ -7703,12 +8699,6 @@
 "owner": "W (Dec 28)",
 "was": 23,
 "now": 27
-},
-{
-"player": "Jaylin Williams",
-"owner": null,
-"was": 17,
-"now": 19
 },
 {
 "player": "Jared McCain",

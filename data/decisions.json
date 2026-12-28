@@ -20,7 +20,7 @@
 "drop": "Collin Gillespie",
 "cost": 0.0,
 "alt": "Jared McCain",
-"alt_cost": 0.67
+"alt_cost": 0.66
 },
 {
 "player": "Dillon Brooks",
@@ -29,7 +29,7 @@
 "healthy": 19,
 "size": 15,
 "drop": "Jared McCain",
-"cost": 0.67,
+"cost": 0.66,
 "alt": "Saddiq Bey",
 "alt_cost": 0.0
 },
@@ -110,9 +110,9 @@
 "drop": "Derrick Jones Jr.",
 "add_status": "Free agent, plays from Mon Dec 28",
 "exp_gain": -0.16,
-"next_gain": 0.48,
+"next_gain": 0.5,
 "later_gain": 0.0,
-"total_gain": 0.32,
+"total_gain": 0.34,
 "games_gain": -1.0,
 "helps": "FT% +5%, TO +12%",
 "team": "NOP",
@@ -150,16 +150,16 @@
 },
 {
 "team": "Luka & Bums Co.",
-"exp": 8.1,
-"me": false
-},
-{
-"team": "Kobe wagyu w/ side of curry",
-"exp": 7.8,
+"exp": 8.0,
 "me": false
 },
 {
 "team": "Retirement Home",
+"exp": 7.9,
+"me": false
+},
+{
+"team": "Kobe wagyu w/ side of curry",
 "exp": 7.8,
 "me": false
 },
@@ -175,14 +175,14 @@
 },
 {
 "team": "Growling Carpetbaggers",
-"exp": 5.6,
+"exp": 5.5,
 "me": false
 }
 ],
 "cats": [
 {
 "cat": "MIN",
-"p": 65
+"p": 66
 },
 {
 "cat": "FGM",
@@ -194,7 +194,7 @@
 },
 {
 "cat": "FTM",
-"p": 83
+"p": 84
 },
 {
 "cat": "FT%",
@@ -202,11 +202,11 @@
 },
 {
 "cat": "3PM",
-"p": 58
+"p": 59
 },
 {
 "cat": "3P%",
-"p": 47
+"p": 46
 },
 {
 "cat": "PTS",
@@ -214,19 +214,19 @@
 },
 {
 "cat": "REB",
-"p": 71
-},
-{
-"cat": "AST",
-"p": 41
-},
-{
-"cat": "STL",
 "p": 72
 },
 {
+"cat": "AST",
+"p": 42
+},
+{
+"cat": "STL",
+"p": 73
+},
+{
 "cat": "BLK",
-"p": 26
+"p": 27
 },
 {
 "cat": "TO",
@@ -242,7 +242,7 @@
 }
 ],
 "odds": {
-"playoffs": 89,
+"playoffs": 88,
 "bye": 19,
 "title": 11
 }
