@@ -133,6 +133,140 @@
 "score": 9.46
 },
 {
+"id": "4433083",
+"player": "Cam Spencer",
+"team": "MEM",
+"pos": "PG/SF/SG",
+"owner": "Luka & Bums Co.",
+"kind": "Taking over",
+"new": false,
+"key": "Ty Jerome",
+"holder": "Ty Jerome",
+"since": "2026-12-26",
+"season": {
+"min": 26.6,
+"pts": 14.2,
+"reb": 3.3,
+"ast": 6.2,
+"st": 1.1,
+"blk": 0.2,
+"tpm": 2.2
+},
+"last3": {
+"min": 32.7,
+"pts": 18.7,
+"reb": 3.0,
+"ast": 8.7,
+"st": 2.0,
+"blk": 0.0,
+"tpm": 2.7
+},
+"expect": {
+"min": 31.6,
+"pts": 17.1,
+"reb": 3.7,
+"ast": 7.5,
+"st": 1.6,
+"blk": 0.2,
+"tpm": 2.6
+},
+"log": [
+[
+"2026-12-08",
+37,
+15,
+1,
+1
+],
+[
+"2026-12-12",
+29,
+25,
+1,
+1
+],
+[
+"2026-12-14",
+35,
+12,
+1,
+1
+],
+[
+"2026-12-16",
+32,
+20,
+1,
+1
+],
+[
+"2026-12-18",
+27,
+25,
+1,
+1
+],
+[
+"2026-12-20",
+36,
+11,
+1,
+1
+],
+[
+"2026-12-21",
+34,
+14,
+1,
+1
+],
+[
+"2026-12-23",
+32,
+21,
+1,
+1
+],
+[
+"2026-12-26",
+31,
+20,
+1,
+1
+],
+[
+"2026-12-27",
+35,
+15,
+1,
+1
+]
+],
+"gp": 34,
+"why": [
+"Ty Jerome (28 min a game) has missed 10 games.",
+"In 15 games without him this season: 32 min and 16.8 pts. With him: 23 and 12.2.",
+"Next in line at PG on ESPN's depth chart."
+],
+"caution": [
+"Short window: Ty Jerome could be back after 2 games.",
+"Kris Murray may return and take minutes back."
+],
+"back": "2027-01-05",
+"window": 2,
+"days": [
+"2026-12-29",
+"2027-01-03",
+"2027-01-05",
+"2027-01-07",
+"2027-01-08",
+"2027-01-10"
+],
+"jump": 11,
+"up": 4.9,
+"score": 6.52
+},
+{
 "id": "3992",
 "player": "James Harden",
 "team": "CLE",
@@ -263,140 +397,6 @@
 "jump": 2,
 "up": 2.6,
 "score": 5.61
-},
-{
-"id": "4433083",
-"player": "Cam Spencer",
-"team": "MEM",
-"pos": "PG/SF/SG",
-"owner": "Luka & Bums Co.",
-"kind": "Taking over",
-"new": false,
-"key": "Ty Jerome",
-"holder": "Ty Jerome",
-"since": "2026-12-26",
-"season": {
-"min": 26.6,
-"pts": 14.2,
-"reb": 3.3,
-"ast": 6.2,
-"st": 1.1,
-"blk": 0.2,
-"tpm": 2.2
-},
-"last3": {
-"min": 32.7,
-"pts": 18.7,
-"reb": 3.0,
-"ast": 8.7,
-"st": 2.0,
-"blk": 0.0,
-"tpm": 2.7
-},
-"expect": {
-"min": 31.6,
-"pts": 17.1,
-"reb": 3.7,
-"ast": 7.5,
-"st": 1.6,
-"blk": 0.2,
-"tpm": 2.6
-},
-"log": [
-[
-"2026-12-08",
-37,
-15,
-1,
-1
-],
-[
-"2026-12-12",
-29,
-25,
-1,
-1
-],
-[
-"2026-12-14",
-35,
-12,
-1,
-1
-],
-[
-"2026-12-16",
-32,
-20,
-1,
-1
-],
-[
-"2026-12-18",
-27,
-25,
-1,
-1
-],
-[
-"2026-12-20",
-36,
-11,
-1,
-1
-],
-[
-"2026-12-21",
-34,
-14,
-1,
-1
-],
-[
-"2026-12-23",
-32,
-21,
-1,
-1
-],
-[
-"2026-12-26",
-31,
-20,
-1,
-1
-],
-[
-"2026-12-27",
-35,
-15,
-1,
-1
-]
-],
-"gp": 34,
-"why": [
-"Ty Jerome (28 min a game) has missed 10 games.",
-"In 15 games without him this season: 32 min and 16.8 pts. With him: 23 and 12.2.",
-"Next in line at PG on ESPN's depth chart."
-],
-"caution": [
-"Short window: Ty Jerome could be back after 1 game.",
-"Kris Murray may return and take minutes back."
-],
-"back": "2027-01-03",
-"window": 1,
-"days": [
-"2026-12-29",
-"2027-01-03",
-"2027-01-05",
-"2027-01-07",
-"2027-01-08",
-"2027-01-10"
-],
-"jump": 11,
-"up": 4.9,
-"score": 5.52
 },
 {
 "id": "1966",
@@ -6046,7 +6046,7 @@
 "missed": 10,
 "first": "2026-12-08",
 "injury": "Hamstring",
-"back": "2027-01-03",
+"back": "2027-01-05",
 "fill": [
 {
 "player": "Cam Spencer",
