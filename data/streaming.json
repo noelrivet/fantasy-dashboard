@@ -1,22 +1,11 @@
 [
 {
-"date": "2026-12-27",
-"week": "this",
-"nba_games": 12,
-"your_starters": 9,
-"open_slots": 1,
-"best_streamers": "",
-"verdict": "Small gap",
-"best_drop": "",
-"drop_note": ""
-},
-{
 "date": "2026-12-28",
-"week": "next",
+"week": "this",
 "nba_games": 4,
 "your_starters": 3,
 "open_slots": 7,
-"best_streamers": "Sam Merrill (CLE), Jakob Poeltl (TOR), Jonathan Kuminga (MIN)",
+"best_streamers": "Sam Merrill (CLE), Saddiq Bey (NOP), Jonathan Kuminga (MIN)",
 "verdict": "Stream",
 "best_drop": "Jaren Jackson Jr.",
 "drop_note": "or Bones Hyland to keep your tagged players",
@@ -24,7 +13,7 @@
 },
 {
 "date": "2026-12-29",
-"week": "next",
+"week": "this",
 "nba_games": 9,
 "your_starters": 10,
 "open_slots": 0,
@@ -35,7 +24,7 @@
 },
 {
 "date": "2026-12-30",
-"week": "next",
+"week": "this",
 "nba_games": 6,
 "your_starters": 8,
 "open_slots": 2,
@@ -47,7 +36,7 @@
 },
 {
 "date": "2026-12-31",
-"week": "next",
+"week": "this",
 "nba_games": 9,
 "your_starters": 7,
 "open_slots": 3,
@@ -59,7 +48,7 @@
 },
 {
 "date": "2027-01-01",
-"week": "next",
+"week": "this",
 "nba_games": 6,
 "your_starters": 7,
 "open_slots": 3,
@@ -71,7 +60,7 @@
 },
 {
 "date": "2027-01-02",
-"week": "next",
+"week": "this",
 "nba_games": 10,
 "your_starters": 10,
 "open_slots": 0,
@@ -82,7 +71,7 @@
 },
 {
 "date": "2027-01-03",
-"week": "next",
+"week": "this",
 "nba_games": 8,
 "your_starters": 7,
 "open_slots": 3,
@@ -91,5 +80,85 @@
 "best_drop": "Jaren Jackson Jr.",
 "drop_note": "or Bones Hyland to keep your tagged players",
 "add": "Grayson Allen"
+},
+{
+"date": "2027-01-04",
+"week": "next",
+"nba_games": 6,
+"your_starters": 7,
+"open_slots": 3,
+"best_streamers": "Landry Shamet (NYK), Saddiq Bey (NOP), Caleb Martin (DAL)",
+"verdict": "Stream",
+"best_drop": "Neemias Queta",
+"drop_note": "",
+"add": "Landry Shamet"
+},
+{
+"date": "2027-01-05",
+"week": "next",
+"nba_games": 9,
+"your_starters": 10,
+"open_slots": 0,
+"best_streamers": "",
+"verdict": "Full",
+"best_drop": "",
+"drop_note": ""
+},
+{
+"date": "2027-01-06",
+"week": "next",
+"nba_games": 5,
+"your_starters": 3,
+"open_slots": 7,
+"best_streamers": "Landry Shamet (NYK), Julian Champagnie (SAS, waiver), Saddiq Bey (NOP)",
+"verdict": "Stream",
+"best_drop": "Neemias Queta",
+"drop_note": "",
+"add": "Landry Shamet"
+},
+{
+"date": "2027-01-07",
+"week": "next",
+"nba_games": 12,
+"your_starters": 10,
+"open_slots": 0,
+"best_streamers": "",
+"verdict": "Full",
+"best_drop": "",
+"drop_note": ""
+},
+{
+"date": "2027-01-08",
+"week": "next",
+"nba_games": 8,
+"your_starters": 10,
+"open_slots": 0,
+"best_streamers": "",
+"verdict": "Full",
+"best_drop": "",
+"drop_note": ""
+},
+{
+"date": "2027-01-09",
+"week": "next",
+"nba_games": 6,
+"your_starters": 4,
+"open_slots": 6,
+"best_streamers": "Grayson Allen (CHA), Tari Eason (HOU), Sam Merrill (CLE)",
+"verdict": "Stream",
+"best_drop": "Bones Hyland",
+"drop_note": "",
+"add": "Grayson Allen"
+},
+{
+"date": "2027-01-10",
+"week": "next",
+"nba_games": 8,
+"your_starters": 10,
+"open_slots": 0,
+"best_streamers": "",
+"verdict": "Full",
+"best_drop": "",
+"drop_note": ""
 }
 ]

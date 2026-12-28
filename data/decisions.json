@@ -1,58 +1,58 @@
 {
 "crunch": [
 {
-"player": "Joel Embiid",
-"date": "2026-12-27",
-"label": "Now",
-"healthy": 16,
-"size": 15,
-"drop": "Collin Gillespie",
-"cost": 0.0,
-"alt": "Neemias Queta",
-"alt_cost": 0.0
-},
-{
-"player": "Trey Murphy III",
-"date": "2026-12-27",
+"player": "Bones Hyland",
+"date": "2026-12-28",
 "label": "Now",
 "healthy": 17,
 "size": 15,
 "drop": "Neemias Queta",
 "cost": 0.0,
-"alt": "Jared McCain",
-"alt_cost": 1.44
+"alt": "Derrick Jones Jr.",
+"alt_cost": 0.0
 },
 {
-"player": "Bones Hyland",
+"player": "Joel Embiid",
 "date": "2026-12-28",
-"label": "Mon Dec 28",
+"label": "Now",
 "healthy": 18,
 "size": 15,
-"drop": "Jared McCain",
-"cost": 1.44,
-"alt": "Duncan Robinson",
+"drop": "Derrick Jones Jr.",
+"cost": 0.0,
+"alt": "Collin Gillespie",
 "alt_cost": 0.0
+},
+{
+"player": "Trey Murphy III",
+"date": "2026-12-28",
+"label": "Now",
+"healthy": 19,
+"size": 15,
+"drop": "Collin Gillespie",
+"cost": 0.0,
+"alt": "Jared McCain",
+"alt_cost": 0.65
 },
 {
 "player": "Naz Reid",
 "date": "2026-12-29",
 "label": "Tue Dec 29",
-"healthy": 19,
+"healthy": 20,
 "size": 15,
-"drop": "Duncan Robinson",
-"cost": 0.0,
-"alt": "Grayson Allen",
+"drop": "Jared McCain",
+"cost": 0.65,
+"alt": "Saddiq Bey",
 "alt_cost": 0.0
 },
 {
 "player": "Dillon Brooks",
 "date": "2026-12-30",
 "label": "Wed Dec 30",
-"healthy": 20,
+"healthy": 21,
 "size": 15,
-"drop": "Grayson Allen",
+"drop": "Saddiq Bey",
 "cost": 0.0,
-"alt": "Jaren Jackson Jr.",
+"alt": "Duncan Robinson",
 "alt_cost": 0.0
 }
 ],
@@ -109,8 +109,8 @@
 "team": "CHI",
 "pos": "PF/C",
 "back": "Jan 4",
-"value": -3.4,
-"beats": 3
+"value": -3.0,
+"beats": 6
 }
 ],
 "il_open": 0,
@@ -118,51 +118,51 @@
 {
 "plan": "Plan A: only drops untagged players",
 "step": 1,
-"add": "Grayson Allen",
+"add": "Saddiq Bey",
 "drop": "Bones Hyland",
 "add_status": "Free agent, plays from Mon Dec 28",
-"exp_gain": 0.0,
-"next_gain": -0.27,
-"later_gain": 0.47,
-"total_gain": 0.2,
-"games_gain": 0.0,
-"helps": "Small boost to many categories",
-"team": "CHA",
-"pos": "SG/SF"
+"exp_gain": -0.15,
+"next_gain": 0.45,
+"later_gain": 0.0,
+"total_gain": 0.29,
+"games_gain": -1.0,
+"helps": "FT% +4%, TO +11%",
+"team": "NOP",
+"pos": "SF/PF"
 },
 {
 "plan": "Plan A: only drops untagged players",
 "step": 2,
 "add": "Duncan Robinson",
-"drop": "Derrick Jones Jr.",
+"drop": "Dillon Brooks",
 "add_status": "Waiver claim, plays from Wed Dec 30",
-"exp_gain": 0.0,
-"next_gain": 0.27,
-"later_gain": 0.35,
-"total_gain": 0.62,
+"exp_gain": 0.28,
+"next_gain": -0.14,
+"later_gain": 0.0,
+"total_gain": 0.14,
 "games_gain": 0.0,
-"helps": "Small boost to many categories",
+"helps": "MIN +6%, 3PM +10%, AST +3%, STL +3%",
 "team": "DET",
 "pos": "SG/SF"
 }
 ],
-"adds_left": 7,
-"later_weeks": 9,
-"season_exp": 8.5,
+"adds_left": 15,
+"later_weeks": 8,
+"season_exp": 8.6,
 "league": [
 {
 "team": "LaOne Seed",
-"exp": 9.1,
+"exp": 8.9,
 "me": false
 },
 {
 "team": "The Truth.",
-"exp": 8.5,
+"exp": 8.6,
 "me": true
 },
 {
-"team": "Kobe wagyu w/ side of curry",
-"exp": 7.9,
+"team": "Luka & Bums Co.",
+"exp": 8.0,
 "me": false
 },
 {
@@ -171,42 +171,42 @@
 "me": false
 },
 {
-"team": "Luka & Bums Co.",
-"exp": 7.5,
+"team": "Kobe wagyu w/ side of curry",
+"exp": 7.7,
 "me": false
 },
 {
 "team": "Panathinaikos B.C.",
-"exp": 7.4,
+"exp": 7.3,
 "me": false
 },
 {
 "team": "Extra chromosome strength",
-"exp": 7.4,
+"exp": 7.3,
 "me": false
 },
 {
 "team": "Growling Carpetbaggers",
-"exp": 6.1,
+"exp": 5.6,
 "me": false
 }
 ],
 "cats": [
 {
 "cat": "MIN",
-"p": 61
+"p": 63
 },
 {
 "cat": "FGM",
-"p": 59
+"p": 60
 },
 {
 "cat": "FG%",
-"p": 39
+"p": 40
 },
 {
 "cat": "FTM",
-"p": 80
+"p": 84
 },
 {
 "cat": "FT%",
@@ -214,48 +214,48 @@
 },
 {
 "cat": "3PM",
-"p": 61
+"p": 57
 },
 {
 "cat": "3P%",
-"p": 48
+"p": 47
 },
 {
 "cat": "PTS",
-"p": 67
+"p": 69
 },
 {
 "cat": "REB",
-"p": 67
+"p": 71
 },
 {
 "cat": "AST",
-"p": 36
+"p": 38
 },
 {
 "cat": "STL",
-"p": 65
+"p": 68
 },
 {
 "cat": "BLK",
-"p": 36
+"p": 35
 },
 {
 "cat": "TO",
-"p": 34
+"p": 32
 },
 {
 "cat": "DD",
-"p": 67
+"p": 71
 },
 {
 "cat": "TD",
-"p": 62
+"p": 64
 }
 ],
 "odds": {
-"playoffs": 89,
-"bye": 22,
+"playoffs": 88,
+"bye": 20,
 "title": 11
 }
 }

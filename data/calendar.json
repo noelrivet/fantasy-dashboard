@@ -1,19 +1,8 @@
 [
 {
-"date": "2026-12-27",
-"day": "Sun Dec 27",
-"week": "This week",
-"nba_games": 12,
-"players_with_games": 13,
-"starters": 10,
-"open_slots": 0,
-"benched_with_game": 3,
-"playing": "Adebayo, Bane, Dybantsa, Edwards, Embiid, Hyland, Jackson, Jones, McCain, Murphy, Reid, Sabonis, Thompson"
-},
-{
 "date": "2026-12-28",
 "day": "Mon Dec 28",
-"week": "Next week",
+"week": "This week",
 "nba_games": 4,
 "players_with_games": 7,
 "starters": 7,
@@ -24,7 +13,7 @@
 {
 "date": "2026-12-29",
 "day": "Tue Dec 29",
-"week": "Next week",
+"week": "This week",
 "nba_games": 9,
 "players_with_games": 10,
 "starters": 10,
@@ -35,7 +24,7 @@
 {
 "date": "2026-12-30",
 "day": "Wed Dec 30",
-"week": "Next week",
+"week": "This week",
 "nba_games": 6,
 "players_with_games": 10,
 "starters": 10,
@@ -46,7 +35,7 @@
 {
 "date": "2026-12-31",
 "day": "Thu Dec 31",
-"week": "Next week",
+"week": "This week",
 "nba_games": 9,
 "players_with_games": 11,
 "starters": 10,
@@ -57,7 +46,7 @@
 {
 "date": "2027-01-01",
 "day": "Fri Jan 1",
-"week": "Next week",
+"week": "This week",
 "nba_games": 6,
 "players_with_games": 8,
 "starters": 8,
@@ -68,7 +57,7 @@
 {
 "date": "2027-01-02",
 "day": "Sat Jan 2",
-"week": "Next week",
+"week": "This week",
 "nba_games": 10,
 "players_with_games": 15,
 "starters": 10,
@@ -79,12 +68,89 @@
 {
 "date": "2027-01-03",
 "day": "Sun Jan 3",
-"week": "Next week",
+"week": "This week",
 "nba_games": 8,
 "players_with_games": 10,
 "starters": 10,
 "open_slots": 0,
 "benched_with_game": 0,
 "playing": "Bane, Dybantsa, Edwards, Hyland, Jones, McCain, Quickley, Reid, Sabonis, Thompson"
+},
+{
+"date": "2027-01-04",
+"day": "Mon Jan 4",
+"week": "Next week",
+"nba_games": 6,
+"players_with_games": 9,
+"starters": 9,
+"open_slots": 1,
+"benched_with_game": 0,
+"playing": "Brooks, Buzelis, Embiid, Flagg, Gillespie, Jackson, Murphy, Powell, Queta"
+},
+{
+"date": "2027-01-05",
+"day": "Tue Jan 5",
+"week": "Next week",
+"nba_games": 9,
+"players_with_games": 14,
+"starters": 10,
+"open_slots": 0,
+"benched_with_game": 4,
+"playing": "Adebayo, Bane, Brooks, Buzelis, Dybantsa, Edwards, Gillespie, Hyland, Jones, Powell, Quickley, Reid, Sabonis, Thompson"
+},
+{
+"date": "2027-01-06",
+"day": "Wed Jan 6",
+"week": "Next week",
+"nba_games": 5,
+"players_with_games": 4,
+"starters": 4,
+"open_slots": 6,
+"benched_with_game": 0,
+"playing": "Embiid, Jackson, McCain, Murphy"
+},
+{
+"date": "2027-01-07",
+"day": "Thu Jan 7",
+"week": "Next week",
+"nba_games": 12,
+"players_with_games": 16,
+"starters": 10,
+"open_slots": 0,
+"benched_with_game": 6,
+"playing": "Adebayo, Bane, Buzelis, Dybantsa, Edwards, Flagg, Hyland, Jones, McCain, Murphy, Powell, Queta, Quickley, Reid, Sabonis, Thompson"
+},
+{
+"date": "2027-01-08",
+"day": "Fri Jan 8",
+"week": "Next week",
+"nba_games": 8,
+"players_with_games": 13,
+"starters": 10,
+"open_slots": 0,
+"benched_with_game": 3,
+"playing": "Adebayo, Bane, Brooks, Dybantsa, Edwards, Embiid, Flagg, Gillespie, Hyland, Jackson, Quickley, Sabonis, Thompson"
+},
+{
+"date": "2027-01-09",
+"day": "Sat Jan 9",
+"week": "Next week",
+"nba_games": 6,
+"players_with_games": 6,
+"starters": 6,
+"open_slots": 4,
+"benched_with_game": 0,
+"playing": "Buzelis, Jones, Murphy, Powell, Queta, Reid"
+},
+{
+"date": "2027-01-10",
+"day": "Sun Jan 10",
+"week": "Next week",
+"nba_games": 8,
+"players_with_games": 14,
+"starters": 10,
+"open_slots": 0,
+"benched_with_game": 4,
+"playing": "Adebayo, Bane, Brooks, Buzelis, Embiid, Flagg, Gillespie, Jackson, McCain, Powell, Quickley, Reid, Sabonis, Thompson"
 }
 ]
