@@ -3,13 +3,13 @@
 "date": "2026-12-28",
 "week": "this",
 "nba_games": 4,
-"your_starters": 3,
-"open_slots": 7,
-"best_streamers": "Sam Merrill (CLE), Saddiq Bey (NOP), Jonathan Kuminga (MIN)",
+"your_starters": 2,
+"open_slots": 8,
+"best_streamers": "Rui Hachimura (DEN), Sam Merrill (CLE), Saddiq Bey (NOP)",
 "verdict": "Stream",
 "best_drop": "Jaren Jackson Jr.",
-"drop_note": "or Bones Hyland to keep your tagged players",
-"add": "Sam Merrill"
+"drop_note": "or Neemias Queta to keep your tagged players",
+"add": "Rui Hachimura"
 },
 {
 "date": "2026-12-29",
@@ -31,7 +31,7 @@
 "best_streamers": "Duncan Robinson (DET, waiver), Isaiah Joe (DET), Tari Eason (HOU)",
 "verdict": "Small gap",
 "best_drop": "Jaren Jackson Jr.",
-"drop_note": "or Bones Hyland to keep your tagged players",
+"drop_note": "or Dillon Brooks to keep your tagged players",
 "add": "Duncan Robinson"
 },
 {
@@ -40,7 +40,7 @@
 "nba_games": 9,
 "your_starters": 7,
 "open_slots": 3,
-"best_streamers": "Grayson Allen (CHA), De'Andre Hunter (SAC), Sam Merrill (CLE)",
+"best_streamers": "Grayson Allen (CHA), De'Andre Hunter (SAC), Rui Hachimura (DEN)",
 "verdict": "Stream",
 "best_drop": "Jaren Jackson Jr.",
 "drop_note": "or Dillon Brooks to keep your tagged players",
@@ -55,7 +55,7 @@
 "best_streamers": "Duncan Robinson (DET, waiver), Isaiah Joe (DET), Tari Eason (HOU)",
 "verdict": "Stream",
 "best_drop": "Jaren Jackson Jr.",
-"drop_note": "or Bones Hyland to keep your tagged players",
+"drop_note": "or Derrick Jones Jr. to keep your tagged players",
 "add": "Duncan Robinson"
 },
 {
@@ -78,7 +78,7 @@
 "best_streamers": "Grayson Allen (CHA), Duncan Robinson (DET, waiver), Isaiah Joe (DET)",
 "verdict": "Stream",
 "best_drop": "Jaren Jackson Jr.",
-"drop_note": "or Bones Hyland to keep your tagged players",
+"drop_note": "or Dillon Brooks to keep your tagged players",
 "add": "Grayson Allen"
 },
 {
@@ -89,8 +89,8 @@
 "open_slots": 3,
 "best_streamers": "Landry Shamet (NYK), Saddiq Bey (NOP), Caleb Martin (DAL)",
 "verdict": "Stream",
-"best_drop": "Neemias Queta",
-"drop_note": "",
+"best_drop": "AJ Dybantsa",
+"drop_note": "or Neemias Queta to keep your tagged players",
 "add": "Landry Shamet"
 },
 {
@@ -108,12 +108,12 @@
 "date": "2027-01-06",
 "week": "next",
 "nba_games": 5,
-"your_starters": 3,
-"open_slots": 7,
+"your_starters": 4,
+"open_slots": 6,
 "best_streamers": "Landry Shamet (NYK), Julian Champagnie (SAS, waiver), Saddiq Bey (NOP)",
 "verdict": "Stream",
-"best_drop": "Neemias Queta",
-"drop_note": "",
+"best_drop": "AJ Dybantsa",
+"drop_note": "or Neemias Queta to keep your tagged players",
 "add": "Landry Shamet"
 },
 {
@@ -144,9 +144,9 @@
 "nba_games": 6,
 "your_starters": 4,
 "open_slots": 6,
-"best_streamers": "Grayson Allen (CHA), Tari Eason (HOU), Sam Merrill (CLE)",
+"best_streamers": "Grayson Allen (CHA), Tari Eason (HOU), Rui Hachimura (DEN)",
 "verdict": "Stream",
-"best_drop": "Bones Hyland",
+"best_drop": "Neemias Queta",
 "drop_note": "",
 "add": "Grayson Allen"
 },

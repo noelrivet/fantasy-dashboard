@@ -1,7 +1,7 @@
 {
 "crunch": [
 {
-"player": "Bones Hyland",
+"player": "Joel Embiid",
 "date": "2026-12-28",
 "label": "Now",
 "healthy": 17,
@@ -12,47 +12,25 @@
 "alt_cost": 0.0
 },
 {
-"player": "Joel Embiid",
+"player": "Trey Murphy III",
 "date": "2026-12-28",
 "label": "Now",
 "healthy": 18,
 "size": 15,
 "drop": "Derrick Jones Jr.",
 "cost": 0.0,
-"alt": "Collin Gillespie",
-"alt_cost": 0.0
-},
-{
-"player": "Trey Murphy III",
-"date": "2026-12-28",
-"label": "Now",
-"healthy": 19,
-"size": 15,
-"drop": "Collin Gillespie",
-"cost": 0.0,
-"alt": "Jared McCain",
-"alt_cost": 0.65
-},
-{
-"player": "Naz Reid",
-"date": "2026-12-29",
-"label": "Tue Dec 29",
-"healthy": 20,
-"size": 15,
-"drop": "Jared McCain",
-"cost": 0.65,
-"alt": "Saddiq Bey",
+"alt": "Bones Hyland",
 "alt_cost": 0.0
 },
 {
 "player": "Dillon Brooks",
 "date": "2026-12-30",
 "label": "Wed Dec 30",
-"healthy": 21,
+"healthy": 19,
 "size": 15,
-"drop": "Saddiq Bey",
+"drop": "Bones Hyland",
 "cost": 0.0,
-"alt": "Duncan Robinson",
+"alt": "Collin Gillespie",
 "alt_cost": 0.0
 }
 ],
@@ -62,11 +40,10 @@
 "label": "Mon Dec 28",
 "start": [
 "Immanuel Quickley",
-"Neemias Queta",
-"Bones Hyland"
+"Neemias Queta"
 ],
 "sit": [],
-"open": 7
+"open": 8
 },
 {
 "date": "2026-12-29",
@@ -113,37 +90,22 @@
 "beats": 6
 }
 ],
-"il_open": 0,
+"il_open": 1,
 "moves": [
 {
-"plan": "Plan A: only drops untagged players",
+"plan": "Plan B: best overall",
 "step": 1,
 "add": "Saddiq Bey",
-"drop": "Bones Hyland",
+"drop": "Jaren Jackson Jr.",
 "add_status": "Free agent, plays from Mon Dec 28",
-"exp_gain": -0.15,
-"next_gain": 0.45,
+"exp_gain": 0.38,
+"next_gain": 0.11,
 "later_gain": 0.0,
-"total_gain": 0.29,
-"games_gain": -1.0,
-"helps": "FT% +4%, TO +11%",
+"total_gain": 0.5,
+"games_gain": 1.0,
+"helps": "MIN +8%, FGM +3%, FT% +5%, 3PM +8%, REB +4%, AST +4%, STL +3%, TO +6%",
 "team": "NOP",
 "pos": "SF/PF"
-},
-{
-"plan": "Plan A: only drops untagged players",
-"step": 2,
-"add": "Duncan Robinson",
-"drop": "Dillon Brooks",
-"add_status": "Waiver claim, plays from Wed Dec 30",
-"exp_gain": 0.28,
-"next_gain": -0.14,
-"later_gain": 0.0,
-"total_gain": 0.14,
-"games_gain": 0.0,
-"helps": "MIN +6%, 3PM +10%, AST +3%, STL +3%",
-"team": "DET",
-"pos": "SG/SF"
 }
 ],
 "adds_left": 15,
@@ -152,7 +114,7 @@
 "league": [
 {
 "team": "LaOne Seed",
-"exp": 8.9,
+"exp": 8.8,
 "me": false
 },
 {
@@ -162,7 +124,7 @@
 },
 {
 "team": "Luka & Bums Co.",
-"exp": 8.0,
+"exp": 8.1,
 "me": false
 },
 {
@@ -194,27 +156,27 @@
 "cats": [
 {
 "cat": "MIN",
-"p": 63
-},
-{
-"cat": "FGM",
-"p": 60
-},
-{
-"cat": "FG%",
-"p": 40
-},
-{
-"cat": "FTM",
-"p": 84
-},
-{
-"cat": "FT%",
 "p": 64
 },
 {
+"cat": "FGM",
+"p": 59
+},
+{
+"cat": "FG%",
+"p": 38
+},
+{
+"cat": "FTM",
+"p": 83
+},
+{
+"cat": "FT%",
+"p": 63
+},
+{
 "cat": "3PM",
-"p": 57
+"p": 58
 },
 {
 "cat": "3P%",
@@ -222,7 +184,7 @@
 },
 {
 "cat": "PTS",
-"p": 69
+"p": 68
 },
 {
 "cat": "REB",
@@ -230,23 +192,23 @@
 },
 {
 "cat": "AST",
-"p": 38
+"p": 41
 },
 {
 "cat": "STL",
-"p": 68
+"p": 72
 },
 {
 "cat": "BLK",
-"p": 35
+"p": 26
 },
 {
 "cat": "TO",
-"p": 32
+"p": 35
 },
 {
 "cat": "DD",
-"p": 71
+"p": 72
 },
 {
 "cat": "TD",
@@ -254,8 +216,8 @@
 }
 ],
 "odds": {
-"playoffs": 88,
-"bye": 20,
+"playoffs": 89,
+"bye": 21,
 "title": 11
 }
 }
