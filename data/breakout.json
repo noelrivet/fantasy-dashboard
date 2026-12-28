@@ -2798,6 +2798,141 @@
 "score": 0.8
 },
 {
+"id": "4432816",
+"player": "LaMelo Ball",
+"team": "MIN",
+"pos": "PG",
+"owner": "LaOne Seed",
+"kind": "Next up",
+"new": true,
+"key": "Bones Hyland",
+"holder": "Bones Hyland",
+"since": "2026-12-28",
+"season": {
+"min": 29.8,
+"pts": 19.0,
+"reb": 4.4,
+"ast": 6.4,
+"st": 1.3,
+"blk": 0.2,
+"tpm": 3.4
+},
+"last3": {
+"min": 32.7,
+"pts": 15.7,
+"reb": 5.3,
+"ast": 6.0,
+"st": 0.7,
+"blk": 0.0,
+"tpm": 2.0
+},
+"expect": {
+"min": 33.1,
+"pts": 20.9,
+"reb": 4.9,
+"ast": 7.0,
+"st": 1.4,
+"blk": 0.2,
+"tpm": 3.7
+},
+"log": [
+[
+"2026-11-21",
+32,
+12,
+1,
+0
+],
+[
+"2026-11-23",
+30,
+17,
+1,
+0
+],
+[
+"2026-11-25",
+29,
+19,
+1,
+0
+],
+[
+"2026-12-14",
+30,
+29,
+1,
+0
+],
+[
+"2026-12-16",
+39,
+22,
+1,
+1
+],
+[
+"2026-12-18",
+32,
+28,
+1,
+0
+],
+[
+"2026-12-21",
+35,
+39,
+1,
+1
+],
+[
+"2026-12-23",
+31,
+11,
+1,
+0
+],
+[
+"2026-12-25",
+35,
+21,
+1,
+1
+],
+[
+"2026-12-27",
+32,
+15,
+1,
+1
+]
+],
+"gp": 26,
+"why": [
+"Bones Hyland (25 min a game) has missed 2 games.",
+"In 4 games without him this season: 35 min and 24.2 pts. With him: 29 and 18.0.",
+"Terrence Shannon Jr. is out too.",
+"Next in line at PG on ESPN's depth chart."
+],
+"caution": [
+"Short window: Bones Hyland could be back after 1 game."
+],
+"back": "2026-12-31",
+"window": 1,
+"days": [
+"2026-12-28",
+"2026-12-31",
+"2027-01-02",
+"2027-01-03",
+"2027-01-05",
+"2027-01-07",
+"2027-01-08"
+],
+"jump": 8,
+"up": 2.1,
+"score": 0.66
+},
+{
 "id": "4066383",
 "player": "Miles Bridges",
 "team": "PHX",
@@ -3577,8 +3712,8 @@
 "Started 3 of the last 3 after mostly coming off the bench."
 ],
 "caution": [
-"Patrick Williams may return and take minutes back.",
-"Hitting 74% over his last 5 (season 65%), which should cool off."
+"Hitting 74% over his last 5 (season 65%), which should cool off.",
+"He is on the injury report himself (foot)."
 ],
 "back": "2027-01-04",
 "window": 3,
@@ -4666,6 +4801,139 @@
 "score": -2.97
 },
 {
+"id": "4592979",
+"player": "Zyon Pullin",
+"team": "MIN",
+"pos": "SF/PG/SG",
+"owner": null,
+"kind": "Taking over",
+"new": true,
+"key": "Bones Hyland",
+"holder": "Bones Hyland",
+"since": "2026-12-28",
+"season": {
+"min": 12.2,
+"pts": 5.2,
+"reb": 1.4,
+"ast": 1.8,
+"st": 0.4,
+"blk": 0.1,
+"tpm": 0.2
+},
+"last3": {
+"min": 15.7,
+"pts": 4.3,
+"reb": 1.7,
+"ast": 2.7,
+"st": 0.7,
+"blk": 0.0,
+"tpm": 0.3
+},
+"expect": {
+"min": 19.1,
+"pts": 8.0,
+"reb": 2.1,
+"ast": 2.8,
+"st": 0.7,
+"blk": 0.1,
+"tpm": 0.3
+},
+"log": [
+[
+"2026-12-06",
+9,
+3,
+0,
+0
+],
+[
+"2026-12-10",
+17,
+12,
+0,
+0
+],
+[
+"2026-12-12",
+25,
+25,
+0,
+0
+],
+[
+"2026-12-14",
+15,
+4,
+0,
+0
+],
+[
+"2026-12-16",
+18,
+2,
+0,
+1
+],
+[
+"2026-12-18",
+3,
+0,
+0,
+0
+],
+[
+"2026-12-21",
+19,
+7,
+0,
+1
+],
+[
+"2026-12-23",
+5,
+0,
+0,
+0
+],
+[
+"2026-12-25",
+24,
+9,
+0,
+1
+],
+[
+"2026-12-27",
+18,
+4,
+0,
+1
+]
+],
+"gp": 18,
+"why": [
+"Bones Hyland (25 min a game) has missed 2 games.",
+"In 4 games without him this season: 20 min and 5.5 pts. With him: 10 and 5.1."
+],
+"caution": [
+"Short window: Bones Hyland could be back after 1 game."
+],
+"back": "2026-12-31",
+"window": 1,
+"days": [
+"2026-12-28",
+"2026-12-31",
+"2027-01-02",
+"2027-01-03",
+"2027-01-05",
+"2027-01-07",
+"2027-01-08"
+],
+"jump": 43,
+"up": 4.2,
+"score": -3.07
+},
+{
 "id": "4280151",
 "player": "Corey Kispert",
 "team": "ATL",
@@ -4933,6 +5201,139 @@
 "jump": 20,
 "up": 0.5,
 "score": -3.41
+},
+{
+"id": "3136196",
+"player": "Trey Lyles",
+"team": "MIN",
+"pos": "PF/C",
+"owner": "FA",
+"kind": "Next up",
+"new": true,
+"key": "Jonathan Kuminga",
+"holder": "Jonathan Kuminga",
+"since": "2026-12-28",
+"season": {
+"min": 20.9,
+"pts": 7.4,
+"reb": 4.9,
+"ast": 1.3,
+"st": 0.4,
+"blk": 0.4,
+"tpm": 1.3
+},
+"last3": {
+"min": 23.3,
+"pts": 7.3,
+"reb": 6.7,
+"ast": 1.7,
+"st": 0.0,
+"blk": 0.7,
+"tpm": 1.3
+},
+"expect": {
+"min": 24.8,
+"pts": 8.8,
+"reb": 6.0,
+"ast": 1.6,
+"st": 0.4,
+"blk": 0.5,
+"tpm": 1.5
+},
+"log": [
+[
+"2026-12-06",
+36,
+17,
+1,
+0
+],
+[
+"2026-12-10",
+23,
+10,
+0,
+0
+],
+[
+"2026-12-12",
+29,
+2,
+0,
+0
+],
+[
+"2026-12-14",
+18,
+11,
+0,
+0
+],
+[
+"2026-12-16",
+26,
+21,
+0,
+0
+],
+[
+"2026-12-18",
+17,
+2,
+0,
+0
+],
+[
+"2026-12-21",
+22,
+7,
+0,
+0
+],
+[
+"2026-12-23",
+20,
+8,
+0,
+0
+],
+[
+"2026-12-25",
+27,
+9,
+0,
+1
+],
+[
+"2026-12-27",
+23,
+5,
+0,
+0
+]
+],
+"gp": 33,
+"why": [
+"Jonathan Kuminga (32 min a game) was just ruled out.",
+"In 2 games without him this season: 29 min and 8.5 pts. With him: 20 and 7.4."
+],
+"caution": [
+"Short window: Jonathan Kuminga could be back after 1 game."
+],
+"back": "2026-12-31",
+"window": 1,
+"days": [
+"2026-12-28",
+"2026-12-31",
+"2027-01-02",
+"2027-01-03",
+"2027-01-05",
+"2027-01-07",
+"2027-01-08"
+],
+"jump": 22,
+"up": 2.3,
+"score": -3.76
 },
 {
 "id": "5149115",
@@ -5573,6 +5974,37 @@
 ],
 "out": [
 {
+"player": "Jonathan Kuminga",
+"team": "MIN",
+"pos": "SF/PF",
+"owner": "FA",
+"min": 32,
+"missed": 0,
+"first": "2026-12-28",
+"injury": "Shoulder",
+"back": "2026-12-31",
+"fill": [
+{
+"player": "Trey Lyles",
+"owner": "FA",
+"was": 21,
+"now": 25
+},
+{
+"player": "Isaiah Evans",
+"owner": null,
+"was": 5,
+"now": 12
+},
+{
+"player": "Cody Williams",
+"owner": null,
+"was": 6,
+"now": 12
+}
+]
+},
+{
 "player": "Stephen Curry",
 "team": "GSW",
 "pos": "PG",
@@ -5662,6 +6094,111 @@
 "owner": "W (Dec 28)",
 "was": 18,
 "now": 23
+}
+]
+},
+{
+"player": "Jaylen Clark",
+"team": "MIN",
+"pos": "SG/SF",
+"owner": null,
+"min": 16,
+"missed": 1,
+"first": "2026-12-27",
+"injury": "Hamstring",
+"back": "2026-12-31",
+"fill": [
+{
+"player": "Isaiah Evans",
+"owner": null,
+"was": 5,
+"now": 12
+},
+{
+"player": "Johni Broome",
+"owner": null,
+"was": 7,
+"now": 10
+},
+{
+"player": "Cody Williams",
+"owner": null,
+"was": 6,
+"now": 12
+}
+]
+},
+{
+"player": "Bones Hyland",
+"team": "MIN",
+"pos": "SG/PG",
+"owner": "The Truth.",
+"min": 25,
+"missed": 2,
+"first": "2026-12-25",
+"injury": "Ankle",
+"back": "2026-12-31",
+"fill": [
+{
+"player": "Zyon Pullin",
+"owner": null,
+"was": 12,
+"now": 19
+},
+{
+"player": "LaMelo Ball",
+"owner": "LaOne Seed",
+"was": 30,
+"now": 33
+},
+{
+"player": "Trey Lyles",
+"owner": "FA",
+"was": 21,
+"now": 25
+}
+]
+},
+{
+"player": "Spencer Jones",
+"team": "DEN",
+"pos": "SF/SG/PF",
+"owner": null,
+"min": 16,
+"missed": 2,
+"first": "2026-12-25",
+"injury": "Thumb",
+"back": "2026-12-31",
+"fill": []
+},
+{
+"player": "Terrence Shannon Jr.",
+"team": "MIN",
+"pos": "PG/SG/PF",
+"owner": "FA",
+"min": 27,
+"missed": 3,
+"first": "2026-12-23",
+"injury": "Wrist",
+"back": "2026-12-31",
+"fill": [
+{
+"player": "Isaiah Evans",
+"owner": null,
+"was": 5,
+"now": 12
+},
+{
+"player": "Ayo Dosunmu",
+"owner": "Growling Carpetbaggers",
+"was": 33,
+"now": 35
+},
+{
+"player": "LaMelo Ball",
+"owner": "LaOne Seed",
+"was": 30,
+"now": 33
 }
 ]
 },
@@ -5807,6 +6344,18 @@
 "now": 13
 }
 ]
+},
+{
+"player": "Trevon Brazile",
+"team": "DEN",
+"pos": "C/PF",
+"owner": "FA",
+"min": 18,
+"missed": 5,
+"first": "2026-12-19",
+"injury": "Thumb",
+"back": "2027-01-05",
+"fill": []
 },
 {
 "player": "Scottie Barnes",
@@ -5962,6 +6511,37 @@
 "owner": null,
 "was": 9,
 "now": 13
+}
+]
+},
+{
+"player": "Joan Beringer",
+"team": "MIN",
+"pos": "C",
+"owner": null,
+"min": 18,
+"missed": 6,
+"first": "2026-12-16",
+"injury": "Knee",
+"back": "2027-01-05",
+"fill": [
+{
+"player": "Isaiah Evans",
+"owner": null,
+"was": 5,
+"now": 12
+},
+{
+"player": "Cody Williams",
+"owner": null,
+"was": 6,
+"now": 12
+},
+{
+"player": "LaMelo Ball",
+"owner": "LaOne Seed",
+"was": 30,
+"now": 33
 }
 ]
 },
@@ -6208,10 +6788,16 @@
 "back": "2027-01-18",
 "fill": [
 {
-"player": "Bones Hyland",
-"owner": "The Truth.",
-"was": 18,
-"now": 20
+"player": "Ayo Dosunmu",
+"owner": "Growling Carpetbaggers",
+"was": 33,
+"now": 35
+},
+{
+"player": "LaMelo Ball",
+"owner": "LaOne Seed",
+"was": 30,
+"now": 33
 }
 ]
 },

@@ -8,7 +8,7 @@
 "size": 15,
 "drop": "Neemias Queta",
 "cost": 0.0,
-"alt": "Derrick Jones Jr.",
+"alt": "Collin Gillespie",
 "alt_cost": 0.0
 },
 {
@@ -17,10 +17,10 @@
 "label": "Now",
 "healthy": 18,
 "size": 15,
-"drop": "Derrick Jones Jr.",
+"drop": "Collin Gillespie",
 "cost": 0.0,
-"alt": "Bones Hyland",
-"alt_cost": 0.0
+"alt": "Jared McCain",
+"alt_cost": 0.67
 },
 {
 "player": "Dillon Brooks",
@@ -28,9 +28,20 @@
 "label": "Wed Dec 30",
 "healthy": 19,
 "size": 15,
-"drop": "Bones Hyland",
+"drop": "Jared McCain",
+"cost": 0.67,
+"alt": "Saddiq Bey",
+"alt_cost": 0.0
+},
+{
+"player": "Bones Hyland",
+"date": "2026-12-31",
+"label": "Thu Dec 31",
+"healthy": 20,
+"size": 15,
+"drop": "Saddiq Bey",
 "cost": 0.0,
-"alt": "Collin Gillespie",
+"alt": "Duncan Robinson",
 "alt_cost": 0.0
 }
 ],
@@ -87,25 +98,40 @@
 "pos": "PF/C",
 "back": "Jan 4",
 "value": -3.0,
-"beats": 6
+"beats": 5
 }
 ],
-"il_open": 1,
+"il_open": 0,
 "moves": [
 {
-"plan": "Plan B: best overall",
+"plan": "Plan A: only drops untagged players",
 "step": 1,
 "add": "Saddiq Bey",
-"drop": "Jaren Jackson Jr.",
+"drop": "Derrick Jones Jr.",
 "add_status": "Free agent, plays from Mon Dec 28",
-"exp_gain": 0.38,
-"next_gain": 0.11,
+"exp_gain": -0.16,
+"next_gain": 0.47,
 "later_gain": 0.0,
-"total_gain": 0.5,
-"games_gain": 1.0,
-"helps": "MIN +8%, FGM +3%, FT% +5%, 3PM +8%, REB +4%, AST +4%, STL +3%, TO +6%",
+"total_gain": 0.31,
+"games_gain": -1.0,
+"helps": "FT% +5%, TO +12%",
 "team": "NOP",
 "pos": "SF/PF"
+},
+{
+"plan": "Plan A: only drops untagged players",
+"step": 2,
+"add": "Duncan Robinson",
+"drop": "Dillon Brooks",
+"add_status": "Waiver claim, plays from Wed Dec 30",
+"exp_gain": 0.27,
+"next_gain": -0.15,
+"later_gain": 0.0,
+"total_gain": 0.12,
+"games_gain": 0.0,
+"helps": "MIN +6%, 3PM +10%, AST +3%, STL +3%",
+"team": "DET",
+"pos": "SG/SF"
 }
 ],
 "adds_left": 15,
@@ -217,7 +243,7 @@
 ],
 "odds": {
 "playoffs": 90,
-"bye": 21,
+"bye": 20,
 "title": 11
 }
 }

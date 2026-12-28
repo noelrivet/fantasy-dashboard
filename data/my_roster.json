@@ -306,7 +306,7 @@
 "fgp_season": 0.455,
 "fgp_l14": 0.55,
 "status": "Hot",
-"note": "Helps 3PM, TO and 3P%, hurts AST and REB. Scoring 23.0 over 2 weeks (season 16.4). Shooting 55% lately vs 46% for the season, which tends to cool off.",
+"note": "No. 3 to go when you need a roster spot. Helps 3PM, TO and 3P%, hurts AST and REB. Scoring 23.0 over 2 weeks (season 16.4). Shooting 55% lately vs 46% for the season, which tends to cool off.",
 "games_left_week": 4,
 "games_next_week": 3,
 "next_game": "Tue Dec 29 vs MIL"
@@ -436,7 +436,7 @@
 "fgp_season": 0.425,
 "fgp_l14": 0.52,
 "status": "Steady",
-"note": "Helps STL, 3PM and 3P%, hurts FTM and FGM. Too few recent games to judge form.",
+"note": "No. 2 to go when you need a roster spot. Helps STL, 3PM and 3P%, hurts FTM and FGM. Too few recent games to judge form.",
 "games_left_week": 4,
 "games_next_week": 4,
 "next_game": "Tonight vs GSW"
@@ -448,8 +448,8 @@
 "days_since_missed": null,
 "games_next7": 4,
 "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4592492.png",
-"injury_flag": "Day-to-day",
-"injury_summary": "Hyland (ankle) is listed as out for Sunday's game versus Golden State.",
+"injury_flag": "Out",
+"injury_summary": "Hyland (right ankle sprain) is out for Monday's game against the Nuggets.",
 "gp_2025_26": null,
 "gp_2024_25": null,
 "multi_year": null,
@@ -461,8 +461,8 @@
 "pts_l14": 14.7,
 "fgp_season": 0.455,
 "fgp_l14": 0.366,
-"status": "Steady",
-"note": "No. 3 to go when you need a roster spot. Helps 3P%, 3PM and TO, hurts MIN and REB. Minutes up to 21 a game (season 18). Shooting 37% lately vs 46% for the season, which tends to recover.",
+"status": "Out",
+"note": "Expected back around Dec 31. Helps 3P%, 3PM and TO, hurts MIN and REB.",
 "games_left_week": 4,
 "games_next_week": 3,
 "next_game": "Tonight @ DEN"
@@ -488,7 +488,7 @@
 "fgp_season": 0.526,
 "fgp_l14": 0.488,
 "status": "Steady",
-"note": "No. 2 to go when you need a roster spot. Helps TO, 3P% and FG%, hurts AST and PTS. Minutes down to 24 a game (season 27).",
+"note": "Helps TO, 3P% and FG%, hurts AST and PTS. Minutes down to 24 a game (season 27).",
 "games_left_week": 4,
 "games_next_week": 3,
 "next_game": "Tonight vs MIN"

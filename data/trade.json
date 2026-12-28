@@ -847,8 +847,8 @@
 "o": "The Truth.",
 "t": "MIN",
 "pos": "PG/SG",
-"inj": "DTD",
-"ret": null,
+"inj": "O",
+"ret": "2026-12-31",
 "start": null,
 "s": [
 18.947,
@@ -3121,7 +3121,7 @@
 "o": "LaOne Seed",
 "t": "MIN",
 "pos": "SG/SF",
-"inj": "DTD",
+"inj": "",
 "ret": null,
 "start": null,
 "s": [
