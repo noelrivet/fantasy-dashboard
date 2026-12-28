@@ -47,9 +47,9 @@
 "fgp_l14": null,
 "status": "Out",
 "note": "Helps FGM, PTS and 3PM, hurts TO.",
-"games_left_week": 1,
+"games_left_week": 0,
 "games_next_week": 4,
-"next_game": "Tonight @ GSW"
+"next_game": "Mon Dec 28 @ DEN"
 },
 {
 "player": "Desmond Bane",
@@ -64,18 +64,18 @@
 "gp_2024_25": 71,
 "multi_year": false,
 "games_missed": 0,
-"fit_season": 4.4,
-"fit_l14": 9.4,
-"trend": 4.8,
+"fit_season": 4.3,
+"fit_l14": 8.6,
+"trend": 4.0,
 "pts_season": 19.8,
-"pts_l14": 23.0,
-"fgp_season": 0.448,
-"fgp_l14": 0.5,
+"pts_l14": 22.5,
+"fgp_season": 0.451,
+"fgp_l14": 0.505,
 "status": "Hot",
-"note": "Helps 3P%, 3PM and MIN, hurts REB and DD. Scoring 23.0 over 2 weeks (season 19.8). Shooting 50% lately vs 45% for the season, which tends to cool off.",
-"games_left_week": 1,
+"note": "Helps 3P%, 3PM and MIN, hurts REB and DD. Scoring 22.5 over 2 weeks (season 19.8). Shooting 50% lately vs 45% for the season, which tends to cool off.",
+"games_left_week": 0,
 "games_next_week": 4,
-"next_game": "Tonight vs MIL"
+"next_game": "Tue Dec 29 @ CHA"
 },
 {
 "player": "Bam Adebayo",
@@ -99,9 +99,9 @@
 "fgp_l14": 0.495,
 "status": "Cold",
 "note": "Helps STL, FTM and REB, hurts FT% and 3P%. Steady: 33 minutes and 20.9 points a game.",
-"games_left_week": 1,
+"games_left_week": 0,
 "games_next_week": 3,
-"next_game": "Tonight vs CHA"
+"next_game": "Tue Dec 29 @ DAL"
 },
 {
 "player": "Joel Embiid",
@@ -111,7 +111,7 @@
 "games_next7": 4,
 "headshot": "img/5294.webp",
 "injury_flag": "Out",
-"injury_summary": "Embiid (ankle) is listed as questionable for Sunday's game versus the Clippers.",
+"injury_summary": "Embiid (ankle) is listed as questionable for Sunday's game against the Clippers.",
 "gp_2025_26": 38,
 "gp_2024_25": 19,
 "multi_year": true,
@@ -125,9 +125,9 @@
 "fgp_l14": 0.576,
 "status": "Out",
 "note": "Expected back around Dec 27. Helps FTM, FT% and TD, hurts 3P% and 3PM.",
-"games_left_week": 1,
+"games_left_week": 0,
 "games_next_week": 3,
-"next_game": "Tonight @ LAC"
+"next_game": "Tue Dec 29 @ SAC"
 },
 {
 "player": "Trey Murphy III",
@@ -151,9 +151,9 @@
 "fgp_l14": 0.478,
 "status": "Steady",
 "note": "Helps 3PM, 3P% and FT%, hurts DD and AST. Steady: 34 minutes and 17.7 points a game.",
-"games_left_week": 1,
+"games_left_week": 0,
 "games_next_week": 3,
-"next_game": "Tonight @ NYK"
+"next_game": "Tue Dec 29 @ POR"
 },
 {
 "player": "Ausar Thompson",
@@ -177,9 +177,9 @@
 "fgp_l14": 0.521,
 "status": "Steady",
 "note": "Helps TD, STL and REB, hurts 3PM and PTS. Steady: 29 minutes and 11.8 points a game.",
-"games_left_week": 1,
+"games_left_week": 0,
 "games_next_week": 3,
-"next_game": "Tonight vs POR"
+"next_game": "Wed Dec 30 vs NOP"
 },
 {
 "player": "Domantas Sabonis",
@@ -203,9 +203,9 @@
 "fgp_l14": 0.581,
 "status": "Cold",
 "note": "Helps REB, DD and FG%, hurts 3PM and STL. Steady: 28 minutes and 13.8 points a game.",
-"games_left_week": 1,
+"games_left_week": 0,
 "games_next_week": 4,
-"next_game": "Tonight vs UTA"
+"next_game": "Tue Dec 29 vs PHI"
 },
 {
 "player": "Immanuel Quickley",
@@ -247,7 +247,7 @@
 "multi_year": false,
 "games_missed": 0,
 "fit_season": -2.7,
-"fit_l14": 0.0,
+"fit_l14": 0.1,
 "trend": 1.9,
 "pts_season": 17.7,
 "pts_l14": 17.7,
@@ -255,9 +255,9 @@
 "fgp_l14": 0.48,
 "status": "Out",
 "note": "Expected back around Dec 29. Helps REB, MIN and DD, hurts TO and FG%.",
-"games_left_week": 1,
+"games_left_week": 0,
 "games_next_week": 4,
-"next_game": "Tonight @ MIA"
+"next_game": "Tue Dec 29 vs ORL"
 },
 {
 "player": "Norman Powell",
@@ -299,17 +299,17 @@
 "multi_year": false,
 "games_missed": 0,
 "fit_season": -3.3,
-"fit_l14": 5.4,
+"fit_l14": 5.5,
 "trend": 8.7,
 "pts_season": 16.4,
 "pts_l14": 22.2,
 "fgp_season": 0.455,
 "fgp_l14": 0.54,
 "status": "Hot",
-"note": "No. 3 to go when you need a roster spot. Helps 3PM, TO and 3P%, hurts AST and REB. Scoring 22.2 over 2 weeks (season 16.4). Shooting 54% lately vs 46% for the season, which tends to cool off.",
-"games_left_week": 1,
+"note": "No. 2 to go when you need a roster spot. Helps 3PM, TO and 3P%, hurts AST and REB. Scoring 22.2 over 2 weeks (season 16.4). Shooting 54% lately vs 46% for the season, which tends to cool off.",
+"games_left_week": 0,
 "games_next_week": 4,
-"next_game": "Tonight @ HOU"
+"next_game": "Tue Dec 29 vs MIL"
 },
 {
 "player": "AJ Dybantsa",
@@ -324,18 +324,18 @@
 "gp_2024_25": null,
 "multi_year": false,
 "games_missed": 4,
-"fit_season": -2.8,
-"fit_l14": -2.4,
-"trend": 0.4,
-"pts_season": 17.4,
-"pts_l14": 18.3,
+"fit_season": -3.1,
+"fit_l14": -3.7,
+"trend": -0.5,
+"pts_season": 17.2,
+"pts_l14": 17.5,
 "fgp_season": 0.424,
 "fgp_l14": 0.419,
 "status": "Steady",
-"note": "Helps MIN, FTM and REB, hurts 3P% and FG%. Steady: 34 minutes and 18.3 points a game.",
-"games_left_week": 1,
+"note": "Helps MIN, FTM and REB, hurts 3P% and FG%. Steady: 34 minutes and 17.5 points a game.",
+"games_left_week": 0,
 "games_next_week": 3,
-"next_game": "Tonight @ CLE"
+"next_game": "Wed Dec 30 @ TOR"
 },
 {
 "player": "Matas Buzelis",
@@ -384,7 +384,7 @@
 "fgp_season": 0.603,
 "fgp_l14": 0.596,
 "status": "Hot",
-"note": "No. 2 to go when you need a roster spot. Helps FG%, 3P% and BLK, hurts MIN and STL. Scoring 13.8 over 2 weeks (season 11.0).",
+"note": "No. 1 to go when you need a roster spot. Helps FG%, 3P% and BLK, hurts MIN and STL. Scoring 13.8 over 2 weeks (season 11.0).",
 "games_left_week": 0,
 "games_next_week": 4,
 "next_game": "Mon Dec 28 vs CLE"
@@ -428,7 +428,7 @@
 "gp_2024_25": null,
 "multi_year": null,
 "games_missed": 5,
-"fit_season": -5.0,
+"fit_season": -4.9,
 "fit_l14": null,
 "trend": null,
 "pts_season": 10.6,
@@ -436,7 +436,7 @@
 "fgp_season": 0.425,
 "fgp_l14": 0.52,
 "status": "Steady",
-"note": "No. 1 to go when you need a roster spot. Helps STL, 3PM and 3P%, hurts FTM and FGM. Too few recent games to judge form.",
+"note": "Helps STL, 3PM and 3P%, hurts FTM and FGM. Too few recent games to judge form.",
 "games_left_week": 0,
 "games_next_week": 4,
 "next_game": "Mon Dec 28 vs GSW"
@@ -463,9 +463,9 @@
 "fgp_l14": 0.558,
 "status": "Steady",
 "note": "Helps TO, 3P% and FG%, hurts AST and PTS. Steady: 24 minutes and 11.2 points a game.",
-"games_left_week": 1,
+"games_left_week": 0,
 "games_next_week": 4,
-"next_game": "Tonight vs IND"
+"next_game": "Mon Dec 28 vs MIN"
 },
 {
 "player": "Bones Hyland",
@@ -489,9 +489,9 @@
 "fgp_l14": 0.366,
 "status": "Out",
 "note": "Expected back around Dec 28. Helps 3P%, 3PM and TO, hurts MIN and REB.",
-"games_left_week": 1,
+"games_left_week": 0,
 "games_next_week": 4,
-"next_game": "Tonight @ GSW"
+"next_game": "Mon Dec 28 @ DEN"
 },
 {
 "player": "Jaren Jackson Jr.",
@@ -515,8 +515,8 @@
 "fgp_l14": 0.443,
 "status": "Steady",
 "note": "You tagged him to keep, but he rates below the best free agents right now. Hurts MIN and AST without a clear strength. Steady: 19 minutes and 12.5 points a game.",
-"games_left_week": 1,
+"games_left_week": 0,
 "games_next_week": 3,
-"next_game": "Tonight @ SAC"
+"next_game": "Wed Dec 30 vs NYK"
 }
 ]

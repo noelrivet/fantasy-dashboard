@@ -6,10 +6,10 @@
 "label": "Now",
 "healthy": 16,
 "size": 15,
-"drop": "Collin Gillespie",
+"drop": "Neemias Queta",
 "cost": 0.0,
-"alt": "Neemias Queta",
-"alt_cost": 0.0
+"alt": "Jared McCain",
+"alt_cost": 1.39
 },
 {
 "player": "Trey Murphy III",
@@ -17,10 +17,10 @@
 "label": "Now",
 "healthy": 17,
 "size": 15,
-"drop": "Neemias Queta",
-"cost": 0.0,
-"alt": "Jared McCain",
-"alt_cost": 1.39
+"drop": "Jared McCain",
+"cost": 1.39,
+"alt": "Brayden Burries",
+"alt_cost": 0.0
 },
 {
 "player": "Bones Hyland",
@@ -28,8 +28,8 @@
 "label": "Mon Dec 28",
 "healthy": 18,
 "size": 15,
-"drop": "Jared McCain",
-"cost": 1.39,
+"drop": "Brayden Burries",
+"cost": 0.0,
 "alt": "Grayson Allen",
 "alt_cost": 0.0
 },
@@ -58,23 +58,6 @@
 ],
 "nights": [
 {
-"date": "2026-12-27",
-"label": "Sun Dec 27",
-"start": [
-"Desmond Bane",
-"Bam Adebayo",
-"Joel Embiid",
-"Trey Murphy III",
-"Ausar Thompson",
-"Domantas Sabonis",
-"Jared McCain",
-"AJ Dybantsa",
-"Jaren Jackson Jr."
-],
-"sit": [],
-"open": 1
-},
-{
 "date": "2026-12-28",
 "label": "Mon Dec 28",
 "start": [
@@ -102,6 +85,22 @@
 ],
 "sit": [],
 "open": 0
+},
+{
+"date": "2026-12-30",
+"label": "Wed Dec 30",
+"start": [
+"Joel Embiid",
+"Ausar Thompson",
+"Immanuel Quickley",
+"Norman Powell",
+"AJ Dybantsa",
+"Matas Buzelis",
+"Dillon Brooks",
+"Jaren Jackson Jr."
+],
+"sit": [],
+"open": 2
 }
 ],
 "stash": [
@@ -119,32 +118,47 @@
 {
 "plan": "Plan A: only drops untagged players",
 "step": 1,
-"add": "Grayson Allen",
+"add": "Duncan Robinson",
 "drop": "Bones Hyland",
-"add_status": "Free agent, plays from Sun Dec 27",
-"exp_gain": 0.39,
-"next_gain": -0.29,
-"later_gain": 0.25,
-"total_gain": 0.35,
-"games_gain": 1.0,
-"helps": "MIN +16%, FGM +9%, 3PM +13%, REB +6%",
-"team": "CHA",
+"add_status": "Waiver claim, plays from Wed Dec 30",
+"exp_gain": 0.0,
+"next_gain": 0.12,
+"later_gain": 0.0,
+"total_gain": 0.12,
+"games_gain": 0.0,
+"helps": "Small boost to many categories",
+"team": "DET",
 "pos": "SG/SF"
 },
 {
 "plan": "Plan A: only drops untagged players",
 "step": 2,
-"add": "Duncan Robinson",
+"add": "Grayson Allen",
 "drop": "Derrick Jones Jr.",
-"add_status": "Waiver claim, plays from Wed Dec 30",
+"add_status": "Free agent, plays from Mon Dec 28",
 "exp_gain": 0.0,
-"next_gain": 0.27,
-"later_gain": 0.39,
-"total_gain": 0.67,
-"games_gain": 1.0,
+"next_gain": -0.42,
+"later_gain": 0.66,
+"total_gain": 0.24,
+"games_gain": 0.0,
 "helps": "Small boost to many categories",
-"team": "DET",
+"team": "CHA",
 "pos": "SG/SF"
+},
+{
+"plan": "Plan A: only drops untagged players",
+"step": 3,
+"add": "Brayden Burries",
+"drop": "Collin Gillespie",
+"add_status": "Free agent, plays from Mon Dec 28",
+"exp_gain": 0.0,
+"next_gain": 0.25,
+"later_gain": 0.0,
+"total_gain": 0.25,
+"games_gain": 0.0,
+"helps": "Small boost to many categories",
+"team": "MIL",
+"pos": "PG/SG"
 }
 ],
 "adds_left": 7,
@@ -162,23 +176,23 @@
 "me": true
 },
 {
+"team": "Kobe wagyu w/ side of curry",
+"exp": 7.8,
+"me": false
+},
+{
 "team": "Retirement Home",
 "exp": 7.8,
 "me": false
 },
 {
 "team": "Extra chromosome strength",
-"exp": 7.7,
-"me": false
-},
-{
-"team": "Kobe wagyu w/ side of curry",
-"exp": 7.7,
+"exp": 7.6,
 "me": false
 },
 {
 "team": "Luka & Bums Co.",
-"exp": 7.6,
+"exp": 7.5,
 "me": false
 },
 {
@@ -203,7 +217,7 @@
 },
 {
 "cat": "FG%",
-"p": 36
+"p": 37
 },
 {
 "cat": "FTM",
@@ -215,11 +229,11 @@
 },
 {
 "cat": "3PM",
-"p": 59
+"p": 60
 },
 {
 "cat": "3P%",
-"p": 46
+"p": 45
 },
 {
 "cat": "PTS",
@@ -227,7 +241,7 @@
 },
 {
 "cat": "REB",
-"p": 68
+"p": 67
 },
 {
 "cat": "AST",
@@ -239,7 +253,7 @@
 },
 {
 "cat": "BLK",
-"p": 37
+"p": 36
 },
 {
 "cat": "TO",
@@ -247,7 +261,7 @@
 },
 {
 "cat": "DD",
-"p": 66
+"p": 65
 },
 {
 "cat": "TD",

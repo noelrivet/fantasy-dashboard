@@ -34,11 +34,11 @@
 "Derrick Jones Jr.",
 "Collin Gillespie"
 ],
-"base_exp": 8.68,
-"plan_exp": 9.16,
+"base_exp": 8.82,
+"plan_exp": 8.82,
 "base_games": 9.0,
-"plan_games": 10.0,
-"adds": 1,
+"plan_games": 9.0,
+"adds": 0,
 "swing": [
 "MIN",
 "FGM",
@@ -52,18 +52,18 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 36,
-"plan": 50
+"now": 35,
+"plan": 35
 },
 {
 "cat": "FGM",
-"now": 54,
-"plan": 63
+"now": 60,
+"plan": 60
 },
 {
 "cat": "FG%",
-"now": 97,
-"plan": 97
+"now": 98,
+"plan": 98
 },
 {
 "cat": "FTM",
@@ -77,7 +77,7 @@
 },
 {
 "cat": "3PM",
-"now": 37,
+"now": 43,
 "plan": 43
 },
 {
@@ -87,13 +87,13 @@
 },
 {
 "cat": "PTS",
-"now": 98,
+"now": 99,
 "plan": 99
 },
 {
 "cat": "REB",
 "now": 65,
-"plan": 76
+"plan": 65
 },
 {
 "cat": "AST",
@@ -103,27 +103,27 @@
 {
 "cat": "STL",
 "now": 1,
-"plan": 2
+"plan": 1
 },
 {
 "cat": "BLK",
-"now": 27,
-"plan": 37
+"now": 26,
+"plan": 26
 },
 {
 "cat": "TO",
-"now": 41,
-"plan": 34
+"now": 36,
+"plan": 36
 },
 {
 "cat": "DD",
-"now": 53,
-"plan": 55
+"now": 58,
+"plan": 58
 },
 {
 "cat": "TD",
-"now": 60,
-"plan": 60
+"now": 63,
+"plan": 63
 }
 ],
 "days": [
@@ -160,81 +160,9 @@
 ],
 "starters": 9,
 "open": 1,
-"picks": [
-{
-"add": "Tari Eason",
-"team": "HOU",
-"pos": "SG/SF/PF",
-"opp_tonight": "vs OKC",
-"waiver": false,
-"clears": null,
-"games_left": 1,
-"drop": "Collin Gillespie",
-"drop_is_streamer": false,
-"drop_loses": [],
-"fills": true,
-"gain": 0.48,
-"games_added": 1.0,
-"helps": [
-[
-"MIN",
-14
-],
-[
-"FGM",
-9
-],
-[
-"3PM",
-6
-],
-[
-"REB",
-11
-],
-[
-"BLK",
-11
-],
-[
-"DD",
-2
-]
-],
-"hurts": [
-[
-"TO",
--7
-]
-],
-"line": {
-"pts": 11.5,
-"reb": 6.0,
-"ast": 1.7,
-"st": 1.2,
-"blk": 1.1,
-"tpm": 1.4,
-"ftm": 1.1,
-"dd": 0.08,
-"fg": 0.522,
-"tp": 0.401
-},
-"alts": [
-{
-"add": "De'Andre Hunter",
-"team": "SAC",
-"gain": 0.43
-},
-{
-"add": "Precious Achiuwa",
-"team": "SAC",
-"gain": 0.42
-}
-]
-}
-],
-"note": "",
-"open_after": 0
+"picks": [],
+"note": "locked",
+"open_after": 1
 }
 ]
 },
@@ -244,11 +172,11 @@
 "Collin Gillespie",
 "Neemias Queta"
 ],
-"base_exp": 8.68,
-"plan_exp": 9.16,
+"base_exp": 8.82,
+"plan_exp": 8.82,
 "base_games": 9.0,
-"plan_games": 10.0,
-"adds": 1,
+"plan_games": 9.0,
+"adds": 0,
 "swing": [
 "MIN",
 "FGM",
@@ -262,18 +190,18 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 36,
-"plan": 50
+"now": 35,
+"plan": 35
 },
 {
 "cat": "FGM",
-"now": 54,
-"plan": 63
+"now": 60,
+"plan": 60
 },
 {
 "cat": "FG%",
-"now": 97,
-"plan": 97
+"now": 98,
+"plan": 98
 },
 {
 "cat": "FTM",
@@ -287,7 +215,7 @@
 },
 {
 "cat": "3PM",
-"now": 37,
+"now": 43,
 "plan": 43
 },
 {
@@ -297,13 +225,13 @@
 },
 {
 "cat": "PTS",
-"now": 98,
+"now": 99,
 "plan": 99
 },
 {
 "cat": "REB",
 "now": 65,
-"plan": 76
+"plan": 65
 },
 {
 "cat": "AST",
@@ -313,27 +241,27 @@
 {
 "cat": "STL",
 "now": 1,
-"plan": 2
+"plan": 1
 },
 {
 "cat": "BLK",
-"now": 27,
-"plan": 37
+"now": 26,
+"plan": 26
 },
 {
 "cat": "TO",
-"now": 41,
-"plan": 34
+"now": 36,
+"plan": 36
 },
 {
 "cat": "DD",
-"now": 53,
-"plan": 55
+"now": 58,
+"plan": 58
 },
 {
 "cat": "TD",
-"now": 60,
-"plan": 60
+"now": 63,
+"plan": 63
 }
 ],
 "days": [
@@ -370,81 +298,9 @@
 ],
 "starters": 9,
 "open": 1,
-"picks": [
-{
-"add": "Tari Eason",
-"team": "HOU",
-"pos": "SG/SF/PF",
-"opp_tonight": "vs OKC",
-"waiver": false,
-"clears": null,
-"games_left": 1,
-"drop": "Neemias Queta",
-"drop_is_streamer": false,
-"drop_loses": [],
-"fills": true,
-"gain": 0.48,
-"games_added": 1.0,
-"helps": [
-[
-"MIN",
-14
-],
-[
-"FGM",
-9
-],
-[
-"3PM",
-6
-],
-[
-"REB",
-11
-],
-[
-"BLK",
-11
-],
-[
-"DD",
-2
-]
-],
-"hurts": [
-[
-"TO",
--7
-]
-],
-"line": {
-"pts": 11.5,
-"reb": 6.0,
-"ast": 1.7,
-"st": 1.2,
-"blk": 1.1,
-"tpm": 1.4,
-"ftm": 1.1,
-"dd": 0.08,
-"fg": 0.522,
-"tp": 0.401
-},
-"alts": [
-{
-"add": "De'Andre Hunter",
-"team": "SAC",
-"gain": 0.43
-},
-{
-"add": "Precious Achiuwa",
-"team": "SAC",
-"gain": 0.42
-}
-]
-}
-],
-"note": "",
-"open_after": 0
+"picks": [],
+"note": "locked",
+"open_after": 1
 }
 ]
 }
