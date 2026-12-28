@@ -136,7 +136,7 @@
 "id": "4433083",
 "player": "Cam Spencer",
 "team": "MEM",
-"pos": "PG/SF/SG",
+"pos": "PG/SG/SF",
 "owner": "Luka & Bums Co.",
 "kind": "Taking over",
 "new": false,
@@ -1093,13 +1093,13 @@
 "tpm": 0.7
 },
 "expect": {
-"min": 27.6,
-"pts": 13.5,
-"reb": 9.5,
-"ast": 1.6,
+"min": 28.7,
+"pts": 14.2,
+"reb": 9.9,
+"ast": 1.7,
 "st": 0.9,
-"blk": 1.3,
-"tpm": 1.0
+"blk": 1.2,
+"tpm": 1.1
 },
 "log": [
 [
@@ -1177,11 +1177,10 @@
 "why": [
 "Myles Turner (25 min a game) has missed 12 games.",
 "In 14 games without him this season: 29 min and 14.3 pts. With him: 19 and 9.9.",
+"Jaime Jaquez Jr. is out too.",
 "Next in line at C on ESPN's depth chart."
 ],
-"caution": [
-"Kyle Kuzma and Jaime Jaquez Jr. may return and take minutes back."
-],
+"caution": [],
 "back": "2027-01-12",
 "window": 7,
 "days": [
@@ -1193,9 +1192,9 @@
 "2027-01-07",
 "2027-01-09"
 ],
-"jump": 15,
-"up": 2.9,
-"score": 2.27
+"jump": 22,
+"up": 3.1,
+"score": 2.55
 },
 {
 "id": "4683778",
@@ -4001,6 +4000,138 @@
 "score": -1.41
 },
 {
+"id": "3136196",
+"player": "Trey Lyles",
+"team": "MIN",
+"pos": "PF/C",
+"owner": "FA",
+"kind": "Next up",
+"new": true,
+"key": "Jonathan Kuminga",
+"holder": "Jonathan Kuminga",
+"since": "2026-12-28",
+"season": {
+"min": 20.9,
+"pts": 7.4,
+"reb": 4.9,
+"ast": 1.3,
+"st": 0.4,
+"blk": 0.4,
+"tpm": 1.3
+},
+"last3": {
+"min": 23.3,
+"pts": 7.3,
+"reb": 6.7,
+"ast": 1.7,
+"st": 0.0,
+"blk": 0.7,
+"tpm": 1.3
+},
+"expect": {
+"min": 24.8,
+"pts": 8.8,
+"reb": 6.0,
+"ast": 1.6,
+"st": 0.4,
+"blk": 0.5,
+"tpm": 1.5
+},
+"log": [
+[
+"2026-12-06",
+36,
+17,
+1,
+0
+],
+[
+"2026-12-10",
+23,
+10,
+0,
+0
+],
+[
+"2026-12-12",
+29,
+2,
+0,
+0
+],
+[
+"2026-12-14",
+18,
+11,
+0,
+0
+],
+[
+"2026-12-16",
+26,
+21,
+0,
+0
+],
+[
+"2026-12-18",
+17,
+2,
+0,
+0
+],
+[
+"2026-12-21",
+22,
+7,
+0,
+0
+],
+[
+"2026-12-23",
+20,
+8,
+0,
+0
+],
+[
+"2026-12-25",
+27,
+9,
+0,
+1
+],
+[
+"2026-12-27",
+23,
+5,
+0,
+0
+]
+],
+"gp": 33,
+"why": [
+"Jonathan Kuminga (32 min a game) was just ruled out.",
+"In 2 games without him this season: 29 min and 8.5 pts. With him: 20 and 7.4.",
+"Next in line at PF on ESPN's depth chart."
+],
+"caution": [],
+"back": "2027-01-27",
+"window": 7,
+"days": [
+"2026-12-28",
+"2026-12-31",
+"2027-01-02",
+"2027-01-03",
+"2027-01-05",
+"2027-01-07",
+"2027-01-08"
+],
+"jump": 22,
+"up": 2.3,
+"score": -1.76
+},
+{
 "id": "4431893",
 "player": "Jamison Battle",
 "team": "TOR",
@@ -4405,6 +4536,139 @@
 "score": -2.06
 },
 {
+"id": "4397475",
+"player": "AJ Green",
+"team": "MIL",
+"pos": "SG/SF",
+"owner": null,
+"kind": "Taking over",
+"new": false,
+"key": "Jaime Jaquez Jr.",
+"holder": "Jaime Jaquez Jr.",
+"since": "2026-12-28",
+"season": {
+"min": 17.8,
+"pts": 6.9,
+"reb": 1.8,
+"ast": 1.3,
+"st": 0.2,
+"blk": 0.1,
+"tpm": 2.0
+},
+"last3": {
+"min": 30.7,
+"pts": 11.0,
+"reb": 3.3,
+"ast": 1.0,
+"st": 0.7,
+"blk": 0.3,
+"tpm": 3.3
+},
+"expect": {
+"min": 22.3,
+"pts": 8.6,
+"reb": 2.3,
+"ast": 1.5,
+"st": 0.3,
+"blk": 0.2,
+"tpm": 2.5
+},
+"log": [
+[
+"2026-12-06",
+17,
+13,
+0,
+0
+],
+[
+"2026-12-10",
+15,
+5,
+0,
+0
+],
+[
+"2026-12-12",
+15,
+6,
+0,
+0
+],
+[
+"2026-12-14",
+22,
+10,
+0,
+1
+],
+[
+"2026-12-16",
+16,
+8,
+0,
+1
+],
+[
+"2026-12-18",
+21,
+6,
+0,
+1
+],
+[
+"2026-12-20",
+19,
+1,
+1,
+1
+],
+[
+"2026-12-21",
+31,
+15,
+1,
+1
+],
+[
+"2026-12-23",
+32,
+12,
+0,
+1
+],
+[
+"2026-12-27",
+29,
+6,
+1,
+1
+]
+],
+"gp": 31,
+"why": [
+"Jaime Jaquez Jr. (27 min a game) has missed 7 games.",
+"In 9 games without him this season: 24 min and 8.9 pts. With him: 15 and 6.1.",
+"Kyle Kuzma is out too.",
+"Started 2 of the last 3 after mostly coming off the bench."
+],
+"caution": [],
+"back": "2027-01-05",
+"window": 4,
+"days": [
+"2026-12-29",
+"2026-12-31",
+"2027-01-01",
+"2027-01-03",
+"2027-01-05",
+"2027-01-07",
+"2027-01-09"
+],
+"jump": 27,
+"up": 2.6,
+"score": -2.14
+},
+{
 "id": "4997536",
 "player": "Gui Santos",
 "team": "GSW",
@@ -4804,7 +5068,7 @@
 "id": "4592979",
 "player": "Zyon Pullin",
 "team": "MIN",
-"pos": "SF/PG/SG",
+"pos": "PG/SF/SG",
 "owner": null,
 "kind": "Taking over",
 "new": true,
@@ -5068,6 +5332,138 @@
 "score": -3.14
 },
 {
+"id": "4997526",
+"player": "Ousmane Dieng",
+"team": "MIL",
+"pos": "PF/C/SF",
+"owner": null,
+"kind": "Taking over",
+"new": false,
+"key": "Jaime Jaquez Jr.",
+"holder": "Jaime Jaquez Jr.",
+"since": "2026-12-28",
+"season": {
+"min": 17.9,
+"pts": 5.9,
+"reb": 2.7,
+"ast": 3.1,
+"st": 0.5,
+"blk": 0.3,
+"tpm": 0.9
+},
+"last3": {
+"min": 24.7,
+"pts": 7.0,
+"reb": 4.0,
+"ast": 5.7,
+"st": 1.0,
+"blk": 0.3,
+"tpm": 0.3
+},
+"expect": {
+"min": 21.7,
+"pts": 7.2,
+"reb": 3.3,
+"ast": 3.9,
+"st": 0.6,
+"blk": 0.4,
+"tpm": 1.0
+},
+"log": [
+[
+"2026-12-02",
+23,
+7,
+0,
+0
+],
+[
+"2026-12-06",
+26,
+9,
+0,
+0
+],
+[
+"2026-12-10",
+11,
+4,
+0,
+0
+],
+[
+"2026-12-12",
+17,
+2,
+0,
+0
+],
+[
+"2026-12-14",
+16,
+4,
+0,
+1
+],
+[
+"2026-12-16",
+27,
+12,
+0,
+1
+],
+[
+"2026-12-18",
+18,
+2,
+1,
+1
+],
+[
+"2026-12-20",
+24,
+9,
+0,
+1
+],
+[
+"2026-12-21",
+27,
+12,
+0,
+1
+],
+[
+"2026-12-23",
+23,
+0,
+0,
+1
+]
+],
+"gp": 22,
+"why": [
+"Jaime Jaquez Jr. (27 min a game) has missed 7 games.",
+"In 8 games without him this season: 24 min and 8.6 pts. With him: 14 and 4.4.",
+"Kyle Kuzma is out too."
+],
+"caution": [],
+"back": "2027-01-05",
+"window": 4,
+"days": [
+"2026-12-29",
+"2026-12-31",
+"2027-01-01",
+"2027-01-03",
+"2027-01-05",
+"2027-01-07",
+"2027-01-09"
+],
+"jump": 24,
+"up": 2.0,
+"score": -3.39
+},
+{
 "id": "5241364",
 "player": "Bennett Stirtz",
 "team": "OKC",
@@ -5201,139 +5597,6 @@
 "jump": 20,
 "up": 0.5,
 "score": -3.41
-},
-{
-"id": "3136196",
-"player": "Trey Lyles",
-"team": "MIN",
-"pos": "PF/C",
-"owner": "FA",
-"kind": "Next up",
-"new": true,
-"key": "Jonathan Kuminga",
-"holder": "Jonathan Kuminga",
-"since": "2026-12-28",
-"season": {
-"min": 20.9,
-"pts": 7.4,
-"reb": 4.9,
-"ast": 1.3,
-"st": 0.4,
-"blk": 0.4,
-"tpm": 1.3
-},
-"last3": {
-"min": 23.3,
-"pts": 7.3,
-"reb": 6.7,
-"ast": 1.7,
-"st": 0.0,
-"blk": 0.7,
-"tpm": 1.3
-},
-"expect": {
-"min": 24.8,
-"pts": 8.8,
-"reb": 6.0,
-"ast": 1.6,
-"st": 0.4,
-"blk": 0.5,
-"tpm": 1.5
-},
-"log": [
-[
-"2026-12-06",
-36,
-17,
-1,
-0
-],
-[
-"2026-12-10",
-23,
-10,
-0,
-0
-],
-[
-"2026-12-12",
-29,
-2,
-0,
-0
-],
-[
-"2026-12-14",
-18,
-11,
-0,
-0
-],
-[
-"2026-12-16",
-26,
-21,
-0,
-0
-],
-[
-"2026-12-18",
-17,
-2,
-0,
-0
-],
-[
-"2026-12-21",
-22,
-7,
-0,
-0
-],
-[
-"2026-12-23",
-20,
-8,
-0,
-0
-],
-[
-"2026-12-25",
-27,
-9,
-0,
-1
-],
-[
-"2026-12-27",
-23,
-5,
-0,
-0
-]
-],
-"gp": 33,
-"why": [
-"Jonathan Kuminga (32 min a game) was just ruled out.",
-"In 2 games without him this season: 29 min and 8.5 pts. With him: 20 and 7.4."
-],
-"caution": [
-"Short window: Jonathan Kuminga could be back after 1 game."
-],
-"back": "2026-12-31",
-"window": 1,
-"days": [
-"2026-12-28",
-"2026-12-31",
-"2027-01-02",
-"2027-01-03",
-"2027-01-05",
-"2027-01-07",
-"2027-01-08"
-],
-"jump": 22,
-"up": 2.3,
-"score": -3.76
 },
 {
 "id": "5149115",
@@ -5878,7 +6141,7 @@
 "id": "4683935",
 "player": "Blake Wesley",
 "team": "IND",
-"pos": "PG/SG",
+"pos": "SG/PG",
 "owner": null,
 "kind": "Bigger role",
 "new": false,
@@ -5970,19 +6233,152 @@
 "jump": 22,
 "up": 1.6,
 "score": -5.76
+},
+{
+"id": "5164559",
+"player": "Nate Ament",
+"team": "MIL",
+"pos": "SF/PF",
+"owner": "FA",
+"kind": "Taking over",
+"new": true,
+"key": "Kyle Kuzma",
+"holder": "Kyle Kuzma",
+"since": "2026-12-28",
+"season": {
+"min": 19.1,
+"pts": 7.0,
+"reb": 3.1,
+"ast": 0.7,
+"st": 0.4,
+"blk": 0.2,
+"tpm": 0.8
+},
+"last3": {
+"min": 23.0,
+"pts": 10.7,
+"reb": 2.7,
+"ast": 1.3,
+"st": 0.3,
+"blk": 0.0,
+"tpm": 1.3
+},
+"expect": {
+"min": 22.2,
+"pts": 8.3,
+"reb": 3.5,
+"ast": 0.8,
+"st": 0.4,
+"blk": 0.2,
+"tpm": 1.0
+},
+"log": [
+[
+"2026-11-27",
+13,
+0,
+0,
+0
+],
+[
+"2026-11-28",
+20,
+2,
+1,
+1
+],
+[
+"2026-11-30",
+16,
+0,
+1,
+0
+],
+[
+"2026-12-02",
+10,
+0,
+0,
+0
+],
+[
+"2026-12-06",
+16,
+2,
+0,
+0
+],
+[
+"2026-12-10",
+25,
+19,
+0,
+0
+],
+[
+"2026-12-12",
+23,
+4,
+0,
+1
+],
+[
+"2026-12-14",
+32,
+19,
+1,
+1
+],
+[
+"2026-12-21",
+19,
+4,
+0,
+1
+],
+[
+"2026-12-27",
+18,
+9,
+0,
+1
+]
+],
+"gp": 27,
+"why": [
+"Kyle Kuzma (28 min a game) has missed 1 game.",
+"In 6 games without him this season: 24 min and 9.3 pts. With him: 18 and 6.3."
+],
+"caution": [
+"Short window: Kyle Kuzma could be back after 1 game."
+],
+"back": "2026-12-31",
+"window": 1,
+"days": [
+"2026-12-29",
+"2026-12-31",
+"2027-01-01",
+"2027-01-03",
+"2027-01-05",
+"2027-01-07",
+"2027-01-09"
+],
+"jump": 18,
+"up": 1.8,
+"score": -5.87
 }
 ],
 "out": [
 {
 "player": "Jonathan Kuminga",
 "team": "MIN",
-"pos": "SF/PF",
+"pos": "PF/SF",
 "owner": "FA",
 "min": 32,
 "missed": 0,
 "first": "2026-12-28",
 "injury": "Shoulder",
-"back": "2026-12-31",
+"back": "2027-01-27",
 "fill": [
 {
 "player": "Trey Lyles",
@@ -6098,9 +6494,40 @@
 ]
 },
 {
+"player": "Kyle Kuzma",
+"team": "MIL",
+"pos": "PF",
+"owner": "FA",
+"min": 28,
+"missed": 1,
+"first": "2026-12-27",
+"injury": "Abdomen",
+"back": "2026-12-31",
+"fill": [
+{
+"player": "Pete Nance",
+"owner": null,
+"was": 21,
+"now": 22
+},
+{
+"player": "Nate Ament",
+"owner": "FA",
+"was": 19,
+"now": 22
+},
+{
+"player": "Ousmane Dieng",
+"owner": null,
+"was": 18,
+"now": 22
+}
+]
+},
+{
 "player": "Jaylen Clark",
 "team": "MIN",
-"pos": "SG/SF",
+"pos": "SF/SG",
 "owner": null,
 "min": 16,
 "missed": 1,
@@ -6131,7 +6558,7 @@
 {
 "player": "Bones Hyland",
 "team": "MIN",
-"pos": "SG/PG",
+"pos": "PG/SG",
 "owner": "The Truth.",
 "min": 25,
 "missed": 2,
@@ -6162,7 +6589,7 @@
 {
 "player": "Spencer Jones",
 "team": "DEN",
-"pos": "SF/SG/PF",
+"pos": "SG/SF/PF",
 "owner": null,
 "min": 16,
 "missed": 2,
@@ -6174,7 +6601,7 @@
 {
 "player": "Terrence Shannon Jr.",
 "team": "MIN",
-"pos": "PG/SG/PF",
+"pos": "PF/PG/SF",
 "owner": "FA",
 "min": 27,
 "missed": 3,
@@ -6577,6 +7004,37 @@
 ]
 },
 {
+"player": "Jaime Jaquez Jr.",
+"team": "MIL",
+"pos": "SF",
+"owner": "Growling Carpetbaggers",
+"min": 27,
+"missed": 7,
+"first": "2026-12-14",
+"injury": "Ankle",
+"back": "2027-01-05",
+"fill": [
+{
+"player": "Caris LeVert",
+"owner": null,
+"was": 11,
+"now": 16
+},
+{
+"player": "Ousmane Dieng",
+"owner": null,
+"was": 18,
+"now": 22
+},
+{
+"player": "Kel'el Ware",
+"owner": "Retirement Home",
+"was": 24,
+"now": 29
+}
+]
+},
+{
 "player": "De'Aaron Fox",
 "team": "SAS",
 "pos": "PG",
@@ -6697,7 +7155,19 @@
 "player": "Kel'el Ware",
 "owner": "Retirement Home",
 "was": 24,
-"now": 28
+"now": 29
+},
+{
+"player": "Ousmane Dieng",
+"owner": null,
+"was": 18,
+"now": 22
+},
+{
+"player": "Jericho Sims",
+"owner": null,
+"was": 11,
+"now": 13
 }
 ]
 },
