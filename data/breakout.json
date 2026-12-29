@@ -1229,12 +1229,12 @@
 "tpm": 0.7
 },
 "expect": {
-"min": 28.7,
-"pts": 14.2,
-"reb": 9.9,
-"ast": 1.7,
+"min": 27.9,
+"pts": 13.9,
+"reb": 9.7,
+"ast": 1.6,
 "st": 0.9,
-"blk": 1.2,
+"blk": 1.3,
 "tpm": 1.1
 },
 "log": [
@@ -1328,9 +1328,9 @@
 "2027-01-07",
 "2027-01-09"
 ],
-"jump": 22,
-"up": 3.1,
-"score": 2.54
+"jump": 23,
+"up": 2.9,
+"score": 2.26
 },
 {
 "id": "4222252",
@@ -1894,11 +1894,11 @@
 "tpm": 3.3
 },
 "expect": {
-"min": 29.3,
-"pts": 15.9,
-"reb": 2.3,
+"min": 29.5,
+"pts": 15.8,
+"reb": 2.5,
 "ast": 3.4,
-"st": 1.4,
+"st": 1.5,
 "blk": 0.2,
 "tpm": 3.1
 },
@@ -1980,7 +1980,7 @@
 "In 16 games without him this season: 30 min and 15.9 pts. With him: 17 and 10.0."
 ],
 "caution": [
-"John Collins and Tolu Smith may return and take minutes back."
+"Tolu Smith may return and take minutes back."
 ],
 "back": "2027-01-10",
 "window": 6,
@@ -1993,9 +1993,9 @@
 "2027-01-08",
 "2027-01-10"
 ],
-"jump": 7,
-"up": 1.7,
-"score": 1.24
+"jump": 9,
+"up": 1.8,
+"score": 1.4
 },
 {
 "id": "5174983",
@@ -3595,6 +3595,138 @@
 "score": -0.64
 },
 {
+"id": "5082206",
+"player": "Brayden Burries",
+"team": "MIL",
+"pos": "PG/SG",
+"owner": "FA",
+"kind": "Taking over",
+"new": false,
+"key": "Jaime Jaquez Jr.",
+"holder": "Jaime Jaquez Jr.",
+"since": "2026-12-29",
+"season": {
+"min": 25.0,
+"pts": 12.5,
+"reb": 5.5,
+"ast": 2.8,
+"st": 1.2,
+"blk": 0.2,
+"tpm": 1.2
+},
+"last3": {
+"min": 31.0,
+"pts": 16.3,
+"reb": 4.7,
+"ast": 1.3,
+"st": 1.3,
+"blk": 0.3,
+"tpm": 2.0
+},
+"expect": {
+"min": 27.0,
+"pts": 13.7,
+"reb": 5.8,
+"ast": 3.0,
+"st": 1.3,
+"blk": 0.2,
+"tpm": 1.4
+},
+"log": [
+[
+"2026-12-06",
+22,
+7,
+0,
+0
+],
+[
+"2026-12-10",
+26,
+13,
+0,
+0
+],
+[
+"2026-12-12",
+25,
+14,
+0,
+0
+],
+[
+"2026-12-14",
+25,
+21,
+0,
+1
+],
+[
+"2026-12-16",
+27,
+18,
+0,
+1
+],
+[
+"2026-12-18",
+38,
+16,
+1,
+1
+],
+[
+"2026-12-20",
+33,
+4,
+1,
+1
+],
+[
+"2026-12-21",
+33,
+18,
+1,
+1
+],
+[
+"2026-12-23",
+36,
+15,
+1,
+1
+],
+[
+"2026-12-27",
+24,
+16,
+0,
+1
+]
+],
+"gp": 33,
+"why": [
+"Jaime Jaquez Jr. (27 min a game) has missed 7 games.",
+"In 9 games without him this season: 30 min and 15.0 pts. With him: 23 and 11.5.",
+"Kyle Kuzma is out too."
+],
+"caution": [],
+"back": "2027-01-05",
+"window": 4,
+"days": [
+"2026-12-29",
+"2026-12-31",
+"2027-01-01",
+"2027-01-03",
+"2027-01-05",
+"2027-01-07",
+"2027-01-09"
+],
+"jump": 10,
+"up": 1.6,
+"score": -0.72
+},
+{
 "id": "5149077",
 "player": "Kingston Flemings",
 "team": "ATL",
@@ -4533,6 +4665,139 @@
 "score": -1.63
 },
 {
+"id": "4397475",
+"player": "AJ Green",
+"team": "MIL",
+"pos": "SF/SG",
+"owner": null,
+"kind": "Taking over",
+"new": false,
+"key": "Jaime Jaquez Jr.",
+"holder": "Jaime Jaquez Jr.",
+"since": "2026-12-28",
+"season": {
+"min": 17.8,
+"pts": 6.9,
+"reb": 1.8,
+"ast": 1.3,
+"st": 0.2,
+"blk": 0.1,
+"tpm": 2.0
+},
+"last3": {
+"min": 30.7,
+"pts": 11.0,
+"reb": 3.3,
+"ast": 1.0,
+"st": 0.7,
+"blk": 0.3,
+"tpm": 3.3
+},
+"expect": {
+"min": 22.7,
+"pts": 8.8,
+"reb": 2.3,
+"ast": 1.6,
+"st": 0.3,
+"blk": 0.2,
+"tpm": 2.5
+},
+"log": [
+[
+"2026-12-06",
+17,
+13,
+0,
+0
+],
+[
+"2026-12-10",
+15,
+5,
+0,
+0
+],
+[
+"2026-12-12",
+15,
+6,
+0,
+0
+],
+[
+"2026-12-14",
+22,
+10,
+0,
+1
+],
+[
+"2026-12-16",
+16,
+8,
+0,
+1
+],
+[
+"2026-12-18",
+21,
+6,
+0,
+1
+],
+[
+"2026-12-20",
+19,
+1,
+1,
+1
+],
+[
+"2026-12-21",
+31,
+15,
+1,
+1
+],
+[
+"2026-12-23",
+32,
+12,
+0,
+1
+],
+[
+"2026-12-27",
+29,
+6,
+1,
+1
+]
+],
+"gp": 31,
+"why": [
+"Jaime Jaquez Jr. (27 min a game) has missed 7 games.",
+"In 9 games without him this season: 24 min and 8.9 pts. With him: 15 and 6.1.",
+"Kyle Kuzma is out too.",
+"Started 2 of the last 3 after mostly coming off the bench."
+],
+"caution": [],
+"back": "2027-01-05",
+"window": 4,
+"days": [
+"2026-12-29",
+"2026-12-31",
+"2027-01-01",
+"2027-01-03",
+"2027-01-05",
+"2027-01-07",
+"2027-01-09"
+],
+"jump": 37,
+"up": 2.8,
+"score": -1.65
+},
+{
 "id": "4280151",
 "player": "Corey Kispert",
 "team": "ATL",
@@ -4666,139 +4931,6 @@
 "jump": 15,
 "up": 2.4,
 "score": -1.7
-},
-{
-"id": "4397475",
-"player": "AJ Green",
-"team": "MIL",
-"pos": "SF/SG",
-"owner": null,
-"kind": "Taking over",
-"new": false,
-"key": "Jaime Jaquez Jr.",
-"holder": "Jaime Jaquez Jr.",
-"since": "2026-12-28",
-"season": {
-"min": 17.8,
-"pts": 6.9,
-"reb": 1.8,
-"ast": 1.3,
-"st": 0.2,
-"blk": 0.1,
-"tpm": 2.0
-},
-"last3": {
-"min": 30.7,
-"pts": 11.0,
-"reb": 3.3,
-"ast": 1.0,
-"st": 0.7,
-"blk": 0.3,
-"tpm": 3.3
-},
-"expect": {
-"min": 22.3,
-"pts": 8.6,
-"reb": 2.3,
-"ast": 1.5,
-"st": 0.3,
-"blk": 0.2,
-"tpm": 2.5
-},
-"log": [
-[
-"2026-12-06",
-17,
-13,
-0,
-0
-],
-[
-"2026-12-10",
-15,
-5,
-0,
-0
-],
-[
-"2026-12-12",
-15,
-6,
-0,
-0
-],
-[
-"2026-12-14",
-22,
-10,
-0,
-1
-],
-[
-"2026-12-16",
-16,
-8,
-0,
-1
-],
-[
-"2026-12-18",
-21,
-6,
-0,
-1
-],
-[
-"2026-12-20",
-19,
-1,
-1,
-1
-],
-[
-"2026-12-21",
-31,
-15,
-1,
-1
-],
-[
-"2026-12-23",
-32,
-12,
-0,
-1
-],
-[
-"2026-12-27",
-29,
-6,
-1,
-1
-]
-],
-"gp": 31,
-"why": [
-"Jaime Jaquez Jr. (27 min a game) has missed 7 games.",
-"In 9 games without him this season: 24 min and 8.9 pts. With him: 15 and 6.1.",
-"Kyle Kuzma is out too.",
-"Started 2 of the last 3 after mostly coming off the bench."
-],
-"caution": [],
-"back": "2027-01-05",
-"window": 4,
-"days": [
-"2026-12-29",
-"2026-12-31",
-"2027-01-01",
-"2027-01-03",
-"2027-01-05",
-"2027-01-07",
-"2027-01-09"
-],
-"jump": 27,
-"up": 2.6,
-"score": -2.05
 },
 {
 "id": "4997536",
@@ -5359,10 +5491,10 @@
 "tpm": 0.3
 },
 "expect": {
-"min": 21.7,
+"min": 21.6,
 "pts": 7.2,
 "reb": 3.3,
-"ast": 3.9,
+"ast": 3.8,
 "st": 0.6,
 "blk": 0.4,
 "tpm": 1.0
@@ -5457,9 +5589,9 @@
 "2027-01-07",
 "2027-01-09"
 ],
-"jump": 24,
+"jump": 26,
 "up": 2.0,
-"score": -3.37
+"score": -3.42
 },
 {
 "id": "5241364",
@@ -5731,6 +5863,140 @@
 "score": -4.11
 },
 {
+"id": "5214640",
+"player": "Kasparas Jakucionis",
+"team": "MIL",
+"pos": "SG/PG/SF",
+"owner": null,
+"kind": "Next up",
+"new": true,
+"key": "Ryan Rollins",
+"holder": "Ryan Rollins",
+"since": "2026-12-29",
+"season": {
+"min": 17.2,
+"pts": 8.3,
+"reb": 2.6,
+"ast": 3.0,
+"st": 0.9,
+"blk": 0.0,
+"tpm": 0.9
+},
+"last3": {
+"min": 19.7,
+"pts": 8.3,
+"reb": 3.7,
+"ast": 2.7,
+"st": 2.0,
+"blk": 0.0,
+"tpm": 0.3
+},
+"expect": {
+"min": 19.9,
+"pts": 9.7,
+"reb": 3.0,
+"ast": 3.5,
+"st": 1.1,
+"blk": 0.1,
+"tpm": 1.0
+},
+"log": [
+[
+"2026-11-15",
+26,
+25,
+0,
+1
+],
+[
+"2026-11-18",
+26,
+20,
+0,
+1
+],
+[
+"2026-11-19",
+22,
+18,
+0,
+0
+],
+[
+"2026-11-21",
+10,
+2,
+0,
+0
+],
+[
+"2026-11-23",
+7,
+0,
+0,
+0
+],
+[
+"2026-11-25",
+12,
+4,
+0,
+0
+],
+[
+"2026-12-06",
+4,
+9,
+0,
+0
+],
+[
+"2026-12-18",
+19,
+8,
+0,
+0
+],
+[
+"2026-12-20",
+14,
+1,
+0,
+0
+],
+[
+"2026-12-27",
+26,
+16,
+0,
+0
+]
+],
+"gp": 22,
+"why": [
+"Ryan Rollins (28 min a game) was just ruled out.",
+"In 2 games without him this season: 26 min and 22.5 pts. With him: 16 and 6.8.",
+"Kyle Kuzma is out too."
+],
+"caution": [
+"Short window: Ryan Rollins could be back after 1 game."
+],
+"back": "2026-12-31",
+"window": 1,
+"days": [
+"2026-12-29",
+"2026-12-31",
+"2027-01-01",
+"2027-01-03",
+"2027-01-05",
+"2027-01-07",
+"2027-01-09"
+],
+"jump": 27,
+"up": 1.8,
+"score": -5.24
+},
+{
 "id": "4432582",
 "player": "Max Christie",
 "team": "DAL",
@@ -5992,8 +6258,8 @@
 },
 "expect": {
 "min": 22.2,
-"pts": 8.3,
-"reb": 3.5,
+"pts": 8.2,
+"reb": 3.6,
 "ast": 0.8,
 "st": 0.4,
 "blk": 0.2,
@@ -6090,12 +6356,43 @@
 "2027-01-07",
 "2027-01-09"
 ],
-"jump": 18,
-"up": 1.8,
-"score": -5.84
+"jump": 21,
+"up": 1.7,
+"score": -6.04
 }
 ],
 "out": [
+{
+"player": "Ryan Rollins",
+"team": "MIL",
+"pos": "PG",
+"owner": "Luka & Bums Co.",
+"min": 28,
+"missed": 0,
+"first": "2026-12-29",
+"injury": "Back",
+"back": "2026-12-31",
+"fill": [
+{
+"player": "Kasparas Jakucionis",
+"owner": null,
+"was": 17,
+"now": 20
+},
+{
+"player": "Caris LeVert",
+"owner": null,
+"was": 11,
+"now": 17
+},
+{
+"player": "Brayden Burries",
+"owner": "FA",
+"was": 25,
+"now": 27
+}
+]
+},
 {
 "player": "Jonathan Kuminga",
 "team": "MIN",
@@ -6142,7 +6439,7 @@
 "player": "Pete Nance",
 "owner": null,
 "was": 21,
-"now": 22
+"now": 23
 },
 {
 "player": "Nate Ament",
@@ -6155,6 +6452,31 @@
 "owner": null,
 "was": 18,
 "now": 22
+}
+]
+},
+{
+"player": "John Collins",
+"team": "DET",
+"pos": "C/PF",
+"owner": "W (Dec 29)",
+"min": 25,
+"missed": 1,
+"first": "2026-12-27",
+"injury": "Ankle",
+"back": "2027-01-05",
+"fill": [
+{
+"player": "Tolu Smith",
+"owner": null,
+"was": 11,
+"now": 17
+},
+{
+"player": "Ronald Holland II",
+"owner": null,
+"was": 17,
+"now": 18
 }
 ]
 },
@@ -6691,7 +7013,7 @@
 "player": "Caris LeVert",
 "owner": null,
 "was": 11,
-"now": 16
+"now": 17
 },
 {
 "player": "Ousmane Dieng",
@@ -6703,7 +7025,7 @@
 "player": "Kel'el Ware",
 "owner": "Retirement Home",
 "was": 24,
-"now": 29
+"now": 28
 }
 ]
 },
@@ -6828,7 +7150,7 @@
 "player": "Kel'el Ware",
 "owner": "Retirement Home",
 "was": 24,
-"now": 29
+"now": 28
 },
 {
 "player": "Ousmane Dieng",
@@ -6865,13 +7187,13 @@
 "player": "Tolu Smith",
 "owner": null,
 "was": 11,
-"now": 16
+"now": 17
 },
 {
 "player": "Isaiah Joe",
 "owner": "FA",
 "was": 27,
-"now": 29
+"now": 30
 }
 ]
 },
