@@ -26,8 +26,8 @@
 "Derrick Jones Jr.",
 "Collin Gillespie"
 ],
-"base_exp": 8.08,
-"plan_exp": 8.97,
+"base_exp": 8.09,
+"plan_exp": 8.98,
 "base_games": 49.2,
 "plan_games": 52.2,
 "adds": 5,
@@ -53,13 +53,13 @@
 },
 {
 "cat": "FGM",
-"now": 69,
-"plan": 79
+"now": 70,
+"plan": 80
 },
 {
 "cat": "FG%",
-"now": 56,
-"plan": 54
+"now": 57,
+"plan": 55
 },
 {
 "cat": "FTM",
@@ -68,8 +68,8 @@
 },
 {
 "cat": "FT%",
-"now": 49,
-"plan": 53
+"now": 46,
+"plan": 50
 },
 {
 "cat": "3PM",
@@ -79,11 +79,11 @@
 {
 "cat": "3P%",
 "now": 63,
-"plan": 62
+"plan": 63
 },
 {
 "cat": "PTS",
-"now": 74,
+"now": 75,
 "plan": 85
 },
 {
@@ -93,13 +93,13 @@
 },
 {
 "cat": "AST",
-"now": 45,
-"plan": 57
+"now": 47,
+"plan": 59
 },
 {
 "cat": "STL",
-"now": 81,
-"plan": 89
+"now": 82,
+"plan": 90
 },
 {
 "cat": "BLK",
@@ -108,13 +108,13 @@
 },
 {
 "cat": "TO",
-"now": 51,
+"now": 52,
 "plan": 41
 },
 {
 "cat": "DD",
-"now": 35,
-"plan": 36
+"now": 36,
+"plan": 38
 },
 {
 "cat": "TD",
@@ -265,13 +265,13 @@
 },
 "alts": [
 {
-"add": "Baylor Scheierman",
-"team": "BOS",
+"add": "Jalen Green",
+"team": "NOP",
 "gain": 0.22
 },
 {
-"add": "Jalen Green",
-"team": "NOP",
+"add": "Jordan Goodwin",
+"team": "PHX",
 "gain": 0.22
 }
 ]
@@ -518,7 +518,7 @@
 ],
 [
 "AST",
-4
+3
 ],
 [
 "STL",
@@ -552,6 +552,11 @@
 "add": "Tari Eason",
 "team": "HOU",
 "gain": 0.26
+},
+{
+"add": "Jakob Poeltl",
+"team": "TOR",
+"gain": -0.11
 }
 ]
 }
@@ -615,6 +620,10 @@
 3
 ],
 [
+"FTM",
+2
+],
+[
 "3PM",
 4
 ],
@@ -655,14 +664,14 @@
 },
 "alts": [
 {
+"add": "Sam Merrill",
+"team": "CLE",
+"gain": 0.2
+},
+{
 "add": "De'Andre Hunter",
 "team": "SAC",
 "gain": 0.19
-},
-{
-"add": "Rui Hachimura",
-"team": "DEN",
-"gain": 0.1
 }
 ]
 }
@@ -711,8 +720,8 @@
 "Collin Gillespie",
 "Neemias Queta"
 ],
-"base_exp": 8.08,
-"plan_exp": 8.97,
+"base_exp": 8.09,
+"plan_exp": 8.98,
 "base_games": 49.2,
 "plan_games": 52.2,
 "adds": 5,
@@ -738,13 +747,13 @@
 },
 {
 "cat": "FGM",
-"now": 69,
-"plan": 79
+"now": 70,
+"plan": 80
 },
 {
 "cat": "FG%",
-"now": 56,
-"plan": 54
+"now": 57,
+"plan": 55
 },
 {
 "cat": "FTM",
@@ -753,8 +762,8 @@
 },
 {
 "cat": "FT%",
-"now": 49,
-"plan": 53
+"now": 46,
+"plan": 50
 },
 {
 "cat": "3PM",
@@ -764,11 +773,11 @@
 {
 "cat": "3P%",
 "now": 63,
-"plan": 62
+"plan": 63
 },
 {
 "cat": "PTS",
-"now": 74,
+"now": 75,
 "plan": 85
 },
 {
@@ -778,13 +787,13 @@
 },
 {
 "cat": "AST",
-"now": 45,
-"plan": 57
+"now": 47,
+"plan": 59
 },
 {
 "cat": "STL",
-"now": 81,
-"plan": 89
+"now": 82,
+"plan": 90
 },
 {
 "cat": "BLK",
@@ -793,13 +802,13 @@
 },
 {
 "cat": "TO",
-"now": 51,
+"now": 52,
 "plan": 41
 },
 {
 "cat": "DD",
-"now": 35,
-"plan": 36
+"now": 36,
+"plan": 38
 },
 {
 "cat": "TD",
@@ -950,13 +959,13 @@
 },
 "alts": [
 {
-"add": "Baylor Scheierman",
-"team": "BOS",
+"add": "Jalen Green",
+"team": "NOP",
 "gain": 0.22
 },
 {
-"add": "Jalen Green",
-"team": "NOP",
+"add": "Jordan Goodwin",
+"team": "PHX",
 "gain": 0.22
 }
 ]
@@ -1202,7 +1211,7 @@
 ],
 [
 "AST",
-4
+3
 ],
 [
 "STL",
@@ -1236,6 +1245,11 @@
 "add": "Tari Eason",
 "team": "HOU",
 "gain": 0.26
+},
+{
+"add": "Jakob Poeltl",
+"team": "TOR",
+"gain": -0.11
 }
 ]
 }
@@ -1299,6 +1313,10 @@
 3
 ],
 [
+"FTM",
+2
+],
+[
 "3PM",
 4
 ],
@@ -1339,14 +1357,14 @@
 },
 "alts": [
 {
+"add": "Sam Merrill",
+"team": "CLE",
+"gain": 0.2
+},
+{
 "add": "De'Andre Hunter",
 "team": "SAC",
 "gain": 0.19
-},
-{
-"add": "Rui Hachimura",
-"team": "DEN",
-"gain": 0.1
 }
 ]
 }

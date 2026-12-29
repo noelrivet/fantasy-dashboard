@@ -12,7 +12,7 @@
   "2027-04-01",
   "2027-04-03"
  ],
- "generated": "2026-12-29T02:06",
+ "generated": "2026-12-29T04:21",
  "deadline": "2027-03-04",
  "weeks": [
   {
@@ -675,7 +675,7 @@
    "name": "Cooper Flagg",
    "team": "DAL",
    "pos": "SG/SF/PF",
-   "z": 17.15,
+   "z": 17.17,
    "tag": "core",
    "cells": [
     "S",
@@ -740,7 +740,7 @@
    "name": "Anthony Edwards",
    "team": "MIN",
    "pos": "PG/SG",
-   "z": 11.68,
+   "z": 11.69,
    "tag": "core",
    "cells": [
     "",
@@ -805,7 +805,7 @@
    "name": "Bam Adebayo",
    "team": "MIA",
    "pos": "PF/C",
-   "z": 5.25,
+   "z": 5.27,
    "tag": "core",
    "cells": [
     "",
@@ -870,7 +870,7 @@
    "name": "Desmond Bane",
    "team": "ORL",
    "pos": "SG/SF",
-   "z": 4.81,
+   "z": 4.8,
    "tag": "core",
    "cells": [
     "S",
@@ -935,7 +935,7 @@
    "name": "Joel Embiid",
    "team": "PHI",
    "pos": "C",
-   "z": 3.8,
+   "z": 3.81,
    "tag": "core",
    "cells": [
     "S",
@@ -1000,7 +1000,7 @@
    "name": "Domantas Sabonis",
    "team": "SAC",
    "pos": "PF/C",
-   "z": 3.3,
+   "z": 3.32,
    "tag": "hold",
    "cells": [
     "",
@@ -1065,7 +1065,7 @@
    "name": "Ausar Thompson",
    "team": "DET",
    "pos": "SG/SF/PF",
-   "z": 2.66,
+   "z": 2.67,
    "tag": "core",
    "cells": [
     "",
@@ -1130,7 +1130,7 @@
    "name": "Trey Murphy III",
    "team": "BKN",
    "pos": "SG/SF",
-   "z": 1.11,
+   "z": 1.1,
    "tag": "hold",
    "cells": [
     "S",
@@ -1195,7 +1195,7 @@
    "name": "Immanuel Quickley",
    "team": "TOR",
    "pos": "PG/SG",
-   "z": 0.34,
+   "z": 0.58,
    "tag": "hold",
    "cells": [
     "S",
@@ -1260,7 +1260,7 @@
    "name": "Naz Reid",
    "team": "CHA",
    "pos": "PF/C",
-   "z": -0.6,
+   "z": -0.59,
    "tag": "trade",
    "cells": [
     "",
@@ -1455,7 +1455,7 @@
    "name": "AJ Dybantsa",
    "team": "WAS",
    "pos": "SF",
-   "z": -2.38,
+   "z": -2.37,
    "tag": "trade",
    "cells": [
     "",
@@ -1585,7 +1585,7 @@
    "name": "Neemias Queta",
    "team": "BOS",
    "pos": "C",
-   "z": -3.94,
+   "z": -3.71,
    "tag": "",
    "cells": [
     "",
@@ -2087,7 +2087,7 @@
     0,
     1
    ],
-   "gain": 9.8,
+   "gain": 9.7,
    "tq": "ORL",
    "posq": "PG/SG/SF",
    "zq": -1.97,
@@ -2097,7 +2097,7 @@
     3
    ],
    "zg": [
-    -2.38
+    -2.37
    ],
    "tg": [
     "WAS"
@@ -2132,10 +2132,10 @@
     0,
     0
    ],
-   "gain": 12.5,
+   "gain": 12.7,
    "tq": "POR",
    "posq": "SG/SF/PF",
-   "zq": 0.18,
+   "zq": 0.2,
    "wq": [
     4,
     3,
@@ -2183,7 +2183,7 @@
     1,
     3
    ],
-   "gain": 20.9,
+   "gain": 20.6,
    "tq": "PHX",
    "posq": "PF",
    "zq": 0.49,
@@ -2222,55 +2222,55 @@
   {
    "kind": "2for1",
    "give": [
-    "Immanuel Quickley",
+    "Naz Reid",
     "AJ Dybantsa"
    ],
-   "get": "Kawhi Leonard",
-   "owner": "Panathinaikos B.C.",
+   "get": "Julius Randle",
+   "owner": "LaOne Seed",
    "starts": 10,
    "streams": [
     7,
     6,
-    5
+    4
    ],
    "dw": [
-    4,
+    5,
     3,
-    3
+    2
    ],
-   "gain": 12.2,
-   "tq": "TOR",
-   "posq": "SG/SF/PF",
-   "zq": 1.79,
+   "gain": 12.3,
+   "tq": "BKN",
+   "posq": "PF",
+   "zq": 0.85,
    "wq": [
     4,
-    4,
-    3
+    3,
+    4
    ],
    "zg": [
-    0.34,
-    -2.38
+    -0.59,
+    -2.37
    ],
    "tg": [
-    "TOR",
+    "CHA",
     "WAS"
    ],
    "tags": [
-    "hold",
+    "trade",
     "trade"
    ],
    "plus": [
-    "STL",
-    "FT%",
-    "REB"
+    "FG%",
+    "PTS",
+    "AST"
    ],
    "minus": [
-    "FG%",
-    "AST"
+    "BLK",
+    "DD"
    ],
    "hs": null,
    "hsg": [
-    "img/6417.webp",
+    "img/6253.webp",
     "img/10599.webp"
    ]
   }

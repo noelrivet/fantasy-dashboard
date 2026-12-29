@@ -20,7 +20,7 @@
 "drop": "Collin Gillespie",
 "cost": 0.0,
 "alt": "Jared McCain",
-"alt_cost": 0.66
+"alt_cost": 0.64
 },
 {
 "player": "Dillon Brooks",
@@ -29,7 +29,7 @@
 "healthy": 18,
 "size": 15,
 "drop": "Jared McCain",
-"cost": 0.66,
+"cost": 0.64,
 "alt": "Tari Eason",
 "alt_cost": 0.0
 },
@@ -114,10 +114,10 @@
 "add": "Tari Eason",
 "drop": "Derrick Jones Jr.",
 "add_status": "Free agent, plays from Tue Dec 29",
-"exp_gain": 0.06,
+"exp_gain": 0.05,
 "next_gain": 0.3,
 "later_gain": 0.0,
-"total_gain": 0.36,
+"total_gain": 0.35,
 "games_gain": 0.0,
 "helps": "MIN +5%, FG% +4%, REB +11%, STL +3%, DD +3%",
 "team": "HOU",
@@ -144,23 +144,23 @@
 "me": false
 },
 {
-"team": "Retirement Home",
-"exp": 7.9,
-"me": false
-},
-{
 "team": "Kobe wagyu w/ side of curry",
 "exp": 7.8,
 "me": false
 },
 {
-"team": "Extra chromosome strength",
-"exp": 7.2,
+"team": "Retirement Home",
+"exp": 7.8,
 "me": false
 },
 {
 "team": "Panathinaikos B.C.",
-"exp": 7.1,
+"exp": 7.2,
+"me": false
+},
+{
+"team": "Extra chromosome strength",
+"exp": 7.2,
 "me": false
 },
 {
@@ -188,15 +188,15 @@
 },
 {
 "cat": "FT%",
-"p": 62
+"p": 61
 },
 {
 "cat": "3PM",
-"p": 58
+"p": 59
 },
 {
 "cat": "3P%",
-"p": 46
+"p": 47
 },
 {
 "cat": "PTS",
@@ -224,7 +224,7 @@
 },
 {
 "cat": "DD",
-"p": 72
+"p": 73
 },
 {
 "cat": "TD",
@@ -233,7 +233,7 @@
 ],
 "odds": {
 "playoffs": 87,
-"bye": 17,
-"title": 10
+"bye": 18,
+"title": 11
 }
 }
