@@ -1,15 +1,11 @@
 [
 {
 "level": "Plan",
-"text": "Dillon Brooks is expected back around Jan 2. You will be over 15 active players, so Jared McCain is the drop that costs least."
+"text": "Dillon Brooks is expected back around Jan 2. You will be over 15 active players, so Jrue Holiday is the drop that costs least."
 },
 {
 "level": "Plan",
-"text": "Bones Hyland is expected back around Dec 31. You will be over 15 active players, so Collin Gillespie is the drop that costs least."
-},
-{
-"level": "Watch",
-"text": "Derrick Jones Jr. is day-to-day. Check his status before his next game."
+"text": "Bones Hyland is expected back around Dec 31. You will be over 15 active players, so Jalen Suggs is the drop that costs least."
 },
 {
 "level": "High",
@@ -30,38 +26,38 @@
 {
 "level": "Gap",
 "text": "Thu Dec 31: 3 of 10 lineup spots are empty.",
-"changes": "MIN:13|FGM:3|FT%:4|3PM:15|3P%:4|PTS:4|AST:10|STL:4|TO:-4|DD:-2",
-"exp_gain": 0.5,
-"alt_changes": "MIN:8|FTM:3|FT%:2|3PM:8|3P%:2|PTS:3|REB:3|AST:6|STL:4|TO:-6",
-"alt_exp_gain": 0.33,
-"add": "Grayson Allen (CHA)",
-"drop": "Jaren Jackson Jr.",
-"drop_alt": "Dillon Brooks",
-"others": "Sam Merrill (CLE), De'Andre Hunter (SAC)"
+"changes": "FGM:-3|FT%:-2|3PM:-2|PTS:-2|AST:-3|BLK:2|TO:3",
+"exp_gain": -0.07,
+"alt_changes": "",
+"alt_exp_gain": 0,
+"add": "Kelly Oubre Jr. (IND, waiver)",
+"drop": "Dillon Brooks",
+"drop_alt": "",
+"others": "Julian Champagnie (SAS), Landry Shamet (NYK)"
 },
 {
 "level": "Gap",
 "text": "Fri Jan 1: 3 of 10 lineup spots are empty.",
-"changes": "MIN:8|FGM:2|FG%:-2|FTM:2|3PM:10|3P%:2|PTS:4|AST:4|STL:2|TO:-2",
-"exp_gain": 0.33,
+"changes": "MIN:8|FGM:3|FG%:-2|FTM:2|3PM:10|3P%:2|PTS:5|AST:4|STL:3|TO:-2",
+"exp_gain": 0.36,
 "alt_changes": "",
 "alt_exp_gain": 0,
-"add": "Duncan Robinson (DET, waiver)",
+"add": "Duncan Robinson (DET)",
 "drop": "Dillon Brooks",
 "drop_alt": "",
-"others": "Isaiah Joe (DET), Tari Eason (HOU)"
+"others": "Daniel Gafford (DAL, waiver), Isaiah Joe (DET)"
 },
 {
 "level": "Gap",
 "text": "Sun Jan 3: 3 of 10 lineup spots are empty.",
-"changes": "MIN:12|FGM:5|FG%:2|3PM:12|3P%:2|PTS:4|REB:3|AST:7|STL:2|TO:-2",
-"exp_gain": 0.46,
-"alt_changes": "MIN:8|FGM:4|FTM:2|3PM:9|PTS:4|REB:2|AST:3|STL:2|TO:-2",
-"alt_exp_gain": 0.33,
-"add": "Duncan Robinson (DET, waiver)",
-"drop": "Jaren Jackson Jr.",
-"drop_alt": "Dillon Brooks",
-"others": "Grayson Allen (CHA), Isaiah Joe (DET)"
+"changes": "MIN:8|FGM:5|FTM:2|3PM:9|PTS:5|REB:2|AST:3|STL:3|TO:-2",
+"exp_gain": 0.36,
+"alt_changes": "",
+"alt_exp_gain": 0,
+"add": "Duncan Robinson (DET)",
+"drop": "Dillon Brooks",
+"drop_alt": "",
+"others": "Isaiah Joe (DET), Tari Eason (HOU)"
 },
 {
 "level": "Info",

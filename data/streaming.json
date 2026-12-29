@@ -16,7 +16,7 @@
 "nba_games": 6,
 "your_starters": 8,
 "open_slots": 2,
-"best_streamers": "Duncan Robinson (DET, waiver), Isaiah Joe (DET), Tari Eason (HOU)",
+"best_streamers": "Duncan Robinson (DET), Isaiah Joe (DET), Tari Eason (HOU)",
 "verdict": "Small gap",
 "best_drop": "Jaren Jackson Jr.",
 "drop_note": "or Dillon Brooks to keep your tagged players",
@@ -28,11 +28,11 @@
 "nba_games": 9,
 "your_starters": 7,
 "open_slots": 3,
-"best_streamers": "Grayson Allen (CHA), Sam Merrill (CLE), De'Andre Hunter (SAC)",
+"best_streamers": "Kelly Oubre Jr. (IND, waiver), Julian Champagnie (SAS), Landry Shamet (NYK)",
 "verdict": "Stream",
-"best_drop": "Jaren Jackson Jr.",
-"drop_note": "or Dillon Brooks to keep your tagged players",
-"add": "Grayson Allen"
+"best_drop": "Dillon Brooks",
+"drop_note": "",
+"add": "Kelly Oubre Jr."
 },
 {
 "date": "2027-01-01",
@@ -40,7 +40,7 @@
 "nba_games": 6,
 "your_starters": 7,
 "open_slots": 3,
-"best_streamers": "Duncan Robinson (DET, waiver), Isaiah Joe (DET), Tari Eason (HOU)",
+"best_streamers": "Duncan Robinson (DET), Daniel Gafford (DAL, waiver), Isaiah Joe (DET)",
 "verdict": "Stream",
 "best_drop": "Dillon Brooks",
 "drop_note": "",
@@ -63,10 +63,10 @@
 "nba_games": 8,
 "your_starters": 7,
 "open_slots": 3,
-"best_streamers": "Duncan Robinson (DET, waiver), Grayson Allen (CHA), Isaiah Joe (DET)",
+"best_streamers": "Duncan Robinson (DET), Isaiah Joe (DET), Tari Eason (HOU)",
 "verdict": "Stream",
-"best_drop": "Jaren Jackson Jr.",
-"drop_note": "or Dillon Brooks to keep your tagged players",
+"best_drop": "Dillon Brooks",
+"drop_note": "",
 "add": "Duncan Robinson"
 },
 {
@@ -75,11 +75,11 @@
 "nba_games": 6,
 "your_starters": 7,
 "open_slots": 3,
-"best_streamers": "Saddiq Bey (NOP), Caleb Martin (DAL), Landry Shamet (NYK)",
+"best_streamers": "Jrue Holiday (POR, waiver), Daniel Gafford (DAL, waiver), Kelly Oubre Jr. (IND, waiver)",
 "verdict": "Stream",
 "best_drop": "Neemias Queta",
 "drop_note": "",
-"add": "Saddiq Bey"
+"add": "Jrue Holiday"
 },
 {
 "date": "2027-01-05",
@@ -98,11 +98,11 @@
 "nba_games": 5,
 "your_starters": 3,
 "open_slots": 7,
-"best_streamers": "Saddiq Bey (NOP), Julian Champagnie (SAS, waiver), Landry Shamet (NYK)",
+"best_streamers": "Jrue Holiday (POR, waiver), Kelly Oubre Jr. (IND, waiver), Julian Champagnie (SAS)",
 "verdict": "Stream",
 "best_drop": "Neemias Queta",
 "drop_note": "",
-"add": "Saddiq Bey"
+"add": "Jrue Holiday"
 },
 {
 "date": "2027-01-07",
@@ -132,11 +132,11 @@
 "nba_games": 6,
 "your_starters": 4,
 "open_slots": 6,
-"best_streamers": "Grayson Allen (CHA), Tari Eason (HOU), Sam Merrill (CLE)",
+"best_streamers": "Jrue Holiday (POR, waiver), Tari Eason (HOU), Kelly Oubre Jr. (IND, waiver)",
 "verdict": "Stream",
 "best_drop": "Bones Hyland",
 "drop_note": "",
-"add": "Grayson Allen"
+"add": "Jrue Holiday"
 },
 {
 "date": "2027-01-10",

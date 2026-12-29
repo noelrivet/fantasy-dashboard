@@ -23,14 +23,14 @@
 ],
 "safe": {
 "spots": [
-"Derrick Jones Jr.",
-"Collin Gillespie"
+"Neemias Queta",
+"Jared McCain"
 ],
-"base_exp": 8.2,
-"plan_exp": 8.69,
+"base_exp": 7.69,
+"plan_exp": 7.91,
 "base_games": 46.5,
-"plan_games": 48.5,
-"adds": 3,
+"plan_games": 47.5,
+"adds": 2,
 "swing": [
 "MIN",
 "FGM",
@@ -48,58 +48,58 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 49,
-"plan": 65
+"now": 38,
+"plan": 46
 },
 {
 "cat": "FGM",
-"now": 72,
-"plan": 75
+"now": 55,
+"plan": 55
 },
 {
 "cat": "FG%",
-"now": 66,
-"plan": 62
+"now": 68,
+"plan": 65
 },
 {
 "cat": "FTM",
 "now": 77,
-"plan": 79
+"plan": 77
 },
 {
 "cat": "FT%",
-"now": 32,
-"plan": 33
-},
-{
-"cat": "3PM",
-"now": 61,
-"plan": 70
-},
-{
-"cat": "3P%",
-"now": 64,
-"plan": 65
-},
-{
-"cat": "PTS",
-"now": 74,
-"plan": 79
-},
-{
-"cat": "REB",
-"now": 33,
+"now": 41,
 "plan": 42
 },
 {
+"cat": "3PM",
+"now": 36,
+"plan": 40
+},
+{
+"cat": "3P%",
+"now": 62,
+"plan": 61
+},
+{
+"cat": "PTS",
+"now": 59,
+"plan": 60
+},
+{
+"cat": "REB",
+"now": 44,
+"plan": 50
+},
+{
 "cat": "AST",
-"now": 48,
-"plan": 55
+"now": 43,
+"plan": 46
 },
 {
 "cat": "STL",
-"now": 84,
-"plan": 88
+"now": 76,
+"plan": 79
 },
 {
 "cat": "BLK",
@@ -108,13 +108,13 @@
 },
 {
 "cat": "TO",
-"now": 59,
-"plan": 53
+"now": 65,
+"plan": 63
 },
 {
 "cat": "DD",
-"now": 43,
-"plan": 44
+"now": 46,
+"plan": 47
 },
 {
 "cat": "TD",
@@ -178,500 +178,8 @@
 "picks": [],
 "note": "small",
 "best_small": {
-"add": "Jalen Green",
-"gain": -0.1
-},
-"open_after": 2
-},
-{
-"date": "2026-12-31",
-"label": "Thu 31",
-"today": false,
-"nba_games": 9,
-"teams": [
-"ATL",
-"BKN",
-"CHA",
-"CLE",
-"DEN",
-"IND",
-"LAC",
-"LAL",
-"MIA",
-"MIL",
-"MIN",
-"NOP",
-"NYK",
-"OKC",
-"ORL",
-"PHX",
-"SAC",
-"SAS"
-],
-"starters": 7,
-"open": 3,
-"picks": [
-{
-"add": "Max Strus",
-"team": "LAC",
-"pos": "SF/PF",
-"opp_tonight": "@ CLE",
-"waiver": false,
-"clears": null,
-"games_left": 3,
-"drop": "Collin Gillespie",
-"drop_is_streamer": false,
-"drop_loses": [
-"Thu",
-"Sat"
-],
-"fills": false,
-"gain": 0.14,
-"games_added": 1.0,
-"helps": [
-[
-"MIN",
-6
-],
-[
-"3PM",
-3
-],
-[
-"REB",
-6
-],
-[
-"AST",
-4
-],
-[
-"STL",
-2
-]
-],
-"hurts": [
-[
-"FG%",
--3
-],
-[
-"TO",
--3
-]
-],
-"line": {
-"pts": 9.0,
-"reb": 4.8,
-"ast": 2.7,
-"st": 0.9,
-"blk": 0.0,
-"tpm": 2.1,
-"ftm": 0.8,
-"dd": 0.06,
-"fg": 0.381,
-"tp": 0.351
-},
-"alts": [
-{
-"add": "Nikola Vučević",
-"team": "ORL",
-"gain": 0.07
-},
-{
-"add": "Carter Bryant",
-"team": "SAS",
-"gain": 0.03
-}
-]
-}
-],
-"note": "",
-"open_after": 3
-},
-{
-"date": "2027-01-01",
-"label": "Fri 1",
-"today": false,
-"nba_games": 6,
-"teams": [
-"BOS",
-"DAL",
-"DET",
-"HOU",
-"LAC",
-"MIL",
-"ORL",
-"PHI",
-"SAS",
-"TOR",
-"UTA",
-"WAS"
-],
-"starters": 8,
-"open": 2,
-"picks": [],
-"note": "small",
-"best_small": {
-"add": "Kevin Huerter",
-"gain": 0.0
-},
-"open_after": 2
-},
-{
-"date": "2027-01-02",
-"label": "Sat 2",
-"today": false,
-"nba_games": 10,
-"teams": [
-"ATL",
-"BKN",
-"BOS",
-"CHA",
-"CHI",
-"CLE",
-"DAL",
-"DEN",
-"GSW",
-"IND",
-"LAL",
-"MIA",
-"MIN",
-"NOP",
-"NYK",
-"OKC",
-"PHX",
-"POR",
-"SAC",
-"UTA"
-],
-"starters": 10,
-"open": 0,
-"picks": [],
-"note": "full",
-"open_after": 0
-},
-{
-"date": "2027-01-03",
-"label": "Sun 3",
-"today": false,
-"nba_games": 8,
-"teams": [
-"CHA",
-"CLE",
-"DEN",
-"DET",
-"HOU",
-"LAC",
-"LAL",
-"MEM",
-"MIL",
-"MIN",
-"OKC",
-"ORL",
-"SAC",
-"SAS",
-"TOR",
-"WAS"
-],
-"starters": 7,
-"open": 3,
-"picks": [
-{
-"add": "Duncan Robinson",
-"team": "DET",
-"pos": "SG/SF",
-"opp_tonight": "@ DEN",
-"waiver": true,
-"clears": "Dec 29",
-"games_left": 1,
-"drop": "Derrick Jones Jr.",
-"drop_is_streamer": false,
-"drop_loses": [
-"Sun"
-],
-"fills": false,
-"gain": 0.06,
-"games_added": 0.0,
-"helps": [
-[
-"MIN",
-3
-]
-],
-"hurts": [],
-"line": {
-"pts": 15.1,
-"reb": 2.2,
-"ast": 2.5,
-"st": 1.0,
-"blk": 0.1,
-"tpm": 3.4,
-"ftm": 2.4,
-"dd": 0.0,
-"fg": 0.432,
-"tp": 0.417
-},
-"alts": [
-{
-"add": "Grayson Allen",
-"team": "CHA",
-"gain": 0.06
-},
-{
-"add": "Isaiah Joe",
-"team": "DET",
-"gain": 0.05
-}
-]
-},
-{
-"add": "Grayson Allen",
-"team": "CHA",
-"pos": "SG/SF",
-"opp_tonight": "@ MIL",
-"waiver": false,
-"clears": null,
-"games_left": 1,
-"drop": "Max Strus",
-"drop_is_streamer": true,
-"drop_loses": [
-"Sun"
-],
-"fills": true,
-"gain": 0.28,
-"games_added": 1.0,
-"helps": [
-[
-"MIN",
-7
-],
-[
-"FGM",
-4
-],
-[
-"FTM",
-2
-],
-[
-"3PM",
-5
-],
-[
-"PTS",
-4
-],
-[
-"REB",
-3
-],
-[
-"AST",
-4
-],
-[
-"STL",
-2
-]
-],
-"hurts": [
-[
-"TO",
--4
-]
-],
-"line": {
-"pts": 14.8,
-"reb": 3.4,
-"ast": 3.1,
-"st": 1.2,
-"blk": 0.2,
-"tpm": 2.9,
-"ftm": 2.6,
-"dd": 0.0,
-"fg": 0.452,
-"tp": 0.423
-},
-"alts": [
-{
-"add": "Isaiah Joe",
-"team": "DET",
-"gain": 0.28
-},
-{
-"add": "De'Andre Hunter",
-"team": "SAC",
-"gain": 0.26
-}
-]
-}
-],
-"note": "",
-"open_after": 2
-}
-]
-},
-"bold": {
-"spots": [
-"Derrick Jones Jr.",
-"Collin Gillespie",
-"Neemias Queta"
-],
-"base_exp": 8.2,
-"plan_exp": 8.69,
-"base_games": 46.5,
-"plan_games": 48.5,
-"adds": 3,
-"swing": [
-"MIN",
-"FGM",
-"FG%",
-"FT%",
-"3PM",
-"3P%",
-"PTS",
-"REB",
-"AST",
-"TO",
-"DD",
-"TD"
-],
-"cats": [
-{
-"cat": "MIN",
-"now": 49,
-"plan": 65
-},
-{
-"cat": "FGM",
-"now": 72,
-"plan": 75
-},
-{
-"cat": "FG%",
-"now": 66,
-"plan": 62
-},
-{
-"cat": "FTM",
-"now": 77,
-"plan": 79
-},
-{
-"cat": "FT%",
-"now": 32,
-"plan": 33
-},
-{
-"cat": "3PM",
-"now": 61,
-"plan": 70
-},
-{
-"cat": "3P%",
-"now": 64,
-"plan": 65
-},
-{
-"cat": "PTS",
-"now": 74,
-"plan": 79
-},
-{
-"cat": "REB",
-"now": 33,
-"plan": 42
-},
-{
-"cat": "AST",
-"now": 48,
-"plan": 55
-},
-{
-"cat": "STL",
-"now": 84,
-"plan": 88
-},
-{
-"cat": "BLK",
-"now": 3,
-"plan": 3
-},
-{
-"cat": "TO",
-"now": 59,
-"plan": 53
-},
-{
-"cat": "DD",
-"now": 43,
-"plan": 44
-},
-{
-"cat": "TD",
-"now": 55,
-"plan": 55
-}
-],
-"days": [
-{
-"date": "2026-12-29",
-"label": "Tue 29",
-"today": true,
-"nba_games": 9,
-"teams": [
-"ATL",
-"BKN",
-"CHA",
-"CHI",
-"DAL",
-"HOU",
-"IND",
-"LAC",
-"LAL",
-"MEM",
-"MIA",
-"MIL",
-"OKC",
-"ORL",
-"PHI",
-"POR",
-"SAC",
-"SAS"
-],
-"starters": 10,
-"open": 0,
-"picks": [],
-"note": "full",
-"open_after": 0
-},
-{
-"date": "2026-12-30",
-"label": "Wed 30",
-"today": false,
-"nba_games": 6,
-"teams": [
-"BOS",
-"CHI",
-"DET",
-"GSW",
-"HOU",
-"NOP",
-"NYK",
-"PHI",
-"PHX",
-"TOR",
-"UTA",
-"WAS"
-],
-"starters": 8,
-"open": 2,
-"picks": [],
-"note": "small",
-"best_small": {
-"add": "Jalen Green",
-"gain": -0.1
+"add": "Collin Gillespie",
+"gain": -0.09
 },
 "open_after": 2
 },
@@ -718,7 +226,7 @@
 "Sat"
 ],
 "fills": false,
-"gain": 0.14,
+"gain": 0.15,
 "games_added": 1.0,
 "helps": [
 [
@@ -766,14 +274,14 @@
 },
 "alts": [
 {
+"add": "Kevin Porter Jr.",
+"team": "ORL",
+"gain": 0.13
+},
+{
 "add": "Nikola Vučević",
 "team": "ORL",
 "gain": 0.07
-},
-{
-"add": "Carter Bryant",
-"team": "SAS",
-"gain": 0.03
 }
 ]
 }
@@ -806,7 +314,7 @@
 "note": "small",
 "best_small": {
 "add": "Kevin Huerter",
-"gain": 0.0
+"gain": 0.01
 },
 "open_after": 2
 },
@@ -874,12 +382,14 @@
 "team": "DET",
 "pos": "SG/SF",
 "opp_tonight": "@ DEN",
-"waiver": true,
-"clears": "Dec 29",
+"waiver": false,
+"clears": null,
 "games_left": 1,
-"drop": "Collin Gillespie",
-"drop_is_streamer": false,
-"drop_loses": [],
+"drop": "Max Strus",
+"drop_is_streamer": true,
+"drop_loses": [
+"Sun"
+],
 "fills": false,
 "gain": 0.06,
 "games_added": 0.0,
@@ -887,6 +397,10 @@
 [
 "MIN",
 3
+],
+[
+"3PM",
+2
 ]
 ],
 "hurts": [],
@@ -904,57 +418,242 @@
 },
 "alts": [
 {
-"add": "Grayson Allen",
-"team": "CHA",
+"add": "Isaiah Joe",
+"team": "DET",
 "gain": 0.06
 },
 {
-"add": "Isaiah Joe",
-"team": "DET",
+"add": "Jalen Suggs",
+"team": "ORL",
 "gain": 0.05
 }
 ]
+}
+],
+"note": "",
+"open_after": 3
+}
+]
+},
+"bold": {
+"spots": [
+"Neemias Queta",
+"Jared McCain"
+],
+"base_exp": 7.69,
+"plan_exp": 7.91,
+"base_games": 46.5,
+"plan_games": 47.5,
+"adds": 2,
+"swing": [
+"MIN",
+"FGM",
+"FG%",
+"FT%",
+"3PM",
+"3P%",
+"PTS",
+"REB",
+"AST",
+"TO",
+"DD",
+"TD"
+],
+"cats": [
+{
+"cat": "MIN",
+"now": 38,
+"plan": 46
 },
 {
-"add": "Grayson Allen",
-"team": "CHA",
-"pos": "SG/SF",
-"opp_tonight": "@ MIL",
+"cat": "FGM",
+"now": 55,
+"plan": 55
+},
+{
+"cat": "FG%",
+"now": 68,
+"plan": 65
+},
+{
+"cat": "FTM",
+"now": 77,
+"plan": 77
+},
+{
+"cat": "FT%",
+"now": 41,
+"plan": 42
+},
+{
+"cat": "3PM",
+"now": 36,
+"plan": 40
+},
+{
+"cat": "3P%",
+"now": 62,
+"plan": 61
+},
+{
+"cat": "PTS",
+"now": 59,
+"plan": 60
+},
+{
+"cat": "REB",
+"now": 44,
+"plan": 50
+},
+{
+"cat": "AST",
+"now": 43,
+"plan": 46
+},
+{
+"cat": "STL",
+"now": 76,
+"plan": 79
+},
+{
+"cat": "BLK",
+"now": 3,
+"plan": 3
+},
+{
+"cat": "TO",
+"now": 65,
+"plan": 63
+},
+{
+"cat": "DD",
+"now": 46,
+"plan": 47
+},
+{
+"cat": "TD",
+"now": 55,
+"plan": 55
+}
+],
+"days": [
+{
+"date": "2026-12-29",
+"label": "Tue 29",
+"today": true,
+"nba_games": 9,
+"teams": [
+"ATL",
+"BKN",
+"CHA",
+"CHI",
+"DAL",
+"HOU",
+"IND",
+"LAC",
+"LAL",
+"MEM",
+"MIA",
+"MIL",
+"OKC",
+"ORL",
+"PHI",
+"POR",
+"SAC",
+"SAS"
+],
+"starters": 10,
+"open": 0,
+"picks": [],
+"note": "full",
+"open_after": 0
+},
+{
+"date": "2026-12-30",
+"label": "Wed 30",
+"today": false,
+"nba_games": 6,
+"teams": [
+"BOS",
+"CHI",
+"DET",
+"GSW",
+"HOU",
+"NOP",
+"NYK",
+"PHI",
+"PHX",
+"TOR",
+"UTA",
+"WAS"
+],
+"starters": 8,
+"open": 2,
+"picks": [],
+"note": "small",
+"best_small": {
+"add": "Collin Gillespie",
+"gain": -0.09
+},
+"open_after": 2
+},
+{
+"date": "2026-12-31",
+"label": "Thu 31",
+"today": false,
+"nba_games": 9,
+"teams": [
+"ATL",
+"BKN",
+"CHA",
+"CLE",
+"DEN",
+"IND",
+"LAC",
+"LAL",
+"MIA",
+"MIL",
+"MIN",
+"NOP",
+"NYK",
+"OKC",
+"ORL",
+"PHX",
+"SAC",
+"SAS"
+],
+"starters": 7,
+"open": 3,
+"picks": [
+{
+"add": "Max Strus",
+"team": "LAC",
+"pos": "SF/PF",
+"opp_tonight": "@ CLE",
 "waiver": false,
 "clears": null,
-"games_left": 1,
-"drop": "Derrick Jones Jr.",
+"games_left": 3,
+"drop": "Neemias Queta",
 "drop_is_streamer": false,
 "drop_loses": [
-"Sun"
+"Fri",
+"Sat"
 ],
-"fills": true,
-"gain": 0.28,
+"fills": false,
+"gain": 0.15,
 "games_added": 1.0,
 "helps": [
 [
 "MIN",
-7
-],
-[
-"FGM",
-4
-],
-[
-"FTM",
-2
+6
 ],
 [
 "3PM",
-5
-],
-[
-"PTS",
-4
+3
 ],
 [
 "REB",
-3
+6
 ],
 [
 "AST",
@@ -967,38 +666,186 @@
 ],
 "hurts": [
 [
+"FG%",
+-3
+],
+[
 "TO",
--4
+-3
 ]
 ],
 "line": {
-"pts": 14.8,
-"reb": 3.4,
-"ast": 3.1,
-"st": 1.2,
-"blk": 0.2,
-"tpm": 2.9,
-"ftm": 2.6,
-"dd": 0.0,
-"fg": 0.452,
-"tp": 0.423
+"pts": 9.0,
+"reb": 4.8,
+"ast": 2.7,
+"st": 0.9,
+"blk": 0.0,
+"tpm": 2.1,
+"ftm": 0.8,
+"dd": 0.06,
+"fg": 0.381,
+"tp": 0.351
 },
 "alts": [
 {
-"add": "Isaiah Joe",
-"team": "DET",
-"gain": 0.28
+"add": "Kevin Porter Jr.",
+"team": "ORL",
+"gain": 0.13
 },
 {
-"add": "De'Andre Hunter",
-"team": "SAC",
-"gain": 0.26
+"add": "Nikola Vučević",
+"team": "ORL",
+"gain": 0.07
 }
 ]
 }
 ],
 "note": "",
+"open_after": 3
+},
+{
+"date": "2027-01-01",
+"label": "Fri 1",
+"today": false,
+"nba_games": 6,
+"teams": [
+"BOS",
+"DAL",
+"DET",
+"HOU",
+"LAC",
+"MIL",
+"ORL",
+"PHI",
+"SAS",
+"TOR",
+"UTA",
+"WAS"
+],
+"starters": 8,
+"open": 2,
+"picks": [],
+"note": "small",
+"best_small": {
+"add": "Kevin Huerter",
+"gain": 0.01
+},
 "open_after": 2
+},
+{
+"date": "2027-01-02",
+"label": "Sat 2",
+"today": false,
+"nba_games": 10,
+"teams": [
+"ATL",
+"BKN",
+"BOS",
+"CHA",
+"CHI",
+"CLE",
+"DAL",
+"DEN",
+"GSW",
+"IND",
+"LAL",
+"MIA",
+"MIN",
+"NOP",
+"NYK",
+"OKC",
+"PHX",
+"POR",
+"SAC",
+"UTA"
+],
+"starters": 10,
+"open": 0,
+"picks": [],
+"note": "full",
+"open_after": 0
+},
+{
+"date": "2027-01-03",
+"label": "Sun 3",
+"today": false,
+"nba_games": 8,
+"teams": [
+"CHA",
+"CLE",
+"DEN",
+"DET",
+"HOU",
+"LAC",
+"LAL",
+"MEM",
+"MIL",
+"MIN",
+"OKC",
+"ORL",
+"SAC",
+"SAS",
+"TOR",
+"WAS"
+],
+"starters": 7,
+"open": 3,
+"picks": [
+{
+"add": "Duncan Robinson",
+"team": "DET",
+"pos": "SG/SF",
+"opp_tonight": "@ DEN",
+"waiver": false,
+"clears": null,
+"games_left": 1,
+"drop": "Max Strus",
+"drop_is_streamer": true,
+"drop_loses": [
+"Sun"
+],
+"fills": false,
+"gain": 0.06,
+"games_added": 0.0,
+"helps": [
+[
+"MIN",
+3
+],
+[
+"3PM",
+2
+]
+],
+"hurts": [],
+"line": {
+"pts": 15.1,
+"reb": 2.2,
+"ast": 2.5,
+"st": 1.0,
+"blk": 0.1,
+"tpm": 3.4,
+"ftm": 2.4,
+"dd": 0.0,
+"fg": 0.432,
+"tp": 0.417
+},
+"alts": [
+{
+"add": "Isaiah Joe",
+"team": "DET",
+"gain": 0.06
+},
+{
+"add": "Jalen Suggs",
+"team": "ORL",
+"gain": 0.05
+}
+]
+}
+],
+"note": "",
+"open_after": 3
 }
 ]
 }

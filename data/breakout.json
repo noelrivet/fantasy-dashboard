@@ -263,7 +263,7 @@
 ],
 "jump": 1,
 "up": 1.8,
-"score": 7.31
+"score": 7.29
 },
 {
 "id": "4433083",
@@ -397,7 +397,7 @@
 ],
 "jump": 11,
 "up": 4.9,
-"score": 6.55
+"score": 6.52
 },
 {
 "id": "3136193",
@@ -527,7 +527,7 @@
 ],
 "jump": 3,
 "up": 2.1,
-"score": 5.73
+"score": 5.7
 },
 {
 "id": "3992",
@@ -658,7 +658,7 @@
 ],
 "jump": 2,
 "up": 2.5,
-"score": 5.53
+"score": 5.49
 },
 {
 "id": "4066336",
@@ -792,7 +792,7 @@
 ],
 "jump": 5,
 "up": 2.6,
-"score": 4.76
+"score": 4.7
 },
 {
 "id": "5093267",
@@ -925,7 +925,7 @@
 ],
 "jump": 18,
 "up": 3.3,
-"score": 3.73
+"score": 3.71
 },
 {
 "id": "4396909",
@@ -1059,7 +1059,7 @@
 ],
 "jump": 9,
 "up": 3.6,
-"score": 3.09
+"score": 3.04
 },
 {
 "id": "4431736",
@@ -1190,7 +1190,7 @@
 ],
 "jump": 7,
 "up": 2.6,
-"score": 2.94
+"score": 2.89
 },
 {
 "id": "4431680",
@@ -1320,7 +1320,7 @@
 ],
 "jump": 3,
 "up": 1.7,
-"score": 2.8
+"score": 2.77
 },
 {
 "id": "4683778",
@@ -1454,7 +1454,7 @@
 ],
 "jump": 16,
 "up": 3.0,
-"score": 2.6
+"score": 2.57
 },
 {
 "id": "5105623",
@@ -1587,7 +1587,7 @@
 ],
 "jump": 23,
 "up": 2.9,
-"score": 2.26
+"score": 2.22
 },
 {
 "id": "4222252",
@@ -1720,14 +1720,14 @@
 ],
 "jump": 8,
 "up": 2.4,
-"score": 2.08
+"score": 2.04
 },
 {
 "id": "4278049",
 "player": "Daniel Gafford",
 "team": "DAL",
 "pos": "C",
-"owner": "LaOne Seed",
+"owner": "W (Dec 30)",
 "kind": "Taking over",
 "new": false,
 "key": "P.J. Washington",
@@ -1852,7 +1852,7 @@
 ],
 "jump": 9,
 "up": 2.4,
-"score": 2.01
+"score": 1.99
 },
 {
 "id": "5142620",
@@ -1986,7 +1986,7 @@
 ],
 "jump": 1,
 "up": 2.1,
-"score": 2.01
+"score": 1.97
 },
 {
 "id": "4396971",
@@ -2120,7 +2120,7 @@
 ],
 "jump": 5,
 "up": 1.7,
-"score": 1.83
+"score": 1.78
 },
 {
 "id": "4873138",
@@ -2252,7 +2252,7 @@
 ],
 "jump": 5,
 "up": 2.1,
-"score": 1.76
+"score": 1.75
 },
 {
 "id": "4017837",
@@ -2383,7 +2383,7 @@
 ],
 "jump": 5,
 "up": 2.0,
-"score": 1.51
+"score": 1.48
 },
 {
 "id": "4395702",
@@ -2516,7 +2516,7 @@
 ],
 "jump": 9,
 "up": 1.8,
-"score": 1.4
+"score": 1.37
 },
 {
 "id": "3147657",
@@ -2647,14 +2647,14 @@
 ],
 "jump": 10,
 "up": 2.7,
-"score": 1.38
+"score": 1.36
 },
 {
 "id": "4397020",
 "player": "Luguentz Dort",
 "team": "ATL",
 "pos": "SF/PF/SG",
-"owner": "Luka & Bums Co.",
+"owner": "FA",
 "kind": "Next up",
 "new": false,
 "key": "Aaron Wiggins",
@@ -2780,7 +2780,7 @@
 ],
 "jump": 18,
 "up": 3.3,
-"score": 1.36
+"score": 1.31
 },
 {
 "id": "5174983",
@@ -2913,14 +2913,14 @@
 ],
 "jump": 11,
 "up": 1.9,
-"score": 1.09
+"score": 1.08
 },
 {
 "id": "6478",
 "player": "Nikola Vucevic",
 "team": "ORL",
 "pos": "C/PF",
-"owner": "FA",
+"owner": "W (Dec 30)",
 "kind": "Taking over",
 "new": false,
 "key": "Goga Bitadze",
@@ -3046,8 +3046,8 @@
 "2027-01-10"
 ],
 "jump": 62,
-"up": 5.3,
-"score": 1.03
+"up": 5.2,
+"score": 0.98
 },
 {
 "id": "5101761",
@@ -3179,7 +3179,7 @@
 ],
 "jump": 9,
 "up": 2.4,
-"score": 1.01
+"score": 0.96
 },
 {
 "id": "4066383",
@@ -3313,7 +3313,7 @@
 ],
 "jump": 4,
 "up": 1.5,
-"score": 0.92
+"score": 0.89
 },
 {
 "id": "4433287",
@@ -3447,138 +3447,7 @@
 ],
 "jump": 4,
 "up": 1.7,
-"score": 0.9
-},
-{
-"id": "4066757",
-"player": "Sam Merrill",
-"team": "CLE",
-"pos": "SF/SG",
-"owner": "FA",
-"kind": "Bigger role",
-"new": false,
-"key": null,
-"holder": null,
-"since": "2026-12-26",
-"season": {
-"min": 25.5,
-"pts": 9.1,
-"reb": 3.0,
-"ast": 2.3,
-"st": 1.0,
-"blk": 0.3,
-"tpm": 2.2
-},
-"last3": {
-"min": 30.3,
-"pts": 11.0,
-"reb": 5.0,
-"ast": 2.7,
-"st": 0.7,
-"blk": 0.0,
-"tpm": 3.0
-},
-"expect": {
-"min": 28.5,
-"pts": 10.2,
-"reb": 3.5,
-"ast": 2.6,
-"st": 1.1,
-"blk": 0.2,
-"tpm": 2.6
-},
-"log": [
-[
-"2026-12-10",
-18,
-4,
-0,
-0
-],
-[
-"2026-12-12",
-28,
-6,
-0,
-0
-],
-[
-"2026-12-15",
-30,
-12,
-1,
-0
-],
-[
-"2026-12-16",
-30,
-12,
-1,
-0
-],
-[
-"2026-12-18",
-32,
-6,
-1,
-0
-],
-[
-"2026-12-20",
-22,
-6,
-1,
-0
-],
-[
-"2026-12-21",
-34,
-26,
-1,
-0
-],
-[
-"2026-12-23",
-30,
-8,
-1,
-0
-],
-[
-"2026-12-27",
-29,
-10,
-1,
-0
-],
-[
-"2026-12-28",
-32,
-15,
-1,
-0
-]
-],
-"gp": 27,
-"why": [
-"Minutes are up with no injury behind it: 30 over his last 3, 25 for the season."
-],
-"caution": [
-"Hitting 53% over his last 5 (season 45%), which should cool off."
-],
-"back": null,
-"window": null,
-"days": [
-"2026-12-31",
-"2027-01-02",
-"2027-01-03",
-"2027-01-05",
-"2027-01-07",
-"2027-01-09"
-],
-"jump": 13,
-"up": 2.4,
-"score": 0.74
+"score": 0.86
 },
 {
 "id": "4592492",
@@ -3711,7 +3580,138 @@
 ],
 "jump": 17,
 "up": 2.4,
-"score": 0.74
+"score": 0.72
+},
+{
+"id": "4066757",
+"player": "Sam Merrill",
+"team": "CLE",
+"pos": "SF/SG",
+"owner": "Luka & Bums Co.",
+"kind": "Bigger role",
+"new": false,
+"key": null,
+"holder": null,
+"since": "2026-12-26",
+"season": {
+"min": 25.5,
+"pts": 9.1,
+"reb": 3.0,
+"ast": 2.3,
+"st": 1.0,
+"blk": 0.3,
+"tpm": 2.2
+},
+"last3": {
+"min": 30.3,
+"pts": 11.0,
+"reb": 5.0,
+"ast": 2.7,
+"st": 0.7,
+"blk": 0.0,
+"tpm": 3.0
+},
+"expect": {
+"min": 28.5,
+"pts": 10.2,
+"reb": 3.5,
+"ast": 2.6,
+"st": 1.1,
+"blk": 0.2,
+"tpm": 2.6
+},
+"log": [
+[
+"2026-12-10",
+18,
+4,
+0,
+0
+],
+[
+"2026-12-12",
+28,
+6,
+0,
+0
+],
+[
+"2026-12-15",
+30,
+12,
+1,
+0
+],
+[
+"2026-12-16",
+30,
+12,
+1,
+0
+],
+[
+"2026-12-18",
+32,
+6,
+1,
+0
+],
+[
+"2026-12-20",
+22,
+6,
+1,
+0
+],
+[
+"2026-12-21",
+34,
+26,
+1,
+0
+],
+[
+"2026-12-23",
+30,
+8,
+1,
+0
+],
+[
+"2026-12-27",
+29,
+10,
+1,
+0
+],
+[
+"2026-12-28",
+32,
+15,
+1,
+0
+]
+],
+"gp": 27,
+"why": [
+"Minutes are up with no injury behind it: 30 over his last 3, 25 for the season."
+],
+"caution": [
+"Hitting 53% over his last 5 (season 45%), which should cool off."
+],
+"back": null,
+"window": null,
+"days": [
+"2026-12-31",
+"2027-01-02",
+"2027-01-03",
+"2027-01-05",
+"2027-01-07",
+"2027-01-09"
+],
+"jump": 13,
+"up": 2.4,
+"score": 0.7
 },
 {
 "id": "3138160",
@@ -3843,140 +3843,7 @@
 ],
 "jump": 15,
 "up": 2.4,
-"score": 0.51
-},
-{
-"id": "3032976",
-"player": "Rudy Gobert",
-"team": "MIN",
-"pos": "C",
-"owner": "Retirement Home",
-"kind": "Taking over",
-"new": false,
-"key": "Joan Beringer",
-"holder": "Joan Beringer",
-"since": "2026-12-29",
-"season": {
-"min": 31.2,
-"pts": 9.9,
-"reb": 10.9,
-"ast": 2.3,
-"st": 0.6,
-"blk": 1.0,
-"tpm": 0.0
-},
-"last3": {
-"min": 35.0,
-"pts": 14.7,
-"reb": 15.7,
-"ast": 3.7,
-"st": 0.7,
-"blk": 0.0,
-"tpm": 0.0
-},
-"expect": {
-"min": 34.1,
-"pts": 11.4,
-"reb": 12.3,
-"ast": 2.7,
-"st": 0.6,
-"blk": 1.0,
-"tpm": 0.0
-},
-"log": [
-[
-"2026-12-10",
-36,
-11,
-1,
-1
-],
-[
-"2026-12-12",
-35,
-12,
-1,
-1
-],
-[
-"2026-12-14",
-36,
-9,
-1,
-0
-],
-[
-"2026-12-16",
-18,
-5,
-1,
-1
-],
-[
-"2026-12-18",
-40,
-13,
-1,
-1
-],
-[
-"2026-12-21",
-36,
-13,
-1,
-1
-],
-[
-"2026-12-23",
-40,
-23,
-1,
-1
-],
-[
-"2026-12-25",
-33,
-10,
-1,
-1
-],
-[
-"2026-12-27",
-36,
-17,
-1,
-1
-],
-[
-"2026-12-28",
-36,
-17,
-1,
-1
-]
-],
-"gp": 32,
-"why": [
-"Joan Beringer (18 min a game) has missed 7 games.",
-"In 9 games without him this season: 34 min and 13.4 pts. With him: 30 and 8.6.",
-"Next in line at C on ESPN's depth chart."
-],
-"caution": [
-"Hitting 65% over his last 5 (season 54%), which should cool off."
-],
-"back": "2027-01-05",
-"window": 3,
-"days": [
-"2026-12-31",
-"2027-01-02",
-"2027-01-03",
-"2027-01-05",
-"2027-01-07",
-"2027-01-08"
-],
-"jump": 13,
-"up": 2.1,
-"score": 0.43
+"score": 0.47
 },
 {
 "id": "4873153",
@@ -4110,7 +3977,140 @@
 ],
 "jump": 37,
 "up": 4.0,
-"score": 0.41
+"score": 0.38
+},
+{
+"id": "3032976",
+"player": "Rudy Gobert",
+"team": "MIN",
+"pos": "C",
+"owner": "Retirement Home",
+"kind": "Taking over",
+"new": false,
+"key": "Joan Beringer",
+"holder": "Joan Beringer",
+"since": "2026-12-29",
+"season": {
+"min": 31.2,
+"pts": 9.9,
+"reb": 10.9,
+"ast": 2.3,
+"st": 0.6,
+"blk": 1.0,
+"tpm": 0.0
+},
+"last3": {
+"min": 35.0,
+"pts": 14.7,
+"reb": 15.7,
+"ast": 3.7,
+"st": 0.7,
+"blk": 0.0,
+"tpm": 0.0
+},
+"expect": {
+"min": 34.1,
+"pts": 11.4,
+"reb": 12.3,
+"ast": 2.7,
+"st": 0.6,
+"blk": 1.0,
+"tpm": 0.0
+},
+"log": [
+[
+"2026-12-10",
+36,
+11,
+1,
+1
+],
+[
+"2026-12-12",
+35,
+12,
+1,
+1
+],
+[
+"2026-12-14",
+36,
+9,
+1,
+0
+],
+[
+"2026-12-16",
+18,
+5,
+1,
+1
+],
+[
+"2026-12-18",
+40,
+13,
+1,
+1
+],
+[
+"2026-12-21",
+36,
+13,
+1,
+1
+],
+[
+"2026-12-23",
+40,
+23,
+1,
+1
+],
+[
+"2026-12-25",
+33,
+10,
+1,
+1
+],
+[
+"2026-12-27",
+36,
+17,
+1,
+1
+],
+[
+"2026-12-28",
+36,
+17,
+1,
+1
+]
+],
+"gp": 32,
+"why": [
+"Joan Beringer (18 min a game) has missed 7 games.",
+"In 9 games without him this season: 34 min and 13.4 pts. With him: 30 and 8.6.",
+"Next in line at C on ESPN's depth chart."
+],
+"caution": [
+"Hitting 65% over his last 5 (season 54%), which should cool off."
+],
+"back": "2027-01-05",
+"window": 3,
+"days": [
+"2026-12-31",
+"2027-01-02",
+"2027-01-03",
+"2027-01-05",
+"2027-01-07",
+"2027-01-08"
+],
+"jump": 13,
+"up": 2.1,
+"score": 0.38
 },
 {
 "id": "5149077",
@@ -4375,14 +4375,14 @@
 ],
 "jump": 24,
 "up": 3.5,
-"score": -0.64
+"score": -0.66
 },
 {
 "id": "5082206",
 "player": "Brayden Burries",
 "team": "MIL",
 "pos": "PG/SG",
-"owner": "FA",
+"owner": "Extra chromosome strength",
 "kind": "Taking over",
 "new": false,
 "key": "Jaime Jaquez Jr.",
@@ -4507,7 +4507,7 @@
 ],
 "jump": 10,
 "up": 1.6,
-"score": -0.72
+"score": -0.74
 },
 {
 "id": "4278067",
@@ -4642,14 +4642,14 @@
 ],
 "jump": 19,
 "up": 2.0,
-"score": -0.92
+"score": -0.93
 },
 {
 "id": "4576060",
 "player": "Ryan Kalkbrenner",
 "team": "CHA",
 "pos": "C",
-"owner": "Kobe wagyu w/ side of curry",
+"owner": "W (Dec 30)",
 "kind": "Taking over",
 "new": false,
 "key": "Moussa Diabate",
@@ -4778,14 +4778,14 @@
 ],
 "jump": 28,
 "up": 2.6,
-"score": -0.96
+"score": -0.99
 },
 {
 "id": "4431679",
 "player": "Precious Achiuwa",
 "team": "SAC",
 "pos": "PF/C",
-"owner": "FA",
+"owner": "W (Dec 30)",
 "kind": "Taking over",
 "new": true,
 "key": "Leaky Black",
@@ -4913,7 +4913,141 @@
 ],
 "jump": 14,
 "up": 3.0,
-"score": -1.03
+"score": -1.08
+},
+{
+"id": "5075626",
+"player": "Baba Miller",
+"team": "LAC",
+"pos": "PF/C",
+"owner": null,
+"kind": "Taking over",
+"new": true,
+"key": "Darius Garland",
+"holder": "Darius Garland",
+"since": "2026-12-28",
+"season": {
+"min": 12.9,
+"pts": 5.4,
+"reb": 3.0,
+"ast": 1.2,
+"st": 0.4,
+"blk": 0.7,
+"tpm": 0.3
+},
+"last3": {
+"min": 26.7,
+"pts": 9.3,
+"reb": 7.0,
+"ast": 2.3,
+"st": 0.7,
+"blk": 1.0,
+"tpm": 0.7
+},
+"expect": {
+"min": 21.8,
+"pts": 8.9,
+"reb": 5.2,
+"ast": 1.9,
+"st": 0.6,
+"blk": 1.1,
+"tpm": 0.5
+},
+"log": [
+[
+"2026-11-25",
+5,
+9,
+0,
+0
+],
+[
+"2026-12-01",
+12,
+0,
+0,
+0
+],
+[
+"2026-12-02",
+18,
+4,
+0,
+0
+],
+[
+"2026-12-10",
+14,
+16,
+0,
+0
+],
+[
+"2026-12-16",
+16,
+4,
+0,
+0
+],
+[
+"2026-12-18",
+31,
+7,
+0,
+0
+],
+[
+"2026-12-20",
+26,
+15,
+1,
+0
+],
+[
+"2026-12-21",
+23,
+7,
+0,
+1
+],
+[
+"2026-12-23",
+27,
+11,
+1,
+0
+],
+[
+"2026-12-26",
+30,
+10,
+1,
+1
+]
+],
+"gp": 24,
+"why": [
+"Darius Garland (29 min a game) has missed 2 games.",
+"In 2 games without him this season: 26 min and 8.5 pts. With him: 12 and 5.1.",
+"Started 2 of the last 3 after mostly coming off the bench."
+],
+"caution": [
+"Short window: Darius Garland could be back after 1 game."
+],
+"back": "2026-12-31",
+"window": 1,
+"days": [
+"2026-12-29",
+"2026-12-31",
+"2027-01-01",
+"2027-01-03",
+"2027-01-05",
+"2027-01-07",
+"2027-01-09"
+],
+"jump": 48,
+"up": 5.2,
+"score": -1.16
 },
 {
 "id": "2991350",
@@ -5045,148 +5179,14 @@
 ],
 "jump": 18,
 "up": 1.5,
-"score": -1.15
-},
-{
-"id": "5075626",
-"player": "Baba Miller",
-"team": "LAC",
-"pos": "PF/C",
-"owner": null,
-"kind": "Bigger role",
-"new": false,
-"key": null,
-"holder": null,
-"since": "2026-12-28",
-"season": {
-"min": 12.9,
-"pts": 5.4,
-"reb": 3.0,
-"ast": 1.2,
-"st": 0.4,
-"blk": 0.7,
-"tpm": 0.3
-},
-"last3": {
-"min": 26.7,
-"pts": 9.3,
-"reb": 7.0,
-"ast": 2.3,
-"st": 0.7,
-"blk": 1.0,
-"tpm": 0.7
-},
-"expect": {
-"min": 19.2,
-"pts": 8.0,
-"reb": 4.5,
-"ast": 1.7,
-"st": 0.5,
-"blk": 1.0,
-"tpm": 0.4
-},
-"log": [
-[
-"2026-11-25",
-5,
-9,
-0,
-0
-],
-[
-"2026-12-01",
-12,
-0,
-0,
-0
-],
-[
-"2026-12-02",
-18,
-4,
-0,
-0
-],
-[
-"2026-12-10",
-14,
-16,
-0,
-0
-],
-[
-"2026-12-16",
-16,
-4,
-0,
-0
-],
-[
-"2026-12-18",
-31,
-7,
-0,
-0
-],
-[
-"2026-12-20",
-26,
-15,
-1,
-0
-],
-[
-"2026-12-21",
-23,
-7,
-0,
-0
-],
-[
-"2026-12-23",
-27,
-11,
-1,
-0
-],
-[
-"2026-12-26",
-30,
-10,
-1,
-0
-]
-],
-"gp": 24,
-"why": [
-"Minutes are up with no injury behind it: 27 over his last 3, 13 for the season.",
-"Started 2 of the last 3 after mostly coming off the bench."
-],
-"caution": [
-"Darius Garland may return and take minutes back.",
-"He is on the injury report himself (foot)."
-],
-"back": null,
-"window": null,
-"days": [
-"2026-12-29",
-"2026-12-31",
-"2027-01-01",
-"2027-01-03",
-"2027-01-05",
-"2027-01-07",
-"2027-01-09"
-],
-"jump": 34,
-"up": 3.9,
-"score": -1.22
+"score": -1.19
 },
 {
 "id": "3133626",
 "player": "Kenrich Williams",
 "team": "OKC",
 "pos": "SF/C/PF",
-"owner": "W (Dec 28)",
+"owner": "FA",
 "kind": "Taking over",
 "new": false,
 "key": "Ajay Mitchell",
@@ -5313,7 +5313,7 @@
 ],
 "jump": 17,
 "up": 1.8,
-"score": -1.22
+"score": -1.26
 },
 {
 "id": "5211175",
@@ -5445,7 +5445,7 @@
 ],
 "jump": 10,
 "up": 1.6,
-"score": -1.63
+"score": -1.64
 },
 {
 "id": "4397475",
@@ -5578,7 +5578,7 @@
 ],
 "jump": 37,
 "up": 2.8,
-"score": -1.65
+"score": -1.7
 },
 {
 "id": "4280151",
@@ -5710,14 +5710,14 @@
 ],
 "jump": 18,
 "up": 2.4,
-"score": -1.81
+"score": -1.84
 },
 {
 "id": "5106262",
 "player": "Zuby Ejiofor",
 "team": "ATL",
 "pos": "PF/C",
-"owner": null,
+"owner": "FA",
 "kind": "Taking over",
 "new": false,
 "key": "Aaron Wiggins",
@@ -5843,7 +5843,7 @@
 ],
 "jump": 23,
 "up": 2.8,
-"score": -2.07
+"score": -2.11
 },
 {
 "id": "3032979",
@@ -5977,7 +5977,7 @@
 ],
 "jump": 16,
 "up": 1.8,
-"score": -2.31
+"score": -2.34
 },
 {
 "id": "4066218",
@@ -6111,15 +6111,15 @@
 "2027-01-10"
 ],
 "jump": 17,
-"up": 1.9,
-"score": -2.41
+"up": 1.8,
+"score": -2.45
 },
 {
 "id": "4997536",
 "player": "Gui Santos",
 "team": "GSW",
 "pos": "SF/PF/SG",
-"owner": "FA",
+"owner": "Luka & Bums Co.",
 "kind": "Heating up",
 "new": false,
 "key": null,
@@ -6242,7 +6242,7 @@
 ],
 "jump": 9,
 "up": 1.6,
-"score": -2.59
+"score": -2.63
 },
 {
 "id": "5144126",
@@ -6375,14 +6375,14 @@
 ],
 "jump": 30,
 "up": 2.9,
-"score": -2.72
+"score": -2.74
 },
 {
 "id": "4594326",
 "player": "Kris Murray",
 "team": "MEM",
 "pos": "PF/SF",
-"owner": "FA",
+"owner": null,
 "kind": "Bigger role",
 "new": false,
 "key": null,
@@ -6506,7 +6506,7 @@
 ],
 "jump": 16,
 "up": 2.1,
-"score": -2.97
+"score": -3.0
 },
 {
 "id": "5060701",
@@ -6640,7 +6640,7 @@
 ],
 "jump": 18,
 "up": 2.0,
-"score": -3.12
+"score": -3.15
 },
 {
 "id": "4888725",
@@ -6775,7 +6775,7 @@
 ],
 "jump": 29,
 "up": 2.6,
-"score": -3.26
+"score": -3.28
 },
 {
 "id": "4997526",
@@ -6907,7 +6907,7 @@
 ],
 "jump": 26,
 "up": 2.0,
-"score": -3.42
+"score": -3.45
 },
 {
 "id": "5241364",
@@ -7040,7 +7040,141 @@
 ],
 "jump": 21,
 "up": 0.3,
-"score": -3.66
+"score": -3.69
+},
+{
+"id": "4398390",
+"player": "Jalen Pickett",
+"team": "LAC",
+"pos": "PG",
+"owner": null,
+"kind": "Taking over",
+"new": true,
+"key": "Darius Garland",
+"holder": "Darius Garland",
+"since": "2026-12-29",
+"season": {
+"min": 11.4,
+"pts": 3.8,
+"reb": 1.0,
+"ast": 2.5,
+"st": 0.5,
+"blk": 0.1,
+"tpm": 0.6
+},
+"last3": {
+"min": 21.0,
+"pts": 6.3,
+"reb": 2.0,
+"ast": 5.0,
+"st": 1.0,
+"blk": 0.3,
+"tpm": 0.7
+},
+"expect": {
+"min": 19.2,
+"pts": 6.3,
+"reb": 1.7,
+"ast": 4.4,
+"st": 0.8,
+"blk": 0.2,
+"tpm": 1.1
+},
+"log": [
+[
+"2026-10-28",
+8,
+4,
+0,
+0
+],
+[
+"2026-11-01",
+6,
+0,
+0,
+0
+],
+[
+"2026-11-08",
+2,
+0,
+0,
+0
+],
+[
+"2026-11-10",
+8,
+3,
+0,
+0
+],
+[
+"2026-11-19",
+1,
+0,
+0,
+0
+],
+[
+"2026-12-18",
+12,
+8,
+0,
+0
+],
+[
+"2026-12-21",
+23,
+5,
+0,
+1
+],
+[
+"2026-12-23",
+17,
+6,
+0,
+0
+],
+[
+"2026-12-26",
+25,
+7,
+0,
+1
+],
+[
+"2026-12-27",
+21,
+6,
+0,
+1
+]
+],
+"gp": 11,
+"why": [
+"Darius Garland (29 min a game) has missed 2 games.",
+"In 3 games without him this season: 23 min and 6.0 pts. With him: 7 and 3.0.",
+"Next in line at PG on ESPN's depth chart."
+],
+"caution": [
+"Short window: Darius Garland could be back after 1 game."
+],
+"back": "2026-12-31",
+"window": 1,
+"days": [
+"2026-12-29",
+"2026-12-31",
+"2027-01-01",
+"2027-01-03",
+"2027-01-05",
+"2027-01-07",
+"2027-01-09"
+],
+"jump": 36,
+"up": 4.1,
+"score": -3.95
 },
 {
 "id": "5061568",
@@ -7176,14 +7310,14 @@
 ],
 "jump": 28,
 "up": 2.3,
-"score": -4.11
+"score": -4.14
 },
 {
 "id": "4701233",
 "player": "Craig Porter Jr.",
 "team": "CLE",
 "pos": "PG/SG",
-"owner": "FA",
+"owner": null,
 "kind": "Taking over",
 "new": false,
 "key": "Jaylon Tyson",
@@ -7307,8 +7441,8 @@
 "2027-01-09"
 ],
 "jump": 22,
-"up": 3.0,
-"score": -4.92
+"up": 2.9,
+"score": -4.95
 },
 {
 "id": "5214640",
@@ -7442,7 +7576,7 @@
 ],
 "jump": 27,
 "up": 1.8,
-"score": -5.24
+"score": -5.25
 },
 {
 "id": "4432582",
@@ -7576,7 +7710,7 @@
 ],
 "jump": 14,
 "up": 1.7,
-"score": -5.49
+"score": -5.53
 },
 {
 "id": "4683935",
@@ -7671,14 +7805,14 @@
 ],
 "jump": 22,
 "up": 1.5,
-"score": -5.73
+"score": -5.77
 },
 {
 "id": "5164559",
 "player": "Nate Ament",
 "team": "MIL",
 "pos": "SF/PF",
-"owner": "FA",
+"owner": null,
 "kind": "Taking over",
 "new": true,
 "key": "Kyle Kuzma",
@@ -7804,7 +7938,7 @@
 ],
 "jump": 21,
 "up": 1.7,
-"score": -6.04
+"score": -6.08
 }
 ],
 "out": [
@@ -7824,7 +7958,7 @@
 "player": "Ryan Rollins",
 "team": "MIL",
 "pos": "PG",
-"owner": "Luka & Bums Co.",
+"owner": "W (Dec 30)",
 "min": 28,
 "missed": 0,
 "first": "2026-12-29",
@@ -7845,7 +7979,7 @@
 },
 {
 "player": "Brayden Burries",
-"owner": "FA",
+"owner": "Extra chromosome strength",
 "was": 25,
 "now": 27
 }
@@ -7901,7 +8035,7 @@
 },
 {
 "player": "Nate Ament",
-"owner": "FA",
+"owner": null,
 "was": 19,
 "now": 22
 },
@@ -7917,7 +8051,7 @@
 "player": "John Collins",
 "team": "DET",
 "pos": "PF/C",
-"owner": "W (Dec 29)",
+"owner": "FA",
 "min": 25,
 "missed": 1,
 "first": "2026-12-27",
@@ -7932,7 +8066,7 @@
 },
 {
 "player": "Ronald Holland II",
-"owner": null,
+"owner": "FA",
 "was": 17,
 "now": 18
 }
@@ -7970,6 +8104,37 @@
 ]
 },
 {
+"player": "Darius Garland",
+"team": "LAC",
+"pos": "PG",
+"owner": "LaOne Seed",
+"min": 29,
+"missed": 2,
+"first": "2026-12-26",
+"injury": "Ankle",
+"back": "2026-12-31",
+"fill": [
+{
+"player": "Jalen Pickett",
+"owner": null,
+"was": 11,
+"now": 19
+},
+{
+"player": "Baba Miller",
+"owner": null,
+"was": 13,
+"now": 22
+},
+{
+"player": "Cam Christie",
+"owner": null,
+"was": 8,
+"now": 11
+}
+]
+},
+{
 "player": "DeMar DeRozan",
 "team": "DEN",
 "pos": "G",
@@ -7982,7 +8147,7 @@
 "fill": [
 {
 "player": "Julian Strawther",
-"owner": null,
+"owner": "Kobe wagyu w/ side of curry",
 "was": 19,
 "now": 21
 },
@@ -8026,7 +8191,7 @@
 "fill": [
 {
 "player": "Ryan Kalkbrenner",
-"owner": "Kobe wagyu w/ side of curry",
+"owner": "W (Dec 30)",
 "was": 19,
 "now": 23
 },
@@ -8088,7 +8253,7 @@
 "fill": [
 {
 "player": "Precious Achiuwa",
-"owner": "FA",
+"owner": "W (Dec 30)",
 "was": 25,
 "now": 31
 }
@@ -8107,7 +8272,7 @@
 "fill": [
 {
 "player": "Nikola Vucevic",
-"owner": "FA",
+"owner": "W (Dec 30)",
 "was": 16,
 "now": 24
 },
@@ -8144,7 +8309,7 @@
 },
 {
 "player": "Kenrich Williams",
-"owner": "W (Dec 28)",
+"owner": "FA",
 "was": 23,
 "now": 27
 },
@@ -8206,7 +8371,7 @@
 },
 {
 "player": "Kenrich Williams",
-"owner": "W (Dec 28)",
+"owner": "FA",
 "was": 23,
 "now": 27
 },
@@ -8300,7 +8465,7 @@
 "fill": [
 {
 "player": "Jamison Battle",
-"owner": "FA",
+"owner": null,
 "was": 20,
 "now": 22
 },
@@ -8331,7 +8496,7 @@
 "fill": [
 {
 "player": "Precious Achiuwa",
-"owner": "FA",
+"owner": "W (Dec 30)",
 "was": 25,
 "now": 31
 }
@@ -8350,7 +8515,7 @@
 "fill": [
 {
 "player": "Craig Porter Jr.",
-"owner": "FA",
+"owner": null,
 "was": 13,
 "now": 18
 }
@@ -8469,7 +8634,7 @@
 },
 {
 "player": "Daniel Gafford",
-"owner": "LaOne Seed",
+"owner": "W (Dec 30)",
 "was": 25,
 "now": 29
 },
@@ -8525,7 +8690,7 @@
 "fill": [
 {
 "player": "Nikola Vucevic",
-"owner": "FA",
+"owner": "W (Dec 30)",
 "was": 16,
 "now": 24
 },
@@ -8562,7 +8727,7 @@
 },
 {
 "player": "Luguentz Dort",
-"owner": "Luka & Bums Co.",
+"owner": "FA",
 "was": 26,
 "now": 29
 },
@@ -8674,7 +8839,7 @@
 },
 {
 "player": "Julian Champagnie",
-"owner": "W (Dec 28)",
+"owner": "FA",
 "was": 29,
 "now": 31
 },
@@ -8880,7 +9045,7 @@
 },
 {
 "player": "Luguentz Dort",
-"owner": "Luka & Bums Co.",
+"owner": "FA",
 "was": 26,
 "now": 29
 }
@@ -8949,7 +9114,7 @@
 "fill": [
 {
 "player": "Kenrich Williams",
-"owner": "W (Dec 28)",
+"owner": "FA",
 "was": 23,
 "now": 27
 },
@@ -8980,7 +9145,7 @@
 },
 {
 "player": "Kenrich Williams",
-"owner": "W (Dec 28)",
+"owner": "FA",
 "was": 23,
 "now": 27
 }
@@ -8999,7 +9164,7 @@
 "fill": [
 {
 "player": "Kenrich Williams",
-"owner": "W (Dec 28)",
+"owner": "FA",
 "was": 23,
 "now": 27
 },
