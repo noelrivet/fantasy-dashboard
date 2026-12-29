@@ -26,10 +26,10 @@
 "Neemias Queta",
 "Jared McCain"
 ],
-"base_exp": 7.69,
-"plan_exp": 7.91,
-"base_games": 46.5,
-"plan_games": 47.5,
+"base_exp": 8.06,
+"plan_exp": 8.27,
+"base_games": 47.5,
+"plan_games": 48.5,
 "adds": 2,
 "swing": [
 "MIN",
@@ -48,33 +48,33 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 38,
-"plan": 46
-},
-{
-"cat": "FGM",
-"now": 55,
+"now": 46,
 "plan": 55
 },
 {
+"cat": "FGM",
+"now": 62,
+"plan": 62
+},
+{
 "cat": "FG%",
-"now": 68,
-"plan": 65
+"now": 66,
+"plan": 63
 },
 {
 "cat": "FTM",
-"now": 77,
-"plan": 77
+"now": 79,
+"plan": 79
 },
 {
 "cat": "FT%",
-"now": 41,
-"plan": 42
+"now": 40,
+"plan": 40
 },
 {
 "cat": "3PM",
-"now": 36,
-"plan": 40
+"now": 41,
+"plan": 46
 },
 {
 "cat": "3P%",
@@ -83,38 +83,38 @@
 },
 {
 "cat": "PTS",
-"now": 59,
-"plan": 60
+"now": 65,
+"plan": 66
 },
 {
 "cat": "REB",
-"now": 44,
-"plan": 50
+"now": 52,
+"plan": 59
 },
 {
 "cat": "AST",
-"now": 43,
-"plan": 46
+"now": 47,
+"plan": 50
 },
 {
 "cat": "STL",
-"now": 76,
-"plan": 79
+"now": 79,
+"plan": 81
 },
 {
 "cat": "BLK",
-"now": 3,
-"plan": 3
+"now": 4,
+"plan": 4
 },
 {
 "cat": "TO",
-"now": 65,
-"plan": 63
+"now": 58,
+"plan": 56
 },
 {
 "cat": "DD",
-"now": 46,
-"plan": 47
+"now": 49,
+"plan": 50
 },
 {
 "cat": "TD",
@@ -276,7 +276,7 @@
 {
 "add": "Kevin Porter Jr.",
 "team": "ORL",
-"gain": 0.13
+"gain": 0.12
 },
 {
 "add": "Nikola Vučević",
@@ -425,7 +425,7 @@
 {
 "add": "Jalen Suggs",
 "team": "ORL",
-"gain": 0.05
+"gain": 0.04
 }
 ]
 }
@@ -440,10 +440,10 @@
 "Neemias Queta",
 "Jared McCain"
 ],
-"base_exp": 7.69,
-"plan_exp": 7.91,
-"base_games": 46.5,
-"plan_games": 47.5,
+"base_exp": 8.06,
+"plan_exp": 8.27,
+"base_games": 47.5,
+"plan_games": 48.5,
 "adds": 2,
 "swing": [
 "MIN",
@@ -462,33 +462,33 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 38,
-"plan": 46
-},
-{
-"cat": "FGM",
-"now": 55,
+"now": 46,
 "plan": 55
 },
 {
+"cat": "FGM",
+"now": 62,
+"plan": 62
+},
+{
 "cat": "FG%",
-"now": 68,
-"plan": 65
+"now": 66,
+"plan": 63
 },
 {
 "cat": "FTM",
-"now": 77,
-"plan": 77
+"now": 79,
+"plan": 79
 },
 {
 "cat": "FT%",
-"now": 41,
-"plan": 42
+"now": 40,
+"plan": 40
 },
 {
 "cat": "3PM",
-"now": 36,
-"plan": 40
+"now": 41,
+"plan": 46
 },
 {
 "cat": "3P%",
@@ -497,38 +497,38 @@
 },
 {
 "cat": "PTS",
-"now": 59,
-"plan": 60
+"now": 65,
+"plan": 66
 },
 {
 "cat": "REB",
-"now": 44,
-"plan": 50
+"now": 52,
+"plan": 59
 },
 {
 "cat": "AST",
-"now": 43,
-"plan": 46
+"now": 47,
+"plan": 50
 },
 {
 "cat": "STL",
-"now": 76,
-"plan": 79
+"now": 79,
+"plan": 81
 },
 {
 "cat": "BLK",
-"now": 3,
-"plan": 3
+"now": 4,
+"plan": 4
 },
 {
 "cat": "TO",
-"now": 65,
-"plan": 63
+"now": 58,
+"plan": 56
 },
 {
 "cat": "DD",
-"now": 46,
-"plan": 47
+"now": 49,
+"plan": 50
 },
 {
 "cat": "TD",
@@ -690,7 +690,7 @@
 {
 "add": "Kevin Porter Jr.",
 "team": "ORL",
-"gain": 0.13
+"gain": 0.12
 },
 {
 "add": "Nikola Vučević",
@@ -839,7 +839,7 @@
 {
 "add": "Jalen Suggs",
 "team": "ORL",
-"gain": 0.05
+"gain": 0.04
 }
 ]
 }
