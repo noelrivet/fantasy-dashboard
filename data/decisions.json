@@ -1,10 +1,10 @@
 {
 "crunch": [
 {
-"player": "Joel Embiid",
+"player": "Trey Murphy III",
 "date": "2026-12-28",
 "label": "Now",
-"healthy": 17,
+"healthy": 16,
 "size": 15,
 "drop": "Neemias Queta",
 "cost": 0.0,
@@ -12,10 +12,10 @@
 "alt_cost": 0.0
 },
 {
-"player": "Trey Murphy III",
-"date": "2026-12-28",
-"label": "Now",
-"healthy": 18,
+"player": "Joel Embiid",
+"date": "2026-12-29",
+"label": "Tue Dec 29",
+"healthy": 17,
 "size": 15,
 "drop": "Collin Gillespie",
 "cost": 0.0,
@@ -26,36 +26,26 @@
 "player": "Dillon Brooks",
 "date": "2026-12-30",
 "label": "Wed Dec 30",
-"healthy": 19,
+"healthy": 18,
 "size": 15,
 "drop": "Jared McCain",
 "cost": 0.66,
-"alt": "Saddiq Bey",
+"alt": "Tari Eason",
 "alt_cost": 0.0
 },
 {
 "player": "Bones Hyland",
 "date": "2026-12-31",
 "label": "Thu Dec 31",
-"healthy": 20,
+"healthy": 19,
 "size": 15,
-"drop": "Saddiq Bey",
+"drop": "Tari Eason",
 "cost": 0.0,
-"alt": "Duncan Robinson",
+"alt": "Jaren Jackson Jr.",
 "alt_cost": 0.0
 }
 ],
 "nights": [
-{
-"date": "2026-12-28",
-"label": "Mon Dec 28",
-"start": [
-"Immanuel Quickley",
-"Neemias Queta"
-],
-"sit": [],
-"open": 8
-},
 {
 "date": "2026-12-29",
 "label": "Tue Dec 29",
@@ -89,6 +79,21 @@
 ],
 "sit": [],
 "open": 2
+},
+{
+"date": "2026-12-31",
+"label": "Thu Dec 31",
+"start": [
+"Bam Adebayo",
+"Desmond Bane",
+"Domantas Sabonis",
+"Trey Murphy III",
+"Naz Reid",
+"Dillon Brooks",
+"Bones Hyland"
+],
+"sit": [],
+"open": 3
 }
 ],
 "stash": [
@@ -98,7 +103,7 @@
 "pos": "PF/C",
 "back": "Jan 4",
 "value": -3.0,
-"beats": 5
+"beats": 4
 }
 ],
 "il_open": 0,
@@ -106,32 +111,17 @@
 {
 "plan": "Plan A: only drops untagged players",
 "step": 1,
-"add": "Saddiq Bey",
+"add": "Tari Eason",
 "drop": "Derrick Jones Jr.",
-"add_status": "Free agent, plays from Mon Dec 28",
-"exp_gain": -0.16,
-"next_gain": 0.5,
+"add_status": "Free agent, plays from Tue Dec 29",
+"exp_gain": 0.06,
+"next_gain": 0.3,
 "later_gain": 0.0,
-"total_gain": 0.34,
-"games_gain": -1.0,
-"helps": "FT% +5%, TO +12%",
-"team": "NOP",
-"pos": "SF/PF"
-},
-{
-"plan": "Plan A: only drops untagged players",
-"step": 2,
-"add": "Duncan Robinson",
-"drop": "Dillon Brooks",
-"add_status": "Waiver claim, plays from Wed Dec 30",
-"exp_gain": 0.28,
-"next_gain": -0.15,
-"later_gain": 0.0,
-"total_gain": 0.13,
+"total_gain": 0.36,
 "games_gain": 0.0,
-"helps": "MIN +7%, 3PM +11%, AST +3%, STL +3%",
-"team": "DET",
-"pos": "SG/SF"
+"helps": "MIN +5%, FG% +4%, REB +11%, STL +3%, DD +3%",
+"team": "HOU",
+"pos": "SG/SF/PF"
 }
 ],
 "adds_left": 15,
@@ -182,7 +172,7 @@
 "cats": [
 {
 "cat": "MIN",
-"p": 66
+"p": 65
 },
 {
 "cat": "FGM",
@@ -194,7 +184,7 @@
 },
 {
 "cat": "FTM",
-"p": 84
+"p": 83
 },
 {
 "cat": "FT%",
@@ -202,7 +192,7 @@
 },
 {
 "cat": "3PM",
-"p": 59
+"p": 58
 },
 {
 "cat": "3P%",
@@ -242,8 +232,8 @@
 }
 ],
 "odds": {
-"playoffs": 88,
-"bye": 19,
-"title": 11
+"playoffs": 87,
+"bye": 17,
+"title": 10
 }
 }

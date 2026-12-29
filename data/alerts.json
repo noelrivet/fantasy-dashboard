@@ -5,7 +5,7 @@
 },
 {
 "level": "Plan",
-"text": "Bones Hyland is expected back around Dec 31. You will be over 15 active players, so Saddiq Bey is the drop that costs least."
+"text": "Bones Hyland is expected back around Dec 31. You will be over 15 active players, so Tari Eason is the drop that costs least."
 },
 {
 "level": "High",
@@ -13,27 +13,23 @@
 },
 {
 "level": "Watch",
+"text": "Joel Embiid is day-to-day. Check his status before his next game."
+},
+{
+"level": "Watch",
 "text": "Naz Reid is day-to-day. Check his status before his next game."
 },
 {
 "level": "Gap",
-"text": "Mon Dec 28: 8 of 10 lineup spots are empty.",
-"changes": "MIN:6|FTM:-3|3PM:7|3P%:2|REB:4|TO:4",
-"exp_gain": 0.2,
-"alt_changes": "MIN:-5|FGM:-7|FG%:-5|FTM:-3|PTS:-5|AST:-6|TO:7",
-"alt_exp_gain": -0.23,
-"add": "Rui Hachimura (DEN)",
-"drop": "Jaren Jackson Jr.",
-"drop_alt": "Dillon Brooks",
-"others": "Sam Merrill (CLE), Saddiq Bey (NOP)"
+"text": "Mon Dec 28: 8 of 10 lineup spots are empty, but only 4 NBA games are on and none of the free agents I track play that night."
 },
 {
 "level": "Gap",
 "text": "Thu Dec 31: 3 of 10 lineup spots are empty.",
-"changes": "MIN:17|FGM:7|FG%:2|FT%:3|3PM:16|3P%:5|PTS:6|REB:8|AST:12|STL:5|TO:-8",
-"exp_gain": 0.73,
-"alt_changes": "MIN:7|FTM:2|3PM:7|3P%:3|REB:8|AST:6|STL:4|TO:-6|DD:2",
-"alt_exp_gain": 0.34,
+"changes": "MIN:18|FGM:7|FG%:2|FTM:2|FT%:3|3PM:16|3P%:5|PTS:7|REB:7|AST:13|STL:5|TO:-9",
+"exp_gain": 0.76,
+"alt_changes": "MIN:7|FTM:2|3PM:7|3P%:3|PTS:2|REB:8|AST:6|STL:4|TO:-6|DD:2",
+"alt_exp_gain": 0.35,
 "add": "Grayson Allen (CHA)",
 "drop": "Jaren Jackson Jr.",
 "drop_alt": "Dillon Brooks",
@@ -42,9 +38,9 @@
 {
 "level": "Gap",
 "text": "Fri Jan 1: 3 of 10 lineup spots are empty.",
-"changes": "MIN:18|FGM:8|FT%:2|3PM:17|3P%:4|PTS:7|REB:6|AST:10|STL:4|TO:-5",
-"exp_gain": 0.72,
-"alt_changes": "MIN:8|FTM:2|3PM:9|3P%:2|PTS:2|REB:6|AST:4|STL:2|TO:-2|DD:2",
+"changes": "MIN:19|FGM:8|FT%:2|3PM:17|3P%:4|PTS:8|REB:5|AST:10|STL:4|TO:-5",
+"exp_gain": 0.75,
+"alt_changes": "MIN:8|FTM:2|3PM:9|3P%:2|PTS:3|REB:6|AST:4|STL:3|TO:-2|DD:2",
 "alt_exp_gain": 0.34,
 "add": "Duncan Robinson (DET, waiver)",
 "drop": "Jaren Jackson Jr.",
@@ -54,10 +50,10 @@
 {
 "level": "Gap",
 "text": "Sun Jan 3: 3 of 10 lineup spots are empty.",
-"changes": "MIN:18|FGM:9|FG%:2|3PM:16|3P%:3|PTS:8|REB:7|AST:10|STL:4|TO:-7",
-"exp_gain": 0.72,
-"alt_changes": "MIN:7|FGM:2|FTM:2|3PM:7|PTS:3|REB:8|AST:4|STL:2|TO:-4|DD:2",
-"alt_exp_gain": 0.34,
+"changes": "MIN:19|FGM:9|FG%:2|3PM:16|3P%:3|PTS:9|REB:7|AST:10|STL:4|TO:-7",
+"exp_gain": 0.75,
+"alt_changes": "MIN:8|FGM:2|FTM:2|3PM:7|PTS:3|REB:7|AST:4|STL:3|TO:-4|DD:2",
+"alt_exp_gain": 0.35,
 "add": "Grayson Allen (CHA)",
 "drop": "Jaren Jackson Jr.",
 "drop_alt": "Dillon Brooks",

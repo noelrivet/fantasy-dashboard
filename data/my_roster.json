@@ -47,9 +47,9 @@
 "fgp_l14": null,
 "status": "Out",
 "note": "Helps FGM, PTS and 3PM, hurts TO.",
-"games_left_week": 4,
+"games_left_week": 3,
 "games_next_week": 3,
-"next_game": "Tonight @ DEN"
+"next_game": "Thu Dec 31 vs DEN"
 },
 {
 "player": "Bam Adebayo",
@@ -110,8 +110,8 @@
 "days_since_missed": null,
 "games_next7": 3,
 "headshot": "img/5294.webp",
-"injury_flag": "Healthy",
-"injury_summary": "Not on the ESPN injury report.",
+"injury_flag": "Day-to-day",
+"injury_summary": "Embiid (ankle) is listed as questionable for Tuesday's game against the Kings.",
 "gp_2025_26": 38,
 "gp_2024_25": 19,
 "multi_year": true,
@@ -229,9 +229,9 @@
 "fgp_l14": 0.382,
 "status": "Cold",
 "note": "Helps AST, FT% and TD, hurts FG% and 3P%. Scoring 20.4 over 2 weeks (season 17.8).",
-"games_left_week": 4,
+"games_left_week": 3,
 "games_next_week": 4,
-"next_game": "Tonight vs NOP"
+"next_game": "Wed Dec 30 vs WAS"
 },
 {
 "player": "Naz Reid",
@@ -385,9 +385,9 @@
 "fgp_l14": 0.596,
 "status": "Hot",
 "note": "No. 1 to go when you need a roster spot. Helps FG%, 3P% and BLK, hurts MIN and STL. Scoring 13.8 over 2 weeks (season 11.0).",
-"games_left_week": 4,
+"games_left_week": 3,
 "games_next_week": 3,
-"next_game": "Tonight vs CLE"
+"next_game": "Wed Dec 30 @ CHI"
 },
 {
 "player": "Dillon Brooks",
@@ -411,9 +411,9 @@
 "fgp_l14": 0.45,
 "status": "Out",
 "note": "Expected back around Dec 30. Helps 3P% and TO, hurts BLK and REB.",
-"games_left_week": 4,
+"games_left_week": 3,
 "games_next_week": 4,
-"next_game": "Tonight vs GSW"
+"next_game": "Wed Dec 30 vs PHI"
 },
 {
 "player": "Collin Gillespie",
@@ -437,9 +437,9 @@
 "fgp_l14": 0.52,
 "status": "Steady",
 "note": "No. 2 to go when you need a roster spot. Helps STL, 3PM and 3P%, hurts FTM and FGM. Too few recent games to judge form.",
-"games_left_week": 4,
+"games_left_week": 3,
 "games_next_week": 4,
-"next_game": "Tonight vs GSW"
+"next_game": "Wed Dec 30 vs PHI"
 },
 {
 "player": "Bones Hyland",
@@ -463,9 +463,9 @@
 "fgp_l14": 0.366,
 "status": "Out",
 "note": "Expected back around Dec 31. Helps 3P%, 3PM and TO, hurts MIN and REB.",
-"games_left_week": 4,
+"games_left_week": 3,
 "games_next_week": 3,
-"next_game": "Tonight @ DEN"
+"next_game": "Thu Dec 31 vs DEN"
 },
 {
 "player": "Derrick Jones Jr.",
@@ -489,9 +489,9 @@
 "fgp_l14": 0.488,
 "status": "Steady",
 "note": "Helps TO, 3P% and FG%, hurts AST and PTS. Minutes down to 24 a game (season 27).",
-"games_left_week": 4,
+"games_left_week": 3,
 "games_next_week": 3,
-"next_game": "Tonight vs MIN"
+"next_game": "Thu Dec 31 @ MIN"
 },
 {
 "player": "Jaren Jackson Jr.",

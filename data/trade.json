@@ -1,7 +1,7 @@
 {
-"eff": "2026-12-30",
-"eff_label": "Wed Dec 30",
-"fa_start": "2026-12-28",
+"eff": "2026-12-31",
+"eff_label": "Thu Dec 31",
+"fa_start": "2026-12-29",
 "me": "The Truth.",
 "teams": [
 "Panathinaikos B.C.",
@@ -2013,7 +2013,7 @@
 "o": "The Truth.",
 "t": "PHI",
 "pos": "C",
-"inj": "",
+"inj": "DTD",
 "ret": null,
 "start": null,
 "s": [
@@ -4187,7 +4187,7 @@
 "t": "POR",
 "pos": "PG",
 "inj": "O",
-"ret": "2027-01-02",
+"ret": "2026-12-29",
 "start": null,
 "s": [
 30.0,
