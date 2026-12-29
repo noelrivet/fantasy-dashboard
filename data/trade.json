@@ -3635,7 +3635,7 @@
 "o": "Luka & Bums Co.",
 "t": "IND",
 "pos": "PF/C",
-"inj": "DTD",
+"inj": "",
 "ret": null,
 "start": null,
 "s": [
@@ -4575,8 +4575,8 @@
 "o": "Panathinaikos B.C.",
 "t": "CHA",
 "pos": "PF/C",
-"inj": "O",
-"ret": "2026-12-29",
+"inj": "",
+"ret": null,
 "start": null,
 "s": [
 27.657,
@@ -7313,8 +7313,8 @@
 "o": "Growling Carpetbaggers",
 "t": "ATL",
 "pos": "PG/SG",
-"inj": "O",
-"ret": "2026-12-29",
+"inj": "",
+"ret": null,
 "start": null,
 "s": [
 26.357,
