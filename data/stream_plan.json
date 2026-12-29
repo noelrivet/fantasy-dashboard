@@ -26,17 +26,19 @@
 "Derrick Jones Jr.",
 "Collin Gillespie"
 ],
-"base_exp": 8.48,
-"plan_exp": 8.94,
-"base_games": 47.2,
-"plan_games": 49.2,
+"base_exp": 8.2,
+"plan_exp": 8.69,
+"base_games": 46.5,
+"plan_games": 48.5,
 "adds": 3,
 "swing": [
 "MIN",
+"FGM",
 "FG%",
 "FT%",
 "3PM",
 "3P%",
+"PTS",
 "REB",
 "AST",
 "TO",
@@ -46,58 +48,58 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 55,
-"plan": 70
+"now": 49,
+"plan": 65
 },
 {
 "cat": "FGM",
-"now": 75,
-"plan": 79
+"now": 72,
+"plan": 75
 },
 {
 "cat": "FG%",
-"now": 64,
-"plan": 61
+"now": 66,
+"plan": 62
 },
 {
 "cat": "FTM",
-"now": 79,
-"plan": 82
+"now": 77,
+"plan": 79
 },
 {
 "cat": "FT%",
-"now": 33,
-"plan": 34
+"now": 32,
+"plan": 33
 },
 {
 "cat": "3PM",
-"now": 65,
-"plan": 74
+"now": 61,
+"plan": 70
 },
 {
 "cat": "3P%",
 "now": 64,
-"plan": 64
+"plan": 65
 },
 {
 "cat": "PTS",
-"now": 78,
-"plan": 82
+"now": 74,
+"plan": 79
 },
 {
 "cat": "REB",
-"now": 35,
-"plan": 44
+"now": 33,
+"plan": 42
 },
 {
 "cat": "AST",
-"now": 55,
-"plan": 62
+"now": 48,
+"plan": 55
 },
 {
 "cat": "STL",
-"now": 85,
-"plan": 89
+"now": 84,
+"plan": 88
 },
 {
 "cat": "BLK",
@@ -106,18 +108,18 @@
 },
 {
 "cat": "TO",
-"now": 56,
-"plan": 50
+"now": 59,
+"plan": 53
 },
 {
 "cat": "DD",
-"now": 45,
-"plan": 46
+"now": 43,
+"plan": 44
 },
 {
 "cat": "TD",
-"now": 56,
-"plan": 56
+"now": 55,
+"plan": 55
 }
 ],
 "days": [
@@ -233,7 +235,7 @@
 ],
 [
 "3PM",
-2
+3
 ],
 [
 "REB",
@@ -274,7 +276,7 @@
 {
 "add": "Nikola Vučević",
 "team": "ORL",
-"gain": 0.08
+"gain": 0.07
 },
 {
 "add": "Carter Bryant",
@@ -414,7 +416,7 @@
 {
 "add": "Grayson Allen",
 "team": "CHA",
-"gain": 0.05
+"gain": 0.06
 },
 {
 "add": "Isaiah Joe",
@@ -437,7 +439,7 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.27,
+"gain": 0.28,
 "games_added": 1.0,
 "helps": [
 [
@@ -446,7 +448,7 @@
 ],
 [
 "FGM",
-3
+4
 ],
 [
 "FTM",
@@ -458,7 +460,7 @@
 ],
 [
 "PTS",
-3
+4
 ],
 [
 "REB",
@@ -495,12 +497,12 @@
 {
 "add": "Isaiah Joe",
 "team": "DET",
-"gain": 0.26
+"gain": 0.28
 },
 {
 "add": "De'Andre Hunter",
 "team": "SAC",
-"gain": 0.24
+"gain": 0.26
 }
 ]
 }
@@ -516,17 +518,19 @@
 "Collin Gillespie",
 "Neemias Queta"
 ],
-"base_exp": 8.48,
-"plan_exp": 8.94,
-"base_games": 47.2,
-"plan_games": 49.2,
+"base_exp": 8.2,
+"plan_exp": 8.69,
+"base_games": 46.5,
+"plan_games": 48.5,
 "adds": 3,
 "swing": [
 "MIN",
+"FGM",
 "FG%",
 "FT%",
 "3PM",
 "3P%",
+"PTS",
 "REB",
 "AST",
 "TO",
@@ -536,58 +540,58 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 55,
-"plan": 70
+"now": 49,
+"plan": 65
 },
 {
 "cat": "FGM",
-"now": 75,
-"plan": 79
+"now": 72,
+"plan": 75
 },
 {
 "cat": "FG%",
-"now": 64,
-"plan": 61
+"now": 66,
+"plan": 62
 },
 {
 "cat": "FTM",
-"now": 79,
-"plan": 82
+"now": 77,
+"plan": 79
 },
 {
 "cat": "FT%",
-"now": 33,
-"plan": 34
+"now": 32,
+"plan": 33
 },
 {
 "cat": "3PM",
-"now": 65,
-"plan": 74
+"now": 61,
+"plan": 70
 },
 {
 "cat": "3P%",
 "now": 64,
-"plan": 64
+"plan": 65
 },
 {
 "cat": "PTS",
-"now": 78,
-"plan": 82
+"now": 74,
+"plan": 79
 },
 {
 "cat": "REB",
-"now": 35,
-"plan": 44
+"now": 33,
+"plan": 42
 },
 {
 "cat": "AST",
-"now": 55,
-"plan": 62
+"now": 48,
+"plan": 55
 },
 {
 "cat": "STL",
-"now": 85,
-"plan": 89
+"now": 84,
+"plan": 88
 },
 {
 "cat": "BLK",
@@ -596,18 +600,18 @@
 },
 {
 "cat": "TO",
-"now": 56,
-"plan": 50
+"now": 59,
+"plan": 53
 },
 {
 "cat": "DD",
-"now": 45,
-"plan": 46
+"now": 43,
+"plan": 44
 },
 {
 "cat": "TD",
-"now": 56,
-"plan": 56
+"now": 55,
+"plan": 55
 }
 ],
 "days": [
@@ -723,7 +727,7 @@
 ],
 [
 "3PM",
-2
+3
 ],
 [
 "REB",
@@ -764,7 +768,7 @@
 {
 "add": "Nikola Vučević",
 "team": "ORL",
-"gain": 0.08
+"gain": 0.07
 },
 {
 "add": "Carter Bryant",
@@ -902,7 +906,7 @@
 {
 "add": "Grayson Allen",
 "team": "CHA",
-"gain": 0.05
+"gain": 0.06
 },
 {
 "add": "Isaiah Joe",
@@ -925,7 +929,7 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.27,
+"gain": 0.28,
 "games_added": 1.0,
 "helps": [
 [
@@ -934,7 +938,7 @@
 ],
 [
 "FGM",
-3
+4
 ],
 [
 "FTM",
@@ -946,7 +950,7 @@
 ],
 [
 "PTS",
-3
+4
 ],
 [
 "REB",
@@ -983,12 +987,12 @@
 {
 "add": "Isaiah Joe",
 "team": "DET",
-"gain": 0.26
+"gain": 0.28
 },
 {
 "add": "De'Andre Hunter",
 "team": "SAC",
-"gain": 0.24
+"gain": 0.26
 }
 ]
 }

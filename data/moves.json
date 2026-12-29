@@ -1,47 +1,17 @@
 [
 {
-"plan": "Plan A: only drops untagged players",
-"step": 1,
-"add": "Saddiq Bey",
-"drop": "Dillon Brooks",
-"add_status": "Free agent, plays from Tue Dec 29",
-"exp_gain": -0.02,
-"next_gain": 0.25,
-"later_gain": 0.0,
-"total_gain": 0.23,
-"games_gain": 0.0,
-"helps": "FT% +3%, TO +6%",
-"team": "NOP",
-"pos": "SF/PF"
-},
-{
-"plan": "Plan A: only drops untagged players",
-"step": 2,
-"add": "Duncan Robinson",
-"drop": "Derrick Jones Jr.",
-"add_status": "Waiver claim, plays from Wed Dec 30",
-"exp_gain": 0.17,
-"next_gain": 0.1,
-"later_gain": 0.0,
-"total_gain": 0.26,
-"games_gain": 0.0,
-"helps": "MIN +9%, 3PM +4%",
-"team": "DET",
-"pos": "SG/SF"
-},
-{
 "plan": "Plan B: best overall",
 "step": 1,
-"add": "Saddiq Bey",
+"add": "Grayson Allen",
 "drop": "Jaren Jackson Jr.",
 "add_status": "Free agent, plays from Tue Dec 29",
-"exp_gain": 0.18,
-"next_gain": 0.09,
+"exp_gain": 0.3,
+"next_gain": -0.11,
 "later_gain": 0.0,
-"total_gain": 0.27,
+"total_gain": 0.2,
 "games_gain": 0.0,
-"helps": "MIN +4%, FT% +4%, 3PM +6%, TO +7%",
-"team": "NOP",
-"pos": "SF/PF"
+"helps": "MIN +7%, FT% +4%, 3PM +13%, 3P% +4%, AST +6%, STL +3%",
+"team": "CHA",
+"pos": "SG/SF"
 }
 ]

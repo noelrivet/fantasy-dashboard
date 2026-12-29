@@ -214,8 +214,8 @@
 "days_since_missed": null,
 "games_next7": 3,
 "headshot": "img/6417.webp",
-"injury_flag": "Healthy",
-"injury_summary": "Not on the ESPN injury report.",
+"injury_flag": "Day-to-day",
+"injury_summary": "Quickley (finger sprain) is questionable for Wednesday's game against the Wizards, per Blake Murphy of Sportsnet.ca.",
 "gp_2025_26": 70,
 "gp_2024_25": 33,
 "multi_year": false,
@@ -306,7 +306,7 @@
 "fgp_season": 0.455,
 "fgp_l14": 0.55,
 "status": "Hot",
-"note": "No. 3 to go when you need a roster spot. Helps 3PM, TO and 3P%, hurts AST and REB. Scoring 23.0 over 2 weeks (season 16.4). Shooting 55% lately vs 46% for the season, which tends to cool off.",
+"note": "No. 4 to go when you need a roster spot. Helps 3PM, TO and 3P%, hurts AST and REB. Scoring 23.0 over 2 weeks (season 16.4). Shooting 55% lately vs 46% for the season, which tends to cool off.",
 "games_left_week": 4,
 "games_next_week": 3,
 "next_game": "Tonight vs MIL"
@@ -462,7 +462,7 @@
 "fgp_season": 0.424,
 "fgp_l14": 0.409,
 "status": "Steady",
-"note": "No. 2 to go when you need a roster spot. Helps TO, STL and 3PM, hurts FTM and MIN. Too few recent games to judge form.",
+"note": "No. 3 to go when you need a roster spot. Helps TO, STL and 3PM, hurts FTM and MIN. Too few recent games to judge form.",
 "games_left_week": 3,
 "games_next_week": 4,
 "next_game": "Wed Dec 30 vs PHI"
@@ -488,7 +488,7 @@
 "fgp_season": 0.528,
 "fgp_l14": 0.5,
 "status": "Cold",
-"note": "Helps TO, 3P% and FG%, hurts AST and MIN. Minutes down to 21 a game (season 27).",
+"note": "No. 2 to go when you need a roster spot. Helps TO, 3P% and FG%, hurts AST and MIN. Minutes down to 21 a game (season 27).",
 "games_left_week": 3,
 "games_next_week": 3,
 "next_game": "Thu Dec 31 @ MIN"
