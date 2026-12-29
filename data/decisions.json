@@ -23,9 +23,9 @@
 "alt_cost": 0.63
 },
 {
-"player": "Dillon Brooks",
-"date": "2026-12-30",
-"label": "Wed Dec 30",
+"player": "Bones Hyland",
+"date": "2026-12-31",
+"label": "Thu Dec 31",
 "healthy": 19,
 "size": 15,
 "drop": "Jared McCain",
@@ -34,9 +34,9 @@
 "alt_cost": 0.0
 },
 {
-"player": "Bones Hyland",
-"date": "2026-12-31",
-"label": "Thu Dec 31",
+"player": "Dillon Brooks",
+"date": "2027-01-02",
+"label": "Sat Jan 2",
 "healthy": 20,
 "size": 15,
 "drop": "Saddiq Bey",
@@ -74,7 +74,7 @@
 "Norman Powell",
 "AJ Dybantsa",
 "Matas Buzelis",
-"Dillon Brooks",
+"Neemias Queta",
 "Jaren Jackson Jr."
 ],
 "sit": [],
@@ -89,7 +89,7 @@
 "Domantas Sabonis",
 "Trey Murphy III",
 "Naz Reid",
-"Dillon Brooks",
+"Jared McCain",
 "Bones Hyland"
 ],
 "sit": [],
@@ -120,14 +120,14 @@
 "plan": "Plan A: only drops untagged players",
 "step": 1,
 "add": "Saddiq Bey",
-"drop": "Derrick Jones Jr.",
+"drop": "Dillon Brooks",
 "add_status": "Free agent, plays from Tue Dec 29",
-"exp_gain": -0.12,
-"next_gain": 0.49,
+"exp_gain": -0.02,
+"next_gain": 0.25,
 "later_gain": 0.0,
-"total_gain": 0.36,
-"games_gain": -1.0,
-"helps": "TO +9%",
+"total_gain": 0.23,
+"games_gain": 0.0,
+"helps": "FT% +3%, TO +6%",
 "team": "NOP",
 "pos": "SF/PF"
 },
@@ -135,14 +135,14 @@
 "plan": "Plan A: only drops untagged players",
 "step": 2,
 "add": "Duncan Robinson",
-"drop": "Dillon Brooks",
+"drop": "Derrick Jones Jr.",
 "add_status": "Waiver claim, plays from Wed Dec 30",
-"exp_gain": 0.3,
-"next_gain": -0.16,
+"exp_gain": 0.17,
+"next_gain": 0.1,
 "later_gain": 0.0,
-"total_gain": 0.13,
+"total_gain": 0.26,
 "games_gain": 0.0,
-"helps": "MIN +7%, FTM +3%, 3PM +11%, AST +4%, STL +3%",
+"helps": "MIN +9%, 3PM +4%",
 "team": "DET",
 "pos": "SG/SF"
 }
@@ -256,7 +256,7 @@
 ],
 "odds": {
 "playoffs": 89,
-"bye": 22,
-"title": 12
+"bye": 21,
+"title": 11
 }
 }
