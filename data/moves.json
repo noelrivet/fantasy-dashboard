@@ -43,35 +43,5 @@
 "helps": "MIN +4%, FT% +4%, 3PM +6%, TO +7%",
 "team": "NOP",
 "pos": "SF/PF"
-},
-{
-"plan": "Plan B: best overall",
-"step": 2,
-"add": "Tari Eason",
-"drop": "Bones Hyland",
-"add_status": "Free agent, plays from Tue Dec 29",
-"exp_gain": -0.2,
-"next_gain": 0.31,
-"later_gain": 0.0,
-"total_gain": 0.11,
-"games_gain": -1.0,
-"helps": "REB +3%, TO +3%",
-"team": "HOU",
-"pos": "SG/SF/PF"
-},
-{
-"plan": "Plan B: best overall",
-"step": 3,
-"add": "Brayden Burries",
-"drop": "Derrick Jones Jr.",
-"add_status": "Free agent, plays from Tue Dec 29",
-"exp_gain": 0.2,
-"next_gain": 0.0,
-"later_gain": 0.0,
-"total_gain": 0.2,
-"games_gain": 0.0,
-"helps": "MIN +6%, FTM +3%, REB +11%, AST +6%, STL +4%",
-"team": "MIL",
-"pos": "PG/SG"
 }
 ]
