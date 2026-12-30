@@ -12,7 +12,7 @@
   "2027-04-01",
   "2027-04-03"
  ],
- "generated": "2026-12-30T01:23",
+ "generated": "2026-12-30T03:05",
  "deadline": "2027-03-04",
  "weeks": [
   {
@@ -675,7 +675,7 @@
    "name": "Cooper Flagg",
    "team": "DAL",
    "pos": "SG/SF/PF",
-   "z": 16.98,
+   "z": 16.83,
    "tag": "core",
    "cells": [
     "S",
@@ -740,7 +740,7 @@
    "name": "Anthony Edwards",
    "team": "MIN",
    "pos": "PG/SG",
-   "z": 11.8,
+   "z": 11.89,
    "tag": "core",
    "cells": [
     "",
@@ -802,75 +802,10 @@
    "hs": "img/6355.webp"
   },
   {
-   "name": "Desmond Bane",
-   "team": "ORL",
-   "pos": "SG/SF",
-   "z": 5.11,
-   "tag": "core",
-   "cells": [
-    "S",
-    "S",
-    "",
-    "S",
-    "",
-    "S",
-    "",
-    "S",
-    "",
-    "S",
-    "",
-    "S",
-    "",
-    "S",
-    "",
-    "S",
-    "",
-    "S",
-    "",
-    "S",
-    ""
-   ],
-   "opp": [
-    "@ CHI",
-    "@ MIL",
-    "",
-    "@ BOS",
-    "",
-    "vs DEN",
-    "",
-    "vs IND",
-    "",
-    "@ CHI",
-    "",
-    "@ MIN",
-    "",
-    "vs NYK",
-    "",
-    "vs NYK",
-    "",
-    "@ IND",
-    "",
-    "vs WAS",
-    ""
-   ],
-   "wk": [
-    4,
-    4,
-    3
-   ],
-   "starts": [
-    4,
-    4,
-    3
-   ],
-   "b2b": 1,
-   "hs": "img/6422.webp"
-  },
-  {
    "name": "Bam Adebayo",
    "team": "MIA",
    "pos": "PF/C",
-   "z": 4.98,
+   "z": 4.92,
    "tag": "core",
    "cells": [
     "",
@@ -935,7 +870,7 @@
    "name": "Joel Embiid",
    "team": "PHI",
    "pos": "C",
-   "z": 3.8,
+   "z": 3.68,
    "tag": "core",
    "cells": [
     "S",
@@ -997,10 +932,75 @@
    "hs": "img/5294.webp"
   },
   {
+   "name": "Desmond Bane",
+   "team": "ORL",
+   "pos": "SG/SF",
+   "z": 3.46,
+   "tag": "core",
+   "cells": [
+    "S",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    ""
+   ],
+   "opp": [
+    "@ CHI",
+    "@ MIL",
+    "",
+    "@ BOS",
+    "",
+    "vs DEN",
+    "",
+    "vs IND",
+    "",
+    "@ CHI",
+    "",
+    "@ MIN",
+    "",
+    "vs NYK",
+    "",
+    "vs NYK",
+    "",
+    "@ IND",
+    "",
+    "vs WAS",
+    ""
+   ],
+   "wk": [
+    4,
+    4,
+    3
+   ],
+   "starts": [
+    4,
+    4,
+    3
+   ],
+   "b2b": 1,
+   "hs": "img/6422.webp"
+  },
+  {
    "name": "Domantas Sabonis",
    "team": "SAC",
    "pos": "PF/C",
-   "z": 3.33,
+   "z": 3.28,
    "tag": "hold",
    "cells": [
     "",
@@ -1065,7 +1065,7 @@
    "name": "Ausar Thompson",
    "team": "DET",
    "pos": "SG/SF/PF",
-   "z": 2.56,
+   "z": 2.43,
    "tag": "core",
    "cells": [
     "",
@@ -1130,7 +1130,7 @@
    "name": "Trey Murphy III",
    "team": "BKN",
    "pos": "SG/SF",
-   "z": 1.12,
+   "z": 1.18,
    "tag": "hold",
    "cells": [
     "S",
@@ -1192,75 +1192,10 @@
    "hs": "img/6559.webp"
   },
   {
-   "name": "Immanuel Quickley",
-   "team": "TOR",
-   "pos": "PG/SG",
-   "z": 0.96,
-   "tag": "hold",
-   "cells": [
-    "S",
-    "",
-    "",
-    "S",
-    "S",
-    "",
-    "S",
-    "",
-    "S",
-    "",
-    "S",
-    "",
-    "S",
-    "S",
-    "",
-    "",
-    "S",
-    "",
-    "S",
-    "",
-    "S"
-   ],
-   "opp": [
-    "@ PHI",
-    "",
-    "",
-    "@ IND",
-    "vs SAC",
-    "",
-    "@ UTA",
-    "",
-    "@ POR",
-    "",
-    "@ GSW",
-    "",
-    "@ SAC",
-    "@ PHX",
-    "",
-    "",
-    "@ DET",
-    "",
-    "vs ATL",
-    "",
-    "vs IND"
-   ],
-   "wk": [
-    4,
-    4,
-    3
-   ],
-   "starts": [
-    4,
-    4,
-    3
-   ],
-   "b2b": 2,
-   "hs": "img/6417.webp"
-  },
-  {
    "name": "Naz Reid",
    "team": "CHA",
    "pos": "PF/C",
-   "z": -0.08,
+   "z": 1.07,
    "tag": "trade",
    "cells": [
     "",
@@ -1322,10 +1257,75 @@
    "hs": "img/6253.webp"
   },
   {
+   "name": "Immanuel Quickley",
+   "team": "TOR",
+   "pos": "PG/SG",
+   "z": 0.92,
+   "tag": "hold",
+   "cells": [
+    "S",
+    "",
+    "",
+    "S",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "S",
+    "",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S"
+   ],
+   "opp": [
+    "@ PHI",
+    "",
+    "",
+    "@ IND",
+    "vs SAC",
+    "",
+    "@ UTA",
+    "",
+    "@ POR",
+    "",
+    "@ GSW",
+    "",
+    "@ SAC",
+    "@ PHX",
+    "",
+    "",
+    "@ DET",
+    "",
+    "vs ATL",
+    "",
+    "vs IND"
+   ],
+   "wk": [
+    4,
+    4,
+    3
+   ],
+   "starts": [
+    4,
+    4,
+    3
+   ],
+   "b2b": 2,
+   "hs": "img/6417.webp"
+  },
+  {
    "name": "Norman Powell",
    "team": "CHI",
    "pos": "SG/SF",
-   "z": -1.18,
+   "z": -1.35,
    "tag": "hold",
    "cells": [
     "S",
@@ -1390,7 +1390,7 @@
    "name": "Jared McCain",
    "team": "OKC",
    "pos": "PG/SG",
-   "z": -1.82,
+   "z": -1.75,
    "tag": "",
    "cells": [
     "",
@@ -1455,7 +1455,7 @@
    "name": "AJ Dybantsa",
    "team": "WAS",
    "pos": "SF",
-   "z": -2.37,
+   "z": -2.36,
    "tag": "trade",
    "cells": [
     "",
@@ -1520,7 +1520,7 @@
    "name": "Matas Buzelis",
    "team": "CHI",
    "pos": "SF/PF",
-   "z": -2.79,
+   "z": -3.06,
    "tag": "trade",
    "cells": [
     "S",
@@ -1585,7 +1585,7 @@
    "name": "Neemias Queta",
    "team": "BOS",
    "pos": "C",
-   "z": -3.87,
+   "z": -3.81,
    "tag": "",
    "cells": [
     "",
@@ -1652,38 +1652,19 @@
    "team": "Extra chromosome strength",
    "me": false,
    "weeks": [
+    52,
     54,
-    54,
-    50
+    49
    ],
    "games": [
-    54,
+    53,
     56,
-    53
-   ],
-   "rank": [
-    2,
-    3,
-    4
-   ]
-  },
-  {
-   "team": "Panathinaikos B.C.",
-   "me": false,
-   "weeks": [
-    52,
-    54,
-    51
-   ],
-   "games": [
-    52,
-    58,
     54
    ],
    "rank": [
-    3,
     2,
-    1
+    2,
+    5
    ]
   },
   {
@@ -1702,7 +1683,7 @@
    "rank": [
     4,
     1,
-    5
+    4
    ]
   },
   {
@@ -1725,6 +1706,25 @@
    ]
   },
   {
+   "team": "Panathinaikos B.C.",
+   "me": false,
+   "weeks": [
+    51,
+    53,
+    50
+   ],
+   "games": [
+    53,
+    57,
+    54
+   ],
+   "rank": [
+    3,
+    3,
+    3
+   ]
+  },
+  {
    "team": "Kobe wagyu w/ side of curry",
    "me": false,
    "weeks": [
@@ -1739,27 +1739,27 @@
    ],
    "rank": [
     5,
-    5,
+    4,
     7
    ]
   },
   {
-   "team": "Retirement Home",
+   "team": "Growling Carpetbaggers",
    "me": false,
    "weeks": [
+    46,
     49,
-    54,
-    45
+    53
    ],
    "games": [
-    50,
-    57,
-    51
+    49,
+    51,
+    59
    ],
    "rank": [
-    6,
-    4,
-    8
+    8,
+    7,
+    1
    ]
   },
   {
@@ -1776,28 +1776,28 @@
     54
    ],
    "rank": [
-    8,
+    7,
     6,
     6
    ]
   },
   {
-   "team": "Growling Carpetbaggers",
+   "team": "Retirement Home",
    "me": false,
    "weeks": [
-    47,
-    49,
-    51
+    48,
+    53,
+    45
    ],
    "games": [
-    49,
-    51,
-    59
+    50,
+    57,
+    51
    ],
    "rank": [
-    7,
-    7,
-    3
+    6,
+    5,
+    8
    ]
   }
  ],
@@ -2077,27 +2077,72 @@
   {
    "kind": "1for1",
    "give": [
-    "AJ Dybantsa"
+    "Norman Powell"
    ],
-   "get": "Anthony Black",
-   "owner": "LaOne Seed",
-   "starts": 2,
+   "get": "Damian Lillard",
+   "owner": "Luka & Bums Co.",
+   "starts": 1,
    "dw": [
     1,
     0,
-    1
+    0
    ],
-   "gain": 3.8,
-   "tq": "ORL",
-   "posq": "PG/SG/SF",
-   "zq": -2.5,
+   "gain": 11.3,
+   "tq": "POR",
+   "posq": "PG",
+   "zq": -0.5,
    "wq": [
     4,
-    4,
-    3
+    3,
+    4
    ],
    "zg": [
-    -2.37
+    -1.35
+   ],
+   "tg": [
+    "CHI"
+   ],
+   "tags": [
+    "hold"
+   ],
+   "plus": [
+    "FT%",
+    "AST",
+    "3PM"
+   ],
+   "minus": [
+    "3P%",
+    "FG%"
+   ],
+   "hs": null,
+   "hsg": [
+    "img/5506.webp"
+   ]
+  },
+  {
+   "kind": "1for1",
+   "give": [
+    "AJ Dybantsa"
+   ],
+   "get": "Day'Ron Sharpe",
+   "owner": "Panathinaikos B.C.",
+   "starts": 1,
+   "dw": [
+    1,
+    0,
+    0
+   ],
+   "gain": 10.0,
+   "tq": "BKN",
+   "posq": "C",
+   "zq": -1.47,
+   "wq": [
+    4,
+    3,
+    4
+   ],
+   "zg": [
+    -2.36
    ],
    "tg": [
     "WAS"
@@ -2106,62 +2151,17 @@
     "trade"
    ],
    "plus": [
-    "STL",
-    "BLK",
-    "AST"
+    "FG%",
+    "TO",
+    "BLK"
    ],
    "minus": [
-    "DD",
-    "PTS"
+    "PTS",
+    "3PM"
    ],
    "hs": null,
    "hsg": [
     "img/10599.webp"
-   ]
-  },
-  {
-   "kind": "1for1",
-   "give": [
-    "Domantas Sabonis"
-   ],
-   "get": "Franz Wagner",
-   "owner": "Panathinaikos B.C.",
-   "starts": 1,
-   "dw": [
-    0,
-    0,
-    1
-   ],
-   "gain": 14.4,
-   "tq": "ORL",
-   "posq": "SF/PF",
-   "zq": 4.3,
-   "wq": [
-    4,
-    4,
-    3
-   ],
-   "zg": [
-    3.33
-   ],
-   "tg": [
-    "SAC"
-   ],
-   "tags": [
-    "hold"
-   ],
-   "plus": [
-    "PTS",
-    "AST",
-    "FT%"
-   ],
-   "minus": [
-    "3P%",
-    "REB"
-   ],
-   "hs": null,
-   "hsg": [
-    "img/5642.webp"
    ]
   },
   {
@@ -2183,18 +2183,18 @@
     2,
     3
    ],
-   "gain": 14.5,
+   "gain": 18.5,
    "tq": "POR",
    "posq": "SG/SF/PF",
-   "zq": 0.1,
+   "zq": 0.09,
    "wq": [
     4,
     3,
     4
    ],
    "zg": [
-    -1.18,
-    -2.79
+    -1.35,
+    -3.06
    ],
    "tg": [
     "CHI",
@@ -2222,55 +2222,55 @@
   {
    "kind": "2for1",
    "give": [
-    "Trey Murphy III",
+    "Naz Reid",
     "AJ Dybantsa"
    ],
-   "get": "Kevin Durant",
+   "get": "Paul George",
    "owner": "Panathinaikos B.C.",
-   "starts": 9,
+   "starts": 10,
    "streams": [
     7,
     6,
     5
    ],
    "dw": [
-    3,
+    4,
     3,
     3
    ],
-   "gain": 10.6,
-   "tq": "HOU",
-   "posq": "SG/SF/PF",
-   "zq": 2.6,
+   "gain": 11.5,
+   "tq": "BOS",
+   "posq": "SF/PF",
+   "zq": 2.46,
    "wq": [
     3,
     4,
     4
    ],
    "zg": [
-    1.12,
-    -2.37
+    1.07,
+    -2.36
    ],
    "tg": [
-    "BKN",
+    "CHA",
     "WAS"
    ],
    "tags": [
-    "hold",
+    "trade",
     "trade"
    ],
    "plus": [
-    "FG%",
-    "PTS",
-    "FT%"
+    "STL",
+    "3P%",
+    "3PM"
    ],
    "minus": [
-    "STL",
-    "3PM"
+    "DD",
+    "REB"
    ],
    "hs": null,
    "hsg": [
-    "img/6559.webp",
+    "img/6253.webp",
     "img/10599.webp"
    ]
   }

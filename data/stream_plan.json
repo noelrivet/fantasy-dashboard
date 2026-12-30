@@ -26,10 +26,10 @@
 "Neemias Queta",
 "Jared McCain"
 ],
-"base_exp": 7.39,
-"plan_exp": 7.61,
-"base_games": 47.5,
-"plan_games": 48.5,
+"base_exp": 7.58,
+"plan_exp": 7.81,
+"base_games": 48.2,
+"plan_games": 49.2,
 "adds": 2,
 "swing": [
 "MIN",
@@ -49,23 +49,23 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 38,
-"plan": 47
+"now": 43,
+"plan": 52
 },
 {
 "cat": "FGM",
-"now": 51,
-"plan": 51
+"now": 54,
+"plan": 54
 },
 {
 "cat": "FG%",
-"now": 64,
-"plan": 61
+"now": 62,
+"plan": 59
 },
 {
 "cat": "FTM",
-"now": 71,
-"plan": 72
+"now": 74,
+"plan": 74
 },
 {
 "cat": "FT%",
@@ -75,52 +75,52 @@
 {
 "cat": "3PM",
 "now": 37,
-"plan": 41
+"plan": 42
 },
 {
 "cat": "3P%",
-"now": 62,
-"plan": 62
+"now": 60,
+"plan": 60
 },
 {
 "cat": "PTS",
-"now": 55,
-"plan": 56
+"now": 58,
+"plan": 59
 },
 {
 "cat": "REB",
-"now": 40,
-"plan": 46
+"now": 46,
+"plan": 52
 },
 {
 "cat": "AST",
-"now": 44,
-"plan": 47
+"now": 45,
+"plan": 49
 },
 {
 "cat": "STL",
-"now": 75,
-"plan": 78
+"now": 78,
+"plan": 81
 },
 {
 "cat": "BLK",
-"now": 2,
+"now": 3,
 "plan": 2
 },
 {
 "cat": "TO",
-"now": 63,
-"plan": 61
+"now": 60,
+"plan": 58
 },
 {
 "cat": "DD",
-"now": 41,
-"plan": 42
+"now": 46,
+"plan": 47
 },
 {
 "cat": "TD",
-"now": 55,
-"plan": 55
+"now": 52,
+"plan": 52
 }
 ],
 "days": [
@@ -227,7 +227,7 @@
 "Sat"
 ],
 "fills": false,
-"gain": 0.15,
+"gain": 0.17,
 "games_added": 1.0,
 "helps": [
 [
@@ -244,11 +244,11 @@
 ],
 [
 "AST",
-4
+5
 ],
 [
 "STL",
-3
+2
 ]
 ],
 "hurts": [
@@ -262,16 +262,16 @@
 ]
 ],
 "line": {
-"pts": 9.0,
-"reb": 4.8,
-"ast": 2.7,
-"st": 0.9,
+"pts": 9.4,
+"reb": 4.9,
+"ast": 2.8,
+"st": 0.8,
 "blk": 0.0,
-"tpm": 2.1,
-"ftm": 0.8,
+"tpm": 2.2,
+"ftm": 0.7,
 "dd": 0.06,
-"fg": 0.381,
-"tp": 0.351
+"fg": 0.386,
+"tp": 0.365
 },
 "alts": [
 {
@@ -282,7 +282,7 @@
 {
 "add": "Nikola Vučević",
 "team": "ORL",
-"gain": 0.07
+"gain": 0.08
 }
 ]
 }
@@ -315,7 +315,7 @@
 "note": "small",
 "best_small": {
 "add": "Kevin Huerter",
-"gain": 0.01
+"gain": -0.0
 },
 "open_after": 2
 },
@@ -426,7 +426,7 @@
 {
 "add": "Jalen Suggs",
 "team": "ORL",
-"gain": 0.05
+"gain": 0.03
 }
 ]
 }
@@ -441,10 +441,10 @@
 "Neemias Queta",
 "Jared McCain"
 ],
-"base_exp": 7.39,
-"plan_exp": 7.61,
-"base_games": 47.5,
-"plan_games": 48.5,
+"base_exp": 7.58,
+"plan_exp": 7.81,
+"base_games": 48.2,
+"plan_games": 49.2,
 "adds": 2,
 "swing": [
 "MIN",
@@ -464,23 +464,23 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 38,
-"plan": 47
+"now": 43,
+"plan": 52
 },
 {
 "cat": "FGM",
-"now": 51,
-"plan": 51
+"now": 54,
+"plan": 54
 },
 {
 "cat": "FG%",
-"now": 64,
-"plan": 61
+"now": 62,
+"plan": 59
 },
 {
 "cat": "FTM",
-"now": 71,
-"plan": 72
+"now": 74,
+"plan": 74
 },
 {
 "cat": "FT%",
@@ -490,52 +490,52 @@
 {
 "cat": "3PM",
 "now": 37,
-"plan": 41
+"plan": 42
 },
 {
 "cat": "3P%",
-"now": 62,
-"plan": 62
+"now": 60,
+"plan": 60
 },
 {
 "cat": "PTS",
-"now": 55,
-"plan": 56
+"now": 58,
+"plan": 59
 },
 {
 "cat": "REB",
-"now": 40,
-"plan": 46
+"now": 46,
+"plan": 52
 },
 {
 "cat": "AST",
-"now": 44,
-"plan": 47
+"now": 45,
+"plan": 49
 },
 {
 "cat": "STL",
-"now": 75,
-"plan": 78
+"now": 78,
+"plan": 81
 },
 {
 "cat": "BLK",
-"now": 2,
+"now": 3,
 "plan": 2
 },
 {
 "cat": "TO",
-"now": 63,
-"plan": 61
+"now": 60,
+"plan": 58
 },
 {
 "cat": "DD",
-"now": 41,
-"plan": 42
+"now": 46,
+"plan": 47
 },
 {
 "cat": "TD",
-"now": 55,
-"plan": 55
+"now": 52,
+"plan": 52
 }
 ],
 "days": [
@@ -642,7 +642,7 @@
 "Sat"
 ],
 "fills": false,
-"gain": 0.15,
+"gain": 0.17,
 "games_added": 1.0,
 "helps": [
 [
@@ -659,11 +659,11 @@
 ],
 [
 "AST",
-4
+5
 ],
 [
 "STL",
-3
+2
 ]
 ],
 "hurts": [
@@ -677,16 +677,16 @@
 ]
 ],
 "line": {
-"pts": 9.0,
-"reb": 4.8,
-"ast": 2.7,
-"st": 0.9,
+"pts": 9.4,
+"reb": 4.9,
+"ast": 2.8,
+"st": 0.8,
 "blk": 0.0,
-"tpm": 2.1,
-"ftm": 0.8,
+"tpm": 2.2,
+"ftm": 0.7,
 "dd": 0.06,
-"fg": 0.381,
-"tp": 0.351
+"fg": 0.386,
+"tp": 0.365
 },
 "alts": [
 {
@@ -697,7 +697,7 @@
 {
 "add": "Nikola Vučević",
 "team": "ORL",
-"gain": 0.07
+"gain": 0.08
 }
 ]
 }
@@ -730,7 +730,7 @@
 "note": "small",
 "best_small": {
 "add": "Kevin Huerter",
-"gain": 0.01
+"gain": -0.0
 },
 "open_after": 2
 },
@@ -841,7 +841,7 @@
 {
 "add": "Jalen Suggs",
 "team": "ORL",
-"gain": 0.05
+"gain": 0.03
 }
 ]
 }

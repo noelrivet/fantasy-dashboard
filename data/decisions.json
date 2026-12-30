@@ -6,9 +6,9 @@
 "label": "Now",
 "healthy": 16,
 "size": 15,
-"drop": "Jared McCain",
-"cost": 0.53,
-"alt": "Jalen Suggs",
+"drop": "Neemias Queta",
+"cost": 0.0,
+"alt": "Kelly Oubre Jr.",
 "alt_cost": 0.0
 },
 {
@@ -17,7 +17,7 @@
 "label": "Thu Dec 31",
 "healthy": 17,
 "size": 15,
-"drop": "Jalen Suggs",
+"drop": "Kelly Oubre Jr.",
 "cost": 0.0,
 "alt": "Jrue Holiday",
 "alt_cost": 0.0
@@ -55,8 +55,8 @@
 "date": "2026-12-31",
 "label": "Thu Dec 31",
 "start": [
-"Desmond Bane",
 "Bam Adebayo",
+"Desmond Bane",
 "Domantas Sabonis",
 "Trey Murphy III",
 "Naz Reid",
@@ -71,8 +71,8 @@
 "label": "Fri Jan 1",
 "start": [
 "Cooper Flagg",
-"Desmond Bane",
 "Joel Embiid",
+"Desmond Bane",
 "Ausar Thompson",
 "Immanuel Quickley",
 "AJ Dybantsa",
@@ -89,7 +89,7 @@
 "pos": "PF/C",
 "back": "Jan 4",
 "value": -2.7,
-"beats": 3
+"beats": 4
 }
 ],
 "il_open": 0,
@@ -101,9 +101,9 @@
 "drop": "Bones Hyland",
 "add_status": "Waiver claim, plays from Fri Jan 1",
 "exp_gain": -0.2,
-"next_gain": 0.91,
-"later_gain": 0.99,
-"total_gain": 1.7,
+"next_gain": 0.89,
+"later_gain": 1.1,
+"total_gain": 1.78,
 "games_gain": -1.0,
 "helps": "Small boost to many categories",
 "team": "POR",
@@ -112,17 +112,17 @@
 {
 "plan": "Plan A: only drops untagged players",
 "step": 2,
-"add": "Jalen Suggs",
-"drop": "Neemias Queta",
-"add_status": "Waiver claim, plays from Fri Jan 1",
-"exp_gain": 0.31,
-"next_gain": 0.0,
-"later_gain": 0.0,
-"total_gain": 0.31,
-"games_gain": 0.0,
-"helps": "MIN +7%, FGM +5%, 3PM +4%, PTS +5%, REB +5%, AST +7%, STL +4%",
-"team": "ORL",
-"pos": "PG/SG"
+"add": "Kelly Oubre Jr.",
+"drop": "Jared McCain",
+"add_status": "Waiver claim, plays from Thu Dec 31",
+"exp_gain": -0.05,
+"next_gain": 0.03,
+"later_gain": 0.81,
+"total_gain": 0.79,
+"games_gain": -1.0,
+"helps": "TO +3%",
+"team": "IND",
+"pos": "SF/PF"
 }
 ],
 "adds_left": 15,
@@ -136,12 +136,12 @@
 },
 {
 "team": "LaOne Seed",
-"exp": 8.6,
+"exp": 8.4,
 "me": false
 },
 {
 "team": "Luka & Bums Co.",
-"exp": 8.1,
+"exp": 8.2,
 "me": false
 },
 {
@@ -161,7 +161,7 @@
 },
 {
 "team": "Extra chromosome strength",
-"exp": 7.1,
+"exp": 7.2,
 "me": false
 },
 {
@@ -185,27 +185,27 @@
 },
 {
 "cat": "FTM",
-"p": 85
+"p": 84
 },
 {
 "cat": "FT%",
-"p": 62
-},
-{
-"cat": "3PM",
 "p": 61
 },
 {
+"cat": "3PM",
+"p": 57
+},
+{
 "cat": "3P%",
-"p": 49
+"p": 46
 },
 {
 "cat": "PTS",
-"p": 71
+"p": 69
 },
 {
 "cat": "REB",
-"p": 71
+"p": 75
 },
 {
 "cat": "AST",
@@ -213,19 +213,19 @@
 },
 {
 "cat": "STL",
-"p": 68
+"p": 70
 },
 {
 "cat": "BLK",
-"p": 35
+"p": 39
 },
 {
 "cat": "TO",
-"p": 31
+"p": 30
 },
 {
 "cat": "DD",
-"p": 73
+"p": 76
 },
 {
 "cat": "TD",
@@ -235,6 +235,6 @@
 "odds": {
 "playoffs": 95,
 "bye": 35,
-"title": 15
+"title": 16
 }
 }
