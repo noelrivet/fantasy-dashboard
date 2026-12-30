@@ -1,31 +1,31 @@
 {
 "crunch": [
 {
-"player": "Joel Embiid",
+"player": "Trey Murphy III",
 "date": "2026-12-30",
 "label": "Now",
 "healthy": 16,
 "size": 15,
 "drop": "Neemias Queta",
 "cost": 0.0,
-"alt": "Tre Jones",
-"alt_cost": 0.0
-},
-{
-"player": "Trey Murphy III",
-"date": "2026-12-30",
-"label": "Now",
-"healthy": 17,
-"size": 15,
-"drop": "Tre Jones",
-"cost": 0.0,
-"alt": "Kelly Oubre Jr.",
-"alt_cost": 0.0
+"alt": "Jared McCain",
+"alt_cost": 0.59
 },
 {
 "player": "Bones Hyland",
 "date": "2026-12-31",
 "label": "Thu Dec 31",
+"healthy": 17,
+"size": 15,
+"drop": "Jared McCain",
+"cost": 0.59,
+"alt": "Kelly Oubre Jr.",
+"alt_cost": 0.0
+},
+{
+"player": "Joel Embiid",
+"date": "2027-01-01",
+"label": "Fri Jan 1",
 "healthy": 18,
 "size": 15,
 "drop": "Kelly Oubre Jr.",
@@ -50,7 +50,6 @@
 "date": "2026-12-30",
 "label": "Wed Dec 30",
 "start": [
-"Joel Embiid",
 "Ausar Thompson",
 "Immanuel Quickley",
 "Norman Powell",
@@ -60,7 +59,7 @@
 "Jaren Jackson Jr."
 ],
 "sit": [],
-"open": 2
+"open": 3
 },
 {
 "date": "2026-12-31",
@@ -100,15 +99,7 @@
 "pos": "PF/C",
 "back": "Jan 4",
 "value": -2.7,
-"beats": 5
-},
-{
-"player": "Jonathan Kuminga",
-"team": "MIN",
-"pos": "SF/PF",
-"back": "Jan 27",
-"value": -4.1,
-"beats": 2
+"beats": 4
 }
 ],
 "il_open": 0,
@@ -119,10 +110,10 @@
 "add": "Jrue Holiday",
 "drop": "Bones Hyland",
 "add_status": "Waiver claim, plays from Fri Jan 1",
-"exp_gain": -0.2,
-"next_gain": 0.87,
-"later_gain": 0.99,
-"total_gain": 1.66,
+"exp_gain": -0.19,
+"next_gain": 0.9,
+"later_gain": 1.0,
+"total_gain": 1.71,
 "games_gain": -1.0,
 "helps": "Small boost to many categories",
 "team": "POR",
@@ -134,38 +125,23 @@
 "add": "Kelly Oubre Jr.",
 "drop": "Dillon Brooks",
 "add_status": "Waiver claim, plays from Thu Dec 31",
-"exp_gain": -0.07,
+"exp_gain": 0.26,
 "next_gain": 0.03,
-"later_gain": 0.94,
-"total_gain": 0.9,
-"games_gain": -1.0,
-"helps": "Small boost to many categories",
+"later_gain": 0.96,
+"total_gain": 1.25,
+"games_gain": 0.0,
+"helps": "MIN +6%, FTM +4%, 3PM +3%, PTS +4%, REB +5%",
 "team": "IND",
 "pos": "SF/PF"
-},
-{
-"plan": "Plan A: only drops untagged players",
-"step": 3,
-"add": "Tre Jones",
-"drop": "Jared McCain",
-"add_status": "Free agent, plays from Wed Dec 30",
-"exp_gain": 0.28,
-"next_gain": 0.0,
-"later_gain": -0.14,
-"total_gain": 0.14,
-"games_gain": 0.0,
-"helps": "MIN +5%, FGM +5%, FTM +4%, PTS +5%, AST +5%",
-"team": "CHI",
-"pos": "PG/SG"
 }
 ],
 "adds_left": 15,
 "later_weeks": 8,
-"season_exp": 8.8,
+"season_exp": 8.7,
 "league": [
 {
 "team": "The Truth.",
-"exp": 8.8,
+"exp": 8.7,
 "me": true
 },
 {
@@ -211,7 +187,7 @@
 },
 {
 "cat": "FGM",
-"p": 60
+"p": 59
 },
 {
 "cat": "FG%",
@@ -219,7 +195,7 @@
 },
 {
 "cat": "FTM",
-"p": 83
+"p": 82
 },
 {
 "cat": "FT%",
@@ -239,11 +215,11 @@
 },
 {
 "cat": "REB",
-"p": 71
+"p": 70
 },
 {
 "cat": "AST",
-"p": 43
+"p": 42
 },
 {
 "cat": "STL",
@@ -267,8 +243,8 @@
 }
 ],
 "odds": {
-"playoffs": 95,
-"bye": 29,
-"title": 16
+"playoffs": 93,
+"bye": 27,
+"title": 15
 }
 }

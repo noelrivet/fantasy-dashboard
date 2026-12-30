@@ -12,7 +12,7 @@
   "2027-04-01",
   "2027-04-03"
  ],
- "generated": "2026-12-30T20:01",
+ "generated": "2026-12-30T20:57",
  "deadline": "2027-03-04",
  "weeks": [
   {
@@ -2268,7 +2268,7 @@
     "REB",
     "FG%"
    ],
-   "hs": null,
+   "hs": "https://a.espncdn.com/i/headshots/nba/players/full/3934672.png",
    "hsg": [
     "img/5642.webp",
     "img/10599.webp"

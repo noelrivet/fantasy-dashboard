@@ -1984,8 +1984,8 @@
 "o": "The Truth.",
 "t": "PHI",
 "pos": "C",
-"inj": "",
-"ret": null,
+"inj": "O",
+"ret": "2027-01-01",
 "start": null,
 "s": [
 31.101,
@@ -6007,7 +6007,7 @@
 "o": "Extra chromosome strength",
 "t": "PHI",
 "pos": "SG/SF/PF",
-"inj": "DTD",
+"inj": "",
 "ret": null,
 "start": null,
 "s": [
@@ -8751,8 +8751,8 @@
 "o": "Retirement Home",
 "t": "PHI",
 "pos": "SF/PF",
-"inj": "",
-"ret": null,
+"inj": "O",
+"ret": "2027-01-01",
 "start": null,
 "s": [
 32.177,
@@ -9274,7 +9274,7 @@
 "t": "DEN",
 "pos": "SF/PF",
 "inj": "O",
-"ret": "2026-12-31",
+"ret": "2027-01-02",
 "start": null,
 "s": [
 28.179,

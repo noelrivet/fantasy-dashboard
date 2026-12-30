@@ -2,99 +2,99 @@
 {
 "category": "MIN",
 "proj_you": 1597.5,
-"proj_opp": 1528.7,
-"win_pct": 66,
+"proj_opp": 1559.6,
+"win_pct": 59,
 "projection": "Lean win"
 },
 {
 "category": "FGM",
 "proj_you": 315.5,
-"proj_opp": 312.6,
-"win_pct": 53,
+"proj_opp": 319.4,
+"win_pct": 46,
 "projection": "Toss-up"
 },
 {
 "category": "FG%",
 "proj_you": 0.462,
-"proj_opp": 0.469,
+"proj_opp": 0.468,
 "win_pct": 42,
 "projection": "Lean loss"
 },
 {
 "category": "FTM",
 "proj_you": 204.2,
-"proj_opp": 157.9,
-"win_pct": 91,
+"proj_opp": 161.7,
+"win_pct": 89,
 "projection": "Likely win"
 },
 {
 "category": "FT%",
 "proj_you": 0.816,
-"proj_opp": 0.803,
-"win_pct": 62,
+"proj_opp": 0.8,
+"win_pct": 64,
 "projection": "Lean win"
 },
 {
 "category": "3PM",
 "proj_you": 89.7,
-"proj_opp": 83.4,
-"win_pct": 63,
+"proj_opp": 84.7,
+"win_pct": 60,
 "projection": "Lean win"
 },
 {
 "category": "3P%",
 "proj_you": 0.361,
-"proj_opp": 0.357,
-"win_pct": 53,
+"proj_opp": 0.356,
+"win_pct": 54,
 "projection": "Toss-up"
 },
 {
 "category": "PTS",
 "proj_you": 924.9,
-"proj_opp": 866.5,
-"win_pct": 68,
+"proj_opp": 885.1,
+"win_pct": 63,
 "projection": "Lean win"
 },
 {
 "category": "REB",
 "proj_you": 325.0,
-"proj_opp": 265.1,
-"win_pct": 93,
+"proj_opp": 270.4,
+"win_pct": 91,
 "projection": "Likely win"
 },
 {
 "category": "AST",
 "proj_you": 192.5,
-"proj_opp": 208.2,
-"win_pct": 32,
-"projection": "Lean loss"
+"proj_opp": 211.3,
+"win_pct": 29,
+"projection": "Likely loss"
 },
 {
 "category": "STL",
 "proj_you": 56.6,
-"proj_opp": 53.9,
-"win_pct": 58,
-"projection": "Lean win"
+"proj_opp": 55.1,
+"win_pct": 55,
+"projection": "Toss-up"
 },
 {
 "category": "BLK",
 "proj_you": 30.4,
-"proj_opp": 30.2,
-"win_pct": 51,
+"proj_opp": 30.6,
+"win_pct": 49,
 "projection": "Toss-up"
 },
 {
 "category": "TO",
 "proj_you": 115.9,
-"proj_opp": 97.2,
-"win_pct": 15,
+"proj_opp": 99.2,
+"win_pct": 18,
 "projection": "Likely loss"
 },
 {
 "category": "DD",
 "proj_you": 11.8,
-"proj_opp": 9.4,
-"win_pct": 72,
+"proj_opp": 9.5,
+"win_pct": 71,
 "projection": "Likely win"
 },
 {
