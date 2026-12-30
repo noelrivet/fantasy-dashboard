@@ -1,18 +1,18 @@
 {
 "crunch": [
 {
-"player": "Trey Murphy III",
-"date": "2026-12-30",
-"label": "Now",
+"player": "Joel Embiid",
+"date": "2027-01-01",
+"label": "Fri Jan 1",
 "healthy": 16,
 "size": 15,
 "drop": "Jared McCain",
-"cost": 0.58,
+"cost": 0.59,
 "alt": "Quentin Grimes",
 "alt_cost": 0.0
 },
 {
-"player": "Joel Embiid",
+"player": "Immanuel Quickley",
 "date": "2027-01-01",
 "label": "Fri Jan 1",
 "healthy": 17,
@@ -23,7 +23,7 @@
 "alt_cost": 0.0
 },
 {
-"player": "Dillon Brooks",
+"player": "Bones Hyland",
 "date": "2027-01-02",
 "label": "Sat Jan 2",
 "healthy": 18,
@@ -34,9 +34,9 @@
 "alt_cost": 0.0
 },
 {
-"player": "Bones Hyland",
-"date": "2027-01-02",
-"label": "Sat Jan 2",
+"player": "Dillon Brooks",
+"date": "2027-01-08",
+"label": "Fri Jan 8",
 "healthy": 19,
 "size": 15,
 "drop": "Jrue Holiday",
@@ -51,7 +51,6 @@
 "label": "Wed Dec 30",
 "start": [
 "Ausar Thompson",
-"Immanuel Quickley",
 "Norman Powell",
 "AJ Dybantsa",
 "Matas Buzelis",
@@ -59,7 +58,7 @@
 "Jaren Jackson Jr."
 ],
 "sit": [],
-"open": 3
+"open": 4
 },
 {
 "date": "2026-12-31",
@@ -110,12 +109,12 @@
 "add": "Jrue Holiday",
 "drop": "Bones Hyland",
 "add_status": "Waiver claim, plays from Fri Jan 1",
-"exp_gain": -0.46,
-"next_gain": 0.9,
-"later_gain": 0.99,
-"total_gain": 1.44,
+"exp_gain": -0.48,
+"next_gain": 0.64,
+"later_gain": 1.0,
+"total_gain": 1.15,
 "games_gain": -2.0,
-"helps": "Small boost to many categories",
+"helps": "TO +3%",
 "team": "POR",
 "pos": "PG/SG"
 },
@@ -125,12 +124,12 @@
 "add": "Kelly Oubre Jr.",
 "drop": "Dillon Brooks",
 "add_status": "Waiver claim, plays from Thu Dec 31",
-"exp_gain": 0.25,
-"next_gain": 0.03,
-"later_gain": 0.95,
-"total_gain": 1.23,
-"games_gain": -1.0,
-"helps": "MIN +6%, FTM +5%, PTS +4%, REB +4%",
+"exp_gain": -0.09,
+"next_gain": 0.23,
+"later_gain": 0.96,
+"total_gain": 1.1,
+"games_gain": -2.0,
+"helps": "Small boost to many categories",
 "team": "IND",
 "pos": "SF/PF"
 },
@@ -144,8 +143,8 @@
 "next_gain": 0.0,
 "later_gain": 0.0,
 "total_gain": 0.29,
-"games_gain": 0.0,
-"helps": "MIN +7%, FGM +4%, FTM +4%, 3PM +4%, PTS +5%, REB +3%",
+"games_gain": -1.0,
+"helps": "MIN +7%, FGM +4%, FTM +4%, 3PM +3%, PTS +4%, REB +3%",
 "team": "LAL",
 "pos": "SG/SF"
 }
@@ -160,12 +159,12 @@
 "me": true
 },
 {
-"team": "Luka & Bums Co.",
+"team": "LaOne Seed",
 "exp": 8.4,
 "me": false
 },
 {
-"team": "LaOne Seed",
+"team": "Luka & Bums Co.",
 "exp": 8.3,
 "me": false
 },
@@ -181,7 +180,7 @@
 },
 {
 "team": "Extra chromosome strength",
-"exp": 7.3,
+"exp": 7.4,
 "me": false
 },
 {
@@ -191,7 +190,7 @@
 },
 {
 "team": "Growling Carpetbaggers",
-"exp": 5.7,
+"exp": 5.8,
 "me": false
 }
 ],
@@ -218,7 +217,7 @@
 },
 {
 "cat": "3PM",
-"p": 58
+"p": 57
 },
 {
 "cat": "3P%",
@@ -234,7 +233,7 @@
 },
 {
 "cat": "AST",
-"p": 43
+"p": 42
 },
 {
 "cat": "STL",
@@ -259,7 +258,7 @@
 ],
 "odds": {
 "playoffs": 94,
-"bye": 25,
+"bye": 28,
 "title": 15
 }
 }

@@ -1,11 +1,11 @@
 [
 {
 "level": "Plan",
-"text": "Dillon Brooks is expected back around Jan 2. You will be over 15 active players, so Kelly Oubre Jr. is the drop that costs least."
+"text": "Dillon Brooks is expected back around Jan 8. You will be over 15 active players, so Jrue Holiday is the drop that costs least."
 },
 {
 "level": "Plan",
-"text": "Bones Hyland is expected back around Jan 2. You will be over 15 active players, so Jrue Holiday is the drop that costs least."
+"text": "Bones Hyland is expected back around Jan 2. You will be over 15 active players, so Kelly Oubre Jr. is the drop that costs least."
 },
 {
 "level": "High",
@@ -17,47 +17,35 @@
 },
 {
 "level": "Plan",
-"text": "Joel Embiid is expected back around Jan 1. You will be over 15 active players, so Quentin Grimes is the drop that costs least."
+"text": "Joel Embiid is expected back around Jan 1. You will be over 15 active players, so Jared McCain is the drop that costs least."
 },
 {
-"level": "Watch",
-"text": "Immanuel Quickley is day-to-day. Check his status before his next game."
+"level": "Plan",
+"text": "Immanuel Quickley is expected back around Jan 1. You will be over 15 active players, so Quentin Grimes is the drop that costs least."
 },
 {
 "level": "Gap",
-"text": "Wed Dec 30: 3 of 10 lineup spots are empty.",
-"changes": "MIN:10|FGM:3|FG%:-5|FTM:4|FT%:3|3PM:15|3P%:3|PTS:6|REB:-4|AST:3|STL:3|DD:-2",
-"exp_gain": 0.4,
-"alt_changes": "",
-"alt_exp_gain": 0,
+"text": "Wed Dec 30: 4 of 10 lineup spots are empty.",
+"changes": "MIN:9|FGM:4|FG%:-2|3PM:13|3P%:5|PTS:5|REB:-4|AST:3|STL:3",
+"exp_gain": 0.38,
+"alt_changes": "MIN:8|FG%:-3|FTM:3|FT%:3|3PM:9|PTS:3|REB:-6|TO:2|DD:-2",
+"alt_exp_gain": 0.18,
 "add": "Duncan Robinson (DET)",
-"drop": "Dillon Brooks",
-"drop_alt": "",
+"drop": "Matas Buzelis",
+"drop_alt": "Bones Hyland",
 "others": "Isaiah Joe (DET), Tari Eason (HOU)"
 },
 {
 "level": "Gap",
 "text": "Thu Dec 31: 4 of 10 lineup spots are empty.",
-"changes": "FG%:-3|FTM:2|3PM:3|REB:-4|AST:-2|STL:2|TO:2|DD:-2",
-"exp_gain": -0.03,
-"alt_changes": "",
-"alt_exp_gain": 0,
+"changes": "FT%:-4|REB:-3|AST:-2|STL:2|TO:4",
+"exp_gain": -0.06,
+"alt_changes": "FGM:-4|3PM:-4|3P%:-3|PTS:-3|REB:-5|AST:-6|TO:4|DD:-2",
+"alt_exp_gain": -0.25,
 "add": "Kelly Oubre Jr. (IND, waiver)",
-"drop": "Dillon Brooks",
-"drop_alt": "",
+"drop": "Matas Buzelis",
+"drop_alt": "Bones Hyland",
 "others": "Quentin Grimes (LAL, waiver), Julian Champagnie (SAS)"
-},
-{
-"level": "Gap",
-"text": "Sun Jan 3: 3 of 10 lineup spots are empty.",
-"changes": "MIN:8|FGM:5|FTM:4|3PM:8|PTS:6|REB:2|AST:2|STL:2",
-"exp_gain": 0.36,
-"alt_changes": "",
-"alt_exp_gain": 0,
-"add": "Duncan Robinson (DET)",
-"drop": "Dillon Brooks",
-"drop_alt": "",
-"others": "Isaiah Joe (DET), Tari Eason (HOU)"
 },
 {
 "level": "Info",
