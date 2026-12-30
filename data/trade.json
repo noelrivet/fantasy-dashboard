@@ -1691,7 +1691,7 @@
 "o": "LaOne Seed",
 "t": "HOU",
 "pos": "PF/C",
-"inj": "",
+"inj": "DTD",
 "ret": null,
 "start": null,
 "s": [
@@ -4319,8 +4319,8 @@
 "o": "Panathinaikos B.C.",
 "t": "HOU",
 "pos": "SG/SF/PF",
-"inj": "",
-"ret": null,
+"inj": "O",
+"ret": "2027-01-01",
 "start": null,
 "s": [
 32.746,
@@ -6184,8 +6184,8 @@
 "o": "Growling Carpetbaggers",
 "t": "HOU",
 "pos": "PG",
-"inj": "",
-"ret": null,
+"inj": "O",
+"ret": "2027-01-01",
 "start": null,
 "s": [
 28.969,

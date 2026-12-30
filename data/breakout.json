@@ -924,140 +924,6 @@
 "score": 4.24
 },
 {
-"id": "5105623",
-"player": "Kel'el Ware",
-"team": "MIL",
-"pos": "C/PF",
-"owner": "Retirement Home",
-"kind": "Taking over",
-"new": false,
-"key": "Myles Turner",
-"holder": "Myles Turner",
-"since": "2026-12-26",
-"season": {
-"min": 24.0,
-"pts": 11.9,
-"reb": 8.3,
-"ast": 1.4,
-"st": 0.8,
-"blk": 1.1,
-"tpm": 0.9
-},
-"last3": {
-"min": 33.3,
-"pts": 17.3,
-"reb": 13.3,
-"ast": 2.7,
-"st": 0.7,
-"blk": 1.0,
-"tpm": 0.3
-},
-"expect": {
-"min": 29.3,
-"pts": 14.6,
-"reb": 10.0,
-"ast": 1.8,
-"st": 0.9,
-"blk": 1.3,
-"tpm": 1.0
-},
-"log": [
-[
-"2026-12-10",
-28,
-9,
-1,
-1
-],
-[
-"2026-12-12",
-27,
-13,
-1,
-1
-],
-[
-"2026-12-14",
-32,
-12,
-1,
-1
-],
-[
-"2026-12-16",
-28,
-7,
-1,
-1
-],
-[
-"2026-12-18",
-36,
-27,
-1,
-1
-],
-[
-"2026-12-20",
-32,
-20,
-1,
-1
-],
-[
-"2026-12-21",
-25,
-12,
-1,
-1
-],
-[
-"2026-12-23",
-33,
-19,
-1,
-1
-],
-[
-"2026-12-27",
-31,
-16,
-1,
-1
-],
-[
-"2026-12-29",
-36,
-17,
-1,
-1
-]
-],
-"gp": 34,
-"why": [
-"Myles Turner (25 min a game) has missed 13 games.",
-"In 15 games without him this season: 30 min and 14.5 pts. With him: 19 and 9.9.",
-"Jaime Jaquez Jr. is out too.",
-"Next in line at C on ESPN's depth chart."
-],
-"caution": [
-"Kyle Kuzma may return and take minutes back."
-],
-"back": "2027-01-12",
-"window": 6,
-"days": [
-"2026-12-31",
-"2027-01-01",
-"2027-01-03",
-"2027-01-05",
-"2027-01-07",
-"2027-01-09"
-],
-"jump": 21,
-"up": 3.9,
-"score": 3.73
-},
-{
 "id": "5093267",
 "player": "Collin Murray-Boyles",
 "team": "TOR",
@@ -1322,6 +1188,138 @@
 "jump": 9,
 "up": 3.8,
 "score": 3.5
+},
+{
+"id": "5105623",
+"player": "Kel'el Ware",
+"team": "MIL",
+"pos": "C/PF",
+"owner": "Retirement Home",
+"kind": "Taking over",
+"new": false,
+"key": "Myles Turner",
+"holder": "Myles Turner",
+"since": "2026-12-26",
+"season": {
+"min": 24.0,
+"pts": 11.9,
+"reb": 8.3,
+"ast": 1.4,
+"st": 0.8,
+"blk": 1.1,
+"tpm": 0.9
+},
+"last3": {
+"min": 33.3,
+"pts": 17.3,
+"reb": 13.3,
+"ast": 2.7,
+"st": 0.7,
+"blk": 1.0,
+"tpm": 0.3
+},
+"expect": {
+"min": 29.8,
+"pts": 14.7,
+"reb": 10.1,
+"ast": 1.9,
+"st": 0.9,
+"blk": 1.3,
+"tpm": 1.0
+},
+"log": [
+[
+"2026-12-10",
+28,
+9,
+1,
+1
+],
+[
+"2026-12-12",
+27,
+13,
+1,
+1
+],
+[
+"2026-12-14",
+32,
+12,
+1,
+1
+],
+[
+"2026-12-16",
+28,
+7,
+1,
+1
+],
+[
+"2026-12-18",
+36,
+27,
+1,
+1
+],
+[
+"2026-12-20",
+32,
+20,
+1,
+1
+],
+[
+"2026-12-21",
+25,
+12,
+1,
+1
+],
+[
+"2026-12-23",
+33,
+19,
+1,
+1
+],
+[
+"2026-12-27",
+31,
+16,
+1,
+1
+],
+[
+"2026-12-29",
+36,
+17,
+1,
+1
+]
+],
+"gp": 34,
+"why": [
+"Myles Turner (25 min a game) has missed 13 games.",
+"In 15 games without him this season: 30 min and 14.5 pts. With him: 19 and 9.9.",
+"Jaime Jaquez Jr. is out too.",
+"Next in line at C on ESPN's depth chart."
+],
+"caution": [],
+"back": "2027-01-12",
+"window": 6,
+"days": [
+"2026-12-31",
+"2027-01-01",
+"2027-01-03",
+"2027-01-05",
+"2027-01-07",
+"2027-01-09"
+],
+"jump": 24,
+"up": 3.4,
+"score": 3.13
 },
 {
 "id": "4222252",
@@ -2242,6 +2240,139 @@
 "jump": 10,
 "up": 2.6,
 "score": 1.35
+},
+{
+"id": "5082206",
+"player": "Brayden Burries",
+"team": "MIL",
+"pos": "PG/SG",
+"owner": "Extra chromosome strength",
+"kind": "Taking over",
+"new": false,
+"key": "Jaime Jaquez Jr.",
+"holder": "Jaime Jaquez Jr.",
+"since": "2026-12-30",
+"season": {
+"min": 25.4,
+"pts": 12.8,
+"reb": 5.5,
+"ast": 2.8,
+"st": 1.2,
+"blk": 0.2,
+"tpm": 1.3
+},
+"last3": {
+"min": 32.3,
+"pts": 18.3,
+"reb": 4.7,
+"ast": 2.3,
+"st": 2.3,
+"blk": 0.7,
+"tpm": 2.0
+},
+"expect": {
+"min": 28.2,
+"pts": 14.7,
+"reb": 5.8,
+"ast": 3.1,
+"st": 1.4,
+"blk": 0.2,
+"tpm": 1.5
+},
+"log": [
+[
+"2026-12-10",
+26,
+13,
+0,
+0
+],
+[
+"2026-12-12",
+25,
+14,
+0,
+0
+],
+[
+"2026-12-14",
+25,
+21,
+0,
+1
+],
+[
+"2026-12-16",
+27,
+18,
+0,
+1
+],
+[
+"2026-12-18",
+38,
+16,
+1,
+1
+],
+[
+"2026-12-20",
+33,
+4,
+1,
+1
+],
+[
+"2026-12-21",
+33,
+18,
+1,
+1
+],
+[
+"2026-12-23",
+36,
+15,
+1,
+1
+],
+[
+"2026-12-27",
+24,
+16,
+0,
+1
+],
+[
+"2026-12-29",
+37,
+24,
+1,
+1
+]
+],
+"gp": 34,
+"why": [
+"Jaime Jaquez Jr. (27 min a game) has missed 8 games.",
+"In 10 games without him this season: 30 min and 15.9 pts. With him: 23 and 11.5.",
+"Kyle Kuzma is out too."
+],
+"caution": [
+"Ryan Rollins may return and take minutes back."
+],
+"back": "2027-01-05",
+"window": 3,
+"days": [
+"2026-12-31",
+"2027-01-01",
+"2027-01-03",
+"2027-01-05",
+"2027-01-07",
+"2027-01-09"
+],
+"jump": 9,
+"up": 2.7,
+"score": 1.32
 },
 {
 "id": "6478",
@@ -3965,138 +4096,6 @@
 "score": -0.43
 },
 {
-"id": "5082206",
-"player": "Brayden Burries",
-"team": "MIL",
-"pos": "PG/SG",
-"owner": "Extra chromosome strength",
-"kind": "Taking over",
-"new": false,
-"key": "Jaime Jaquez Jr.",
-"holder": "Jaime Jaquez Jr.",
-"since": "2026-12-30",
-"season": {
-"min": 25.4,
-"pts": 12.8,
-"reb": 5.5,
-"ast": 2.8,
-"st": 1.2,
-"blk": 0.2,
-"tpm": 1.3
-},
-"last3": {
-"min": 32.3,
-"pts": 18.3,
-"reb": 4.7,
-"ast": 2.3,
-"st": 2.3,
-"blk": 0.7,
-"tpm": 2.0
-},
-"expect": {
-"min": 27.4,
-"pts": 13.9,
-"reb": 5.8,
-"ast": 3.0,
-"st": 1.3,
-"blk": 0.2,
-"tpm": 1.4
-},
-"log": [
-[
-"2026-12-10",
-26,
-13,
-0,
-0
-],
-[
-"2026-12-12",
-25,
-14,
-0,
-0
-],
-[
-"2026-12-14",
-25,
-21,
-0,
-1
-],
-[
-"2026-12-16",
-27,
-18,
-0,
-1
-],
-[
-"2026-12-18",
-38,
-16,
-1,
-1
-],
-[
-"2026-12-20",
-33,
-4,
-1,
-1
-],
-[
-"2026-12-21",
-33,
-18,
-1,
-1
-],
-[
-"2026-12-23",
-36,
-15,
-1,
-1
-],
-[
-"2026-12-27",
-24,
-16,
-0,
-1
-],
-[
-"2026-12-29",
-37,
-24,
-1,
-1
-]
-],
-"gp": 34,
-"why": [
-"Jaime Jaquez Jr. (27 min a game) has missed 8 games.",
-"In 10 games without him this season: 30 min and 15.9 pts. With him: 23 and 11.5."
-],
-"caution": [
-"Kyle Kuzma and Ryan Rollins may return and take minutes back."
-],
-"back": "2027-01-05",
-"window": 3,
-"days": [
-"2026-12-31",
-"2027-01-01",
-"2027-01-03",
-"2027-01-05",
-"2027-01-07",
-"2027-01-09"
-],
-"jump": 7,
-"up": 1.5,
-"score": -0.48
-},
-{
 "id": "5075626",
 "player": "Baba Miller",
 "team": "LAC",
@@ -4361,139 +4360,6 @@
 "score": -0.7
 },
 {
-"id": "4591725",
-"player": "Ryan Rollins",
-"team": "MIL",
-"pos": "PG",
-"owner": "W (Dec 30)",
-"kind": "Taking over",
-"new": false,
-"key": "Jaime Jaquez Jr.",
-"holder": "Jaime Jaquez Jr.",
-"since": "2026-12-29",
-"season": {
-"min": 26.2,
-"pts": 12.7,
-"reb": 4.2,
-"ast": 4.4,
-"st": 1.3,
-"blk": 0.3,
-"tpm": 1.8
-},
-"last3": {
-"min": 31.7,
-"pts": 15.7,
-"reb": 3.7,
-"ast": 5.0,
-"st": 1.7,
-"blk": 0.0,
-"tpm": 1.3
-},
-"expect": {
-"min": 28.3,
-"pts": 13.9,
-"reb": 4.4,
-"ast": 4.7,
-"st": 1.4,
-"blk": 0.3,
-"tpm": 1.9
-},
-"log": [
-[
-"2026-12-06",
-29,
-12,
-1,
-0
-],
-[
-"2026-12-10",
-17,
-4,
-1,
-0
-],
-[
-"2026-12-12",
-20,
-5,
-1,
-0
-],
-[
-"2026-12-14",
-32,
-24,
-1,
-1
-],
-[
-"2026-12-16",
-23,
-16,
-1,
-1
-],
-[
-"2026-12-18",
-33,
-19,
-1,
-1
-],
-[
-"2026-12-20",
-29,
-24,
-1,
-1
-],
-[
-"2026-12-21",
-33,
-20,
-1,
-1
-],
-[
-"2026-12-23",
-37,
-21,
-1,
-1
-],
-[
-"2026-12-27",
-25,
-6,
-1,
-1
-]
-],
-"gp": 31,
-"why": [
-"Jaime Jaquez Jr. (27 min a game) has missed 8 games.",
-"In 9 games without him this season: 32 min and 19.9 pts. With him: 24 and 9.7."
-],
-"caution": [
-"Kyle Kuzma may return and take minutes back.",
-"He is on the injury report himself (back)."
-],
-"back": "2027-01-05",
-"window": 3,
-"days": [
-"2026-12-31",
-"2027-01-01",
-"2027-01-03",
-"2027-01-05",
-"2027-01-07",
-"2027-01-09"
-],
-"jump": 8,
-"up": 1.6,
-"score": -0.76
-},
-{
 "id": "4278067",
 "player": "Nic Claxton",
 "team": "CHI",
@@ -4627,6 +4493,140 @@
 "jump": 19,
 "up": 2.4,
 "score": -0.96
+},
+{
+"id": "4397475",
+"player": "AJ Green",
+"team": "MIL",
+"pos": "SF/SG",
+"owner": null,
+"kind": "Taking over",
+"new": false,
+"key": "Jaime Jaquez Jr.",
+"holder": "Jaime Jaquez Jr.",
+"since": "2026-12-28",
+"season": {
+"min": 18.2,
+"pts": 6.9,
+"reb": 1.8,
+"ast": 1.4,
+"st": 0.2,
+"blk": 0.1,
+"tpm": 2.0
+},
+"last3": {
+"min": 31.3,
+"pts": 8.0,
+"reb": 2.3,
+"ast": 2.3,
+"st": 1.0,
+"blk": 0.3,
+"tpm": 2.3
+},
+"expect": {
+"min": 24.0,
+"pts": 8.8,
+"reb": 2.3,
+"ast": 1.8,
+"st": 0.4,
+"blk": 0.2,
+"tpm": 2.6
+},
+"log": [
+[
+"2026-12-10",
+15,
+5,
+0,
+0
+],
+[
+"2026-12-12",
+15,
+6,
+0,
+0
+],
+[
+"2026-12-14",
+22,
+10,
+0,
+1
+],
+[
+"2026-12-16",
+16,
+8,
+0,
+1
+],
+[
+"2026-12-18",
+21,
+6,
+0,
+1
+],
+[
+"2026-12-20",
+19,
+1,
+1,
+1
+],
+[
+"2026-12-21",
+31,
+15,
+1,
+1
+],
+[
+"2026-12-23",
+32,
+12,
+0,
+1
+],
+[
+"2026-12-27",
+29,
+6,
+1,
+1
+],
+[
+"2026-12-29",
+33,
+6,
+1,
+1
+]
+],
+"gp": 32,
+"why": [
+"Jaime Jaquez Jr. (27 min a game) has missed 8 games.",
+"In 10 games without him this season: 25 min and 8.6 pts. With him: 15 and 6.1.",
+"Kyle Kuzma is out too.",
+"Started 2 of the last 3 after mostly coming off the bench."
+],
+"caution": [
+"Ryan Rollins may return and take minutes back."
+],
+"back": "2027-01-05",
+"window": 3,
+"days": [
+"2026-12-31",
+"2027-01-01",
+"2027-01-03",
+"2027-01-05",
+"2027-01-07",
+"2027-01-09"
+],
+"jump": 31,
+"up": 3.2,
+"score": -0.98
 },
 {
 "id": "4397020",
@@ -4890,6 +4890,142 @@
 "jump": 16,
 "up": 2.7,
 "score": -1.19
+},
+{
+"id": "4433192",
+"player": "Tari Eason",
+"team": "HOU",
+"pos": "PF/SF/SG",
+"owner": "FA",
+"kind": "Next up",
+"new": true,
+"key": "Kevin Durant",
+"holder": "Kevin Durant",
+"since": "2026-12-30",
+"season": {
+"min": 24.3,
+"pts": 10.8,
+"reb": 5.8,
+"ast": 1.6,
+"st": 1.1,
+"blk": 1.0,
+"tpm": 1.3
+},
+"last3": {
+"min": 27.0,
+"pts": 12.0,
+"reb": 5.7,
+"ast": 1.3,
+"st": 2.3,
+"blk": 1.0,
+"tpm": 2.0
+},
+"expect": {
+"min": 26.1,
+"pts": 11.7,
+"reb": 6.3,
+"ast": 1.8,
+"st": 1.2,
+"blk": 1.1,
+"tpm": 1.4
+},
+"log": [
+[
+"2026-12-01",
+26,
+13,
+0,
+0
+],
+[
+"2026-12-06",
+19,
+8,
+0,
+0
+],
+[
+"2026-12-10",
+23,
+11,
+0,
+0
+],
+[
+"2026-12-13",
+23,
+10,
+0,
+0
+],
+[
+"2026-12-14",
+37,
+16,
+1,
+0
+],
+[
+"2026-12-16",
+20,
+15,
+0,
+0
+],
+[
+"2026-12-18",
+26,
+15,
+0,
+0
+],
+[
+"2026-12-20",
+28,
+13,
+0,
+0
+],
+[
+"2026-12-23",
+28,
+12,
+0,
+0
+],
+[
+"2026-12-27",
+25,
+11,
+0,
+0
+]
+],
+"gp": 31,
+"why": [
+"Kevin Durant (33 min a game) was just ruled out.",
+"Too few games to compare with and without him, so this is a projection.",
+"Fred VanVleet is out too.",
+"Next in line at SF on ESPN's depth chart."
+],
+"caution": [
+"Short window: Kevin Durant could be back after 1 game.",
+"Hitting 64% over his last 5 (season 51%), which should cool off.",
+"He is on the injury report himself (thigh)."
+],
+"back": "2027-01-01",
+"window": 1,
+"days": [
+"2026-12-30",
+"2027-01-01",
+"2027-01-03",
+"2027-01-05",
+"2027-01-07",
+"2027-01-09"
+],
+"jump": 11,
+"up": 1.8,
+"score": -1.41
 },
 {
 "id": "4432181",
@@ -5686,139 +5822,6 @@
 "jump": 18,
 "up": 2.3,
 "score": -2.47
-},
-{
-"id": "4397475",
-"player": "AJ Green",
-"team": "MIL",
-"pos": "SF/SG",
-"owner": null,
-"kind": "Taking over",
-"new": false,
-"key": "Jaime Jaquez Jr.",
-"holder": "Jaime Jaquez Jr.",
-"since": "2026-12-28",
-"season": {
-"min": 18.2,
-"pts": 6.9,
-"reb": 1.8,
-"ast": 1.4,
-"st": 0.2,
-"blk": 0.1,
-"tpm": 2.0
-},
-"last3": {
-"min": 31.3,
-"pts": 8.0,
-"reb": 2.3,
-"ast": 2.3,
-"st": 1.0,
-"blk": 0.3,
-"tpm": 2.3
-},
-"expect": {
-"min": 22.0,
-"pts": 8.2,
-"reb": 2.2,
-"ast": 1.7,
-"st": 0.3,
-"blk": 0.2,
-"tpm": 2.4
-},
-"log": [
-[
-"2026-12-10",
-15,
-5,
-0,
-0
-],
-[
-"2026-12-12",
-15,
-6,
-0,
-0
-],
-[
-"2026-12-14",
-22,
-10,
-0,
-1
-],
-[
-"2026-12-16",
-16,
-8,
-0,
-1
-],
-[
-"2026-12-18",
-21,
-6,
-0,
-1
-],
-[
-"2026-12-20",
-19,
-1,
-1,
-1
-],
-[
-"2026-12-21",
-31,
-15,
-1,
-1
-],
-[
-"2026-12-23",
-32,
-12,
-0,
-1
-],
-[
-"2026-12-27",
-29,
-6,
-1,
-1
-],
-[
-"2026-12-29",
-33,
-6,
-1,
-1
-]
-],
-"gp": 32,
-"why": [
-"Jaime Jaquez Jr. (27 min a game) has missed 8 games.",
-"In 10 games without him this season: 25 min and 8.6 pts. With him: 15 and 6.1.",
-"Started 2 of the last 3 after mostly coming off the bench."
-],
-"caution": [
-"Kyle Kuzma and Ryan Rollins may return and take minutes back."
-],
-"back": "2027-01-05",
-"window": 3,
-"days": [
-"2026-12-31",
-"2027-01-01",
-"2027-01-03",
-"2027-01-05",
-"2027-01-07",
-"2027-01-09"
-],
-"jump": 23,
-"up": 2.2,
-"score": -2.51
 },
 {
 "id": "4997536",
@@ -6618,6 +6621,139 @@
 "score": -3.27
 },
 {
+"id": "4997526",
+"player": "Ousmane Dieng",
+"team": "MIL",
+"pos": "PF/C/SF",
+"owner": null,
+"kind": "Taking over",
+"new": false,
+"key": "Jaime Jaquez Jr.",
+"holder": "Jaime Jaquez Jr.",
+"since": "2026-12-28",
+"season": {
+"min": 18.1,
+"pts": 6.0,
+"reb": 2.7,
+"ast": 3.2,
+"st": 0.5,
+"blk": 0.3,
+"tpm": 0.9
+},
+"last3": {
+"min": 24.3,
+"pts": 7.0,
+"reb": 2.7,
+"ast": 5.0,
+"st": 0.3,
+"blk": 0.0,
+"tpm": 0.3
+},
+"expect": {
+"min": 21.8,
+"pts": 7.4,
+"reb": 3.3,
+"ast": 4.0,
+"st": 0.6,
+"blk": 0.4,
+"tpm": 1.0
+},
+"log": [
+[
+"2026-12-06",
+26,
+9,
+0,
+0
+],
+[
+"2026-12-10",
+11,
+4,
+0,
+0
+],
+[
+"2026-12-12",
+17,
+2,
+0,
+0
+],
+[
+"2026-12-14",
+16,
+4,
+0,
+1
+],
+[
+"2026-12-16",
+27,
+12,
+0,
+1
+],
+[
+"2026-12-18",
+18,
+2,
+1,
+1
+],
+[
+"2026-12-20",
+24,
+9,
+0,
+1
+],
+[
+"2026-12-21",
+27,
+12,
+0,
+1
+],
+[
+"2026-12-23",
+23,
+0,
+0,
+1
+],
+[
+"2026-12-29",
+23,
+9,
+0,
+1
+]
+],
+"gp": 23,
+"why": [
+"Jaime Jaquez Jr. (27 min a game) has missed 8 games.",
+"In 9 games without him this season: 24 min and 8.7 pts. With him: 14 and 4.4.",
+"Kyle Kuzma is out too."
+],
+"caution": [
+"Ryan Rollins may return and take minutes back."
+],
+"back": "2027-01-05",
+"window": 3,
+"days": [
+"2026-12-31",
+"2027-01-01",
+"2027-01-03",
+"2027-01-05",
+"2027-01-07",
+"2027-01-09"
+],
+"jump": 22,
+"up": 1.9,
+"score": -3.45
+},
+{
 "id": "3133602",
 "player": "Svi Mykhailiuk",
 "team": "UTA",
@@ -6749,138 +6885,6 @@
 "jump": 23,
 "up": 1.5,
 "score": -3.51
-},
-{
-"id": "4997526",
-"player": "Ousmane Dieng",
-"team": "MIL",
-"pos": "PF/C/SF",
-"owner": null,
-"kind": "Taking over",
-"new": false,
-"key": "Jaime Jaquez Jr.",
-"holder": "Jaime Jaquez Jr.",
-"since": "2026-12-28",
-"season": {
-"min": 18.1,
-"pts": 6.0,
-"reb": 2.7,
-"ast": 3.2,
-"st": 0.5,
-"blk": 0.3,
-"tpm": 0.9
-},
-"last3": {
-"min": 24.3,
-"pts": 7.0,
-"reb": 2.7,
-"ast": 5.0,
-"st": 0.3,
-"blk": 0.0,
-"tpm": 0.3
-},
-"expect": {
-"min": 21.3,
-"pts": 7.1,
-"reb": 3.2,
-"ast": 3.9,
-"st": 0.6,
-"blk": 0.4,
-"tpm": 1.0
-},
-"log": [
-[
-"2026-12-06",
-26,
-9,
-0,
-0
-],
-[
-"2026-12-10",
-11,
-4,
-0,
-0
-],
-[
-"2026-12-12",
-17,
-2,
-0,
-0
-],
-[
-"2026-12-14",
-16,
-4,
-0,
-1
-],
-[
-"2026-12-16",
-27,
-12,
-0,
-1
-],
-[
-"2026-12-18",
-18,
-2,
-1,
-1
-],
-[
-"2026-12-20",
-24,
-9,
-0,
-1
-],
-[
-"2026-12-21",
-27,
-12,
-0,
-1
-],
-[
-"2026-12-23",
-23,
-0,
-0,
-1
-],
-[
-"2026-12-29",
-23,
-9,
-0,
-1
-]
-],
-"gp": 23,
-"why": [
-"Jaime Jaquez Jr. (27 min a game) has missed 8 games.",
-"In 9 games without him this season: 24 min and 8.7 pts. With him: 14 and 4.4."
-],
-"caution": [
-"Kyle Kuzma and Ryan Rollins may return and take minutes back."
-],
-"back": "2027-01-05",
-"window": 3,
-"days": [
-"2026-12-31",
-"2027-01-01",
-"2027-01-03",
-"2027-01-05",
-"2027-01-07",
-"2027-01-09"
-],
-"jump": 19,
-"up": 1.7,
-"score": -3.86
 },
 {
 "id": "4701233",
@@ -7147,6 +7151,139 @@
 "score": -5.16
 },
 {
+"id": "5164559",
+"player": "Nate Ament",
+"team": "MIL",
+"pos": "SF/PF",
+"owner": null,
+"kind": "Next up",
+"new": true,
+"key": "Kyle Kuzma",
+"holder": "Kyle Kuzma",
+"since": "2026-12-30",
+"season": {
+"min": 19.4,
+"pts": 7.1,
+"reb": 3.1,
+"ast": 0.7,
+"st": 0.4,
+"blk": 0.2,
+"tpm": 0.9
+},
+"last3": {
+"min": 21.3,
+"pts": 8.0,
+"reb": 3.0,
+"ast": 1.3,
+"st": 0.3,
+"blk": 0.0,
+"tpm": 1.3
+},
+"expect": {
+"min": 22.9,
+"pts": 8.6,
+"reb": 3.7,
+"ast": 0.8,
+"st": 0.5,
+"blk": 0.2,
+"tpm": 1.1
+},
+"log": [
+[
+"2026-11-28",
+20,
+2,
+1,
+1
+],
+[
+"2026-11-30",
+16,
+0,
+1,
+0
+],
+[
+"2026-12-02",
+10,
+0,
+0,
+0
+],
+[
+"2026-12-06",
+16,
+2,
+0,
+0
+],
+[
+"2026-12-10",
+25,
+19,
+0,
+0
+],
+[
+"2026-12-12",
+23,
+4,
+0,
+1
+],
+[
+"2026-12-14",
+32,
+19,
+1,
+1
+],
+[
+"2026-12-21",
+19,
+4,
+0,
+1
+],
+[
+"2026-12-27",
+18,
+9,
+0,
+1
+],
+[
+"2026-12-29",
+27,
+11,
+1,
+1
+]
+],
+"gp": 28,
+"why": [
+"Kyle Kuzma (28 min a game) has missed 2 games.",
+"In 7 games without him this season: 25 min and 9.6 pts. With him: 18 and 6.3."
+],
+"caution": [
+"Short window: Kyle Kuzma could be back after 1 game.",
+"Ryan Rollins may return and take minutes back."
+],
+"back": "2027-01-01",
+"window": 1,
+"days": [
+"2026-12-31",
+"2027-01-01",
+"2027-01-03",
+"2027-01-05",
+"2027-01-07",
+"2027-01-09"
+],
+"jump": 18,
+"up": 2.1,
+"score": -5.39
+},
+{
 "id": "5238230",
 "player": "Tre Johnson",
 "team": "WAS",
@@ -7334,6 +7471,37 @@
 ]
 },
 {
+"player": "Kevin Durant",
+"team": "HOU",
+"pos": "SF/SG",
+"owner": "Panathinaikos B.C.",
+"min": 33,
+"missed": 0,
+"first": "2026-12-30",
+"injury": "Rest",
+"back": "2027-01-01",
+"fill": [
+{
+"player": "Tari Eason",
+"owner": "FA",
+"was": 24,
+"now": 26
+},
+{
+"player": "Reed Sheppard",
+"owner": null,
+"was": 19,
+"now": 21
+},
+{
+"player": "Marcus Smart",
+"owner": "FA",
+"was": 22,
+"now": 24
+}
+]
+},
+{
 "player": "LeBron James",
 "team": "PHI",
 "pos": "PF/SF",
@@ -7380,6 +7548,37 @@
 "owner": null,
 "was": 14,
 "now": 16
+}
+]
+},
+{
+"player": "Fred VanVleet",
+"team": "HOU",
+"pos": "PG",
+"owner": "Growling Carpetbaggers",
+"min": 29,
+"missed": 0,
+"first": "2026-12-30",
+"injury": "Knee",
+"back": "2027-01-01",
+"fill": [
+{
+"player": "Marcus Smart",
+"owner": "FA",
+"was": 22,
+"now": 24
+},
+{
+"player": "Reed Sheppard",
+"owner": null,
+"was": 19,
+"now": 21
+},
+{
+"player": "Tari Eason",
+"owner": "FA",
+"was": 24,
+"now": 26
 }
 ]
 },
@@ -7516,6 +7715,37 @@
 "owner": "FA",
 "was": 16,
 "now": 19
+}
+]
+},
+{
+"player": "Kyle Kuzma",
+"team": "MIL",
+"pos": "PF",
+"owner": "FA",
+"min": 28,
+"missed": 2,
+"first": "2026-12-27",
+"injury": "Abdomen",
+"back": "2027-01-01",
+"fill": [
+{
+"player": "Nate Ament",
+"owner": null,
+"was": 19,
+"now": 23
+},
+{
+"player": "Ousmane Dieng",
+"owner": null,
+"was": 18,
+"now": 22
+},
+{
+"player": "AJ Green",
+"owner": null,
+"was": 18,
+"now": 24
 }
 ]
 },
@@ -8231,19 +8461,19 @@
 "player": "Caris LeVert",
 "owner": null,
 "was": 11,
-"now": 13
+"now": 16
 },
 {
 "player": "Ousmane Dieng",
 "owner": null,
 "was": 18,
-"now": 21
+"now": 22
 },
 {
 "player": "Kel'el Ware",
 "owner": "Retirement Home",
 "was": 24,
-"now": 29
+"now": 30
 }
 ]
 },
@@ -8412,19 +8642,19 @@
 "player": "Kel'el Ware",
 "owner": "Retirement Home",
 "was": 24,
-"now": 29
+"now": 30
 },
 {
 "player": "Ousmane Dieng",
 "owner": null,
 "was": 18,
-"now": 21
+"now": 22
 },
 {
-"player": "Nate Ament",
+"player": "Jericho Sims",
 "owner": null,
-"was": 19,
-"now": 21
+"was": 11,
+"now": 13
 }
 ]
 },

@@ -9,7 +9,7 @@
 "drop": "Neemias Queta",
 "cost": 0.0,
 "alt": "Jared McCain",
-"alt_cost": 0.59
+"alt_cost": 0.58
 },
 {
 "player": "Bones Hyland",
@@ -18,7 +18,7 @@
 "healthy": 17,
 "size": 15,
 "drop": "Jared McCain",
-"cost": 0.59,
+"cost": 0.58,
 "alt": "Kelly Oubre Jr.",
 "alt_cost": 0.0
 },
@@ -112,7 +112,7 @@
 "add_status": "Waiver claim, plays from Fri Jan 1",
 "exp_gain": -0.19,
 "next_gain": 0.9,
-"later_gain": 1.0,
+"later_gain": 0.99,
 "total_gain": 1.71,
 "games_gain": -1.0,
 "helps": "Small boost to many categories",
@@ -127,8 +127,8 @@
 "add_status": "Waiver claim, plays from Thu Dec 31",
 "exp_gain": 0.26,
 "next_gain": 0.03,
-"later_gain": 0.96,
-"total_gain": 1.25,
+"later_gain": 0.95,
+"total_gain": 1.24,
 "games_gain": 0.0,
 "helps": "MIN +6%, FTM +4%, 3PM +3%, PTS +4%, REB +5%",
 "team": "IND",
@@ -151,7 +151,7 @@
 },
 {
 "team": "LaOne Seed",
-"exp": 8.3,
+"exp": 8.4,
 "me": false
 },
 {
@@ -165,13 +165,13 @@
 "me": false
 },
 {
-"team": "Panathinaikos B.C.",
+"team": "Extra chromosome strength",
 "exp": 7.3,
 "me": false
 },
 {
-"team": "Extra chromosome strength",
-"exp": 7.3,
+"team": "Panathinaikos B.C.",
+"exp": 7.2,
 "me": false
 },
 {
@@ -219,7 +219,7 @@
 },
 {
 "cat": "AST",
-"p": 42
+"p": 43
 },
 {
 "cat": "STL",
@@ -244,7 +244,7 @@
 ],
 "odds": {
 "playoffs": 93,
-"bye": 27,
+"bye": 26,
 "title": 15
 }
 }
