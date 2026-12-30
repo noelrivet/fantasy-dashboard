@@ -58,8 +58,8 @@
 "Bam Adebayo",
 "Desmond Bane",
 "Domantas Sabonis",
-"Trey Murphy III",
 "Naz Reid",
+"Trey Murphy III",
 "Jared McCain",
 "Bones Hyland"
 ],
@@ -100,10 +100,10 @@
 "add": "Jrue Holiday",
 "drop": "Bones Hyland",
 "add_status": "Waiver claim, plays from Fri Jan 1",
-"exp_gain": -0.2,
-"next_gain": 0.8,
-"later_gain": 1.07,
-"total_gain": 1.68,
+"exp_gain": -0.19,
+"next_gain": 0.79,
+"later_gain": 1.22,
+"total_gain": 1.82,
 "games_gain": -1.0,
 "helps": "Small boost to many categories",
 "team": "POR",
@@ -118,7 +118,7 @@
 "exp_gain": -0.05,
 "next_gain": 0.02,
 "later_gain": 0.85,
-"total_gain": 0.81,
+"total_gain": 0.82,
 "games_gain": -1.0,
 "helps": "TO +3%",
 "team": "IND",
@@ -127,30 +127,30 @@
 ],
 "adds_left": 15,
 "later_weeks": 8,
-"season_exp": 8.9,
+"season_exp": 8.8,
 "league": [
 {
 "team": "The Truth.",
-"exp": 8.9,
+"exp": 8.8,
 "me": true
 },
 {
-"team": "LaOne Seed",
+"team": "Luka & Bums Co.",
 "exp": 8.4,
 "me": false
 },
 {
-"team": "Luka & Bums Co.",
+"team": "LaOne Seed",
 "exp": 8.3,
 "me": false
 },
 {
-"team": "Kobe wagyu w/ side of curry",
-"exp": 7.9,
+"team": "Retirement Home",
+"exp": 8.0,
 "me": false
 },
 {
-"team": "Retirement Home",
+"team": "Kobe wagyu w/ side of curry",
 "exp": 7.9,
 "me": false
 },
@@ -166,22 +166,22 @@
 },
 {
 "team": "Growling Carpetbaggers",
-"exp": 5.7,
+"exp": 5.6,
 "me": false
 }
 ],
 "cats": [
 {
 "cat": "MIN",
-"p": 66
+"p": 64
 },
 {
 "cat": "FGM",
-"p": 62
+"p": 60
 },
 {
 "cat": "FG%",
-"p": 39
+"p": 36
 },
 {
 "cat": "FTM",
@@ -189,11 +189,11 @@
 },
 {
 "cat": "FT%",
-"p": 62
+"p": 63
 },
 {
 "cat": "3PM",
-"p": 59
+"p": 58
 },
 {
 "cat": "3P%",
@@ -201,7 +201,7 @@
 },
 {
 "cat": "PTS",
-"p": 70
+"p": 68
 },
 {
 "cat": "REB",
@@ -209,7 +209,7 @@
 },
 {
 "cat": "AST",
-"p": 41
+"p": 39
 },
 {
 "cat": "STL",
@@ -217,24 +217,24 @@
 },
 {
 "cat": "BLK",
-"p": 40
+"p": 39
 },
 {
 "cat": "TO",
-"p": 31
+"p": 32
 },
 {
 "cat": "DD",
-"p": 76
+"p": 75
 },
 {
 "cat": "TD",
-"p": 67
+"p": 66
 }
 ],
 "odds": {
-"playoffs": 97,
-"bye": 40,
-"title": 18
+"playoffs": 96,
+"bye": 37,
+"title": 17
 }
 }

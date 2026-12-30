@@ -26,8 +26,8 @@
 "Neemias Queta",
 "Jared McCain"
 ],
-"base_exp": 7.69,
-"plan_exp": 7.92,
+"base_exp": 7.57,
+"plan_exp": 7.8,
 "base_games": 48.2,
 "plan_games": 49.2,
 "adds": 2,
@@ -48,23 +48,23 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 43,
-"plan": 51
+"now": 42,
+"plan": 50
 },
 {
 "cat": "FGM",
-"now": 54,
-"plan": 55
+"now": 53,
+"plan": 53
 },
 {
 "cat": "FG%",
-"now": 61,
-"plan": 58
+"now": 59,
+"plan": 56
 },
 {
 "cat": "FTM",
-"now": 76,
-"plan": 76
+"now": 75,
+"plan": 75
 },
 {
 "cat": "FT%",
@@ -74,17 +74,17 @@
 {
 "cat": "3PM",
 "now": 36,
-"plan": 41
+"plan": 40
 },
 {
 "cat": "3P%",
-"now": 59,
-"plan": 59
+"now": 60,
+"plan": 60
 },
 {
 "cat": "PTS",
-"now": 59,
-"plan": 60
+"now": 57,
+"plan": 58
 },
 {
 "cat": "REB",
@@ -93,13 +93,13 @@
 },
 {
 "cat": "AST",
-"now": 45,
-"plan": 49
+"now": 43,
+"plan": 47
 },
 {
 "cat": "STL",
-"now": 80,
-"plan": 82
+"now": 79,
+"plan": 81
 },
 {
 "cat": "BLK",
@@ -108,13 +108,13 @@
 },
 {
 "cat": "TO",
-"now": 61,
-"plan": 59
+"now": 62,
+"plan": 60
 },
 {
 "cat": "DD",
-"now": 49,
-"plan": 50
+"now": 48,
+"plan": 49
 },
 {
 "cat": "TD",
@@ -253,7 +253,7 @@
 "hurts": [
 [
 "FG%",
--2
+-3
 ],
 [
 "TO",
@@ -440,8 +440,8 @@
 "Neemias Queta",
 "Jared McCain"
 ],
-"base_exp": 7.69,
-"plan_exp": 7.92,
+"base_exp": 7.57,
+"plan_exp": 7.8,
 "base_games": 48.2,
 "plan_games": 49.2,
 "adds": 2,
@@ -462,23 +462,23 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 43,
-"plan": 51
+"now": 42,
+"plan": 50
 },
 {
 "cat": "FGM",
-"now": 54,
-"plan": 55
+"now": 53,
+"plan": 53
 },
 {
 "cat": "FG%",
-"now": 61,
-"plan": 58
+"now": 59,
+"plan": 56
 },
 {
 "cat": "FTM",
-"now": 76,
-"plan": 76
+"now": 75,
+"plan": 75
 },
 {
 "cat": "FT%",
@@ -488,17 +488,17 @@
 {
 "cat": "3PM",
 "now": 36,
-"plan": 41
+"plan": 40
 },
 {
 "cat": "3P%",
-"now": 59,
-"plan": 59
+"now": 60,
+"plan": 60
 },
 {
 "cat": "PTS",
-"now": 59,
-"plan": 60
+"now": 57,
+"plan": 58
 },
 {
 "cat": "REB",
@@ -507,13 +507,13 @@
 },
 {
 "cat": "AST",
-"now": 45,
-"plan": 49
+"now": 43,
+"plan": 47
 },
 {
 "cat": "STL",
-"now": 80,
-"plan": 82
+"now": 79,
+"plan": 81
 },
 {
 "cat": "BLK",
@@ -522,13 +522,13 @@
 },
 {
 "cat": "TO",
-"now": 61,
-"plan": 59
+"now": 62,
+"plan": 60
 },
 {
 "cat": "DD",
-"now": 49,
-"plan": 50
+"now": 48,
+"plan": 49
 },
 {
 "cat": "TD",
@@ -667,7 +667,7 @@
 "hurts": [
 [
 "FG%",
--2
+-3
 ],
 [
 "TO",
