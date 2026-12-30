@@ -101,9 +101,9 @@
 "drop": "Bones Hyland",
 "add_status": "Waiver claim, plays from Fri Jan 1",
 "exp_gain": -0.2,
-"next_gain": 0.89,
-"later_gain": 1.1,
-"total_gain": 1.78,
+"next_gain": 0.8,
+"later_gain": 1.08,
+"total_gain": 1.68,
 "games_gain": -1.0,
 "helps": "Small boost to many categories",
 "team": "POR",
@@ -116,9 +116,9 @@
 "drop": "Jared McCain",
 "add_status": "Waiver claim, plays from Thu Dec 31",
 "exp_gain": -0.05,
-"next_gain": 0.03,
-"later_gain": 0.81,
-"total_gain": 0.79,
+"next_gain": 0.02,
+"later_gain": 0.85,
+"total_gain": 0.81,
 "games_gain": -1.0,
 "helps": "TO +3%",
 "team": "IND",
@@ -127,11 +127,11 @@
 ],
 "adds_left": 15,
 "later_weeks": 8,
-"season_exp": 8.8,
+"season_exp": 8.9,
 "league": [
 {
 "team": "The Truth.",
-"exp": 8.8,
+"exp": 8.9,
 "me": true
 },
 {
@@ -156,24 +156,24 @@
 },
 {
 "team": "Panathinaikos B.C.",
-"exp": 7.3,
+"exp": 7.4,
 "me": false
 },
 {
 "team": "Extra chromosome strength",
-"exp": 7.2,
+"exp": 7.3,
 "me": false
 },
 {
 "team": "Growling Carpetbaggers",
-"exp": 5.8,
+"exp": 5.7,
 "me": false
 }
 ],
 "cats": [
 {
 "cat": "MIN",
-"p": 65
+"p": 66
 },
 {
 "cat": "FGM",
@@ -189,27 +189,27 @@
 },
 {
 "cat": "FT%",
-"p": 61
+"p": 62
 },
 {
 "cat": "3PM",
-"p": 57
+"p": 59
 },
 {
 "cat": "3P%",
-"p": 46
+"p": 48
 },
 {
 "cat": "PTS",
-"p": 69
+"p": 70
 },
 {
 "cat": "REB",
-"p": 75
+"p": 74
 },
 {
 "cat": "AST",
-"p": 40
+"p": 41
 },
 {
 "cat": "STL",
@@ -217,7 +217,7 @@
 },
 {
 "cat": "BLK",
-"p": 39
+"p": 41
 },
 {
 "cat": "TO",
@@ -229,12 +229,12 @@
 },
 {
 "cat": "TD",
-"p": 64
+"p": 67
 }
 ],
 "odds": {
-"playoffs": 95,
-"bye": 35,
-"title": 16
+"playoffs": 97,
+"bye": 40,
+"title": 18
 }
 }

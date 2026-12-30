@@ -26,8 +26,8 @@
 "Neemias Queta",
 "Jared McCain"
 ],
-"base_exp": 7.58,
-"plan_exp": 7.81,
+"base_exp": 7.7,
+"plan_exp": 7.92,
 "base_games": 48.2,
 "plan_games": 49.2,
 "adds": 2,
@@ -35,7 +35,6 @@
 "MIN",
 "FGM",
 "FG%",
-"FTM",
 "FT%",
 "3PM",
 "3P%",
@@ -55,27 +54,27 @@
 {
 "cat": "FGM",
 "now": 54,
-"plan": 54
+"plan": 55
 },
 {
 "cat": "FG%",
-"now": 62,
-"plan": 59
+"now": 61,
+"plan": 58
 },
 {
 "cat": "FTM",
-"now": 74,
-"plan": 74
+"now": 75,
+"plan": 75
 },
 {
 "cat": "FT%",
-"now": 40,
-"plan": 40
+"now": 41,
+"plan": 42
 },
 {
 "cat": "3PM",
 "now": 37,
-"plan": 42
+"plan": 41
 },
 {
 "cat": "3P%",
@@ -84,13 +83,13 @@
 },
 {
 "cat": "PTS",
-"now": 58,
-"plan": 59
+"now": 59,
+"plan": 60
 },
 {
 "cat": "REB",
-"now": 46,
-"plan": 52
+"now": 47,
+"plan": 53
 },
 {
 "cat": "AST",
@@ -99,12 +98,12 @@
 },
 {
 "cat": "STL",
-"now": 78,
-"plan": 81
+"now": 80,
+"plan": 82
 },
 {
 "cat": "BLK",
-"now": 3,
+"now": 2,
 "plan": 2
 },
 {
@@ -114,13 +113,13 @@
 },
 {
 "cat": "DD",
-"now": 46,
-"plan": 47
+"now": 48,
+"plan": 49
 },
 {
 "cat": "TD",
-"now": 52,
-"plan": 52
+"now": 56,
+"plan": 56
 }
 ],
 "days": [
@@ -254,7 +253,7 @@
 "hurts": [
 [
 "FG%",
--3
+-2
 ],
 [
 "TO",
@@ -441,8 +440,8 @@
 "Neemias Queta",
 "Jared McCain"
 ],
-"base_exp": 7.58,
-"plan_exp": 7.81,
+"base_exp": 7.7,
+"plan_exp": 7.92,
 "base_games": 48.2,
 "plan_games": 49.2,
 "adds": 2,
@@ -450,7 +449,6 @@
 "MIN",
 "FGM",
 "FG%",
-"FTM",
 "FT%",
 "3PM",
 "3P%",
@@ -470,27 +468,27 @@
 {
 "cat": "FGM",
 "now": 54,
-"plan": 54
+"plan": 55
 },
 {
 "cat": "FG%",
-"now": 62,
-"plan": 59
+"now": 61,
+"plan": 58
 },
 {
 "cat": "FTM",
-"now": 74,
-"plan": 74
+"now": 75,
+"plan": 75
 },
 {
 "cat": "FT%",
-"now": 40,
-"plan": 40
+"now": 41,
+"plan": 42
 },
 {
 "cat": "3PM",
 "now": 37,
-"plan": 42
+"plan": 41
 },
 {
 "cat": "3P%",
@@ -499,13 +497,13 @@
 },
 {
 "cat": "PTS",
-"now": 58,
-"plan": 59
+"now": 59,
+"plan": 60
 },
 {
 "cat": "REB",
-"now": 46,
-"plan": 52
+"now": 47,
+"plan": 53
 },
 {
 "cat": "AST",
@@ -514,12 +512,12 @@
 },
 {
 "cat": "STL",
-"now": 78,
-"plan": 81
+"now": 80,
+"plan": 82
 },
 {
 "cat": "BLK",
-"now": 3,
+"now": 2,
 "plan": 2
 },
 {
@@ -529,13 +527,13 @@
 },
 {
 "cat": "DD",
-"now": 46,
-"plan": 47
+"now": 48,
+"plan": 49
 },
 {
 "cat": "TD",
-"now": 52,
-"plan": 52
+"now": 56,
+"plan": 56
 }
 ],
 "days": [
@@ -669,7 +667,7 @@
 "hurts": [
 [
 "FG%",
--3
+-2
 ],
 [
 "TO",
