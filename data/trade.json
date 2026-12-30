@@ -876,8 +876,8 @@
 "o": "Luka & Bums Co.",
 "t": "NOP",
 "pos": "SF/PF",
-"inj": "DTD",
-"ret": null,
+"inj": "O",
+"ret": "2026-12-31",
 "start": null,
 "s": [
 26.198,
@@ -2100,7 +2100,7 @@
 "o": "LaOne Seed",
 "t": "NOP",
 "pos": "SG/SF/PF",
-"inj": "",
+"inj": "DTD",
 "ret": null,
 "start": null,
 "s": [
