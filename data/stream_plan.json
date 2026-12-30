@@ -1,7 +1,7 @@
 {
 "week": 10,
 "opp": "Kobe wagyu w/ side of curry",
-"today": "2026-12-29",
+"today": "2026-12-30",
 "moves_used": 0,
 "move_limit": 15,
 "adds_left": 15,
@@ -26,7 +26,7 @@
 "Neemias Queta",
 "Jared McCain"
 ],
-"base_exp": 7.7,
+"base_exp": 7.69,
 "plan_exp": 7.92,
 "base_games": 48.2,
 "plan_games": 49.2,
@@ -49,7 +49,7 @@
 {
 "cat": "MIN",
 "now": 43,
-"plan": 52
+"plan": 51
 },
 {
 "cat": "FGM",
@@ -63,23 +63,23 @@
 },
 {
 "cat": "FTM",
-"now": 75,
-"plan": 75
+"now": 76,
+"plan": 76
 },
 {
 "cat": "FT%",
-"now": 41,
-"plan": 42
+"now": 42,
+"plan": 43
 },
 {
 "cat": "3PM",
-"now": 37,
+"now": 36,
 "plan": 41
 },
 {
 "cat": "3P%",
-"now": 60,
-"plan": 60
+"now": 59,
+"plan": 59
 },
 {
 "cat": "PTS",
@@ -88,8 +88,8 @@
 },
 {
 "cat": "REB",
-"now": 47,
-"plan": 53
+"now": 46,
+"plan": 52
 },
 {
 "cat": "AST",
@@ -108,13 +108,13 @@
 },
 {
 "cat": "TO",
-"now": 60,
-"plan": 58
+"now": 61,
+"plan": 59
 },
 {
 "cat": "DD",
-"now": 48,
-"plan": 49
+"now": 49,
+"plan": 50
 },
 {
 "cat": "TD",
@@ -126,7 +126,7 @@
 {
 "date": "2026-12-29",
 "label": "Tue 29",
-"today": true,
+"today": false,
 "nba_games": 9,
 "teams": [
 "ATL",
@@ -157,7 +157,7 @@
 {
 "date": "2026-12-30",
 "label": "Wed 30",
-"today": false,
+"today": true,
 "nba_games": 6,
 "teams": [
 "BOS",
@@ -440,7 +440,7 @@
 "Neemias Queta",
 "Jared McCain"
 ],
-"base_exp": 7.7,
+"base_exp": 7.69,
 "plan_exp": 7.92,
 "base_games": 48.2,
 "plan_games": 49.2,
@@ -463,7 +463,7 @@
 {
 "cat": "MIN",
 "now": 43,
-"plan": 52
+"plan": 51
 },
 {
 "cat": "FGM",
@@ -477,23 +477,23 @@
 },
 {
 "cat": "FTM",
-"now": 75,
-"plan": 75
+"now": 76,
+"plan": 76
 },
 {
 "cat": "FT%",
-"now": 41,
-"plan": 42
+"now": 42,
+"plan": 43
 },
 {
 "cat": "3PM",
-"now": 37,
+"now": 36,
 "plan": 41
 },
 {
 "cat": "3P%",
-"now": 60,
-"plan": 60
+"now": 59,
+"plan": 59
 },
 {
 "cat": "PTS",
@@ -502,8 +502,8 @@
 },
 {
 "cat": "REB",
-"now": 47,
-"plan": 53
+"now": 46,
+"plan": 52
 },
 {
 "cat": "AST",
@@ -522,13 +522,13 @@
 },
 {
 "cat": "TO",
-"now": 60,
-"plan": 58
+"now": 61,
+"plan": 59
 },
 {
 "cat": "DD",
-"now": 48,
-"plan": 49
+"now": 49,
+"plan": 50
 },
 {
 "cat": "TD",
@@ -540,7 +540,7 @@
 {
 "date": "2026-12-29",
 "label": "Tue 29",
-"today": true,
+"today": false,
 "nba_games": 9,
 "teams": [
 "ATL",
@@ -571,7 +571,7 @@
 {
 "date": "2026-12-30",
 "label": "Wed 30",
-"today": false,
+"today": true,
 "nba_games": 6,
 "teams": [
 "BOS",
