@@ -5,7 +5,7 @@
 "record": "89-40-6",
 "pct": 0.681,
 "playoff_odds": 100,
-"title_odds": 56,
+"title_odds": 57,
 "bye_odds": 100,
 "avg_finish": 1.0,
 "you": ""
@@ -18,7 +18,7 @@
 "playoff_odds": 96,
 "title_odds": 10,
 "bye_odds": 33,
-"avg_finish": 3.4,
+"avg_finish": 3.5,
 "you": ""
 },
 {
@@ -26,7 +26,7 @@
 "team": "Extra chromosome strength",
 "record": "68-64-3",
 "pct": 0.515,
-"playoff_odds": 80,
+"playoff_odds": 79,
 "title_odds": 5,
 "bye_odds": 9,
 "avg_finish": 4.9,
@@ -37,10 +37,10 @@
 "team": "The Truth.",
 "record": "67-65-3",
 "pct": 0.507,
-"playoff_odds": 96,
+"playoff_odds": 95,
 "title_odds": 15,
-"bye_odds": 37,
-"avg_finish": 3.4,
+"bye_odds": 35,
+"avg_finish": 3.5,
 "you": "Yes"
 },
 {
@@ -59,10 +59,10 @@
 "team": "Kobe wagyu w/ side of curry",
 "record": "61-65-9",
 "pct": 0.485,
-"playoff_odds": 80,
+"playoff_odds": 82,
 "title_odds": 5,
-"bye_odds": 8,
-"avg_finish": 4.9,
+"bye_odds": 10,
+"avg_finish": 4.8,
 "you": ""
 },
 {
@@ -72,7 +72,7 @@
 "pct": 0.485,
 "playoff_odds": 79,
 "title_odds": 6,
-"bye_odds": 7,
+"bye_odds": 8,
 "avg_finish": 5.0,
 "you": ""
 },

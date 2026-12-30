@@ -21,9 +21,9 @@
 "fgp_l14": 0.542,
 "status": "Hot",
 "note": "Helps FTM, AST and STL, hurts TO and 3P%. Scoring 35.2 over 2 weeks (season 27.6).",
-"games_left_week": 3,
+"games_left_week": 2,
 "games_next_week": 4,
-"next_game": "Tonight vs MIA"
+"next_game": "Fri Jan 1 @ HOU"
 },
 {
 "player": "Anthony Edwards",
@@ -73,9 +73,9 @@
 "fgp_l14": 0.51,
 "status": "Hot",
 "note": "Helps 3P%, 3PM and MIN, hurts REB and DD. Scoring 23.1 over 2 weeks (season 19.8). Shooting 51% lately vs 45% for the season, which tends to cool off.",
-"games_left_week": 4,
+"games_left_week": 3,
 "games_next_week": 4,
-"next_game": "Tonight @ CHA"
+"next_game": "Thu Dec 31 @ IND"
 },
 {
 "player": "Bam Adebayo",
@@ -99,9 +99,9 @@
 "fgp_l14": 0.484,
 "status": "Steady",
 "note": "Helps FTM, STL and REB, hurts 3P% and FT%. Steady: 33 minutes and 20.3 points a game.",
-"games_left_week": 3,
+"games_left_week": 2,
 "games_next_week": 4,
-"next_game": "Tonight @ DAL"
+"next_game": "Thu Dec 31 @ OKC"
 },
 {
 "player": "Joel Embiid",
@@ -125,9 +125,9 @@
 "fgp_l14": 0.485,
 "status": "Steady",
 "note": "Helps FTM, DD and FT%, hurts 3P% and 3PM. Too few recent games to judge form.",
-"games_left_week": 3,
+"games_left_week": 2,
 "games_next_week": 4,
-"next_game": "Tonight @ SAC"
+"next_game": "Wed Dec 30 @ PHX"
 },
 {
 "player": "Domantas Sabonis",
@@ -151,9 +151,9 @@
 "fgp_l14": 0.662,
 "status": "Steady",
 "note": "Helps REB, DD and FG%, hurts 3PM and TO. Steady: 30 minutes and 17.0 points a game.",
-"games_left_week": 4,
+"games_left_week": 3,
 "games_next_week": 4,
-"next_game": "Tonight vs PHI"
+"next_game": "Thu Dec 31 vs BKN"
 },
 {
 "player": "Ausar Thompson",
@@ -203,9 +203,9 @@
 "fgp_l14": 0.478,
 "status": "Steady",
 "note": "Helps 3PM, 3P% and STL, hurts DD and AST. Steady: 33 minutes and 17.2 points a game.",
-"games_left_week": 3,
+"games_left_week": 2,
 "games_next_week": 4,
-"next_game": "Tonight @ POR"
+"next_game": "Thu Dec 31 @ SAC"
 },
 {
 "player": "Immanuel Quickley",
@@ -241,7 +241,7 @@
 "games_next7": 4,
 "headshot": "img/6253.webp",
 "injury_flag": "Healthy",
-"injury_summary": "No longer on the ESPN injury report.",
+"injury_summary": "Not on the ESPN injury report.",
 "gp_2025_26": 77,
 "gp_2024_25": 80,
 "multi_year": false,
@@ -255,9 +255,9 @@
 "fgp_l14": 0.5,
 "status": "Hot",
 "note": "Helps REB, MIN and DD, hurts TO and FG%. Minutes up to 36 a game (season 33). Shooting 50% lately vs 40% for the season, which tends to cool off.",
-"games_left_week": 4,
+"games_left_week": 3,
 "games_next_week": 4,
-"next_game": "Tonight vs ORL"
+"next_game": "Thu Dec 31 vs SAS"
 },
 {
 "player": "Norman Powell",
@@ -281,9 +281,9 @@
 "fgp_l14": 0.413,
 "status": "Steady",
 "note": "Helps FTM, PTS and 3PM, hurts REB and AST. Steady: 29 minutes and 21.2 points a game.",
-"games_left_week": 3,
+"games_left_week": 2,
 "games_next_week": 5,
-"next_game": "Tonight @ ATL"
+"next_game": "Wed Dec 30 vs BOS"
 },
 {
 "player": "Jared McCain",
@@ -307,9 +307,9 @@
 "fgp_l14": 0.55,
 "status": "Hot",
 "note": "No. 1 to go when you need a roster spot. Helps 3PM, TO and 3P%, hurts AST and REB. Scoring 23.0 over 2 weeks (season 16.4). Shooting 55% lately vs 46% for the season, which tends to cool off.",
-"games_left_week": 4,
+"games_left_week": 3,
 "games_next_week": 3,
-"next_game": "Tonight vs MIL"
+"next_game": "Thu Dec 31 vs MIA"
 },
 {
 "player": "AJ Dybantsa",
@@ -359,9 +359,9 @@
 "fgp_l14": 0.492,
 "status": "Steady",
 "note": "Helps BLK, FT% and 3P%, hurts STL and AST. Steady: 26 minutes and 15.2 points a game.",
-"games_left_week": 3,
+"games_left_week": 2,
 "games_next_week": 5,
-"next_game": "Tonight @ ATL"
+"next_game": "Wed Dec 30 vs BOS"
 },
 {
 "player": "Neemias Queta",

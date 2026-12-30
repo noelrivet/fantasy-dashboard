@@ -266,138 +266,138 @@
 "score": 7.29
 },
 {
-"id": "4433083",
-"player": "Cam Spencer",
-"team": "MEM",
-"pos": "PG/SG/SF",
-"owner": "Luka & Bums Co.",
+"id": "4066336",
+"player": "Lauri Markkanen",
+"team": "UTA",
+"pos": "SF/PF",
+"owner": "Retirement Home",
 "kind": "Taking over",
-"new": false,
-"key": "Ty Jerome",
-"holder": "Ty Jerome",
-"since": "2026-12-26",
+"new": true,
+"key": "Jusuf Nurkic",
+"holder": "Mo Bamba",
+"since": "2026-12-27",
 "season": {
-"min": 26.6,
-"pts": 14.2,
-"reb": 3.3,
-"ast": 6.2,
-"st": 1.1,
-"blk": 0.2,
-"tpm": 2.2
+"min": 31.6,
+"pts": 18.5,
+"reb": 6.1,
+"ast": 1.8,
+"st": 0.7,
+"blk": 0.6,
+"tpm": 3.6
 },
 "last3": {
-"min": 32.7,
-"pts": 18.7,
-"reb": 3.0,
-"ast": 8.7,
-"st": 2.0,
-"blk": 0.0,
-"tpm": 2.7
+"min": 38.3,
+"pts": 24.7,
+"reb": 5.7,
+"ast": 2.0,
+"st": 1.0,
+"blk": 1.0,
+"tpm": 5.3
 },
 "expect": {
-"min": 31.6,
-"pts": 17.1,
-"reb": 3.7,
-"ast": 7.5,
-"st": 1.6,
-"blk": 0.2,
-"tpm": 2.6
+"min": 34.9,
+"pts": 20.5,
+"reb": 6.5,
+"ast": 2.1,
+"st": 0.8,
+"blk": 0.8,
+"tpm": 4.1
 },
 "log": [
 [
-"2026-12-08",
-37,
-15,
+"2026-11-06",
+34,
+24,
 1,
 1
 ],
 [
-"2026-12-12",
+"2026-12-10",
 29,
-25,
+24,
 1,
-1
+0
+],
+[
+"2026-12-12",
+23,
+9,
+1,
+0
 ],
 [
 "2026-12-14",
 35,
-12,
+19,
 1,
-1
+0
 ],
 [
 "2026-12-16",
-32,
-20,
+26,
+11,
 1,
-1
+0
 ],
 [
 "2026-12-18",
 27,
-25,
+13,
 1,
-1
+0
 ],
 [
 "2026-12-20",
-36,
-11,
+35,
+20,
 1,
-1
-],
-[
-"2026-12-21",
-34,
-14,
-1,
-1
+0
 ],
 [
 "2026-12-23",
-32,
-21,
+40,
+30,
 1,
-1
+0
 ],
 [
 "2026-12-26",
-31,
-20,
+37,
+19,
 1,
 1
 ],
 [
 "2026-12-27",
-35,
-15,
+38,
+25,
 1,
 1
 ]
 ],
-"gp": 34,
+"gp": 17,
 "why": [
-"Ty Jerome (28 min a game) has missed 10 games.",
-"In 15 games without him this season: 32 min and 16.8 pts. With him: 23 and 12.2.",
-"Next in line at PG on ESPN's depth chart."
+"Jusuf Nurkic (21 min a game) has missed 2 games.",
+"In 2 games without him this season: 38 min and 22.0 pts. With him: 31 and 18.0.",
+"Mo Bamba is out too."
 ],
 "caution": [
-"Short window: Ty Jerome could be back after 2 games.",
-"Kris Murray may return and take minutes back."
+"Jusuf Nurkic could be back soon, which would take some minutes away."
 ],
-"back": "2027-01-05",
-"window": 2,
+"back": null,
+"window": null,
 "days": [
-"2026-12-29",
-"2027-01-03",
-"2027-01-05",
-"2027-01-07",
+"2026-12-30",
+"2027-01-01",
+"2027-01-02",
+"2027-01-04",
+"2027-01-06",
 "2027-01-08",
 "2027-01-10"
 ],
-"jump": 11,
-"up": 4.9,
-"score": 6.52
+"jump": 7,
+"up": 3.9,
+"score": 6.65
 },
 {
 "id": "3136193",
@@ -661,138 +661,137 @@
 "score": 5.49
 },
 {
-"id": "4066336",
-"player": "Lauri Markkanen",
-"team": "UTA",
-"pos": "SF/PF",
-"owner": "Retirement Home",
+"id": "4433083",
+"player": "Cam Spencer",
+"team": "MEM",
+"pos": "PG/SG/SF",
+"owner": "Luka & Bums Co.",
 "kind": "Taking over",
 "new": false,
-"key": "Mo Bamba",
-"holder": "Mo Bamba",
-"since": "2026-12-27",
+"key": "Ty Jerome",
+"holder": "Ty Jerome",
+"since": "2026-12-26",
 "season": {
-"min": 31.6,
-"pts": 18.5,
-"reb": 6.1,
-"ast": 1.8,
-"st": 0.7,
-"blk": 0.6,
-"tpm": 3.6
+"min": 26.6,
+"pts": 14.2,
+"reb": 3.3,
+"ast": 6.2,
+"st": 1.1,
+"blk": 0.2,
+"tpm": 2.2
 },
 "last3": {
-"min": 38.3,
-"pts": 24.7,
-"reb": 5.7,
-"ast": 2.0,
-"st": 1.0,
-"blk": 1.0,
-"tpm": 5.3
+"min": 32.7,
+"pts": 18.7,
+"reb": 3.0,
+"ast": 8.7,
+"st": 2.0,
+"blk": 0.0,
+"tpm": 2.7
 },
 "expect": {
-"min": 34.0,
-"pts": 20.0,
-"reb": 6.4,
-"ast": 2.0,
-"st": 0.8,
-"blk": 0.8,
-"tpm": 4.0
+"min": 31.9,
+"pts": 17.0,
+"reb": 3.8,
+"ast": 7.3,
+"st": 1.4,
+"blk": 0.2,
+"tpm": 2.6
 },
 "log": [
 [
-"2026-11-06",
-34,
-24,
-1,
-1
-],
-[
-"2026-12-10",
-29,
-24,
+"2026-12-08",
+37,
+15,
 1,
 1
 ],
 [
 "2026-12-12",
-23,
-9,
+29,
+25,
 1,
-0
+1
 ],
 [
 "2026-12-14",
 35,
-19,
+12,
 1,
 1
 ],
 [
 "2026-12-16",
-26,
-11,
-1,
-0
-],
-[
-"2026-12-18",
-27,
-13,
-1,
-1
-],
-[
-"2026-12-20",
-35,
+32,
 20,
 1,
 1
 ],
 [
+"2026-12-18",
+27,
+25,
+1,
+1
+],
+[
+"2026-12-20",
+36,
+11,
+1,
+1
+],
+[
+"2026-12-21",
+34,
+14,
+1,
+1
+],
+[
 "2026-12-23",
-40,
-30,
+32,
+21,
 1,
 1
 ],
 [
 "2026-12-26",
-37,
-19,
+31,
+20,
 1,
 1
 ],
 [
 "2026-12-27",
-38,
-25,
+35,
+15,
 1,
 1
 ]
 ],
-"gp": 17,
+"gp": 34,
 "why": [
-"Mo Bamba (18 min a game) has missed 5 games.",
-"In 8 games without him this season: 34 min and 21.8 pts. With him: 26 and 13.0.",
-"Darryn Peterson is out too."
+"Ty Jerome (28 min a game) has missed 10 games.",
+"In 15 games without him this season: 32 min and 16.8 pts. With him: 23 and 12.2.",
+"Next in line at PG on ESPN's depth chart."
 ],
 "caution": [
-"Jusuf Nurkic may return and take minutes back."
+"Short window: Ty Jerome could be back after 2 games."
 ],
-"back": null,
-"window": null,
+"back": "2027-01-05",
+"window": 2,
 "days": [
-"2026-12-30",
-"2027-01-01",
-"2027-01-02",
-"2027-01-04",
-"2027-01-06",
+"2026-12-29",
+"2027-01-03",
+"2027-01-05",
+"2027-01-07",
 "2027-01-08",
 "2027-01-10"
 ],
-"jump": 5,
-"up": 2.6,
-"score": 4.7
+"jump": 12,
+"up": 3.9,
+"score": 5.14
 },
 {
 "id": "5093267",
@@ -2122,138 +2121,6 @@
 "score": 1.78
 },
 {
-"id": "4873138",
-"player": "Ace Bailey",
-"team": "UTA",
-"pos": "SF/PF/SG",
-"owner": "Panathinaikos B.C.",
-"kind": "Heating up",
-"new": false,
-"key": null,
-"holder": null,
-"since": "2026-12-28",
-"season": {
-"min": 30.8,
-"pts": 14.8,
-"reb": 5.4,
-"ast": 1.8,
-"st": 1.1,
-"blk": 0.8,
-"tpm": 1.8
-},
-"last3": {
-"min": 32.0,
-"pts": 18.0,
-"reb": 6.0,
-"ast": 1.0,
-"st": 1.3,
-"blk": 0.3,
-"tpm": 2.0
-},
-"expect": {
-"min": 31.6,
-"pts": 16.2,
-"reb": 5.2,
-"ast": 1.8,
-"st": 1.1,
-"blk": 0.7,
-"tpm": 2.1
-},
-"log": [
-[
-"2026-12-06",
-32,
-23,
-1,
-0
-],
-[
-"2026-12-10",
-36,
-14,
-1,
-0
-],
-[
-"2026-12-12",
-18,
-8,
-1,
-0
-],
-[
-"2026-12-14",
-33,
-17,
-1,
-0
-],
-[
-"2026-12-16",
-30,
-14,
-1,
-0
-],
-[
-"2026-12-18",
-30,
-18,
-1,
-0
-],
-[
-"2026-12-20",
-34,
-24,
-1,
-0
-],
-[
-"2026-12-23",
-31,
-22,
-1,
-0
-],
-[
-"2026-12-26",
-33,
-13,
-1,
-0
-],
-[
-"2026-12-27",
-32,
-19,
-1,
-0
-]
-],
-"gp": 33,
-"why": [
-"Producing more over his last 5: +4.4 points and +1.0 threes a game."
-],
-"caution": [
-"Hitting 58% over his last 5 (season 49%), which should cool off."
-],
-"back": null,
-"window": null,
-"days": [
-"2026-12-30",
-"2027-01-01",
-"2027-01-02",
-"2027-01-04",
-"2027-01-06",
-"2027-01-08",
-"2027-01-10"
-],
-"jump": 5,
-"up": 2.1,
-"score": 1.75
-},
-{
 "id": "4017837",
 "player": "Ivica Zubac",
 "team": "IND",
@@ -2780,6 +2647,138 @@
 "jump": 18,
 "up": 3.3,
 "score": 1.31
+},
+{
+"id": "4873138",
+"player": "Ace Bailey",
+"team": "UTA",
+"pos": "SF/PF/SG",
+"owner": "Panathinaikos B.C.",
+"kind": "Heating up",
+"new": false,
+"key": null,
+"holder": null,
+"since": "2026-12-28",
+"season": {
+"min": 30.8,
+"pts": 14.8,
+"reb": 5.4,
+"ast": 1.8,
+"st": 1.1,
+"blk": 0.8,
+"tpm": 1.8
+},
+"last3": {
+"min": 32.0,
+"pts": 18.0,
+"reb": 6.0,
+"ast": 1.0,
+"st": 1.3,
+"blk": 0.3,
+"tpm": 2.0
+},
+"expect": {
+"min": 31.8,
+"pts": 16.0,
+"reb": 5.5,
+"ast": 1.7,
+"st": 1.1,
+"blk": 0.7,
+"tpm": 2.0
+},
+"log": [
+[
+"2026-12-06",
+32,
+23,
+1,
+0
+],
+[
+"2026-12-10",
+36,
+14,
+1,
+0
+],
+[
+"2026-12-12",
+18,
+8,
+1,
+0
+],
+[
+"2026-12-14",
+33,
+17,
+1,
+0
+],
+[
+"2026-12-16",
+30,
+14,
+1,
+0
+],
+[
+"2026-12-18",
+30,
+18,
+1,
+0
+],
+[
+"2026-12-20",
+34,
+24,
+1,
+0
+],
+[
+"2026-12-23",
+31,
+22,
+1,
+0
+],
+[
+"2026-12-26",
+33,
+13,
+1,
+0
+],
+[
+"2026-12-27",
+32,
+19,
+1,
+0
+]
+],
+"gp": 33,
+"why": [
+"Producing more over his last 5: +4.4 points and +1.0 threes a game."
+],
+"caution": [
+"Hitting 58% over his last 5 (season 49%), which should cool off."
+],
+"back": null,
+"window": null,
+"days": [
+"2026-12-30",
+"2027-01-01",
+"2027-01-02",
+"2027-01-04",
+"2027-01-06",
+"2027-01-08",
+"2027-01-10"
+],
+"jump": 5,
+"up": 1.7,
+"score": 1.18
 },
 {
 "id": "5174983",
@@ -5977,6 +5976,140 @@
 "score": -1.84
 },
 {
+"id": "4432174",
+"player": "Cam Thomas",
+"team": "UTA",
+"pos": "PG/SG",
+"owner": null,
+"kind": "Taking over",
+"new": true,
+"key": "Jusuf Nurkic",
+"holder": "Darryn Peterson",
+"since": "2026-12-29",
+"season": {
+"min": 16.7,
+"pts": 11.2,
+"reb": 2.1,
+"ast": 2.9,
+"st": 0.2,
+"blk": 0.1,
+"tpm": 1.2
+},
+"last3": {
+"min": 20.3,
+"pts": 17.3,
+"reb": 2.7,
+"ast": 3.3,
+"st": 0.0,
+"blk": 0.0,
+"tpm": 1.3
+},
+"expect": {
+"min": 19.7,
+"pts": 13.5,
+"reb": 2.4,
+"ast": 3.5,
+"st": 0.2,
+"blk": 0.1,
+"tpm": 1.4
+},
+"log": [
+[
+"2026-12-06",
+14,
+4,
+0,
+0
+],
+[
+"2026-12-10",
+18,
+8,
+0,
+0
+],
+[
+"2026-12-12",
+9,
+7,
+0,
+0
+],
+[
+"2026-12-14",
+12,
+10,
+0,
+0
+],
+[
+"2026-12-16",
+16,
+7,
+0,
+0
+],
+[
+"2026-12-18",
+23,
+19,
+0,
+0
+],
+[
+"2026-12-20",
+12,
+5,
+0,
+0
+],
+[
+"2026-12-23",
+13,
+16,
+0,
+0
+],
+[
+"2026-12-26",
+24,
+18,
+0,
+1
+],
+[
+"2026-12-27",
+24,
+18,
+0,
+1
+]
+],
+"gp": 12,
+"why": [
+"Jusuf Nurkic (21 min a game) has missed 2 games.",
+"In 2 games without him this season: 24 min and 18.0 pts. With him: 15 and 9.8.",
+"Darryn Peterson is out too."
+],
+"caution": [
+"Jusuf Nurkic could be back soon, which would take some minutes away."
+],
+"back": "2027-01-04",
+"window": 3,
+"days": [
+"2026-12-30",
+"2027-01-01",
+"2027-01-02",
+"2027-01-04",
+"2027-01-06",
+"2027-01-08",
+"2027-01-10"
+],
+"jump": 16,
+"up": 2.0,
+"score": -1.88
+},
+{
 "id": "5106262",
 "player": "Zuby Ejiofor",
 "team": "ATL",
@@ -6375,267 +6508,6 @@
 "jump": 17,
 "up": 1.8,
 "score": -2.45
-},
-{
-"id": "4997536",
-"player": "Gui Santos",
-"team": "GSW",
-"pos": "SF/PF/SG",
-"owner": "Luka & Bums Co.",
-"kind": "Heating up",
-"new": false,
-"key": null,
-"holder": null,
-"since": "2026-12-26",
-"season": {
-"min": 21.7,
-"pts": 8.7,
-"reb": 3.9,
-"ast": 2.3,
-"st": 0.5,
-"blk": 0.4,
-"tpm": 1.0
-},
-"last3": {
-"min": 29.3,
-"pts": 12.0,
-"reb": 6.3,
-"ast": 4.3,
-"st": 0.0,
-"blk": 1.0,
-"tpm": 1.7
-},
-"expect": {
-"min": 23.9,
-"pts": 9.6,
-"reb": 4.3,
-"ast": 2.5,
-"st": 0.6,
-"blk": 0.5,
-"tpm": 1.1
-},
-"log": [
-[
-"2026-12-12",
-25,
-6,
-1,
-0
-],
-[
-"2026-12-14",
-22,
-6,
-1,
-0
-],
-[
-"2026-12-16",
-25,
-16,
-1,
-0
-],
-[
-"2026-12-18",
-27,
-12,
-1,
-0
-],
-[
-"2026-12-20",
-24,
-2,
-1,
-0
-],
-[
-"2026-12-22",
-27,
-18,
-1,
-0
-],
-[
-"2026-12-23",
-23,
-2,
-1,
-0
-],
-[
-"2026-12-25",
-30,
-17,
-1,
-0
-],
-[
-"2026-12-27",
-30,
-14,
-1,
-0
-],
-[
-"2026-12-28",
-28,
-5,
-1,
-0
-]
-],
-"gp": 30,
-"why": [
-"Producing more over his last 5: +2.5 points, +1.3 assists, +0.6 blocks and +0.8 threes a game."
-],
-"caution": [
-"Draymond Green and Stephen Curry may return and take minutes back."
-],
-"back": null,
-"window": null,
-"days": [
-"2026-12-30",
-"2027-01-02",
-"2027-01-06",
-"2027-01-07",
-"2027-01-09"
-],
-"jump": 9,
-"up": 1.6,
-"score": -2.63
-},
-{
-"id": "4594326",
-"player": "Kris Murray",
-"team": "MEM",
-"pos": "PF/SF",
-"owner": null,
-"kind": "Bigger role",
-"new": false,
-"key": null,
-"holder": null,
-"since": "2026-12-28",
-"season": {
-"min": 20.1,
-"pts": 4.5,
-"reb": 3.2,
-"ast": 1.6,
-"st": 1.0,
-"blk": 0.5,
-"tpm": 0.6
-},
-"last3": {
-"min": 24.7,
-"pts": 5.7,
-"reb": 3.7,
-"ast": 3.7,
-"st": 1.0,
-"blk": 0.3,
-"tpm": 1.0
-},
-"expect": {
-"min": 24.3,
-"pts": 5.4,
-"reb": 3.9,
-"ast": 2.1,
-"st": 1.1,
-"blk": 0.6,
-"tpm": 0.7
-},
-"log": [
-[
-"2026-12-05",
-27,
-9,
-1,
-0
-],
-[
-"2026-12-08",
-23,
-5,
-1,
-0
-],
-[
-"2026-12-12",
-28,
-8,
-1,
-0
-],
-[
-"2026-12-14",
-26,
-4,
-1,
-0
-],
-[
-"2026-12-16",
-31,
-7,
-1,
-0
-],
-[
-"2026-12-18",
-23,
-0,
-1,
-0
-],
-[
-"2026-12-20",
-31,
-8,
-1,
-0
-],
-[
-"2026-12-21",
-28,
-7,
-1,
-0
-],
-[
-"2026-12-23",
-22,
-6,
-1,
-0
-],
-[
-"2026-12-26",
-24,
-4,
-1,
-0
-]
-],
-"gp": 29,
-"why": [
-"Minutes are up with no injury behind it: 25 over his last 3, 20 for the season."
-],
-"caution": [
-"He is on the injury report himself (back)."
-],
-"back": null,
-"window": null,
-"days": [
-"2026-12-29",
-"2027-01-03",
-"2027-01-05",
-"2027-01-07",
-"2027-01-08",
-"2027-01-10"
-],
-"jump": 16,
-"up": 2.1,
-"score": -3.0
 },
 {
 "id": "5060701",
@@ -7039,6 +6911,271 @@
 "score": -3.45
 },
 {
+"id": "4997536",
+"player": "Gui Santos",
+"team": "GSW",
+"pos": "SF/PF/SG",
+"owner": "Luka & Bums Co.",
+"kind": "Taking over",
+"new": false,
+"key": "De'Anthony Melton",
+"holder": "De'Anthony Melton",
+"since": "2026-12-26",
+"season": {
+"min": 21.7,
+"pts": 8.7,
+"reb": 3.9,
+"ast": 2.3,
+"st": 0.5,
+"blk": 0.4,
+"tpm": 1.0
+},
+"last3": {
+"min": 29.3,
+"pts": 12.0,
+"reb": 6.3,
+"ast": 4.3,
+"st": 0.0,
+"blk": 1.0,
+"tpm": 1.7
+},
+"expect": {
+"min": 24.8,
+"pts": 10.2,
+"reb": 4.3,
+"ast": 2.7,
+"st": 0.6,
+"blk": 0.5,
+"tpm": 1.2
+},
+"log": [
+[
+"2026-12-12",
+25,
+6,
+1,
+0
+],
+[
+"2026-12-14",
+22,
+6,
+1,
+0
+],
+[
+"2026-12-16",
+25,
+16,
+1,
+1
+],
+[
+"2026-12-18",
+27,
+12,
+1,
+1
+],
+[
+"2026-12-20",
+24,
+2,
+1,
+1
+],
+[
+"2026-12-22",
+27,
+18,
+1,
+1
+],
+[
+"2026-12-23",
+23,
+2,
+1,
+1
+],
+[
+"2026-12-25",
+30,
+17,
+1,
+1
+],
+[
+"2026-12-27",
+30,
+14,
+1,
+1
+],
+[
+"2026-12-28",
+28,
+5,
+1,
+1
+]
+],
+"gp": 30,
+"why": [
+"De'Anthony Melton (25 min a game) has missed 8 games.",
+"In 9 games without him this season: 26 min and 11.3 pts. With him: 20 and 7.6."
+],
+"caution": [
+"Short window: De'Anthony Melton could be back after 1 game.",
+"Draymond Green may return and take minutes back."
+],
+"back": "2027-01-02",
+"window": 1,
+"days": [
+"2026-12-30",
+"2027-01-02",
+"2027-01-06",
+"2027-01-07",
+"2027-01-09"
+],
+"jump": 14,
+"up": 2.3,
+"score": -3.54
+},
+{
+"id": "3133602",
+"player": "Svi Mykhailiuk",
+"team": "UTA",
+"pos": "SG/SF",
+"owner": null,
+"kind": "Taking over",
+"new": false,
+"key": "Darryn Peterson",
+"holder": "Darryn Peterson",
+"since": "2026-12-29",
+"season": {
+"min": 20.5,
+"pts": 6.9,
+"reb": 2.1,
+"ast": 1.6,
+"st": 0.5,
+"blk": 0.1,
+"tpm": 1.6
+},
+"last3": {
+"min": 23.7,
+"pts": 7.3,
+"reb": 1.3,
+"ast": 1.3,
+"st": 0.3,
+"blk": 0.7,
+"tpm": 2.0
+},
+"expect": {
+"min": 22.9,
+"pts": 7.5,
+"reb": 2.1,
+"ast": 1.7,
+"st": 0.5,
+"blk": 0.3,
+"tpm": 1.8
+},
+"log": [
+[
+"2026-11-23",
+25,
+4,
+0,
+0
+],
+[
+"2026-11-27",
+28,
+18,
+0,
+0
+],
+[
+"2026-12-12",
+18,
+9,
+0,
+0
+],
+[
+"2026-12-14",
+25,
+6,
+0,
+0
+],
+[
+"2026-12-16",
+21,
+3,
+1,
+1
+],
+[
+"2026-12-18",
+18,
+6,
+0,
+1
+],
+[
+"2026-12-20",
+22,
+3,
+0,
+1
+],
+[
+"2026-12-23",
+22,
+6,
+0,
+1
+],
+[
+"2026-12-26",
+21,
+6,
+0,
+1
+],
+[
+"2026-12-27",
+28,
+10,
+1,
+1
+]
+],
+"gp": 28,
+"why": [
+"Darryn Peterson (31 min a game) has missed 6 games.",
+"In 6 games without him this season: 22 min and 5.7 pts. With him: 20 and 7.2.",
+"Josh Green is out too.",
+"Next in line at SG on ESPN's depth chart."
+],
+"caution": [],
+"back": "2027-01-04",
+"window": 3,
+"days": [
+"2026-12-30",
+"2027-01-01",
+"2027-01-02",
+"2027-01-04",
+"2027-01-06",
+"2027-01-08",
+"2027-01-10"
+],
+"jump": 23,
+"up": 1.5,
+"score": -3.57
+},
+{
 "id": "5241364",
 "player": "Bennett Stirtz",
 "team": "OKC",
@@ -7423,7 +7560,6 @@
 ],
 "caution": [
 "Short window: Keldon Johnson could be back after 2 games.",
-"Victor Wembanyama may return and take minutes back.",
 "Hitting 54% over his last 5 (season 42%), which should cool off."
 ],
 "back": "2027-01-01",
@@ -7440,6 +7576,140 @@
 "jump": 28,
 "up": 2.3,
 "score": -4.14
+},
+{
+"id": "4397040",
+"player": "Brandon Williams",
+"team": "GSW",
+"pos": "PG",
+"owner": "FA",
+"kind": "Next up",
+"new": false,
+"key": "De'Anthony Melton",
+"holder": "De'Anthony Melton",
+"since": "2026-12-29",
+"season": {
+"min": 16.3,
+"pts": 11.6,
+"reb": 2.2,
+"ast": 2.3,
+"st": 0.8,
+"blk": 0.3,
+"tpm": 0.8
+},
+"last3": {
+"min": 19.3,
+"pts": 16.7,
+"reb": 4.0,
+"ast": 3.7,
+"st": 0.7,
+"blk": 0.3,
+"tpm": 1.0
+},
+"expect": {
+"min": 18.2,
+"pts": 13.1,
+"reb": 2.5,
+"ast": 2.6,
+"st": 0.9,
+"blk": 0.4,
+"tpm": 0.9
+},
+"log": [
+[
+"2026-12-12",
+13,
+2,
+0,
+0
+],
+[
+"2026-12-14",
+15,
+22,
+0,
+0
+],
+[
+"2026-12-16",
+17,
+11,
+0,
+1
+],
+[
+"2026-12-18",
+18,
+12,
+0,
+1
+],
+[
+"2026-12-20",
+19,
+11,
+0,
+1
+],
+[
+"2026-12-22",
+16,
+4,
+0,
+1
+],
+[
+"2026-12-23",
+16,
+17,
+0,
+1
+],
+[
+"2026-12-25",
+20,
+9,
+0,
+1
+],
+[
+"2026-12-27",
+16,
+7,
+0,
+1
+],
+[
+"2026-12-28",
+22,
+34,
+0,
+1
+]
+],
+"gp": 26,
+"why": [
+"De'Anthony Melton (25 min a game) has missed 8 games.",
+"In 9 games without him this season: 18 min and 13.0 pts. With him: 15 and 10.9.",
+"Stephen Curry is out too.",
+"Next in line at PG on ESPN's depth chart."
+],
+"caution": [
+"Short window: De'Anthony Melton could be back after 1 game.",
+"Draymond Green may return and take minutes back."
+],
+"back": "2027-01-02",
+"window": 1,
+"days": [
+"2026-12-30",
+"2027-01-02",
+"2027-01-06",
+"2027-01-07",
+"2027-01-09"
+],
+"jump": 15,
+"up": 1.6,
+"score": -4.88
 },
 {
 "id": "4701233",
@@ -8171,6 +8441,25 @@
 ]
 },
 {
+"player": "Stephen Curry",
+"team": "GSW",
+"pos": "PG",
+"owner": "Retirement Home",
+"min": 28,
+"missed": 1,
+"first": "2026-12-28",
+"injury": "Knee",
+"back": "2027-01-02",
+"fill": [
+{
+"player": "Brandon Williams",
+"owner": "FA",
+"was": 16,
+"now": 18
+}
+]
+},
+{
 "player": "Kyle Kuzma",
 "team": "MIL",
 "pos": "PF",
@@ -8200,6 +8489,18 @@
 "now": 22
 }
 ]
+},
+{
+"player": "Kris Murray",
+"team": "MEM",
+"pos": "PF/SF",
+"owner": null,
+"min": 26,
+"missed": 1,
+"first": "2026-12-27",
+"injury": "Back",
+"back": "2027-01-03",
+"fill": []
 },
 {
 "player": "John Collins",
@@ -8285,6 +8586,37 @@
 "owner": null,
 "was": 8,
 "now": 11
+}
+]
+},
+{
+"player": "Jusuf Nurkic",
+"team": "UTA",
+"pos": "C",
+"owner": null,
+"min": 21,
+"missed": 2,
+"first": "2026-12-26",
+"injury": "Foot",
+"back": "2027-01-01",
+"fill": [
+{
+"player": "Cam Thomas",
+"owner": null,
+"was": 17,
+"now": 20
+},
+{
+"player": "Lauri Markkanen",
+"owner": "Retirement Home",
+"was": 32,
+"now": 35
+},
+{
+"player": "Jaxson Hayes",
+"owner": "FA",
+"was": 23,
+"now": 25
 }
 ]
 },
@@ -8690,7 +9022,13 @@
 "player": "Lauri Markkanen",
 "owner": "Retirement Home",
 "was": 32,
-"now": 34
+"now": 35
+},
+{
+"player": "Jaxson Hayes",
+"owner": "FA",
+"was": 23,
+"now": 25
 }
 ]
 },
@@ -8756,16 +9094,22 @@
 "back": "2027-01-04",
 "fill": [
 {
+"player": "Cam Thomas",
+"owner": null,
+"was": 17,
+"now": 20
+},
+{
 "player": "Lauri Markkanen",
 "owner": "Retirement Home",
 "was": 32,
-"now": 34
+"now": 35
 },
 {
 "player": "Svi Mykhailiuk",
 "owner": null,
 "was": 21,
-"now": 22
+"now": 23
 }
 ]
 },
@@ -8797,6 +9141,37 @@
 "owner": "FA",
 "was": 24,
 "now": 27
+}
+]
+},
+{
+"player": "De'Anthony Melton",
+"team": "GSW",
+"pos": "SG/PG",
+"owner": null,
+"min": 25,
+"missed": 8,
+"first": "2026-12-16",
+"injury": "Knee",
+"back": "2027-01-02",
+"fill": [
+{
+"player": "Gui Santos",
+"owner": "Luka & Bums Co.",
+"was": 22,
+"now": 25
+},
+{
+"player": "Gary Payton II",
+"owner": null,
+"was": 15,
+"now": 17
+},
+{
+"player": "Brandon Williams",
+"owner": "FA",
+"was": 16,
+"now": 18
 }
 ]
 },
@@ -9064,7 +9439,7 @@
 "player": "Svi Mykhailiuk",
 "owner": null,
 "was": 21,
-"now": 22
+"now": 23
 }
 ]
 },
