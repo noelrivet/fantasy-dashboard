@@ -4612,8 +4612,8 @@
 "o": "Panathinaikos B.C.",
 "t": "WAS",
 "pos": "SG/SF/PF",
-"inj": "DTD",
-"ret": null,
+"inj": "O",
+"ret": "2027-01-01",
 "start": null,
 "s": [
 33.698,
@@ -5019,7 +5019,7 @@
 "t": "ORL",
 "pos": "SF/PF",
 "inj": "O",
-"ret": "2026-12-31",
+"ret": "2027-01-01",
 "start": null,
 "s": [
 35.565,
