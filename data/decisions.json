@@ -1,7 +1,7 @@
 {
 "crunch": [
 {
-"player": "Trey Murphy III",
+"player": "Joel Embiid",
 "date": "2026-12-31",
 "label": "Now",
 "healthy": 17,
@@ -12,14 +12,14 @@
 "alt_cost": 0.56
 },
 {
-"player": "Joel Embiid",
-"date": "2027-01-01",
-"label": "Fri Jan 1",
+"player": "Trey Murphy III",
+"date": "2026-12-31",
+"label": "Now",
 "healthy": 18,
 "size": 15,
 "drop": "Jared McCain",
 "cost": 0.56,
-"alt": "Daniel Gafford",
+"alt": "Quentin Grimes",
 "alt_cost": 0.0
 },
 {
@@ -28,7 +28,7 @@
 "label": "Sat Jan 2",
 "healthy": 19,
 "size": 15,
-"drop": "Daniel Gafford",
+"drop": "Quentin Grimes",
 "cost": 0.0,
 "alt": "Jrue Holiday",
 "alt_cost": 0.0
@@ -102,7 +102,7 @@
 "pos": "PF/C",
 "back": "Jan 4",
 "value": -2.4,
-"beats": 4
+"beats": 5
 },
 {
 "player": "Jonathan Kuminga",
@@ -121,29 +121,29 @@
 "add": "Jrue Holiday",
 "drop": "Bones Hyland",
 "add_status": "Waiver claim, plays from Fri Jan 1",
-"exp_gain": -0.53,
+"exp_gain": -0.52,
 "next_gain": 0.65,
-"later_gain": 0.92,
-"total_gain": 1.04,
+"later_gain": 0.93,
+"total_gain": 1.06,
 "games_gain": -2.0,
-"helps": "TO +3%",
+"helps": "TO +4%",
 "team": "POR",
 "pos": "PG/SG"
 },
 {
 "plan": "Plan A: only drops untagged players",
 "step": 2,
-"add": "Daniel Gafford",
+"add": "Quentin Grimes",
 "drop": "Ja'Kobe Walter",
 "add_status": "Waiver claim, plays from Thu Dec 31",
-"exp_gain": -0.1,
-"next_gain": 0.02,
-"later_gain": 0.35,
-"total_gain": 0.27,
-"games_gain": -2.0,
-"helps": "FG% +5%, REB +7%, DD +3%",
-"team": "DAL",
-"pos": "C"
+"exp_gain": 0.21,
+"next_gain": -0.04,
+"later_gain": 0.0,
+"total_gain": 0.17,
+"games_gain": -1.0,
+"helps": "MIN +8%, FTM +6%, 3P% +3%",
+"team": "LAL",
+"pos": "SG/SF"
 },
 {
 "plan": "Plan A: only drops untagged players",
@@ -151,12 +151,12 @@
 "add": "Grayson Allen",
 "drop": "Charles Bassey",
 "add_status": "Waiver claim, plays from Sat Jan 2",
-"exp_gain": 0.37,
-"next_gain": 0.02,
-"later_gain": 0.21,
-"total_gain": 0.61,
+"exp_gain": 0.06,
+"next_gain": 0.08,
+"later_gain": 0.03,
+"total_gain": 0.17,
 "games_gain": -1.0,
-"helps": "MIN +10%, FGM +6%, FTM +4%, 3PM +10%, 3P% +4%, PTS +8%",
+"helps": "3PM +3%",
 "team": "CHA",
 "pos": "SG/SF"
 }
@@ -221,15 +221,15 @@
 },
 {
 "cat": "FTM",
-"p": 82
+"p": 81
 },
 {
 "cat": "FT%",
-"p": 60
+"p": 64
 },
 {
 "cat": "3PM",
-"p": 57
+"p": 59
 },
 {
 "cat": "3P%",
@@ -237,11 +237,11 @@
 },
 {
 "cat": "PTS",
-"p": 66
+"p": 67
 },
 {
 "cat": "REB",
-"p": 71
+"p": 69
 },
 {
 "cat": "AST",
@@ -249,7 +249,7 @@
 },
 {
 "cat": "STL",
-"p": 74
+"p": 75
 },
 {
 "cat": "BLK",
@@ -269,8 +269,8 @@
 }
 ],
 "odds": {
-"playoffs": 92,
-"bye": 22,
-"title": 14
+"playoffs": 93,
+"bye": 25,
+"title": 15
 }
 }

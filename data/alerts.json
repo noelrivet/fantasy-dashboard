@@ -5,7 +5,7 @@
 },
 {
 "level": "Plan",
-"text": "Bones Hyland is expected back around Jan 2. You will be over 15 active players, so Daniel Gafford is the drop that costs least."
+"text": "Bones Hyland is expected back around Jan 2. You will be over 15 active players, so Quentin Grimes is the drop that costs least."
 },
 {
 "level": "High",
@@ -17,23 +17,19 @@
 },
 {
 "level": "Watch",
-"text": "Joel Embiid is day-to-day. Check his status before his next game."
-},
-{
-"level": "Watch",
 "text": "Immanuel Quickley is day-to-day. Check his status before his next game."
 },
 {
 "level": "Gap",
 "text": "Thu Dec 31: 4 of 10 lineup spots are empty.",
-"changes": "MIN:16|FGM:7|FG%:-2|3PM:15|PTS:8|REB:8|AST:2",
-"exp_gain": 0.55,
-"alt_changes": "MIN:9|FGM:-3|FG%:-4|FTM:-3|3PM:5|3P%:-3|PTS:-2|REB:3|AST:-2|TO:3",
-"alt_exp_gain": 0.05,
+"changes": "MIN:15|FGM:6|FG%:-2|3PM:15|PTS:7|REB:7|AST:2",
+"exp_gain": 0.53,
+"alt_changes": "MIN:8|FGM:-3|FG%:-4|FTM:-3|3PM:5|3P%:-3|PTS:-2|REB:3|AST:-2|TO:3",
+"alt_exp_gain": 0.04,
 "add": "Julian Champagnie (SAS)",
 "drop": "Matas Buzelis",
 "drop_alt": "Bones Hyland",
-"others": "Kelly Oubre Jr. (IND, waiver), Tobias Harris (SAS)"
+"others": "Kelly Oubre Jr. (IND, waiver), Quentin Grimes (LAL, waiver)"
 },
 {
 "level": "Info",
