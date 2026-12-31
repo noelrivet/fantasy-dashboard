@@ -5,7 +5,7 @@
 },
 {
 "level": "Plan",
-"text": "Bones Hyland is expected back around Jan 2. You will be over 15 active players, so Kelly Oubre Jr. is the drop that costs least."
+"text": "Bones Hyland is expected back around Jan 2. You will be over 15 active players, so Daniel Gafford is the drop that costs least."
 },
 {
 "level": "High",
@@ -16,8 +16,8 @@
 "text": "Cooper Flagg is day-to-day. Check his status before his next game."
 },
 {
-"level": "Plan",
-"text": "Joel Embiid is expected back around Jan 1. You will be over 15 active players, so Quentin Grimes is the drop that costs least."
+"level": "Watch",
+"text": "Joel Embiid is day-to-day. Check his status before his next game."
 },
 {
 "level": "Watch",
@@ -25,22 +25,18 @@
 },
 {
 "level": "Gap",
-"text": "Wed Dec 30: 3 of 10 lineup spots are empty, but only 6 NBA games are on and none of the free agents I track play that night."
-},
-{
-"level": "Gap",
 "text": "Thu Dec 31: 4 of 10 lineup spots are empty.",
-"changes": "FT%:-4|REB:-3|AST:-2|STL:2|TO:4",
-"exp_gain": -0.07,
-"alt_changes": "FGM:-4|3PM:-4|3P%:-3|PTS:-3|REB:-5|AST:-6|TO:4|DD:-2",
+"changes": "MIN:8|FGM:5|FTM:3|3PM:3|PTS:5|REB:2",
+"exp_gain": 0.28,
+"alt_changes": "FGM:-5|FG%:-2|3PM:-4|3P%:-4|PTS:-4|REB:-5|AST:-2|TO:3|DD:-2",
 "alt_exp_gain": -0.25,
 "add": "Kelly Oubre Jr. (IND, waiver)",
 "drop": "Matas Buzelis",
 "drop_alt": "Bones Hyland",
-"others": "Quentin Grimes (LAL, waiver), Julian Champagnie (SAS)"
+"others": "Julian Champagnie (SAS), Quentin Grimes (LAL, waiver)"
 },
 {
 "level": "Info",
-"text": "Moves this week: 0 of 15 used."
+"text": "Moves this week: 2 of 15 used (Bassey Dec 30, Walter Dec 30)."
 }
 ]

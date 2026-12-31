@@ -1,22 +1,11 @@
 [
 {
-"date": "2026-12-30",
-"week": "this",
-"nba_games": 6,
-"your_starters": 7,
-"open_slots": 3,
-"best_streamers": "",
-"verdict": "No streamers",
-"best_drop": "",
-"drop_note": ""
-},
-{
 "date": "2026-12-31",
 "week": "this",
 "nba_games": 9,
 "your_starters": 6,
 "open_slots": 4,
-"best_streamers": "Kelly Oubre Jr. (IND, waiver), Quentin Grimes (LAL, waiver), Julian Champagnie (SAS)",
+"best_streamers": "Kelly Oubre Jr. (IND, waiver), Julian Champagnie (SAS), Quentin Grimes (LAL, waiver)",
 "verdict": "Stream",
 "best_drop": "Matas Buzelis",
 "drop_note": "or Bones Hyland to keep your tagged players",
@@ -28,11 +17,11 @@
 "nba_games": 6,
 "your_starters": 8,
 "open_slots": 2,
-"best_streamers": "Isaiah Joe (DET), Duncan Robinson (DET), Daniel Gafford (DAL, waiver)",
+"best_streamers": "Daniel Gafford (DAL, waiver), Jakob Poeltl (TOR, waiver), Julian Champagnie (SAS)",
 "verdict": "Small gap",
 "best_drop": "Matas Buzelis",
 "drop_note": "or Bones Hyland to keep your tagged players",
-"add": "Isaiah Joe"
+"add": "Daniel Gafford"
 },
 {
 "date": "2027-01-02",
@@ -51,11 +40,11 @@
 "nba_games": 8,
 "your_starters": 8,
 "open_slots": 2,
-"best_streamers": "Isaiah Joe (DET), Duncan Robinson (DET), Jakob Poeltl (TOR, waiver)",
+"best_streamers": "Grayson Allen (CHA, waiver), Brook Lopez (LAC, waiver), Tristan da Silva (ORL, waiver)",
 "verdict": "Small gap",
-"best_drop": "Bones Hyland",
-"drop_note": "",
-"add": "Isaiah Joe"
+"best_drop": "Matas Buzelis",
+"drop_note": "or Bones Hyland to keep your tagged players",
+"add": "Grayson Allen"
 },
 {
 "date": "2027-01-04",
@@ -120,11 +109,11 @@
 "nba_games": 6,
 "your_starters": 4,
 "open_slots": 6,
-"best_streamers": "Jrue Holiday (POR, waiver), Kelly Oubre Jr. (IND, waiver), Obi Toppin (IND)",
+"best_streamers": "Grayson Allen (CHA, waiver), Jrue Holiday (POR, waiver), Brook Lopez (LAC, waiver)",
 "verdict": "Stream",
 "best_drop": "Neemias Queta",
 "drop_note": "",
-"add": "Jrue Holiday"
+"add": "Grayson Allen"
 },
 {
 "date": "2027-01-10",

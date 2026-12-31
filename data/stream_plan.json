@@ -1,10 +1,10 @@
 {
 "week": 10,
 "opp": "Kobe wagyu w/ side of curry",
-"today": "2026-12-30",
-"moves_used": 0,
+"today": "2026-12-31",
+"moves_used": 2,
 "move_limit": 15,
-"adds_left": 15,
+"adds_left": 13,
 "returns": [
 {
 "player": "Dillon Brooks",
@@ -13,10 +13,6 @@
 {
 "player": "Bones Hyland",
 "label": "Sat Jan 2"
-},
-{
-"player": "Joel Embiid",
-"label": "Fri Jan 1"
 }
 ],
 "next_light": [
@@ -27,83 +23,81 @@
 ],
 "safe": {
 "spots": [
-"Neemias Queta",
-"Jared McCain"
+"Ja'Kobe Walter",
+"Charles Bassey"
 ],
-"base_exp": 6.55,
-"plan_exp": 6.55,
-"base_games": 37.8,
-"plan_games": 37.8,
+"base_exp": 6.27,
+"plan_exp": 6.27,
+"base_games": 30.8,
+"plan_games": 30.8,
 "adds": 0,
 "swing": [
 "MIN",
 "FGM",
 "FG%",
 "FTM",
-"FT%",
 "3PM",
 "3P%",
 "PTS",
 "REB",
-"AST",
 "DD",
 "TD"
 ],
 "cats": [
 {
 "cat": "MIN",
-"now": 32,
-"plan": 32
+"now": 46,
+"plan": 46
 },
 {
 "cat": "FGM",
-"now": 36,
-"plan": 36
+"now": 46,
+"plan": 46
 },
 {
 "cat": "FG%",
-"now": 33,
-"plan": 33
+"now": 27,
+"plan": 27
 },
 {
 "cat": "FTM",
-"now": 55,
-"plan": 55
-},
-{
-"cat": "FT%",
 "now": 35,
 "plan": 35
 },
 {
+"cat": "FT%",
+"now": 9,
+"plan": 9
+},
+{
 "cat": "3PM",
-"now": 25,
-"plan": 25
+"now": 23,
+"plan": 23
 },
 {
 "cat": "3P%",
-"now": 54,
-"plan": 54
+"now": 46,
+"plan": 46
 },
 {
 "cat": "PTS",
-"now": 37,
-"plan": 37
+"now": 38,
+"plan": 38
 },
 {
 "cat": "REB",
-"now": 45,
-"plan": 45
+"now": 64,
+"plan": 64
 },
 {
 "cat": "AST",
-"now": 17,
-"plan": 17
+"now": 5,
+"plan": 5
 },
 {
 "cat": "STL",
-"now": 88,
-"plan": 88
+"now": 96,
+"plan": 96
 },
 {
 "cat": "BLK",
@@ -112,50 +106,25 @@
 },
 {
 "cat": "TO",
-"now": 86,
-"plan": 86
+"now": 90,
+"plan": 90
 },
 {
 "cat": "DD",
-"now": 58,
-"plan": 58
+"now": 42,
+"plan": 42
 },
 {
 "cat": "TD",
-"now": 55,
-"plan": 55
+"now": 61,
+"plan": 61
 }
 ],
 "days": [
 {
-"date": "2026-12-30",
-"label": "Wed 30",
-"today": true,
-"nba_games": 6,
-"teams": [
-"BOS",
-"CHI",
-"DET",
-"GSW",
-"HOU",
-"NOP",
-"NYK",
-"PHI",
-"PHX",
-"TOR",
-"UTA",
-"WAS"
-],
-"starters": 7,
-"open": 3,
-"picks": [],
-"note": "locked",
-"open_after": 3
-},
-{
 "date": "2026-12-31",
 "label": "Thu 31",
-"today": false,
+"today": true,
 "nba_games": 9,
 "teams": [
 "ATL",
@@ -183,7 +152,7 @@
 "note": "small",
 "best_small": {
 "add": "Quentin Grimes",
-"gain": -0.07
+"gain": -0.1
 },
 "open_after": 4
 },
@@ -211,8 +180,8 @@
 "picks": [],
 "note": "small",
 "best_small": {
-"add": "Isaiah Joe",
-"gain": -0.3
+"add": "Daniel Gafford",
+"gain": -0.41
 },
 "open_after": 2
 },
@@ -277,8 +246,8 @@
 "picks": [],
 "note": "small",
 "best_small": {
-"add": "Isaiah Joe",
-"gain": -0.0
+"add": "Grayson Allen",
+"gain": -0.02
 },
 "open_after": 2
 }
@@ -286,83 +255,82 @@
 },
 "bold": {
 "spots": [
-"Neemias Queta",
-"Jared McCain"
+"Ja'Kobe Walter",
+"Charles Bassey",
+"Neemias Queta"
 ],
-"base_exp": 6.55,
-"plan_exp": 6.55,
-"base_games": 37.8,
-"plan_games": 37.8,
+"base_exp": 6.27,
+"plan_exp": 6.27,
+"base_games": 30.8,
+"plan_games": 30.8,
 "adds": 0,
 "swing": [
 "MIN",
 "FGM",
 "FG%",
 "FTM",
-"FT%",
 "3PM",
 "3P%",
 "PTS",
 "REB",
-"AST",
 "DD",
 "TD"
 ],
 "cats": [
 {
 "cat": "MIN",
-"now": 32,
-"plan": 32
+"now": 46,
+"plan": 46
 },
 {
 "cat": "FGM",
-"now": 36,
-"plan": 36
+"now": 46,
+"plan": 46
 },
 {
 "cat": "FG%",
-"now": 33,
-"plan": 33
+"now": 27,
+"plan": 27
 },
 {
 "cat": "FTM",
-"now": 55,
-"plan": 55
-},
-{
-"cat": "FT%",
 "now": 35,
 "plan": 35
 },
 {
+"cat": "FT%",
+"now": 9,
+"plan": 9
+},
+{
 "cat": "3PM",
-"now": 25,
-"plan": 25
+"now": 23,
+"plan": 23
 },
 {
 "cat": "3P%",
-"now": 54,
-"plan": 54
+"now": 46,
+"plan": 46
 },
 {
 "cat": "PTS",
-"now": 37,
-"plan": 37
+"now": 38,
+"plan": 38
 },
 {
 "cat": "REB",
-"now": 45,
-"plan": 45
+"now": 64,
+"plan": 64
 },
 {
 "cat": "AST",
-"now": 17,
-"plan": 17
+"now": 5,
+"plan": 5
 },
 {
 "cat": "STL",
-"now": 88,
-"plan": 88
+"now": 96,
+"plan": 96
 },
 {
 "cat": "BLK",
@@ -371,50 +339,25 @@
 },
 {
 "cat": "TO",
-"now": 86,
-"plan": 86
+"now": 90,
+"plan": 90
 },
 {
 "cat": "DD",
-"now": 58,
-"plan": 58
+"now": 42,
+"plan": 42
 },
 {
 "cat": "TD",
-"now": 55,
-"plan": 55
+"now": 61,
+"plan": 61
 }
 ],
 "days": [
 {
-"date": "2026-12-30",
-"label": "Wed 30",
-"today": true,
-"nba_games": 6,
-"teams": [
-"BOS",
-"CHI",
-"DET",
-"GSW",
-"HOU",
-"NOP",
-"NYK",
-"PHI",
-"PHX",
-"TOR",
-"UTA",
-"WAS"
-],
-"starters": 7,
-"open": 3,
-"picks": [],
-"note": "locked",
-"open_after": 3
-},
-{
 "date": "2026-12-31",
 "label": "Thu 31",
-"today": false,
+"today": true,
 "nba_games": 9,
 "teams": [
 "ATL",
@@ -442,7 +385,7 @@
 "note": "small",
 "best_small": {
 "add": "Quentin Grimes",
-"gain": -0.07
+"gain": -0.1
 },
 "open_after": 4
 },
@@ -470,8 +413,8 @@
 "picks": [],
 "note": "small",
 "best_small": {
-"add": "Isaiah Joe",
-"gain": -0.3
+"add": "Daniel Gafford",
+"gain": -0.41
 },
 "open_after": 2
 },
@@ -536,8 +479,8 @@
 "picks": [],
 "note": "small",
 "best_small": {
-"add": "Isaiah Joe",
-"gain": -0.0
+"add": "Grayson Allen",
+"gain": -0.02
 },
 "open_after": 2
 }
