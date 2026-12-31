@@ -9,7 +9,7 @@
 "drop": "Neemias Queta",
 "cost": 0.0,
 "alt": "Jared McCain",
-"alt_cost": 0.58
+"alt_cost": 0.56
 },
 {
 "player": "Joel Embiid",
@@ -18,7 +18,7 @@
 "healthy": 18,
 "size": 15,
 "drop": "Jared McCain",
-"cost": 0.58,
+"cost": 0.56,
 "alt": "Daniel Gafford",
 "alt_cost": 0.0
 },
@@ -126,7 +126,7 @@
 "later_gain": 0.93,
 "total_gain": 1.05,
 "games_gain": -2.0,
-"helps": "Small boost to many categories",
+"helps": "TO +3%",
 "team": "POR",
 "pos": "PG/SG"
 },
@@ -136,12 +136,12 @@
 "add": "Daniel Gafford",
 "drop": "Ja'Kobe Walter",
 "add_status": "Waiver claim, plays from Thu Dec 31",
-"exp_gain": -0.07,
+"exp_gain": -0.1,
 "next_gain": 0.02,
-"later_gain": 0.32,
-"total_gain": 0.27,
+"later_gain": 0.33,
+"total_gain": 0.25,
 "games_gain": -2.0,
-"helps": "FG% +5%, REB +8%, DD +3%",
+"helps": "FG% +5%, REB +7%, DD +3%",
 "team": "DAL",
 "pos": "C"
 },
@@ -151,12 +151,12 @@
 "add": "Grayson Allen",
 "drop": "Charles Bassey",
 "add_status": "Waiver claim, plays from Sat Jan 2",
-"exp_gain": 0.35,
+"exp_gain": 0.37,
 "next_gain": 0.02,
 "later_gain": 0.22,
-"total_gain": 0.59,
+"total_gain": 0.6,
 "games_gain": -1.0,
-"helps": "MIN +10%, FGM +6%, FTM +4%, 3PM +8%, 3P% +3%, PTS +7%",
+"helps": "MIN +9%, FGM +6%, FTM +4%, 3PM +9%, 3P% +3%, PTS +8%",
 "team": "CHA",
 "pos": "SG/SF"
 }
@@ -186,18 +186,18 @@
 "me": false
 },
 {
-"team": "Kobe wagyu w/ side of curry",
-"exp": 7.8,
+"team": "Extra chromosome strength",
+"exp": 7.7,
 "me": false
 },
 {
-"team": "Extra chromosome strength",
-"exp": 7.6,
+"team": "Kobe wagyu w/ side of curry",
+"exp": 7.7,
 "me": false
 },
 {
 "team": "Panathinaikos B.C.",
-"exp": 7.3,
+"exp": 7.4,
 "me": false
 },
 {
@@ -213,11 +213,11 @@
 },
 {
 "cat": "FGM",
-"p": 57
+"p": 58
 },
 {
 "cat": "FG%",
-"p": 33
+"p": 32
 },
 {
 "cat": "FTM",
@@ -225,19 +225,19 @@
 },
 {
 "cat": "FT%",
-"p": 60
+"p": 61
 },
 {
 "cat": "3PM",
-"p": 56
+"p": 57
 },
 {
 "cat": "3P%",
-"p": 47
+"p": 46
 },
 {
 "cat": "PTS",
-"p": 65
+"p": 66
 },
 {
 "cat": "REB",
@@ -245,7 +245,7 @@
 },
 {
 "cat": "AST",
-"p": 41
+"p": 42
 },
 {
 "cat": "STL",
@@ -257,7 +257,7 @@
 },
 {
 "cat": "TO",
-"p": 33
+"p": 32
 },
 {
 "cat": "DD",
@@ -269,8 +269,8 @@
 }
 ],
 "odds": {
-"playoffs": 91,
-"bye": 22,
+"playoffs": 92,
+"bye": 23,
 "title": 14
 }
 }

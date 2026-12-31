@@ -26,14 +26,14 @@
 {
 "level": "Gap",
 "text": "Thu Dec 31: 4 of 10 lineup spots are empty.",
-"changes": "MIN:8|FGM:5|FTM:3|3PM:3|PTS:5|REB:2",
-"exp_gain": 0.28,
-"alt_changes": "FGM:-5|FG%:-2|3PM:-4|3P%:-4|PTS:-4|REB:-4|AST:-3|TO:4|DD:-2",
+"changes": "MIN:8|FGM:5|FTM:4|3PM:3|PTS:5|REB:2",
+"exp_gain": 0.27,
+"alt_changes": "FGM:-5|FG%:-2|3PM:-5|3P%:-4|PTS:-4|REB:-4|AST:-3|TO:4|DD:-2",
 "alt_exp_gain": -0.25,
 "add": "Kelly Oubre Jr. (IND, waiver)",
 "drop": "Matas Buzelis",
 "drop_alt": "Bones Hyland",
-"others": "Julian Champagnie (SAS), Quentin Grimes (LAL, waiver)"
+"others": "Julian Champagnie (SAS), Tobias Harris (SAS)"
 },
 {
 "level": "Info",

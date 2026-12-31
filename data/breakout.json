@@ -264,7 +264,7 @@
 ],
 "jump": 2,
 "up": 3.0,
-"score": 9.34
+"score": 9.33
 },
 {
 "id": "3136193",
@@ -524,7 +524,7 @@
 ],
 "jump": 1,
 "up": 2.2,
-"score": 6.49
+"score": 6.48
 },
 {
 "id": "4066383",
@@ -1051,7 +1051,7 @@
 ],
 "jump": 31,
 "up": 4.3,
-"score": 4.49
+"score": 4.5
 },
 {
 "id": "5082206",
@@ -1314,7 +1314,7 @@
 ],
 "jump": 3,
 "up": 2.0,
-"score": 3.53
+"score": 3.52
 },
 {
 "id": "4396909",
@@ -1447,7 +1447,7 @@
 ],
 "jump": 9,
 "up": 3.7,
-"score": 3.44
+"score": 3.43
 },
 {
 "id": "4222252",
@@ -2376,7 +2376,7 @@
 ],
 "jump": 15,
 "up": 2.7,
-"score": 1.34
+"score": 1.35
 },
 {
 "id": "6478",
@@ -2643,7 +2643,140 @@
 ],
 "jump": 44,
 "up": 4.4,
-"score": 0.94
+"score": 0.93
+},
+{
+"id": "3147657",
+"player": "Mikal Bridges",
+"team": "NYK",
+"pos": "SF",
+"owner": "Extra chromosome strength",
+"kind": "Next up",
+"new": true,
+"key": "Landry Shamet",
+"holder": "Miles McBride",
+"since": "2026-12-26",
+"season": {
+"min": 30.7,
+"pts": 11.9,
+"reb": 3.5,
+"ast": 2.9,
+"st": 1.1,
+"blk": 0.6,
+"tpm": 1.8
+},
+"last3": {
+"min": 35.7,
+"pts": 13.7,
+"reb": 2.3,
+"ast": 2.3,
+"st": 1.3,
+"blk": 1.0,
+"tpm": 1.7
+},
+"expect": {
+"min": 34.7,
+"pts": 13.8,
+"reb": 3.9,
+"ast": 3.3,
+"st": 1.3,
+"blk": 0.7,
+"tpm": 2.2
+},
+"log": [
+[
+"2026-12-10",
+33,
+20,
+1,
+0
+],
+[
+"2026-12-12",
+38,
+16,
+1,
+0
+],
+[
+"2026-12-14",
+41,
+30,
+1,
+0
+],
+[
+"2026-12-16",
+32,
+5,
+1,
+0
+],
+[
+"2026-12-18",
+35,
+18,
+1,
+1
+],
+[
+"2026-12-21",
+36,
+14,
+1,
+1
+],
+[
+"2026-12-23",
+40,
+27,
+1,
+1
+],
+[
+"2026-12-25",
+38,
+0,
+1,
+1
+],
+[
+"2026-12-27",
+36,
+27,
+1,
+0
+],
+[
+"2026-12-30",
+33,
+14,
+1,
+0
+]
+],
+"gp": 33,
+"why": [
+"Landry Shamet (29 min a game) was just ruled out.",
+"In 4 games without him this season: 37 min and 14.8 pts. With him: 30 and 11.6.",
+"Miles McBride is out too.",
+"Next in line at SF on ESPN's depth chart."
+],
+"caution": [
+"Landry Shamet could be back soon, which would take some minutes away."
+],
+"back": "2027-01-09",
+"window": 5,
+"days": [
+"2026-12-31",
+"2027-01-02",
+"2027-01-04",
+"2027-01-06",
+"2027-01-08"
+],
+"jump": 12,
+"up": 2.3,
+"score": 0.87
 },
 {
 "id": "4066354",
@@ -2902,7 +3035,7 @@
 ],
 "jump": 13,
 "up": 2.3,
-"score": 0.74
+"score": 0.73
 },
 {
 "id": "4593125",
@@ -3036,135 +3169,6 @@
 "jump": 27,
 "up": 4.5,
 "score": 0.56
-},
-{
-"id": "3147657",
-"player": "Mikal Bridges",
-"team": "NYK",
-"pos": "SF",
-"owner": "Extra chromosome strength",
-"kind": "Taking over",
-"new": false,
-"key": "Miles McBride",
-"holder": "Miles McBride",
-"since": "2026-12-26",
-"season": {
-"min": 30.7,
-"pts": 11.9,
-"reb": 3.5,
-"ast": 2.9,
-"st": 1.1,
-"blk": 0.6,
-"tpm": 1.8
-},
-"last3": {
-"min": 35.7,
-"pts": 13.7,
-"reb": 2.3,
-"ast": 2.3,
-"st": 1.3,
-"blk": 1.0,
-"tpm": 1.7
-},
-"expect": {
-"min": 34.4,
-"pts": 14.5,
-"reb": 3.5,
-"ast": 3.0,
-"st": 1.2,
-"blk": 0.7,
-"tpm": 2.3
-},
-"log": [
-[
-"2026-12-10",
-33,
-20,
-1,
-0
-],
-[
-"2026-12-12",
-38,
-16,
-1,
-1
-],
-[
-"2026-12-14",
-41,
-30,
-1,
-1
-],
-[
-"2026-12-16",
-32,
-5,
-1,
-1
-],
-[
-"2026-12-18",
-35,
-18,
-1,
-1
-],
-[
-"2026-12-21",
-36,
-14,
-1,
-1
-],
-[
-"2026-12-23",
-40,
-27,
-1,
-1
-],
-[
-"2026-12-25",
-38,
-0,
-1,
-1
-],
-[
-"2026-12-27",
-36,
-27,
-1,
-1
-],
-[
-"2026-12-30",
-33,
-14,
-1,
-1
-]
-],
-"gp": 33,
-"why": [
-"Miles McBride (17 min a game) has missed 9 games.",
-"In 12 games without him this season: 36 min and 16.2 pts. With him: 28 and 9.5."
-],
-"caution": [],
-"back": "2027-01-09",
-"window": 5,
-"days": [
-"2026-12-31",
-"2027-01-02",
-"2027-01-04",
-"2027-01-06",
-"2027-01-08"
-],
-"jump": 8,
-"up": 2.1,
-"score": 0.54
 },
 {
 "id": "3133603",
@@ -3428,7 +3432,7 @@
 ],
 "jump": 13,
 "up": 2.6,
-"score": 0.42
+"score": 0.43
 },
 {
 "id": "5149077",
@@ -3692,7 +3696,7 @@
 ],
 "jump": 19,
 "up": 2.0,
-"score": 0.02
+"score": 0.01
 },
 {
 "id": "5101761",
@@ -4484,7 +4488,7 @@
 ],
 "jump": 17,
 "up": 2.1,
-"score": -1.47
+"score": -1.46
 },
 {
 "id": "5106262",
@@ -4752,6 +4756,136 @@
 "score": -1.68
 },
 {
+"id": "3136196",
+"player": "Trey Lyles",
+"team": "MIN",
+"pos": "PF/C",
+"owner": "FA",
+"kind": "Taking over",
+"new": true,
+"key": "Jonathan Kuminga",
+"holder": "Jonathan Kuminga",
+"since": "2026-12-30",
+"season": {
+"min": 21.0,
+"pts": 7.4,
+"reb": 4.9,
+"ast": 1.4,
+"st": 0.4,
+"blk": 0.4,
+"tpm": 1.3
+},
+"last3": {
+"min": 24.7,
+"pts": 7.3,
+"reb": 7.0,
+"ast": 3.0,
+"st": 0.0,
+"blk": 0.7,
+"tpm": 1.3
+},
+"expect": {
+"min": 24.3,
+"pts": 8.6,
+"reb": 5.7,
+"ast": 1.8,
+"st": 0.4,
+"blk": 0.5,
+"tpm": 1.5
+},
+"log": [
+[
+"2026-12-10",
+23,
+10,
+0,
+0
+],
+[
+"2026-12-12",
+29,
+2,
+0,
+0
+],
+[
+"2026-12-14",
+18,
+11,
+0,
+0
+],
+[
+"2026-12-16",
+26,
+21,
+0,
+0
+],
+[
+"2026-12-18",
+17,
+2,
+0,
+0
+],
+[
+"2026-12-21",
+22,
+7,
+0,
+0
+],
+[
+"2026-12-23",
+20,
+8,
+0,
+0
+],
+[
+"2026-12-25",
+27,
+9,
+0,
+1
+],
+[
+"2026-12-27",
+23,
+5,
+0,
+0
+],
+[
+"2026-12-28",
+24,
+8,
+0,
+1
+]
+],
+"gp": 34,
+"why": [
+"Jonathan Kuminga (32 min a game) has missed 1 game.",
+"In 3 games without him this season: 27 min and 8.3 pts. With him: 20 and 7.4."
+],
+"caution": [],
+"back": "2027-01-27",
+"window": 6,
+"days": [
+"2026-12-31",
+"2027-01-02",
+"2027-01-03",
+"2027-01-05",
+"2027-01-07",
+"2027-01-08"
+],
+"jump": 20,
+"up": 2.0,
+"score": -1.96
+},
+{
 "id": "5061568",
 "player": "Carter Bryant",
 "team": "SAS",
@@ -4882,136 +5016,6 @@
 ],
 "jump": 27,
 "up": 2.8,
-"score": -1.95
-},
-{
-"id": "3136196",
-"player": "Trey Lyles",
-"team": "MIN",
-"pos": "PF/C",
-"owner": "FA",
-"kind": "Taking over",
-"new": true,
-"key": "Jonathan Kuminga",
-"holder": "Jonathan Kuminga",
-"since": "2026-12-30",
-"season": {
-"min": 21.0,
-"pts": 7.4,
-"reb": 4.9,
-"ast": 1.4,
-"st": 0.4,
-"blk": 0.4,
-"tpm": 1.3
-},
-"last3": {
-"min": 24.7,
-"pts": 7.3,
-"reb": 7.0,
-"ast": 3.0,
-"st": 0.0,
-"blk": 0.7,
-"tpm": 1.3
-},
-"expect": {
-"min": 24.3,
-"pts": 8.6,
-"reb": 5.7,
-"ast": 1.8,
-"st": 0.4,
-"blk": 0.5,
-"tpm": 1.5
-},
-"log": [
-[
-"2026-12-10",
-23,
-10,
-0,
-0
-],
-[
-"2026-12-12",
-29,
-2,
-0,
-0
-],
-[
-"2026-12-14",
-18,
-11,
-0,
-0
-],
-[
-"2026-12-16",
-26,
-21,
-0,
-0
-],
-[
-"2026-12-18",
-17,
-2,
-0,
-0
-],
-[
-"2026-12-21",
-22,
-7,
-0,
-0
-],
-[
-"2026-12-23",
-20,
-8,
-0,
-0
-],
-[
-"2026-12-25",
-27,
-9,
-0,
-1
-],
-[
-"2026-12-27",
-23,
-5,
-0,
-0
-],
-[
-"2026-12-28",
-24,
-8,
-0,
-1
-]
-],
-"gp": 34,
-"why": [
-"Jonathan Kuminga (32 min a game) has missed 1 game.",
-"In 3 games without him this season: 27 min and 8.3 pts. With him: 20 and 7.4."
-],
-"caution": [],
-"back": "2027-01-27",
-"window": 6,
-"days": [
-"2026-12-31",
-"2027-01-02",
-"2027-01-03",
-"2027-01-05",
-"2027-01-07",
-"2027-01-08"
-],
-"jump": 20,
-"up": 2.0,
 "score": -1.96
 },
 {
@@ -5542,7 +5546,7 @@
 ],
 "jump": 30,
 "up": 2.8,
-"score": -2.59
+"score": -2.6
 },
 {
 "id": "4701233",
@@ -6463,7 +6467,7 @@
 ],
 "jump": 23,
 "up": 1.3,
-"score": -4.11
+"score": -4.12
 },
 {
 "id": "4997536",
@@ -6726,7 +6730,7 @@
 ],
 "jump": 23,
 "up": 2.4,
-"score": -4.76
+"score": -4.75
 },
 {
 "id": "4432582",
@@ -6895,6 +6899,37 @@
 ]
 },
 {
+"player": "OG Anunoby",
+"team": "NYK",
+"pos": "PF",
+"owner": "Kobe wagyu w/ side of curry",
+"min": 33,
+"missed": 0,
+"first": "2026-12-31",
+"injury": "Toe",
+"back": "2027-01-02",
+"fill": [
+{
+"player": "Pacome Dadiet",
+"owner": null,
+"was": 9,
+"now": 12
+},
+{
+"player": "Jose Alvarado",
+"owner": null,
+"was": 13,
+"now": 17
+},
+{
+"player": "Josh Hart",
+"owner": "Growling Carpetbaggers",
+"was": 32,
+"now": 34
+}
+]
+},
+{
 "player": "De'Andre Hunter",
 "team": "SAC",
 "pos": "SF/PF",
@@ -6922,6 +6957,37 @@
 "owner": "W (Dec 30)",
 "was": 25,
 "now": 30
+}
+]
+},
+{
+"player": "Landry Shamet",
+"team": "NYK",
+"pos": "SF/SG/PF",
+"owner": "FA",
+"min": 29,
+"missed": 0,
+"first": "2026-12-31",
+"injury": "Calf",
+"back": "2027-01-02",
+"fill": [
+{
+"player": "Jose Alvarado",
+"owner": null,
+"was": 13,
+"now": 17
+},
+{
+"player": "Mikal Bridges",
+"owner": "Extra chromosome strength",
+"was": 31,
+"now": 35
+},
+{
+"player": "Dalton Knecht",
+"owner": null,
+"was": 9,
+"now": 11
 }
 ]
 },
@@ -7980,7 +8046,19 @@
 "player": "Mikal Bridges",
 "owner": "Extra chromosome strength",
 "was": 31,
-"now": 34
+"now": 35
+},
+{
+"player": "Jose Alvarado",
+"owner": null,
+"was": 13,
+"now": 17
+},
+{
+"player": "Jordan Clarkson",
+"owner": null,
+"was": 10,
+"now": 14
 }
 ]
 },
