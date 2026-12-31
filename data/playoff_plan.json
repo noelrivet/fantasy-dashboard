@@ -12,7 +12,7 @@
   "2027-04-01",
   "2027-04-03"
  ],
- "generated": "2026-12-31T21:52",
+ "generated": "2026-12-31T22:52",
  "deadline": "2027-03-04",
  "weeks": [
   {
@@ -677,7 +677,7 @@
    "name": "Cooper Flagg",
    "team": "DAL",
    "pos": "SG/SF/PF",
-   "z": 19.49,
+   "z": 19.41,
    "tag": "core",
    "cells": [
     "S",
@@ -742,7 +742,7 @@
    "name": "Anthony Edwards",
    "team": "MIN",
    "pos": "PG/SG",
-   "z": 11.74,
+   "z": 11.71,
    "tag": "core",
    "cells": [
     "",
@@ -807,7 +807,7 @@
    "name": "Bam Adebayo",
    "team": "MIA",
    "pos": "PF/C",
-   "z": 4.3,
+   "z": 4.24,
    "tag": "core",
    "cells": [
     "",
@@ -872,7 +872,7 @@
    "name": "Joel Embiid",
    "team": "PHI",
    "pos": "C",
-   "z": 3.78,
+   "z": 3.7,
    "tag": "core",
    "cells": [
     "S",
@@ -937,7 +937,7 @@
    "name": "Desmond Bane",
    "team": "ORL",
    "pos": "SG/SF",
-   "z": 3.29,
+   "z": 2.85,
    "tag": "core",
    "cells": [
     "S",
@@ -1002,7 +1002,7 @@
    "name": "Domantas Sabonis",
    "team": "SAC",
    "pos": "PF/C",
-   "z": 2.35,
+   "z": 2.33,
    "tag": "hold",
    "cells": [
     "",
@@ -1067,7 +1067,7 @@
    "name": "Ausar Thompson",
    "team": "DET",
    "pos": "SG/SF/PF",
-   "z": 2.19,
+   "z": 2.16,
    "tag": "core",
    "cells": [
     "",
@@ -1132,7 +1132,7 @@
    "name": "Immanuel Quickley",
    "team": "TOR",
    "pos": "PG/SG",
-   "z": 1.48,
+   "z": 1.46,
    "tag": "hold",
    "cells": [
     "S",
@@ -1197,7 +1197,7 @@
    "name": "Naz Reid",
    "team": "CHA",
    "pos": "PF/C",
-   "z": 1.2,
+   "z": 1.17,
    "tag": "trade",
    "cells": [
     "",
@@ -1262,7 +1262,7 @@
    "name": "Trey Murphy III",
    "team": "BKN",
    "pos": "SG/SF",
-   "z": 0.78,
+   "z": 0.77,
    "tag": "hold",
    "cells": [
     "S",
@@ -1392,7 +1392,7 @@
    "name": "Jared McCain",
    "team": "OKC",
    "pos": "PG/SG",
-   "z": -1.8,
+   "z": -1.78,
    "tag": "",
    "cells": [
     "",
@@ -1457,7 +1457,7 @@
    "name": "AJ Dybantsa",
    "team": "WAS",
    "pos": "SF",
-   "z": -2.67,
+   "z": -2.71,
    "tag": "trade",
    "cells": [
     "",
@@ -1587,7 +1587,7 @@
    "name": "Dillon Brooks",
    "team": "PHX",
    "pos": "SF/PF",
-   "z": -4.05,
+   "z": -4.02,
    "tag": "",
    "cells": [
     "S",
@@ -2089,17 +2089,17 @@
     0,
     2
    ],
-   "gain": 1.4,
+   "gain": 2.6,
    "tq": "ORL",
    "posq": "PG/SG/SF",
-   "zq": -3.05,
+   "zq": -2.98,
    "wq": [
     4,
     4,
     3
    ],
    "zg": [
-    -2.67
+    -2.71
    ],
    "tg": [
     "WAS"
@@ -2109,8 +2109,8 @@
    ],
    "plus": [
     "STL",
-    "AST",
-    "3P%"
+    "3P%",
+    "AST"
    ],
    "minus": [
     "DD",
@@ -2124,46 +2124,46 @@
   {
    "kind": "1for1",
    "give": [
-    "Matas Buzelis"
+    "Norman Powell"
    ],
-   "get": "Ivica Zubac",
-   "owner": "Extra chromosome strength",
-   "starts": 2,
+   "get": "Ja Morant",
+   "owner": "LaOne Seed",
+   "starts": 1,
    "dw": [
     1,
-    -1,
-    2
+    0,
+    0
    ],
-   "gain": 11.3,
-   "tq": "IND",
-   "posq": "C",
-   "zq": -2.35,
+   "gain": 7.7,
+   "tq": "POR",
+   "posq": "PG",
+   "zq": -0.23,
    "wq": [
     4,
     3,
     4
    ],
    "zg": [
-    -3.27
+    -0.77
    ],
    "tg": [
     "CHI"
    ],
    "tags": [
-    "trade"
+    "hold"
    ],
    "plus": [
-    "DD",
-    "REB",
-    "FG%"
+    "AST",
+    "FG%",
+    "DD"
    ],
    "minus": [
-    "3PM",
-    "FT%"
+    "TO",
+    "3PM"
    ],
-   "hs": null,
+   "hs": "https://a.espncdn.com/i/headshots/nba/players/full/4279888.png",
    "hsg": [
-    "img/10265.webp"
+    "img/5506.webp"
    ]
   },
   {
@@ -2185,17 +2185,17 @@
     2,
     2
    ],
-   "gain": 23.8,
+   "gain": 24.0,
    "tq": "PHX",
    "posq": "PF",
-   "zq": 2.48,
+   "zq": 2.47,
    "wq": [
     4,
     4,
     4
    ],
    "zg": [
-    1.2,
+    1.17,
     -3.27
    ],
    "tg": [
@@ -2227,31 +2227,31 @@
     "Norman Powell",
     "AJ Dybantsa"
    ],
-   "get": "Collin Murray-Boyles",
-   "owner": "Extra chromosome strength",
-   "starts": 10,
+   "get": "Pascal Siakam",
+   "owner": "Luka & Bums Co.",
+   "starts": 12,
    "streams": [
     7,
-    5,
-    4
+    6,
+    5
    ],
    "dw": [
     5,
-    3,
-    2
+    2,
+    5
    ],
-   "gain": 14.7,
-   "tq": "TOR",
+   "gain": 18.3,
+   "tq": "IND",
    "posq": "PF/C",
-   "zq": 0.69,
+   "zq": 0.73,
    "wq": [
     4,
-    4,
-    3
+    3,
+    4
    ],
    "zg": [
     -0.77,
-    -2.67
+    -2.71
    ],
    "tg": [
     "CHI",
@@ -2262,13 +2262,12 @@
     "trade"
    ],
    "plus": [
-    "STL",
-    "BLK",
-    "FG%"
+    "FG%",
+    "TO"
    ],
    "minus": [
-    "3PM",
-    "PTS"
+    "STL",
+    "3P%"
    ],
    "hs": null,
    "hsg": [

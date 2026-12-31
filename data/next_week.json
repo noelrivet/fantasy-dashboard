@@ -1,92 +1,92 @@
 [
 {
 "category": "MIN",
-"proj_you": 1561.3,
-"proj_opp": 1641.9,
-"win_pct": 31,
+"proj_you": 1558.5,
+"proj_opp": 1643.8,
+"win_pct": 30,
 "projection": "Lean loss"
 },
 {
 "category": "FGM",
-"proj_you": 307.4,
-"proj_opp": 336.9,
+"proj_you": 307.8,
+"proj_opp": 337.9,
 "win_pct": 25,
 "projection": "Likely loss"
 },
 {
 "category": "FG%",
 "proj_you": 0.462,
-"proj_opp": 0.471,
+"proj_opp": 0.472,
 "win_pct": 38,
 "projection": "Lean loss"
 },
 {
 "category": "FTM",
-"proj_you": 195.0,
-"proj_opp": 167.5,
-"win_pct": 79,
+"proj_you": 194.6,
+"proj_opp": 168.0,
+"win_pct": 78,
 "projection": "Likely win"
 },
 {
 "category": "FT%",
 "proj_you": 0.813,
-"proj_opp": 0.801,
+"proj_opp": 0.802,
 "win_pct": 60,
 "projection": "Lean win"
 },
 {
 "category": "3PM",
-"proj_you": 92.8,
-"proj_opp": 90.5,
-"win_pct": 55,
+"proj_you": 92.5,
+"proj_opp": 91.3,
+"win_pct": 52,
 "projection": "Toss-up"
 },
 {
 "category": "3P%",
-"proj_you": 0.364,
-"proj_opp": 0.36,
-"win_pct": 53,
+"proj_you": 0.363,
+"proj_opp": 0.363,
+"win_pct": 50,
 "projection": "Toss-up"
 },
 {
 "category": "PTS",
-"proj_you": 902.7,
-"proj_opp": 931.7,
-"win_pct": 41,
+"proj_you": 902.6,
+"proj_opp": 935.1,
+"win_pct": 40,
 "projection": "Lean loss"
 },
 {
 "category": "REB",
-"proj_you": 312.3,
-"proj_opp": 279.5,
-"win_pct": 79,
+"proj_you": 311.9,
+"proj_opp": 279.7,
+"win_pct": 78,
 "projection": "Likely win"
 },
 {
 "category": "AST",
-"proj_you": 188.0,
-"proj_opp": 221.1,
-"win_pct": 16,
+"proj_you": 187.9,
+"proj_opp": 222.7,
+"win_pct": 15,
 "projection": "Likely loss"
 },
 {
 "category": "STL",
-"proj_you": 56.4,
-"proj_opp": 58.2,
+"proj_you": 56.2,
+"proj_opp": 58.1,
 "win_pct": 44,
 "projection": "Lean loss"
 },
 {
 "category": "BLK",
-"proj_you": 29.3,
-"proj_opp": 32.0,
+"proj_you": 29.2,
+"proj_opp": 31.8,
 "win_pct": 38,
 "projection": "Lean loss"
 },
 {
 "category": "TO",
-"proj_you": 112.2,
-"proj_opp": 103.6,
+"proj_you": 111.9,
+"proj_opp": 103.4,
 "win_pct": 32,
 "projection": "Lean loss"
 },

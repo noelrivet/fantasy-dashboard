@@ -26,8 +26,8 @@
 "Ja'Kobe Walter",
 "Charles Bassey"
 ],
-"base_exp": 6.95,
-"plan_exp": 6.95,
+"base_exp": 7.02,
+"plan_exp": 7.02,
 "base_games": 30.8,
 "plan_games": 30.8,
 "adds": 0,
@@ -50,13 +50,13 @@
 },
 {
 "cat": "FGM",
-"now": 57,
-"plan": 57
+"now": 58,
+"plan": 58
 },
 {
 "cat": "FG%",
-"now": 29,
-"plan": 29
+"now": 30,
+"plan": 30
 },
 {
 "cat": "FTM",
@@ -70,18 +70,18 @@
 },
 {
 "cat": "3PM",
-"now": 27,
-"plan": 27
+"now": 28,
+"plan": 28
 },
 {
 "cat": "3P%",
-"now": 45,
-"plan": 45
+"now": 47,
+"plan": 47
 },
 {
 "cat": "PTS",
-"now": 49,
-"plan": 49
+"now": 50,
+"plan": 50
 },
 {
 "cat": "REB",
@@ -180,7 +180,7 @@
 "note": "small",
 "best_small": {
 "add": "Daniel Gafford",
-"gain": -0.42
+"gain": -0.43
 },
 "open_after": 2
 },
@@ -258,8 +258,8 @@
 "Charles Bassey",
 "Neemias Queta"
 ],
-"base_exp": 6.95,
-"plan_exp": 6.95,
+"base_exp": 7.02,
+"plan_exp": 7.02,
 "base_games": 30.8,
 "plan_games": 30.8,
 "adds": 0,
@@ -282,13 +282,13 @@
 },
 {
 "cat": "FGM",
-"now": 57,
-"plan": 57
+"now": 58,
+"plan": 58
 },
 {
 "cat": "FG%",
-"now": 29,
-"plan": 29
+"now": 30,
+"plan": 30
 },
 {
 "cat": "FTM",
@@ -302,18 +302,18 @@
 },
 {
 "cat": "3PM",
-"now": 27,
-"plan": 27
+"now": 28,
+"plan": 28
 },
 {
 "cat": "3P%",
-"now": 45,
-"plan": 45
+"now": 47,
+"plan": 47
 },
 {
 "cat": "PTS",
-"now": 49,
-"plan": 49
+"now": 50,
+"plan": 50
 },
 {
 "cat": "REB",
@@ -412,7 +412,7 @@
 "note": "small",
 "best_small": {
 "add": "Daniel Gafford",
-"gain": -0.42
+"gain": -0.43
 },
 "open_after": 2
 },
