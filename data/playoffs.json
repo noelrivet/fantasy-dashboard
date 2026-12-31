@@ -5,7 +5,7 @@
 "record": "89-40-6",
 "pct": 0.681,
 "playoff_odds": 100,
-"title_odds": 53,
+"title_odds": 52,
 "bye_odds": 100,
 "avg_finish": 1.0,
 "you": ""
@@ -48,7 +48,7 @@
 "team": "Panathinaikos B.C.",
 "record": "64-64-7",
 "pct": 0.5,
-"playoff_odds": 55,
+"playoff_odds": 54,
 "title_odds": 2,
 "bye_odds": 3,
 "avg_finish": 5.9,
@@ -62,7 +62,7 @@
 "playoff_odds": 83,
 "title_odds": 6,
 "bye_odds": 9,
-"avg_finish": 4.9,
+"avg_finish": 4.8,
 "you": ""
 },
 {
@@ -70,9 +70,9 @@
 "team": "Luka & Bums Co.",
 "record": "60-64-11",
 "pct": 0.485,
-"playoff_odds": 88,
+"playoff_odds": 89,
 "title_odds": 8,
-"bye_odds": 13,
+"bye_odds": 14,
 "avg_finish": 4.4,
 "you": ""
 },

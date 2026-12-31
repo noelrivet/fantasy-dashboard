@@ -7,7 +7,7 @@
 "healthy": 16,
 "size": 15,
 "drop": "Jared McCain",
-"cost": 0.59,
+"cost": 0.6,
 "alt": "Quentin Grimes",
 "alt_cost": 0.0
 },
@@ -115,8 +115,8 @@
 "add_status": "Waiver claim, plays from Fri Jan 1",
 "exp_gain": -0.48,
 "next_gain": 0.64,
-"later_gain": 1.0,
-"total_gain": 1.15,
+"later_gain": 1.03,
+"total_gain": 1.19,
 "games_gain": -2.0,
 "helps": "TO +3%",
 "team": "POR",
@@ -130,8 +130,8 @@
 "add_status": "Waiver claim, plays from Thu Dec 31",
 "exp_gain": -0.09,
 "next_gain": 0.23,
-"later_gain": 0.96,
-"total_gain": 1.1,
+"later_gain": 1.01,
+"total_gain": 1.14,
 "games_gain": -2.0,
 "helps": "Small boost to many categories",
 "team": "IND",
@@ -143,10 +143,10 @@
 "add": "Quentin Grimes",
 "drop": "Neemias Queta",
 "add_status": "Waiver claim, plays from Thu Dec 31",
-"exp_gain": 0.29,
+"exp_gain": 0.28,
 "next_gain": 0.0,
 "later_gain": 0.0,
-"total_gain": 0.29,
+"total_gain": 0.28,
 "games_gain": -1.0,
 "helps": "MIN +7%, FGM +4%, FTM +4%, 3PM +3%, PTS +4%, REB +3%",
 "team": "LAL",
@@ -163,18 +163,18 @@
 "me": true
 },
 {
-"team": "LaOne Seed",
-"exp": 8.4,
-"me": false
-},
-{
 "team": "Luka & Bums Co.",
 "exp": 8.3,
 "me": false
 },
 {
+"team": "LaOne Seed",
+"exp": 8.3,
+"me": false
+},
+{
 "team": "Kobe wagyu w/ side of curry",
-"exp": 7.9,
+"exp": 8.0,
 "me": false
 },
 {
@@ -194,14 +194,14 @@
 },
 {
 "team": "Growling Carpetbaggers",
-"exp": 5.8,
+"exp": 5.7,
 "me": false
 }
 ],
 "cats": [
 {
 "cat": "MIN",
-"p": 65
+"p": 63
 },
 {
 "cat": "FGM",
@@ -209,7 +209,7 @@
 },
 {
 "cat": "FG%",
-"p": 34
+"p": 36
 },
 {
 "cat": "FTM",
@@ -217,7 +217,7 @@
 },
 {
 "cat": "FT%",
-"p": 60
+"p": 61
 },
 {
 "cat": "3PM",
@@ -225,7 +225,7 @@
 },
 {
 "cat": "3P%",
-"p": 48
+"p": 49
 },
 {
 "cat": "PTS",
@@ -237,19 +237,19 @@
 },
 {
 "cat": "AST",
-"p": 42
+"p": 41
 },
 {
 "cat": "STL",
-"p": 75
+"p": 73
 },
 {
 "cat": "BLK",
-"p": 33
+"p": 35
 },
 {
 "cat": "TO",
-"p": 34
+"p": 35
 },
 {
 "cat": "DD",

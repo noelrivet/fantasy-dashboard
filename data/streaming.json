@@ -28,11 +28,11 @@
 "nba_games": 6,
 "your_starters": 8,
 "open_slots": 2,
-"best_streamers": "Duncan Robinson (DET), Isaiah Joe (DET), Daniel Gafford (DAL, waiver)",
+"best_streamers": "Isaiah Joe (DET), Duncan Robinson (DET), Daniel Gafford (DAL, waiver)",
 "verdict": "Small gap",
 "best_drop": "Matas Buzelis",
 "drop_note": "or Bones Hyland to keep your tagged players",
-"add": "Duncan Robinson"
+"add": "Isaiah Joe"
 },
 {
 "date": "2027-01-02",
@@ -51,11 +51,11 @@
 "nba_games": 8,
 "your_starters": 8,
 "open_slots": 2,
-"best_streamers": "Duncan Robinson (DET), Isaiah Joe (DET), Tari Eason (HOU)",
+"best_streamers": "Isaiah Joe (DET), Duncan Robinson (DET), Quentin Grimes (LAL, waiver)",
 "verdict": "Small gap",
 "best_drop": "Bones Hyland",
 "drop_note": "",
-"add": "Duncan Robinson"
+"add": "Isaiah Joe"
 },
 {
 "date": "2027-01-04",
@@ -120,7 +120,7 @@
 "nba_games": 6,
 "your_starters": 4,
 "open_slots": 6,
-"best_streamers": "Jrue Holiday (POR, waiver), Kelly Oubre Jr. (IND, waiver), Tari Eason (HOU)",
+"best_streamers": "Jrue Holiday (POR, waiver), Kelly Oubre Jr. (IND, waiver), Obi Toppin (IND)",
 "verdict": "Stream",
 "best_drop": "Neemias Queta",
 "drop_note": "",

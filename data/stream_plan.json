@@ -34,8 +34,8 @@
 "Neemias Queta",
 "Jared McCain"
 ],
-"base_exp": 6.45,
-"plan_exp": 6.45,
+"base_exp": 6.43,
+"plan_exp": 6.43,
 "base_games": 37.5,
 "plan_games": 37.5,
 "adds": 0,
@@ -96,8 +96,8 @@
 },
 {
 "cat": "REB",
-"now": 45,
-"plan": 45
+"now": 44,
+"plan": 44
 },
 {
 "cat": "AST",
@@ -121,8 +121,8 @@
 },
 {
 "cat": "DD",
-"now": 58,
-"plan": 58
+"now": 57,
+"plan": 57
 },
 {
 "cat": "TD",
@@ -215,8 +215,8 @@
 "picks": [],
 "note": "small",
 "best_small": {
-"add": "Duncan Robinson",
-"gain": -0.31
+"add": "Isaiah Joe",
+"gain": -0.3
 },
 "open_after": 2
 },
@@ -281,8 +281,8 @@
 "picks": [],
 "note": "small",
 "best_small": {
-"add": "Duncan Robinson",
-"gain": -0.01
+"add": "Isaiah Joe",
+"gain": -0.0
 },
 "open_after": 2
 }
@@ -293,8 +293,8 @@
 "Neemias Queta",
 "Jared McCain"
 ],
-"base_exp": 6.45,
-"plan_exp": 6.45,
+"base_exp": 6.43,
+"plan_exp": 6.43,
 "base_games": 37.5,
 "plan_games": 37.5,
 "adds": 0,
@@ -355,8 +355,8 @@
 },
 {
 "cat": "REB",
-"now": 45,
-"plan": 45
+"now": 44,
+"plan": 44
 },
 {
 "cat": "AST",
@@ -380,8 +380,8 @@
 },
 {
 "cat": "DD",
-"now": 58,
-"plan": 58
+"now": 57,
+"plan": 57
 },
 {
 "cat": "TD",
@@ -474,8 +474,8 @@
 "picks": [],
 "note": "small",
 "best_small": {
-"add": "Duncan Robinson",
-"gain": -0.31
+"add": "Isaiah Joe",
+"gain": -0.3
 },
 "open_after": 2
 },
@@ -540,8 +540,8 @@
 "picks": [],
 "note": "small",
 "best_small": {
-"add": "Duncan Robinson",
-"gain": -0.01
+"add": "Isaiah Joe",
+"gain": -0.0
 },
 "open_after": 2
 }

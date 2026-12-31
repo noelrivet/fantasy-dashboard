@@ -7,8 +7,8 @@
 "games_you": 37.5,
 "games_opp": 39.0,
 "exp_now": 6.4,
-"exp_safe": 6.2,
-"exp_any": 6.6,
+"exp_safe": 6.1,
+"exp_any": 6.5,
 "games_safe": 36.5,
 "games_any": 37.5,
 "moves_used": 0,
@@ -23,6 +23,6 @@
 "next_dates": "Jan 4–10",
 "next_games_you": 53.0,
 "next_games_opp": 50.0,
-"next_exp": 9.1
+"next_exp": 9.0
 }
 ]
