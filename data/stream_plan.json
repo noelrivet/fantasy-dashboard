@@ -17,10 +17,6 @@
 {
 "player": "Joel Embiid",
 "label": "Fri Jan 1"
-},
-{
-"player": "Immanuel Quickley",
-"label": "Fri Jan 1"
 }
 ],
 "next_light": [
@@ -34,10 +30,10 @@
 "Neemias Queta",
 "Jared McCain"
 ],
-"base_exp": 6.43,
-"plan_exp": 6.43,
-"base_games": 37.5,
-"plan_games": 37.5,
+"base_exp": 6.55,
+"plan_exp": 6.55,
+"base_games": 37.8,
+"plan_games": 37.8,
 "adds": 0,
 "swing": [
 "MIN",
@@ -56,33 +52,33 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 30,
-"plan": 30
+"now": 32,
+"plan": 32
 },
 {
 "cat": "FGM",
+"now": 36,
+"plan": 36
+},
+{
+"cat": "FG%",
+"now": 33,
+"plan": 33
+},
+{
+"cat": "FTM",
+"now": 55,
+"plan": 55
+},
+{
+"cat": "FT%",
 "now": 35,
 "plan": 35
 },
 {
-"cat": "FG%",
-"now": 34,
-"plan": 34
-},
-{
-"cat": "FTM",
-"now": 52,
-"plan": 52
-},
-{
-"cat": "FT%",
-"now": 34,
-"plan": 34
-},
-{
 "cat": "3PM",
-"now": 24,
-"plan": 24
+"now": 25,
+"plan": 25
 },
 {
 "cat": "3P%",
@@ -91,23 +87,23 @@
 },
 {
 "cat": "PTS",
-"now": 35,
-"plan": 35
+"now": 37,
+"plan": 37
 },
 {
 "cat": "REB",
-"now": 44,
-"plan": 44
+"now": 45,
+"plan": 45
 },
 {
 "cat": "AST",
-"now": 16,
-"plan": 16
+"now": 17,
+"plan": 17
 },
 {
 "cat": "STL",
-"now": 87,
-"plan": 87
+"now": 88,
+"plan": 88
 },
 {
 "cat": "BLK",
@@ -121,13 +117,13 @@
 },
 {
 "cat": "DD",
-"now": 57,
-"plan": 57
+"now": 58,
+"plan": 58
 },
 {
 "cat": "TD",
-"now": 54,
-"plan": 54
+"now": 55,
+"plan": 55
 }
 ],
 "days": [
@@ -150,11 +146,11 @@
 "UTA",
 "WAS"
 ],
-"starters": 6,
-"open": 4,
+"starters": 7,
+"open": 3,
 "picks": [],
 "note": "locked",
-"open_after": 4
+"open_after": 3
 },
 {
 "date": "2026-12-31",
@@ -293,10 +289,10 @@
 "Neemias Queta",
 "Jared McCain"
 ],
-"base_exp": 6.43,
-"plan_exp": 6.43,
-"base_games": 37.5,
-"plan_games": 37.5,
+"base_exp": 6.55,
+"plan_exp": 6.55,
+"base_games": 37.8,
+"plan_games": 37.8,
 "adds": 0,
 "swing": [
 "MIN",
@@ -315,33 +311,33 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 30,
-"plan": 30
+"now": 32,
+"plan": 32
 },
 {
 "cat": "FGM",
+"now": 36,
+"plan": 36
+},
+{
+"cat": "FG%",
+"now": 33,
+"plan": 33
+},
+{
+"cat": "FTM",
+"now": 55,
+"plan": 55
+},
+{
+"cat": "FT%",
 "now": 35,
 "plan": 35
 },
 {
-"cat": "FG%",
-"now": 34,
-"plan": 34
-},
-{
-"cat": "FTM",
-"now": 52,
-"plan": 52
-},
-{
-"cat": "FT%",
-"now": 34,
-"plan": 34
-},
-{
 "cat": "3PM",
-"now": 24,
-"plan": 24
+"now": 25,
+"plan": 25
 },
 {
 "cat": "3P%",
@@ -350,23 +346,23 @@
 },
 {
 "cat": "PTS",
-"now": 35,
-"plan": 35
+"now": 37,
+"plan": 37
 },
 {
 "cat": "REB",
-"now": 44,
-"plan": 44
+"now": 45,
+"plan": 45
 },
 {
 "cat": "AST",
-"now": 16,
-"plan": 16
+"now": 17,
+"plan": 17
 },
 {
 "cat": "STL",
-"now": 87,
-"plan": 87
+"now": 88,
+"plan": 88
 },
 {
 "cat": "BLK",
@@ -380,13 +376,13 @@
 },
 {
 "cat": "DD",
-"now": 57,
-"plan": 57
+"now": 58,
+"plan": 58
 },
 {
 "cat": "TD",
-"now": 54,
-"plan": 54
+"now": 55,
+"plan": 55
 }
 ],
 "days": [
@@ -409,11 +405,11 @@
 "UTA",
 "WAS"
 ],
-"starters": 6,
-"open": 4,
+"starters": 7,
+"open": 3,
 "picks": [],
 "note": "locked",
-"open_after": 4
+"open_after": 3
 },
 {
 "date": "2026-12-31",

@@ -12,7 +12,7 @@
   "2027-04-01",
   "2027-04-03"
  ],
- "generated": "2026-12-31T03:05",
+ "generated": "2026-12-31T04:10",
  "deadline": "2027-03-04",
  "weeks": [
   {
@@ -675,7 +675,7 @@
    "name": "Cooper Flagg",
    "team": "DAL",
    "pos": "SG/SF/PF",
-   "z": 20.03,
+   "z": 20.11,
    "tag": "core",
    "cells": [
     "S",
@@ -740,7 +740,7 @@
    "name": "Anthony Edwards",
    "team": "MIN",
    "pos": "PG/SG",
-   "z": 11.91,
+   "z": 11.9,
    "tag": "core",
    "cells": [
     "",
@@ -805,7 +805,7 @@
    "name": "Bam Adebayo",
    "team": "MIA",
    "pos": "PF/C",
-   "z": 4.66,
+   "z": 4.7,
    "tag": "core",
    "cells": [
     "",
@@ -870,7 +870,7 @@
    "name": "Joel Embiid",
    "team": "PHI",
    "pos": "C",
-   "z": 3.6,
+   "z": 3.67,
    "tag": "core",
    "cells": [
     "S",
@@ -935,7 +935,7 @@
    "name": "Desmond Bane",
    "team": "ORL",
    "pos": "SG/SF",
-   "z": 3.51,
+   "z": 3.48,
    "tag": "core",
    "cells": [
     "S",
@@ -1000,7 +1000,7 @@
    "name": "Ausar Thompson",
    "team": "DET",
    "pos": "SG/SF/PF",
-   "z": 2.02,
+   "z": 2.07,
    "tag": "core",
    "cells": [
     "",
@@ -1065,7 +1065,7 @@
    "name": "Domantas Sabonis",
    "team": "SAC",
    "pos": "PF/C",
-   "z": 1.83,
+   "z": 1.84,
    "tag": "hold",
    "cells": [
     "",
@@ -1130,7 +1130,7 @@
    "name": "Naz Reid",
    "team": "CHA",
    "pos": "PF/C",
-   "z": 1.06,
+   "z": 1.07,
    "tag": "trade",
    "cells": [
     "",
@@ -1195,7 +1195,7 @@
    "name": "Immanuel Quickley",
    "team": "TOR",
    "pos": "PG/SG",
-   "z": 0.99,
+   "z": 1.04,
    "tag": "hold",
    "cells": [
     "S",
@@ -1325,7 +1325,7 @@
    "name": "Norman Powell",
    "team": "CHI",
    "pos": "SG/SF",
-   "z": -1.3,
+   "z": -1.02,
    "tag": "hold",
    "cells": [
     "S",
@@ -1455,7 +1455,7 @@
    "name": "AJ Dybantsa",
    "team": "WAS",
    "pos": "SF",
-   "z": -2.36,
+   "z": -2.78,
    "tag": "trade",
    "cells": [
     "",
@@ -1520,7 +1520,7 @@
    "name": "Matas Buzelis",
    "team": "CHI",
    "pos": "SF/PF",
-   "z": -3.06,
+   "z": -3.1,
    "tag": "trade",
    "cells": [
     "S",
@@ -1585,7 +1585,7 @@
    "name": "Neemias Queta",
    "team": "BOS",
    "pos": "C",
-   "z": -3.77,
+   "z": -3.7,
    "tag": "",
    "cells": [
     "",
@@ -2077,72 +2077,27 @@
   {
    "kind": "1for1",
    "give": [
-    "AJ Dybantsa"
-   ],
-   "get": "Aday Mara",
-   "owner": "Panathinaikos B.C.",
-   "starts": 1,
-   "dw": [
-    0,
-    0,
-    1
-   ],
-   "gain": 12.0,
-   "tq": "OKC",
-   "posq": "C",
-   "zq": -1.42,
-   "wq": [
-    3,
-    4,
-    3
-   ],
-   "zg": [
-    -2.36
-   ],
-   "tg": [
-    "WAS"
-   ],
-   "tags": [
-    "trade"
-   ],
-   "plus": [
-    "FG%",
-    "BLK",
-    "3P%"
-   ],
-   "minus": [
-    "FT%",
-    "STL"
-   ],
-   "hs": null,
-   "hsg": [
-    "img/10599.webp"
-   ]
-  },
-  {
-   "kind": "1for1",
-   "give": [
     "Norman Powell"
    ],
-   "get": "Damian Lillard",
-   "owner": "Luka & Bums Co.",
+   "get": "Ja Morant",
+   "owner": "LaOne Seed",
    "starts": 1,
    "dw": [
     1,
     0,
     0
    ],
-   "gain": 10.8,
+   "gain": 10.9,
    "tq": "POR",
    "posq": "PG",
-   "zq": -0.49,
+   "zq": -0.2,
    "wq": [
     4,
     3,
     4
    ],
    "zg": [
-    -1.3
+    -1.02
    ],
    "tg": [
     "CHI"
@@ -2151,13 +2106,13 @@
     "hold"
    ],
    "plus": [
-    "FT%",
     "AST",
-    "3PM"
+    "FG%",
+    "DD"
    ],
    "minus": [
-    "3P%",
-    "FG%"
+    "TO",
+    "3PM"
    ],
    "hs": null,
    "hsg": [
@@ -2165,13 +2120,58 @@
    ]
   },
   {
+   "kind": "1for1",
+   "give": [
+    "AJ Dybantsa"
+   ],
+   "get": "Kyrie Irving",
+   "owner": "Panathinaikos B.C.",
+   "starts": 1,
+   "dw": [
+    1,
+    0,
+    0
+   ],
+   "gain": 8.1,
+   "tq": "DAL",
+   "posq": "PG/SG",
+   "zq": -2.19,
+   "wq": [
+    4,
+    4,
+    4
+   ],
+   "zg": [
+    -2.78
+   ],
+   "tg": [
+    "WAS"
+   ],
+   "tags": [
+    "trade"
+   ],
+   "plus": [
+    "TO",
+    "3PM",
+    "FT%"
+   ],
+   "minus": [
+    "REB",
+    "DD"
+   ],
+   "hs": null,
+   "hsg": [
+    "img/10599.webp"
+   ]
+  },
+  {
    "kind": "2for1",
    "give": [
-    "Naz Reid",
+    "Norman Powell",
     "Matas Buzelis"
    ],
-   "get": "Paul George",
-   "owner": "Panathinaikos B.C.",
+   "get": "Miles Bridges",
+   "owner": "Extra chromosome strength",
    "starts": 9,
    "streams": [
     7,
@@ -2179,43 +2179,43 @@
     5
    ],
    "dw": [
-    4,
-    2,
+    5,
+    1,
     3
    ],
-   "gain": 17.0,
-   "tq": "BOS",
-   "posq": "SF/PF",
-   "zq": 2.47,
+   "gain": 21.9,
+   "tq": "PHX",
+   "posq": "PF",
+   "zq": 0.43,
    "wq": [
-    3,
+    4,
     4,
     4
    ],
    "zg": [
-    1.06,
-    -3.06
+    -1.02,
+    -3.1
    ],
    "tg": [
-    "CHA",
+    "CHI",
     "CHI"
    ],
    "tags": [
-    "trade",
+    "hold",
     "trade"
    ],
    "plus": [
-    "STL",
-    "3P%",
-    "3PM"
+    "TO",
+    "REB",
+    "FG%"
    ],
    "minus": [
-    "DD",
-    "REB"
+    "BLK",
+    "3P%"
    ],
    "hs": null,
    "hsg": [
-    "img/6253.webp",
+    "img/5506.webp",
     "img/10265.webp"
    ]
   },
@@ -2238,18 +2238,18 @@
     3,
     3
    ],
-   "gain": 10.6,
+   "gain": 14.4,
    "tq": "NYK",
    "posq": "PG",
-   "zq": 3.23,
+   "zq": 3.25,
    "wq": [
     3,
     4,
     4
    ],
    "zg": [
-    1.83,
-    -2.36
+    1.84,
+    -2.78
    ],
    "tg": [
     "SAC",
