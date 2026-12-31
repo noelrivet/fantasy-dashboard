@@ -9,7 +9,7 @@
 "drop": "Neemias Queta",
 "cost": 0.0,
 "alt": "Jared McCain",
-"alt_cost": 0.61
+"alt_cost": 0.58
 },
 {
 "player": "Joel Embiid",
@@ -18,7 +18,7 @@
 "healthy": 18,
 "size": 15,
 "drop": "Jared McCain",
-"cost": 0.61,
+"cost": 0.58,
 "alt": "Daniel Gafford",
 "alt_cost": 0.0
 },
@@ -101,7 +101,7 @@
 "team": "CHI",
 "pos": "PF/C",
 "back": "Jan 4",
-"value": -2.3,
+"value": -2.4,
 "beats": 4
 },
 {
@@ -123,8 +123,8 @@
 "add_status": "Waiver claim, plays from Fri Jan 1",
 "exp_gain": -0.53,
 "next_gain": 0.65,
-"later_gain": 0.97,
-"total_gain": 1.1,
+"later_gain": 0.93,
+"total_gain": 1.05,
 "games_gain": -2.0,
 "helps": "Small boost to many categories",
 "team": "POR",
@@ -138,8 +138,8 @@
 "add_status": "Waiver claim, plays from Thu Dec 31",
 "exp_gain": -0.06,
 "next_gain": 0.02,
-"later_gain": 0.39,
-"total_gain": 0.34,
+"later_gain": 0.32,
+"total_gain": 0.28,
 "games_gain": -2.0,
 "helps": "FG% +5%, REB +8%, DD +3%",
 "team": "DAL",
@@ -153,8 +153,8 @@
 "add_status": "Waiver claim, plays from Sat Jan 2",
 "exp_gain": 0.35,
 "next_gain": 0.02,
-"later_gain": 0.26,
-"total_gain": 0.63,
+"later_gain": 0.22,
+"total_gain": 0.59,
 "games_gain": -1.0,
 "helps": "MIN +9%, FGM +5%, FTM +4%, 3PM +8%, 3P% +3%, PTS +7%",
 "team": "CHA",
@@ -172,7 +172,7 @@
 },
 {
 "team": "Luka & Bums Co.",
-"exp": 8.3,
+"exp": 8.2,
 "me": false
 },
 {
@@ -181,12 +181,12 @@
 "me": false
 },
 {
-"team": "Kobe wagyu w/ side of curry",
-"exp": 7.8,
+"team": "Retirement Home",
+"exp": 7.9,
 "me": false
 },
 {
-"team": "Retirement Home",
+"team": "Kobe wagyu w/ side of curry",
 "exp": 7.8,
 "me": false
 },
@@ -197,27 +197,27 @@
 },
 {
 "team": "Panathinaikos B.C.",
-"exp": 7.4,
+"exp": 7.3,
 "me": false
 },
 {
 "team": "Growling Carpetbaggers",
-"exp": 5.7,
+"exp": 5.8,
 "me": false
 }
 ],
 "cats": [
 {
 "cat": "MIN",
-"p": 63
+"p": 64
 },
 {
 "cat": "FGM",
-"p": 58
+"p": 57
 },
 {
 "cat": "FG%",
-"p": 34
+"p": 33
 },
 {
 "cat": "FTM",
@@ -233,15 +233,15 @@
 },
 {
 "cat": "3P%",
-"p": 48
+"p": 47
 },
 {
 "cat": "PTS",
-"p": 66
+"p": 65
 },
 {
 "cat": "REB",
-"p": 72
+"p": 71
 },
 {
 "cat": "AST",
@@ -253,7 +253,7 @@
 },
 {
 "cat": "BLK",
-"p": 36
+"p": 35
 },
 {
 "cat": "TO",
@@ -261,7 +261,7 @@
 },
 {
 "cat": "DD",
-"p": 76
+"p": 75
 },
 {
 "cat": "TD",
@@ -269,7 +269,7 @@
 }
 ],
 "odds": {
-"playoffs": 91,
+"playoffs": 90,
 "bye": 22,
 "title": 14
 }

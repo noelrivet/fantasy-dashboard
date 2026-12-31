@@ -12,7 +12,7 @@
   "2027-04-01",
   "2027-04-03"
  ],
- "generated": "2026-12-31T05:12",
+ "generated": "2026-12-31T06:08",
  "deadline": "2027-03-04",
  "weeks": [
   {
@@ -677,7 +677,7 @@
    "name": "Cooper Flagg",
    "team": "DAL",
    "pos": "SG/SF/PF",
-   "z": 19.46,
+   "z": 19.49,
    "tag": "core",
    "cells": [
     "S",
@@ -742,7 +742,7 @@
    "name": "Anthony Edwards",
    "team": "MIN",
    "pos": "PG/SG",
-   "z": 11.75,
+   "z": 11.74,
    "tag": "core",
    "cells": [
     "",
@@ -937,7 +937,7 @@
    "name": "Desmond Bane",
    "team": "ORL",
    "pos": "SG/SF",
-   "z": 3.33,
+   "z": 3.3,
    "tag": "core",
    "cells": [
     "S",
@@ -1129,71 +1129,6 @@
    "hs": "img/10096.webp"
   },
   {
-   "name": "Naz Reid",
-   "team": "CHA",
-   "pos": "PF/C",
-   "z": 1.49,
-   "tag": "trade",
-   "cells": [
-    "",
-    "S",
-    "",
-    "S",
-    "",
-    "S",
-    "",
-    "S",
-    "",
-    "S",
-    "",
-    "S",
-    "",
-    "S",
-    "",
-    "S",
-    "",
-    "S",
-    "S",
-    "",
-    "S"
-   ],
-   "opp": [
-    "",
-    "@ OKC",
-    "",
-    "@ NOP",
-    "",
-    "@ DET",
-    "",
-    "@ MEM",
-    "",
-    "vs DET",
-    "",
-    "vs NYK",
-    "",
-    "vs UTA",
-    "",
-    "vs MIA",
-    "",
-    "@ NYK",
-    "@ MIL",
-    "",
-    "@ CLE"
-   ],
-   "wk": [
-    3,
-    4,
-    4
-   ],
-   "starts": [
-    3,
-    4,
-    4
-   ],
-   "b2b": 1,
-   "hs": "img/6253.webp"
-  },
-  {
    "name": "Immanuel Quickley",
    "team": "TOR",
    "pos": "PG/SG",
@@ -1259,10 +1194,75 @@
    "hs": "img/6417.webp"
   },
   {
+   "name": "Naz Reid",
+   "team": "CHA",
+   "pos": "PF/C",
+   "z": 1.48,
+   "tag": "trade",
+   "cells": [
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "",
+    "S",
+    "S",
+    "",
+    "S"
+   ],
+   "opp": [
+    "",
+    "@ OKC",
+    "",
+    "@ NOP",
+    "",
+    "@ DET",
+    "",
+    "@ MEM",
+    "",
+    "vs DET",
+    "",
+    "vs NYK",
+    "",
+    "vs UTA",
+    "",
+    "vs MIA",
+    "",
+    "@ NYK",
+    "@ MIL",
+    "",
+    "@ CLE"
+   ],
+   "wk": [
+    3,
+    4,
+    4
+   ],
+   "starts": [
+    3,
+    4,
+    4
+   ],
+   "b2b": 1,
+   "hs": "img/6253.webp"
+  },
+  {
    "name": "Trey Murphy III",
    "team": "BKN",
    "pos": "SG/SF",
-   "z": 0.8,
+   "z": 0.78,
    "tag": "hold",
    "cells": [
     "S",
@@ -1327,7 +1327,7 @@
    "name": "Norman Powell",
    "team": "CHI",
    "pos": "SG/SF",
-   "z": -0.75,
+   "z": -0.77,
    "tag": "hold",
    "cells": [
     "S",
@@ -1392,7 +1392,7 @@
    "name": "Jared McCain",
    "team": "OKC",
    "pos": "PG/SG",
-   "z": -1.78,
+   "z": -1.8,
    "tag": "",
    "cells": [
     "",
@@ -1522,7 +1522,7 @@
    "name": "Matas Buzelis",
    "team": "CHI",
    "pos": "SF/PF",
-   "z": -3.23,
+   "z": -3.25,
    "tag": "trade",
    "cells": [
     "S",
@@ -1587,7 +1587,7 @@
    "name": "Dillon Brooks",
    "team": "PHX",
    "pos": "SF/PF",
-   "z": -4.02,
+   "z": -4.05,
    "tag": "",
    "cells": [
     "S",
@@ -2089,10 +2089,10 @@
     0,
     2
    ],
-   "gain": 1.7,
+   "gain": 1.5,
    "tq": "ORL",
    "posq": "PG/SG/SF",
-   "zq": -3.04,
+   "zq": -3.05,
    "wq": [
     4,
     4,
@@ -2137,14 +2137,14 @@
    "gain": 11.0,
    "tq": "IND",
    "posq": "C",
-   "zq": -2.35,
+   "zq": -2.36,
    "wq": [
     4,
     3,
     4
    ],
    "zg": [
-    -3.23
+    -3.25
    ],
    "tg": [
     "CHI"
@@ -2185,18 +2185,18 @@
     2,
     2
    ],
-   "gain": 20.3,
+   "gain": 20.5,
    "tq": "PHX",
    "posq": "PF",
-   "zq": 2.49,
+   "zq": 2.48,
    "wq": [
     4,
     4,
     4
    ],
    "zg": [
-    1.49,
-    -3.23
+    1.48,
+    -3.25
    ],
    "tg": [
     "CHA",
@@ -2212,7 +2212,7 @@
    ],
    "minus": [
     "DD",
-    "REB"
+    "BLK"
    ],
    "hs": null,
    "hsg": [
@@ -2239,17 +2239,17 @@
     3,
     2
    ],
-   "gain": 15.0,
+   "gain": 14.8,
    "tq": "TOR",
    "posq": "PF/C",
-   "zq": 0.72,
+   "zq": 0.69,
    "wq": [
     4,
     4,
     3
    ],
    "zg": [
-    -0.75,
+    -0.77,
     -2.68
    ],
    "tg": [
