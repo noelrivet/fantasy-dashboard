@@ -136,10 +136,10 @@
 "add": "Daniel Gafford",
 "drop": "Ja'Kobe Walter",
 "add_status": "Waiver claim, plays from Thu Dec 31",
-"exp_gain": -0.06,
+"exp_gain": -0.07,
 "next_gain": 0.02,
 "later_gain": 0.32,
-"total_gain": 0.28,
+"total_gain": 0.27,
 "games_gain": -2.0,
 "helps": "FG% +5%, REB +8%, DD +3%",
 "team": "DAL",
@@ -156,7 +156,7 @@
 "later_gain": 0.22,
 "total_gain": 0.59,
 "games_gain": -1.0,
-"helps": "MIN +9%, FGM +5%, FTM +4%, 3PM +8%, 3P% +3%, PTS +7%",
+"helps": "MIN +10%, FGM +6%, FTM +4%, 3PM +8%, 3P% +3%, PTS +7%",
 "team": "CHA",
 "pos": "SG/SF"
 }
@@ -172,7 +172,7 @@
 },
 {
 "team": "Luka & Bums Co.",
-"exp": 8.2,
+"exp": 8.3,
 "me": false
 },
 {
@@ -270,7 +270,7 @@
 ],
 "odds": {
 "playoffs": 91,
-"bye": 21,
+"bye": 22,
 "title": 14
 }
 }
