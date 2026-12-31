@@ -9,7 +9,7 @@
 "drop": "Neemias Queta",
 "cost": 0.0,
 "alt": "Jared McCain",
-"alt_cost": 0.56
+"alt_cost": 0.54
 },
 {
 "player": "Joel Embiid",
@@ -18,7 +18,7 @@
 "healthy": 18,
 "size": 15,
 "drop": "Jared McCain",
-"cost": 0.56,
+"cost": 0.54,
 "alt": "Daniel Gafford",
 "alt_cost": 0.0
 },
@@ -123,8 +123,8 @@
 "add_status": "Waiver claim, plays from Fri Jan 1",
 "exp_gain": -0.53,
 "next_gain": 0.65,
-"later_gain": 0.93,
-"total_gain": 1.05,
+"later_gain": 0.91,
+"total_gain": 1.04,
 "games_gain": -2.0,
 "helps": "TO +3%",
 "team": "POR",
@@ -138,8 +138,8 @@
 "add_status": "Waiver claim, plays from Thu Dec 31",
 "exp_gain": -0.1,
 "next_gain": 0.02,
-"later_gain": 0.33,
-"total_gain": 0.25,
+"later_gain": 0.34,
+"total_gain": 0.26,
 "games_gain": -2.0,
 "helps": "FG% +5%, REB +7%, DD +3%",
 "team": "DAL",
@@ -153,8 +153,8 @@
 "add_status": "Waiver claim, plays from Sat Jan 2",
 "exp_gain": 0.37,
 "next_gain": 0.02,
-"later_gain": 0.22,
-"total_gain": 0.6,
+"later_gain": 0.21,
+"total_gain": 0.59,
 "games_gain": -1.0,
 "helps": "MIN +9%, FGM +6%, FTM +4%, 3PM +9%, 3P% +3%, PTS +8%",
 "team": "CHA",
@@ -186,12 +186,12 @@
 "me": false
 },
 {
-"team": "Extra chromosome strength",
-"exp": 7.7,
+"team": "Kobe wagyu w/ side of curry",
+"exp": 7.8,
 "me": false
 },
 {
-"team": "Kobe wagyu w/ side of curry",
+"team": "Extra chromosome strength",
 "exp": 7.7,
 "me": false
 },
@@ -202,18 +202,18 @@
 },
 {
 "team": "Growling Carpetbaggers",
-"exp": 5.8,
+"exp": 5.6,
 "me": false
 }
 ],
 "cats": [
 {
 "cat": "MIN",
-"p": 64
+"p": 65
 },
 {
 "cat": "FGM",
-"p": 58
+"p": 59
 },
 {
 "cat": "FG%",
@@ -241,7 +241,7 @@
 },
 {
 "cat": "REB",
-"p": 71
+"p": 72
 },
 {
 "cat": "AST",
@@ -271,6 +271,6 @@
 "odds": {
 "playoffs": 92,
 "bye": 23,
-"title": 14
+"title": 15
 }
 }
