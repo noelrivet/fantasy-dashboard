@@ -25,15 +25,7 @@
 },
 {
 "level": "Gap",
-"text": "Wed Dec 30: 4 of 10 lineup spots are empty.",
-"changes": "MIN:9|FGM:4|FG%:-2|3PM:13|3P%:5|PTS:5|REB:-4|AST:3|STL:3",
-"exp_gain": 0.38,
-"alt_changes": "MIN:8|FG%:-3|FTM:3|FT%:3|3PM:9|PTS:3|REB:-6|TO:2|DD:-2",
-"alt_exp_gain": 0.18,
-"add": "Duncan Robinson (DET)",
-"drop": "Matas Buzelis",
-"drop_alt": "Bones Hyland",
-"others": "Isaiah Joe (DET), Tari Eason (HOU)"
+"text": "Wed Dec 30: 4 of 10 lineup spots are empty, but only 6 NBA games are on and none of the free agents I track play that night."
 },
 {
 "level": "Gap",

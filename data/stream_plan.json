@@ -153,11 +153,7 @@
 "starters": 6,
 "open": 4,
 "picks": [],
-"note": "small",
-"best_small": {
-"add": "Duncan Robinson",
-"gain": -0.27
-},
+"note": "locked",
 "open_after": 4
 },
 {
@@ -416,11 +412,7 @@
 "starters": 6,
 "open": 4,
 "picks": [],
-"note": "small",
-"best_small": {
-"add": "Duncan Robinson",
-"gain": -0.27
-},
+"note": "locked",
 "open_after": 4
 },
 {

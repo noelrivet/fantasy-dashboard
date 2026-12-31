@@ -1,7 +1,7 @@
 {
-"eff": "2027-01-01",
-"eff_label": "Fri Jan 1",
-"fa_start": "2026-12-30",
+"eff": "2027-01-02",
+"eff_label": "Sat Jan 2",
+"fa_start": "2026-12-31",
 "me": "The Truth.",
 "teams": [
 "Panathinaikos B.C.",
@@ -760,7 +760,7 @@
 "o": "Panathinaikos B.C.",
 "t": "SAC",
 "pos": "SF/PF",
-"inj": "",
+"inj": "DTD",
 "ret": null,
 "start": null,
 "s": [

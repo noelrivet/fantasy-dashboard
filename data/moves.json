@@ -73,20 +73,5 @@
 "helps": "MIN +7%, FGM +4%, FTM +3%, 3PM +4%, PTS +5%",
 "team": "IND",
 "pos": "SF/PF"
-},
-{
-"plan": "Plan B: best overall",
-"step": 3,
-"add": "Landry Shamet",
-"drop": "Bones Hyland",
-"add_status": "Free agent, plays from Wed Dec 30",
-"exp_gain": -0.02,
-"next_gain": 0.18,
-"later_gain": 0.0,
-"total_gain": 0.16,
-"games_gain": 0.0,
-"helps": "MIN +6%, 3PM +4%",
-"team": "NYK",
-"pos": "SG/SF"
 }
 ]

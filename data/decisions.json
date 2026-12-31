@@ -47,20 +47,6 @@
 ],
 "nights": [
 {
-"date": "2026-12-30",
-"label": "Wed Dec 30",
-"start": [
-"Ausar Thompson",
-"Norman Powell",
-"AJ Dybantsa",
-"Matas Buzelis",
-"Neemias Queta",
-"Jaren Jackson Jr."
-],
-"sit": [],
-"open": 4
-},
-{
 "date": "2026-12-31",
 "label": "Thu Dec 31",
 "start": [
@@ -89,6 +75,24 @@
 ],
 "sit": [],
 "open": 2
+},
+{
+"date": "2027-01-02",
+"label": "Sat Jan 2",
+"start": [
+"Cooper Flagg",
+"Bam Adebayo",
+"Domantas Sabonis",
+"Naz Reid",
+"Trey Murphy III",
+"Norman Powell",
+"Jared McCain",
+"Matas Buzelis",
+"Bones Hyland",
+"Jaren Jackson Jr."
+],
+"sit": [],
+"open": 0
 }
 ],
 "stash": [
