@@ -130,7 +130,7 @@
 "add": "Grayson Allen",
 "drop": "Bones Hyland",
 "add_status": "Waiver claim, plays from Sat Jan 2",
-"exp_gain": 0.17,
+"exp_gain": 0.16,
 "next_gain": 0.31,
 "later_gain": -0.02,
 "total_gain": 0.45,
@@ -176,12 +176,12 @@
 },
 {
 "team": "LaOne Seed",
-"exp": 8.0,
+"exp": 8.1,
 "me": false
 },
 {
 "team": "Extra chromosome strength",
-"exp": 7.9,
+"exp": 7.8,
 "me": false
 },
 {
@@ -203,7 +203,7 @@
 "cats": [
 {
 "cat": "MIN",
-"p": 64
+"p": 63
 },
 {
 "cat": "FGM",

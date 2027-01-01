@@ -2122,8 +2122,8 @@
 "o": "LaOne Seed",
 "t": "NOP",
 "pos": "PF/C",
-"inj": "O",
-"ret": "2027-01-02",
+"inj": "DTD",
+"ret": null,
 "start": null,
 "s": [
 34.009,
@@ -2296,8 +2296,8 @@
 "o": "LaOne Seed",
 "t": "NOP",
 "pos": "SG/SF/PF",
-"inj": "O",
-"ret": "2027-01-02",
+"inj": "DTD",
+"ret": null,
 "start": null,
 "s": [
 31.27,
@@ -5916,8 +5916,8 @@
 "o": "Extra chromosome strength",
 "t": "PHX",
 "pos": "PG/SG",
-"inj": "O",
-"ret": "2027-01-02",
+"inj": "DTD",
+"ret": null,
 "start": null,
 "s": [
 26.43,
@@ -7659,8 +7659,8 @@
 "o": "Kobe wagyu w/ side of curry",
 "t": "NYK",
 "pos": "SF/PF",
-"inj": "O",
-"ret": "2027-01-02",
+"inj": "DTD",
+"ret": null,
 "start": null,
 "s": [
 33.43,
