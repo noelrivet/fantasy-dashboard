@@ -31,7 +31,7 @@
 "drop": "Neemias Queta",
 "cost": 0.0,
 "alt": "Jared McCain",
-"alt_cost": 0.55
+"alt_cost": 0.8
 },
 {
 "player": "Dillon Brooks",
@@ -40,7 +40,7 @@
 "healthy": 20,
 "size": 15,
 "drop": "Jared McCain",
-"cost": 0.55,
+"cost": 0.8,
 "alt": "Jrue Holiday",
 "alt_cost": 0.0
 }
@@ -103,7 +103,7 @@
 "team": "CHI",
 "pos": "PF/C",
 "back": "Jan 4",
-"value": -2.3,
+"value": -2.4,
 "beats": 6
 },
 {
@@ -132,9 +132,9 @@
 "drop": "Bones Hyland",
 "add_status": "Waiver claim, plays from Fri Jan 1",
 "exp_gain": -0.53,
-"next_gain": 0.65,
-"later_gain": 0.92,
-"total_gain": 1.05,
+"next_gain": 0.64,
+"later_gain": 0.93,
+"total_gain": 1.04,
 "games_gain": -2.0,
 "helps": "TO +3%",
 "team": "POR",
@@ -156,12 +156,12 @@
 "me": false
 },
 {
-"team": "LaOne Seed",
-"exp": 8.1,
+"team": "Retirement Home",
+"exp": 8.2,
 "me": false
 },
 {
-"team": "Retirement Home",
+"team": "LaOne Seed",
 "exp": 8.1,
 "me": false
 },
@@ -197,27 +197,27 @@
 },
 {
 "cat": "FG%",
-"p": 32
+"p": 33
 },
 {
 "cat": "FTM",
-"p": 80
+"p": 79
 },
 {
 "cat": "FT%",
-"p": 64
+"p": 65
 },
 {
 "cat": "3PM",
-"p": 60
+"p": 62
 },
 {
 "cat": "3P%",
-"p": 48
+"p": 50
 },
 {
 "cat": "PTS",
-"p": 67
+"p": 66
 },
 {
 "cat": "REB",
@@ -225,11 +225,11 @@
 },
 {
 "cat": "AST",
-"p": 42
+"p": 40
 },
 {
 "cat": "STL",
-"p": 74
+"p": 73
 },
 {
 "cat": "BLK",
@@ -237,15 +237,15 @@
 },
 {
 "cat": "TO",
-"p": 33
+"p": 35
 },
 {
 "cat": "DD",
-"p": 73
+"p": 72
 },
 {
 "cat": "TD",
-"p": 67
+"p": 66
 }
 ],
 "odds": {

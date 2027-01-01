@@ -12,7 +12,7 @@
   "2027-04-01",
   "2027-04-03"
  ],
- "generated": "2027-01-01T03:04",
+ "generated": "2027-01-01T04:13",
  "deadline": "2027-03-04",
  "weeks": [
   {
@@ -677,7 +677,7 @@
    "name": "Cooper Flagg",
    "team": "DAL",
    "pos": "SG/SF/PF",
-   "z": 19.51,
+   "z": 19.49,
    "tag": "core",
    "cells": [
     "S",
@@ -742,7 +742,7 @@
    "name": "Anthony Edwards",
    "team": "MIN",
    "pos": "PG/SG",
-   "z": 11.73,
+   "z": 11.7,
    "tag": "core",
    "cells": [
     "",
@@ -807,7 +807,7 @@
    "name": "Bam Adebayo",
    "team": "MIA",
    "pos": "PF/C",
-   "z": 4.32,
+   "z": 4.16,
    "tag": "core",
    "cells": [
     "",
@@ -872,7 +872,7 @@
    "name": "Joel Embiid",
    "team": "PHI",
    "pos": "C",
-   "z": 3.76,
+   "z": 3.74,
    "tag": "core",
    "cells": [
     "S",
@@ -937,7 +937,7 @@
    "name": "Desmond Bane",
    "team": "ORL",
    "pos": "SG/SF",
-   "z": 2.84,
+   "z": 2.8,
    "tag": "core",
    "cells": [
     "S",
@@ -1067,7 +1067,7 @@
    "name": "Immanuel Quickley",
    "team": "TOR",
    "pos": "PG/SG",
-   "z": 1.51,
+   "z": 1.48,
    "tag": "hold",
    "cells": [
     "S",
@@ -1132,7 +1132,7 @@
    "name": "Trey Murphy III",
    "team": "BKN",
    "pos": "SG/SF",
-   "z": 1.4,
+   "z": 1.38,
    "tag": "hold",
    "cells": [
     "S",
@@ -1197,7 +1197,7 @@
    "name": "Domantas Sabonis",
    "team": "SAC",
    "pos": "PF/C",
-   "z": 1.3,
+   "z": 1.31,
    "tag": "hold",
    "cells": [
     "",
@@ -1262,7 +1262,7 @@
    "name": "Naz Reid",
    "team": "CHA",
    "pos": "PF/C",
-   "z": 1.2,
+   "z": 1.19,
    "tag": "trade",
    "cells": [
     "",
@@ -1327,7 +1327,7 @@
    "name": "Norman Powell",
    "team": "CHI",
    "pos": "SG/SF",
-   "z": -0.75,
+   "z": -0.79,
    "tag": "hold",
    "cells": [
     "S",
@@ -1392,7 +1392,7 @@
    "name": "Jared McCain",
    "team": "OKC",
    "pos": "PG/SG",
-   "z": -1.77,
+   "z": -0.91,
    "tag": "",
    "cells": [
     "",
@@ -1457,7 +1457,7 @@
    "name": "AJ Dybantsa",
    "team": "WAS",
    "pos": "SF",
-   "z": -2.67,
+   "z": -2.68,
    "tag": "trade",
    "cells": [
     "",
@@ -1522,7 +1522,7 @@
    "name": "Matas Buzelis",
    "team": "CHI",
    "pos": "SF/PF",
-   "z": -3.27,
+   "z": -3.28,
    "tag": "trade",
    "cells": [
     "S",
@@ -1587,7 +1587,7 @@
    "name": "Dillon Brooks",
    "team": "PHX",
    "pos": "SF/PF",
-   "z": -4.02,
+   "z": -4.04,
    "tag": "",
    "cells": [
     "S",
@@ -1722,7 +1722,7 @@
    ],
    "rank": [
     1,
-    7,
+    8,
     5
    ]
   },
@@ -1750,17 +1750,17 @@
    "me": false,
    "weeks": [
     46,
-    49,
-    53
+    50,
+    52
    ],
    "games": [
     49,
     51,
-    59
+    57
    ],
    "rank": [
     8,
-    8,
+    7,
     1
    ]
   },
@@ -2089,17 +2089,17 @@
     0,
     2
    ],
-   "gain": 2.8,
+   "gain": 2.7,
    "tq": "ORL",
    "posq": "PG/SG/SF",
-   "zq": -2.93,
+   "zq": -2.94,
    "wq": [
     4,
     4,
     3
    ],
    "zg": [
-    -2.67
+    -2.68
    ],
    "tg": [
     "WAS"
@@ -2134,17 +2134,17 @@
     0,
     0
    ],
-   "gain": 7.6,
+   "gain": 7.8,
    "tq": "POR",
    "posq": "PG",
-   "zq": -0.22,
+   "zq": -0.24,
    "wq": [
     4,
     3,
     4
    ],
    "zg": [
-    -0.75
+    -0.79
    ],
    "tg": [
     "CHI"
@@ -2185,18 +2185,18 @@
     2,
     2
    ],
-   "gain": 23.9,
+   "gain": 24.0,
    "tq": "PHX",
    "posq": "PF",
-   "zq": 2.49,
+   "zq": 2.48,
    "wq": [
     4,
     4,
     4
    ],
    "zg": [
-    1.2,
-    -3.27
+    1.19,
+    -3.28
    ],
    "tg": [
     "CHA",
@@ -2227,31 +2227,31 @@
     "Norman Powell",
     "AJ Dybantsa"
    ],
-   "get": "Pascal Siakam",
-   "owner": "Luka & Bums Co.",
-   "starts": 12,
+   "get": "Kel'el Ware",
+   "owner": "Retirement Home",
+   "starts": 10,
    "streams": [
     7,
     6,
-    5
+    4
    ],
    "dw": [
-    5,
-    2,
-    5
-   ],
-   "gain": 17.9,
-   "tq": "IND",
-   "posq": "PF/C",
-   "zq": 0.74,
-   "wq": [
     4,
     3,
+    3
+   ],
+   "gain": 15.0,
+   "tq": "MIL",
+   "posq": "C",
+   "zq": 0.68,
+   "wq": [
+    3,
+    4,
     4
    ],
    "zg": [
-    -0.75,
-    -2.67
+    -0.79,
+    -2.68
    ],
    "tg": [
     "CHI",
@@ -2262,12 +2262,13 @@
     "trade"
    ],
    "plus": [
-    "FG%",
-    "TO"
+    "BLK",
+    "DD",
+    "FG%"
    ],
    "minus": [
-    "STL",
-    "3P%"
+    "3P%",
+    "3PM"
    ],
    "hs": null,
    "hsg": [
