@@ -1,26 +1,15 @@
 [
 {
-"date": "2026-12-31",
-"week": "this",
-"nba_games": 9,
-"your_starters": 6,
-"open_slots": 4,
-"best_streamers": "",
-"verdict": "No streamers",
-"best_drop": "",
-"drop_note": ""
-},
-{
 "date": "2027-01-01",
 "week": "this",
 "nba_games": 6,
 "your_starters": 8,
 "open_slots": 2,
-"best_streamers": "Daniel Gafford (DAL, waiver), Tari Eason (HOU), Jakob Poeltl (TOR, waiver)",
+"best_streamers": "Tari Eason (HOU), Julian Champagnie (SAS), Tobias Harris (SAS)",
 "verdict": "Small gap",
 "best_drop": "Matas Buzelis",
 "drop_note": "or Bones Hyland to keep your tagged players",
-"add": "Daniel Gafford"
+"add": "Tari Eason"
 },
 {
 "date": "2027-01-02",
@@ -51,11 +40,11 @@
 "nba_games": 6,
 "your_starters": 6,
 "open_slots": 4,
-"best_streamers": "Jrue Holiday (POR, waiver), Daniel Gafford (DAL, waiver), Kelly Oubre Jr. (IND, waiver)",
+"best_streamers": "Caleb Martin (DAL), Luguentz Dort (ATL), Obi Toppin (IND)",
 "verdict": "Stream",
 "best_drop": "Bones Hyland",
 "drop_note": "",
-"add": "Jrue Holiday"
+"add": "Caleb Martin"
 },
 {
 "date": "2027-01-05",
@@ -74,11 +63,11 @@
 "nba_games": 5,
 "your_starters": 4,
 "open_slots": 6,
-"best_streamers": "Jrue Holiday (POR, waiver), Julian Champagnie (SAS), Kelly Oubre Jr. (IND, waiver)",
+"best_streamers": "Julian Champagnie (SAS), Tobias Harris (SAS), Kenrich Williams (OKC)",
 "verdict": "Stream",
 "best_drop": "Bones Hyland",
 "drop_note": "",
-"add": "Jrue Holiday"
+"add": "Julian Champagnie"
 },
 {
 "date": "2027-01-07",
@@ -108,7 +97,7 @@
 "nba_games": 6,
 "your_starters": 4,
 "open_slots": 6,
-"best_streamers": "Grayson Allen (CHA, waiver), Jrue Holiday (POR, waiver), Brook Lopez (LAC, waiver)",
+"best_streamers": "Grayson Allen (CHA, waiver), Brook Lopez (LAC, waiver), Tari Eason (HOU)",
 "verdict": "Stream",
 "best_drop": "Neemias Queta",
 "drop_note": "",

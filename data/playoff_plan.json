@@ -12,7 +12,7 @@
   "2027-04-01",
   "2027-04-03"
  ],
- "generated": "2027-01-01T04:13",
+ "generated": "2027-01-01T05:17",
  "deadline": "2027-03-04",
  "weeks": [
   {
@@ -677,7 +677,7 @@
    "name": "Cooper Flagg",
    "team": "DAL",
    "pos": "SG/SF/PF",
-   "z": 19.49,
+   "z": 18.95,
    "tag": "core",
    "cells": [
     "S",
@@ -742,7 +742,7 @@
    "name": "Anthony Edwards",
    "team": "MIN",
    "pos": "PG/SG",
-   "z": 11.7,
+   "z": 11.72,
    "tag": "core",
    "cells": [
     "",
@@ -807,7 +807,7 @@
    "name": "Bam Adebayo",
    "team": "MIA",
    "pos": "PF/C",
-   "z": 4.16,
+   "z": 4.18,
    "tag": "core",
    "cells": [
     "",
@@ -872,7 +872,7 @@
    "name": "Joel Embiid",
    "team": "PHI",
    "pos": "C",
-   "z": 3.74,
+   "z": 3.7,
    "tag": "core",
    "cells": [
     "S",
@@ -937,7 +937,7 @@
    "name": "Desmond Bane",
    "team": "ORL",
    "pos": "SG/SF",
-   "z": 2.8,
+   "z": 2.82,
    "tag": "core",
    "cells": [
     "S",
@@ -1002,7 +1002,7 @@
    "name": "Ausar Thompson",
    "team": "DET",
    "pos": "SG/SF/PF",
-   "z": 2.23,
+   "z": 2.27,
    "tag": "core",
    "cells": [
     "",
@@ -1067,7 +1067,7 @@
    "name": "Immanuel Quickley",
    "team": "TOR",
    "pos": "PG/SG",
-   "z": 1.48,
+   "z": 1.5,
    "tag": "hold",
    "cells": [
     "S",
@@ -1132,7 +1132,7 @@
    "name": "Trey Murphy III",
    "team": "BKN",
    "pos": "SG/SF",
-   "z": 1.38,
+   "z": 1.39,
    "tag": "hold",
    "cells": [
     "S",
@@ -1197,7 +1197,7 @@
    "name": "Domantas Sabonis",
    "team": "SAC",
    "pos": "PF/C",
-   "z": 1.31,
+   "z": 1.32,
    "tag": "hold",
    "cells": [
     "",
@@ -1262,7 +1262,7 @@
    "name": "Naz Reid",
    "team": "CHA",
    "pos": "PF/C",
-   "z": 1.19,
+   "z": 1.2,
    "tag": "trade",
    "cells": [
     "",
@@ -1392,7 +1392,7 @@
    "name": "Jared McCain",
    "team": "OKC",
    "pos": "PG/SG",
-   "z": -0.91,
+   "z": -0.89,
    "tag": "",
    "cells": [
     "",
@@ -1587,7 +1587,7 @@
    "name": "Dillon Brooks",
    "team": "PHX",
    "pos": "SF/PF",
-   "z": -4.04,
+   "z": -4.03,
    "tag": "",
    "cells": [
     "S",
@@ -1722,7 +1722,7 @@
    ],
    "rank": [
     1,
-    8,
+    7,
     5
    ]
   },
@@ -1749,18 +1749,18 @@
    "team": "Growling Carpetbaggers",
    "me": false,
    "weeks": [
-    46,
-    50,
-    52
+    47,
+    49,
+    51
    ],
    "games": [
     49,
     51,
-    57
+    59
    ],
    "rank": [
-    8,
     7,
+    8,
     1
    ]
   },
@@ -1778,7 +1778,7 @@
     54
    ],
    "rank": [
-    7,
+    8,
     6,
     6
    ]
@@ -2089,10 +2089,10 @@
     0,
     2
    ],
-   "gain": 2.7,
+   "gain": 2.9,
    "tq": "ORL",
    "posq": "PG/SG/SF",
-   "zq": -2.94,
+   "zq": -2.93,
    "wq": [
     4,
     4,
@@ -2124,100 +2124,45 @@
   {
    "kind": "1for1",
    "give": [
-    "Norman Powell"
+    "Matas Buzelis"
    ],
-   "get": "Ja Morant",
-   "owner": "LaOne Seed",
-   "starts": 1,
+   "get": "Ivica Zubac",
+   "owner": "Extra chromosome strength",
+   "starts": 2,
    "dw": [
     1,
-    0,
-    0
+    -1,
+    2
    ],
-   "gain": 7.8,
-   "tq": "POR",
-   "posq": "PG",
-   "zq": -0.24,
+   "gain": 11.1,
+   "tq": "IND",
+   "posq": "C",
+   "zq": -2.38,
    "wq": [
     4,
     3,
     4
    ],
    "zg": [
-    -0.79
-   ],
-   "tg": [
-    "CHI"
-   ],
-   "tags": [
-    "hold"
-   ],
-   "plus": [
-    "AST",
-    "FG%",
-    "DD"
-   ],
-   "minus": [
-    "TO",
-    "3PM"
-   ],
-   "hs": "https://a.espncdn.com/i/headshots/nba/players/full/4279888.png",
-   "hsg": [
-    "img/5506.webp"
-   ]
-  },
-  {
-   "kind": "2for1",
-   "give": [
-    "Naz Reid",
-    "Matas Buzelis"
-   ],
-   "get": "Miles Bridges",
-   "owner": "Extra chromosome strength",
-   "starts": 9,
-   "streams": [
-    7,
-    6,
-    4
-   ],
-   "dw": [
-    5,
-    2,
-    2
-   ],
-   "gain": 24.0,
-   "tq": "PHX",
-   "posq": "PF",
-   "zq": 2.48,
-   "wq": [
-    4,
-    4,
-    4
-   ],
-   "zg": [
-    1.19,
     -3.28
    ],
    "tg": [
-    "CHA",
     "CHI"
    ],
    "tags": [
-    "trade",
     "trade"
    ],
    "plus": [
-    "TO",
-    "FG%",
-    "3P%"
+    "DD",
+    "REB",
+    "FG%"
    ],
    "minus": [
-    "DD",
-    "BLK"
+    "3PM",
+    "FT%"
    ],
    "hs": null,
    "hsg": [
-    "img/6253.webp",
     "img/10265.webp"
    ]
   },
@@ -2225,36 +2170,91 @@
    "kind": "2for1",
    "give": [
     "Norman Powell",
+    "Matas Buzelis"
+   ],
+   "get": "Collin Murray-Boyles",
+   "owner": "Extra chromosome strength",
+   "starts": 9,
+   "streams": [
+    7,
+    5,
+    4
+   ],
+   "dw": [
+    5,
+    2,
+    2
+   ],
+   "gain": 19.6,
+   "tq": "TOR",
+   "posq": "PF/C",
+   "zq": 0.7,
+   "wq": [
+    4,
+    4,
+    3
+   ],
+   "zg": [
+    -0.79,
+    -3.28
+   ],
+   "tg": [
+    "CHI",
+    "CHI"
+   ],
+   "tags": [
+    "hold",
+    "trade"
+   ],
+   "plus": [
+    "STL",
+    "BLK",
+    "REB"
+   ],
+   "minus": [
+    "3PM",
+    "PTS"
+   ],
+   "hs": null,
+   "hsg": [
+    "img/5506.webp",
+    "img/10265.webp"
+   ]
+  },
+  {
+   "kind": "2for1",
+   "give": [
+    "Domantas Sabonis",
     "AJ Dybantsa"
    ],
-   "get": "Kel'el Ware",
-   "owner": "Retirement Home",
+   "get": "Cam Spencer",
+   "owner": "Luka & Bums Co.",
    "starts": 10,
    "streams": [
     7,
-    6,
-    4
+    5,
+    5
    ],
    "dw": [
     4,
     3,
     3
    ],
-   "gain": 15.0,
-   "tq": "MIL",
-   "posq": "C",
-   "zq": 0.68,
+   "gain": 14.3,
+   "tq": "MEM",
+   "posq": "PG/SG",
+   "zq": 2.73,
    "wq": [
-    3,
     4,
-    4
+    4,
+    3
    ],
    "zg": [
-    -0.79,
+    1.32,
     -2.68
    ],
    "tg": [
-    "CHI",
+    "SAC",
     "WAS"
    ],
    "tags": [
@@ -2262,17 +2262,17 @@
     "trade"
    ],
    "plus": [
-    "BLK",
-    "DD",
-    "FG%"
+    "3P%",
+    "AST",
+    "3PM"
    ],
    "minus": [
-    "3P%",
-    "3PM"
+    "REB",
+    "DD"
    ],
    "hs": null,
    "hsg": [
-    "img/5506.webp",
+    "img/5642.webp",
     "img/10599.webp"
    ]
   }
