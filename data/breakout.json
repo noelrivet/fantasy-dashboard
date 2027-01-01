@@ -2366,138 +2366,6 @@
 "score": 2.41
 },
 {
-"id": "4845367",
-"player": "Stephon Castle",
-"team": "SAS",
-"pos": "SG",
-"owner": "Panathinaikos B.C.",
-"kind": "Next up",
-"new": false,
-"key": "De'Aaron Fox",
-"holder": "De'Aaron Fox",
-"since": "2027-01-01",
-"season": {
-"min": 31.7,
-"pts": 17.9,
-"reb": 5.0,
-"ast": 7.0,
-"st": 1.2,
-"blk": 0.4,
-"tpm": 2.4
-},
-"last3": {
-"min": 30.7,
-"pts": 23.7,
-"reb": 4.0,
-"ast": 8.7,
-"st": 1.3,
-"blk": 0.0,
-"tpm": 3.0
-},
-"expect": {
-"min": 32.8,
-"pts": 18.3,
-"reb": 4.6,
-"ast": 7.8,
-"st": 1.5,
-"blk": 0.4,
-"tpm": 2.5
-},
-"log": [
-[
-"2026-12-15",
-36,
-23,
-1,
-1
-],
-[
-"2026-12-16",
-28,
-21,
-1,
-1
-],
-[
-"2026-12-18",
-36,
-15,
-1,
-1
-],
-[
-"2026-12-20",
-32,
-16,
-1,
-1
-],
-[
-"2026-12-21",
-31,
-25,
-1,
-1
-],
-[
-"2026-12-23",
-33,
-14,
-1,
-1
-],
-[
-"2026-12-25",
-35,
-4,
-1,
-1
-],
-[
-"2026-12-27",
-28,
-24,
-1,
-1
-],
-[
-"2026-12-29",
-29,
-19,
-1,
-1
-],
-[
-"2026-12-31",
-35,
-28,
-1,
-1
-]
-],
-"gp": 36,
-"why": [
-"De'Aaron Fox (30 min a game) has missed 11 games.",
-"In 14 games without him this season: 34 min and 19.6 pts. With him: 30 and 16.8.",
-"Keldon Johnson is out too."
-],
-"caution": [
-"Short window: De'Aaron Fox could be back after 2 games."
-],
-"back": "2027-01-06",
-"window": 2,
-"days": [
-"2027-01-01",
-"2027-01-03",
-"2027-01-06",
-"2027-01-08",
-"2027-01-10"
-],
-"jump": 2,
-"up": 1.7,
-"score": 2.13
-},
-{
 "id": "4396971",
 "player": "Naz Reid",
 "team": "CHA",
@@ -5400,6 +5268,130 @@
 "score": -1.74
 },
 {
+"id": "6440",
+"player": "Tobias Harris",
+"team": "SAS",
+"pos": "PF",
+"owner": "FA",
+"kind": "Next up",
+"new": true,
+"key": "Julian Champagnie",
+"holder": "Julian Champagnie",
+"since": "2027-01-01",
+"season": {
+"min": 22.8,
+"pts": 10.2,
+"reb": 6.6,
+"ast": 1.7,
+"st": 1.0,
+"blk": 0.4,
+"tpm": 1.2
+},
+"last3": {
+"min": 24.7,
+"pts": 12.0,
+"reb": 6.0,
+"ast": 1.3,
+"st": 0.3,
+"blk": 0.3,
+"tpm": 1.7
+},
+"expect": {
+"min": 24.8,
+"pts": 11.1,
+"reb": 7.2,
+"ast": 1.8,
+"st": 1.1,
+"blk": 0.5,
+"tpm": 1.3
+},
+"log": [
+[
+"2026-12-13",
+15,
+6,
+0,
+0
+],
+[
+"2026-12-15",
+22,
+11,
+0,
+0
+],
+[
+"2026-12-18",
+23,
+10,
+0,
+0
+],
+[
+"2026-12-21",
+26,
+16,
+0,
+0
+],
+[
+"2026-12-23",
+23,
+5,
+0,
+0
+],
+[
+"2026-12-25",
+22,
+8,
+0,
+0
+],
+[
+"2026-12-27",
+28,
+11,
+0,
+0
+],
+[
+"2026-12-29",
+25,
+12,
+0,
+0
+],
+[
+"2026-12-31",
+21,
+13,
+0,
+0
+]
+],
+"gp": 9,
+"why": [
+"Julian Champagnie (32 min a game) was just ruled out.",
+"Too few games to compare with and without him, so this is a projection."
+],
+"caution": [
+"Short window: Julian Champagnie could be back after 1 game."
+],
+"back": "2027-01-03",
+"window": 1,
+"days": [
+"2027-01-01",
+"2027-01-03",
+"2027-01-06",
+"2027-01-08",
+"2027-01-10"
+],
+"jump": 10,
+"up": 1.5,
+"score": -1.97
+},
+{
 "id": "5211175",
 "player": "Zaccharie Risacher",
 "team": "DAL",
@@ -5798,6 +5790,141 @@
 "jump": 47,
 "up": 3.3,
 "score": -2.12
+},
+{
+"id": "5061568",
+"player": "Carter Bryant",
+"team": "SAS",
+"pos": "SF/PF",
+"owner": "FA",
+"kind": "Taking over",
+"new": false,
+"key": "Keldon Johnson",
+"holder": "Keldon Johnson",
+"since": "2026-12-26",
+"season": {
+"min": 17.0,
+"pts": 5.5,
+"reb": 2.6,
+"ast": 0.9,
+"st": 0.7,
+"blk": 0.3,
+"tpm": 1.2
+},
+"last3": {
+"min": 24.3,
+"pts": 13.0,
+"reb": 3.7,
+"ast": 1.3,
+"st": 1.3,
+"blk": 0.0,
+"tpm": 2.3
+},
+"expect": {
+"min": 23.0,
+"pts": 7.5,
+"reb": 3.5,
+"ast": 1.2,
+"st": 0.9,
+"blk": 0.4,
+"tpm": 1.6
+},
+"log": [
+[
+"2026-12-15",
+26,
+5,
+1,
+1
+],
+[
+"2026-12-16",
+28,
+10,
+0,
+1
+],
+[
+"2026-12-18",
+20,
+3,
+0,
+1
+],
+[
+"2026-12-20",
+30,
+5,
+0,
+1
+],
+[
+"2026-12-21",
+27,
+19,
+1,
+1
+],
+[
+"2026-12-23",
+17,
+8,
+0,
+1
+],
+[
+"2026-12-25",
+16,
+5,
+0,
+1
+],
+[
+"2026-12-27",
+25,
+21,
+0,
+1
+],
+[
+"2026-12-29",
+21,
+18,
+0,
+1
+],
+[
+"2026-12-31",
+27,
+0,
+0,
+1
+]
+],
+"gp": 36,
+"why": [
+"Keldon Johnson (22 min a game) has missed 12 games.",
+"In 12 games without him this season: 24 min and 8.9 pts. With him: 13 and 3.8.",
+"Julian Champagnie is out too.",
+"Next in line at SF on ESPN's depth chart.",
+"Shooting more: 7.0 shots a game over his last 5, 4.6 for the season."
+],
+"caution": [
+"Short window: Keldon Johnson could be back after 2 games.",
+"Hitting 54% over his last 5 (season 43%), which should cool off."
+],
+"back": "2027-01-06",
+"window": 2,
+"days": [
+"2027-01-01",
+"2027-01-03",
+"2027-01-06",
+"2027-01-08",
+"2027-01-10"
+],
+"jump": 44,
+"up": 3.3,
+"score": -2.18
 },
 {
 "id": "4701233",
@@ -6587,139 +6714,6 @@
 "jump": 21,
 "up": 2.1,
 "score": -2.76
-},
-{
-"id": "5061568",
-"player": "Carter Bryant",
-"team": "SAS",
-"pos": "SF/PF",
-"owner": "FA",
-"kind": "Taking over",
-"new": false,
-"key": "Keldon Johnson",
-"holder": "Keldon Johnson",
-"since": "2026-12-26",
-"season": {
-"min": 17.0,
-"pts": 5.5,
-"reb": 2.6,
-"ast": 0.9,
-"st": 0.7,
-"blk": 0.3,
-"tpm": 1.2
-},
-"last3": {
-"min": 24.3,
-"pts": 13.0,
-"reb": 3.7,
-"ast": 1.3,
-"st": 1.3,
-"blk": 0.0,
-"tpm": 2.3
-},
-"expect": {
-"min": 21.8,
-"pts": 7.3,
-"reb": 3.3,
-"ast": 1.1,
-"st": 1.0,
-"blk": 0.3,
-"tpm": 1.5
-},
-"log": [
-[
-"2026-12-15",
-26,
-5,
-1,
-1
-],
-[
-"2026-12-16",
-28,
-10,
-0,
-1
-],
-[
-"2026-12-18",
-20,
-3,
-0,
-1
-],
-[
-"2026-12-20",
-30,
-5,
-0,
-1
-],
-[
-"2026-12-21",
-27,
-19,
-1,
-1
-],
-[
-"2026-12-23",
-17,
-8,
-0,
-1
-],
-[
-"2026-12-25",
-16,
-5,
-0,
-1
-],
-[
-"2026-12-27",
-25,
-21,
-0,
-1
-],
-[
-"2026-12-29",
-21,
-18,
-0,
-1
-],
-[
-"2026-12-31",
-27,
-0,
-0,
-1
-]
-],
-"gp": 36,
-"why": [
-"Keldon Johnson (22 min a game) has missed 12 games.",
-"In 12 games without him this season: 24 min and 8.9 pts. With him: 13 and 3.8.",
-"Shooting more: 7.0 shots a game over his last 5, 4.6 for the season."
-],
-"caution": [
-"Short window: Keldon Johnson could be back after 2 games.",
-"Hitting 54% over his last 5 (season 43%), which should cool off."
-],
-"back": "2027-01-06",
-"window": 2,
-"days": [
-"2027-01-01",
-"2027-01-03",
-"2027-01-06",
-"2027-01-08",
-"2027-01-10"
-],
-"jump": 25,
-"up": 2.9,
-"score": -2.89
 },
 {
 "id": "4594326",
@@ -7544,6 +7538,68 @@
 "owner": "Retirement Home",
 "was": 17,
 "now": 19
+}
+]
+},
+{
+"player": "Stephon Castle",
+"team": "SAS",
+"pos": "SG",
+"owner": "Panathinaikos B.C.",
+"min": 32,
+"missed": 0,
+"first": "2027-01-01",
+"injury": "Rest",
+"back": "2027-01-03",
+"fill": [
+{
+"player": "Ja'Kobi Gillespie",
+"owner": null,
+"was": 11,
+"now": 16
+},
+{
+"player": "Dylan Harper",
+"owner": "Luka & Bums Co.",
+"was": 31,
+"now": 33
+},
+{
+"player": "Jordan McLaughlin",
+"owner": null,
+"was": 11,
+"now": 13
+}
+]
+},
+{
+"player": "Julian Champagnie",
+"team": "SAS",
+"pos": "SF/SG/PF",
+"owner": "FA",
+"min": 32,
+"missed": 0,
+"first": "2027-01-01",
+"injury": "Rest",
+"back": "2027-01-03",
+"fill": [
+{
+"player": "Harrison Barnes",
+"owner": null,
+"was": 14,
+"now": 16
+},
+{
+"player": "Tobias Harris",
+"owner": "FA",
+"was": 23,
+"now": 25
+},
+{
+"player": "Carter Bryant",
+"owner": "FA",
+"was": 17,
+"now": 23
 }
 ]
 },
@@ -8376,19 +8432,19 @@
 "player": "Carter Bryant",
 "owner": "FA",
 "was": 17,
-"now": 22
+"now": 23
+},
+{
+"player": "Jordan McLaughlin",
+"owner": null,
+"was": 11,
+"now": 13
 },
 {
 "player": "Ja'Kobi Gillespie",
 "owner": null,
 "was": 11,
-"now": 12
-},
-{
-"player": "Julian Champagnie",
-"owner": "FA",
-"was": 29,
-"now": 31
+"now": 16
 }
 ]
 },
@@ -8426,19 +8482,19 @@
 "player": "Carter Bryant",
 "owner": "FA",
 "was": 17,
-"now": 22
-},
-{
-"player": "Julian Champagnie",
-"owner": "FA",
-"was": 29,
-"now": 31
+"now": 23
 },
 {
 "player": "Ja'Kobi Gillespie",
 "owner": null,
 "was": 11,
-"now": 12
+"now": 16
+},
+{
+"player": "David Jones Garcia",
+"owner": null,
+"was": 4,
+"now": 5
 }
 ]
 },

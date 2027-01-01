@@ -9,7 +9,7 @@
 "drop": "Neemias Queta",
 "cost": 0.0,
 "alt": "Jared McCain",
-"alt_cost": 0.78
+"alt_cost": 0.8
 },
 {
 "player": "Trey Murphy III",
@@ -18,7 +18,7 @@
 "healthy": 18,
 "size": 15,
 "drop": "Jared McCain",
-"cost": 0.78,
+"cost": 0.8,
 "alt": "Daniel Gafford",
 "alt_cost": 0.0
 },
@@ -117,8 +117,8 @@
 "add_status": "Waiver claim, plays from Sat Jan 1",
 "exp_gain": 0.0,
 "next_gain": 0.0,
-"later_gain": 0.91,
-"total_gain": 0.91,
+"later_gain": 0.93,
+"total_gain": 0.93,
 "games_gain": 0.0,
 "helps": "Small boost to many categories",
 "team": "POR",
@@ -132,8 +132,8 @@
 "add_status": "Waiver claim, plays from Sat Jan 2",
 "exp_gain": 0.16,
 "next_gain": 0.31,
-"later_gain": -0.02,
-"total_gain": 0.45,
+"later_gain": 0.03,
+"total_gain": 0.5,
 "games_gain": 0.0,
 "helps": "MIN +7%",
 "team": "CHA",
@@ -147,8 +147,8 @@
 "add_status": "Waiver claim, plays from Fri Dec 31",
 "exp_gain": 0.0,
 "next_gain": 0.0,
-"later_gain": 0.55,
-"total_gain": 0.55,
+"later_gain": 0.56,
+"total_gain": 0.56,
 "games_gain": 0.0,
 "helps": "Small boost to many categories",
 "team": "DAL",
@@ -181,7 +181,7 @@
 },
 {
 "team": "Extra chromosome strength",
-"exp": 7.8,
+"exp": 7.9,
 "me": false
 },
 {
@@ -196,14 +196,14 @@
 },
 {
 "team": "Growling Carpetbaggers",
-"exp": 5.6,
+"exp": 5.5,
 "me": false
 }
 ],
 "cats": [
 {
 "cat": "MIN",
-"p": 63
+"p": 64
 },
 {
 "cat": "FGM",
