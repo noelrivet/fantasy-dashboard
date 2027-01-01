@@ -26,8 +26,8 @@
 "Ja'Kobe Walter",
 "Charles Bassey"
 ],
-"base_exp": 7.26,
-"plan_exp": 7.26,
+"base_exp": 7.2,
+"plan_exp": 7.2,
 "base_games": 31.0,
 "plan_games": 31.0,
 "adds": 0,
@@ -45,13 +45,13 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 68,
-"plan": 68
+"now": 67,
+"plan": 67
 },
 {
 "cat": "FGM",
-"now": 62,
-"plan": 62
+"now": 61,
+"plan": 61
 },
 {
 "cat": "FG%",
@@ -60,18 +60,18 @@
 },
 {
 "cat": "FTM",
-"now": 45,
-"plan": 45
+"now": 44,
+"plan": 44
 },
 {
 "cat": "FT%",
-"now": 6,
-"plan": 6
+"now": 7,
+"plan": 7
 },
 {
 "cat": "3PM",
-"now": 30,
-"plan": 30
+"now": 29,
+"plan": 29
 },
 {
 "cat": "3P%",
@@ -85,8 +85,8 @@
 },
 {
 "cat": "REB",
-"now": 82,
-"plan": 82
+"now": 81,
+"plan": 81
 },
 {
 "cat": "AST",
@@ -105,13 +105,13 @@
 },
 {
 "cat": "TO",
-"now": 85,
-"plan": 85
+"now": 86,
+"plan": 86
 },
 {
 "cat": "DD",
-"now": 50,
-"plan": 50
+"now": 49,
+"plan": 49
 },
 {
 "cat": "TD",
@@ -254,8 +254,8 @@
 "Charles Bassey",
 "Neemias Queta"
 ],
-"base_exp": 7.26,
-"plan_exp": 7.26,
+"base_exp": 7.2,
+"plan_exp": 7.2,
 "base_games": 31.0,
 "plan_games": 31.0,
 "adds": 0,
@@ -273,13 +273,13 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 68,
-"plan": 68
+"now": 67,
+"plan": 67
 },
 {
 "cat": "FGM",
-"now": 62,
-"plan": 62
+"now": 61,
+"plan": 61
 },
 {
 "cat": "FG%",
@@ -288,18 +288,18 @@
 },
 {
 "cat": "FTM",
-"now": 45,
-"plan": 45
+"now": 44,
+"plan": 44
 },
 {
 "cat": "FT%",
-"now": 6,
-"plan": 6
+"now": 7,
+"plan": 7
 },
 {
 "cat": "3PM",
-"now": 30,
-"plan": 30
+"now": 29,
+"plan": 29
 },
 {
 "cat": "3P%",
@@ -313,8 +313,8 @@
 },
 {
 "cat": "REB",
-"now": 82,
-"plan": 82
+"now": 81,
+"plan": 81
 },
 {
 "cat": "AST",
@@ -333,13 +333,13 @@
 },
 {
 "cat": "TO",
-"now": 85,
-"plan": 85
+"now": 86,
+"plan": 86
 },
 {
 "cat": "DD",
-"now": 50,
-"plan": 50
+"now": 49,
+"plan": 49
 },
 {
 "cat": "TD",

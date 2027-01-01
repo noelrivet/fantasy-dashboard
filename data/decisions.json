@@ -68,8 +68,8 @@
 "start": [
 "Cooper Flagg",
 "Bam Adebayo",
-"Domantas Sabonis",
 "Trey Murphy III",
+"Domantas Sabonis",
 "Naz Reid",
 "Norman Powell",
 "Jared McCain",
@@ -85,9 +85,9 @@
 "label": "Sun Jan 3",
 "start": [
 "Desmond Bane",
-"Domantas Sabonis",
 "Ausar Thompson",
 "Immanuel Quickley",
+"Domantas Sabonis",
 "Naz Reid",
 "Jared McCain",
 "AJ Dybantsa",
@@ -103,7 +103,7 @@
 "team": "CHI",
 "pos": "PF/C",
 "back": "Jan 4",
-"value": -2.4,
+"value": -2.3,
 "beats": 6
 },
 {
@@ -131,23 +131,23 @@
 "add": "Jrue Holiday",
 "drop": "Bones Hyland",
 "add_status": "Waiver claim, plays from Fri Jan 1",
-"exp_gain": -0.52,
+"exp_gain": -0.53,
 "next_gain": 0.65,
 "later_gain": 0.92,
 "total_gain": 1.05,
 "games_gain": -2.0,
-"helps": "TO +4%",
+"helps": "TO +3%",
 "team": "POR",
 "pos": "PG/SG"
 }
 ],
 "adds_left": 13,
 "later_weeks": 8,
-"season_exp": 8.8,
+"season_exp": 8.7,
 "league": [
 {
 "team": "The Truth.",
-"exp": 8.8,
+"exp": 8.7,
 "me": true
 },
 {
@@ -162,7 +162,7 @@
 },
 {
 "team": "Retirement Home",
-"exp": 8.0,
+"exp": 8.1,
 "me": false
 },
 {
@@ -189,11 +189,11 @@
 "cats": [
 {
 "cat": "MIN",
-"p": 65
+"p": 64
 },
 {
 "cat": "FGM",
-"p": 60
+"p": 59
 },
 {
 "cat": "FG%",
@@ -201,7 +201,7 @@
 },
 {
 "cat": "FTM",
-"p": 81
+"p": 80
 },
 {
 "cat": "FT%",
@@ -221,7 +221,7 @@
 },
 {
 "cat": "REB",
-"p": 69
+"p": 68
 },
 {
 "cat": "AST",
@@ -233,15 +233,15 @@
 },
 {
 "cat": "BLK",
-"p": 35
+"p": 36
 },
 {
 "cat": "TO",
-"p": 32
+"p": 33
 },
 {
 "cat": "DD",
-"p": 74
+"p": 73
 },
 {
 "cat": "TD",
@@ -250,7 +250,7 @@
 ],
 "odds": {
 "playoffs": 93,
-"bye": 26,
+"bye": 25,
 "title": 15
 }
 }
