@@ -38,7 +38,7 @@
 "gp_2024_25": 79,
 "multi_year": false,
 "games_missed": 31,
-"fit_season": 9.6,
+"fit_season": 9.5,
 "fit_l14": null,
 "trend": null,
 "pts_season": 33.2,
@@ -47,9 +47,9 @@
 "fgp_l14": null,
 "status": "Out",
 "note": "Helps FGM, PTS and 3PM, hurts TO.",
-"games_left_week": 3,
+"games_left_week": 2,
 "games_next_week": 3,
-"next_game": "Tonight vs DEN"
+"next_game": "Sat Jan 2 @ IND"
 },
 {
 "player": "Bam Adebayo",
@@ -73,9 +73,9 @@
 "fgp_l14": 0.477,
 "status": "Cold",
 "note": "Helps FTM, STL and REB, hurts FT% and 3P%. Steady: 33 minutes and 18.4 points a game.",
-"games_left_week": 2,
+"games_left_week": 1,
 "games_next_week": 4,
-"next_game": "Tonight @ OKC"
+"next_game": "Sat Jan 2 @ NOP"
 },
 {
 "player": "Joel Embiid",
@@ -85,7 +85,7 @@
 "games_next7": 3,
 "headshot": "img/5294.webp",
 "injury_flag": "Healthy",
-"injury_summary": "No longer on the ESPN injury report.",
+"injury_summary": "Not on the ESPN injury report.",
 "gp_2025_26": 38,
 "gp_2024_25": 19,
 "multi_year": true,
@@ -117,7 +117,7 @@
 "multi_year": false,
 "games_missed": 0,
 "fit_season": 3.5,
-"fit_l14": 3.2,
+"fit_l14": 3.1,
 "trend": -0.7,
 "pts_season": 19.3,
 "pts_l14": 20.6,
@@ -125,9 +125,9 @@
 "fgp_l14": 0.473,
 "status": "Steady",
 "note": "Helps 3P%, 3PM and FT%, hurts REB and DD. Steady: 32 minutes and 20.6 points a game.",
-"games_left_week": 3,
+"games_left_week": 2,
 "games_next_week": 4,
-"next_game": "Tonight @ IND"
+"next_game": "Fri Jan 1 @ DET"
 },
 {
 "player": "Domantas Sabonis",
@@ -151,9 +151,9 @@
 "fgp_l14": 0.621,
 "status": "Steady",
 "note": "Helps REB, DD and FG%, hurts 3PM and TO. Steady: 30 minutes and 15.8 points a game.",
-"games_left_week": 3,
+"games_left_week": 2,
 "games_next_week": 4,
-"next_game": "Tonight vs BKN"
+"next_game": "Sat Jan 2 @ PHX"
 },
 {
 "player": "Ausar Thompson",
@@ -208,6 +208,32 @@
 "next_game": "Fri Jan 1 vs LAC"
 },
 {
+"player": "Trey Murphy III",
+"nba": "BKN",
+"early_exit": "",
+"days_since_missed": null,
+"games_next7": 4,
+"headshot": "img/6559.webp",
+"injury_flag": "Healthy",
+"injury_summary": "Not on the ESPN injury report.",
+"gp_2025_26": 66,
+"gp_2024_25": 53,
+"multi_year": false,
+"games_missed": 8,
+"fit_season": 1.1,
+"fit_l14": 3.0,
+"trend": 1.4,
+"pts_season": 17.0,
+"pts_l14": 16.7,
+"fgp_season": 0.457,
+"fgp_l14": 0.475,
+"status": "Steady",
+"note": "Helps 3P%, 3PM and TO, hurts AST and DD. Steady: 32 minutes and 16.7 points a game.",
+"games_left_week": 1,
+"games_next_week": 4,
+"next_game": "Sat Jan 2 @ GSW"
+},
+{
 "player": "Naz Reid",
 "nba": "CHA",
 "early_exit": "",
@@ -229,35 +255,9 @@
 "fgp_l14": 0.505,
 "status": "Hot",
 "note": "Helps REB, MIN and DD, hurts TO and FG%. Minutes up to 37 a game (season 33). Scoring 21.1 over 2 weeks (season 17.7). Shooting 50% lately vs 40% for the season, which tends to cool off.",
-"games_left_week": 3,
-"games_next_week": 4,
-"next_game": "Tonight vs SAS"
-},
-{
-"player": "Trey Murphy III",
-"nba": "BKN",
-"early_exit": "",
-"days_since_missed": null,
-"games_next7": 4,
-"headshot": "img/6559.webp",
-"injury_flag": "Healthy",
-"injury_summary": "Not on the ESPN injury report.",
-"gp_2025_26": 66,
-"gp_2024_25": 53,
-"multi_year": false,
-"games_missed": 9,
-"fit_season": 0.6,
-"fit_l14": 1.3,
-"trend": 0.3,
-"pts_season": 16.7,
-"pts_l14": 15.7,
-"fgp_season": 0.453,
-"fgp_l14": 0.462,
-"status": "Steady",
-"note": "Helps 3PM, 3P% and STL, hurts DD and AST. Steady: 32 minutes and 15.7 points a game.",
 "games_left_week": 2,
 "games_next_week": 4,
-"next_game": "Tonight @ SAC"
+"next_game": "Sat Jan 2 vs CLE"
 },
 {
 "player": "Norman Powell",
@@ -300,16 +300,16 @@
 "games_missed": 0,
 "fit_season": -3.0,
 "fit_l14": 5.1,
-"trend": 8.4,
+"trend": 8.3,
 "pts_season": 16.4,
 "pts_l14": 23.0,
 "fgp_season": 0.453,
 "fgp_l14": 0.519,
 "status": "Hot",
-"note": "No. 2 to go when you need a roster spot. Helps 3PM, TO and 3P%, hurts AST and REB. Scoring 23.0 over 2 weeks (season 16.4). Shooting 52% lately vs 45% for the season, which tends to cool off.",
-"games_left_week": 3,
+"note": "No. 4 to go when you need a roster spot. Helps 3PM, TO and 3P%, hurts AST and REB. Scoring 23.0 over 2 weeks (season 16.4). Shooting 52% lately vs 45% for the season, which tends to cool off.",
+"games_left_week": 2,
 "games_next_week": 3,
-"next_game": "Tonight vs MIA"
+"next_game": "Sat Jan 2 vs UTA"
 },
 {
 "player": "AJ Dybantsa",
@@ -385,9 +385,9 @@
 "fgp_l14": 1.0,
 "status": "Out",
 "note": "Expected back around Jan 8. Helps 3P%, TO and FG%, hurts BLK and REB.",
-"games_left_week": 2,
+"games_left_week": 1,
 "games_next_week": 4,
-"next_game": "Tonight vs NYK"
+"next_game": "Sat Jan 2 vs SAC"
 },
 {
 "player": "Neemias Queta",
@@ -410,7 +410,7 @@
 "fgp_season": 0.599,
 "fgp_l14": 0.585,
 "status": "Hot",
-"note": "No. 1 to go when you need a roster spot. Helps FG%, 3P% and BLK, hurts MIN and STL. Steady: 22 minutes and 12.2 points a game.",
+"note": "No. 3 to go when you need a roster spot. Helps FG%, 3P% and BLK, hurts MIN and STL. Steady: 22 minutes and 12.2 points a game.",
 "games_left_week": 2,
 "games_next_week": 3,
 "next_game": "Fri Jan 1 @ UTA"
@@ -428,7 +428,7 @@
 "gp_2024_25": null,
 "multi_year": null,
 "games_missed": 6,
-"fit_season": -3.3,
+"fit_season": -3.4,
 "fit_l14": null,
 "trend": null,
 "pts_season": 12.9,
@@ -437,9 +437,9 @@
 "fgp_l14": 0.32,
 "status": "Out",
 "note": "Expected back around Jan 2. Helps 3P%, TO and 3PM, hurts MIN and REB.",
-"games_left_week": 3,
+"games_left_week": 2,
 "games_next_week": 3,
-"next_game": "Tonight vs DEN"
+"next_game": "Sat Jan 2 @ IND"
 },
 {
 "player": "Charles Bassey",
@@ -462,7 +462,7 @@
 "fgp_season": 0.629,
 "fgp_l14": 0.58,
 "status": "Steady",
-"note": "Helps FG%, TO and REB, hurts MIN and 3PM. Steady: 21 minutes and 8.0 points a game.",
+"note": "No. 2 to go when you need a roster spot. Helps FG%, TO and REB, hurts MIN and 3PM. Steady: 21 minutes and 8.0 points a game.",
 "games_left_week": 1,
 "games_next_week": 3,
 "next_game": "Sat Jan 2 vs BKN"
@@ -488,7 +488,7 @@
 "fgp_season": 0.368,
 "fgp_l14": 0.323,
 "status": "Cold",
-"note": "Helps TO, hurts FGM and FG%. Steady: 30 minutes and 9.4 points a game.",
+"note": "No. 1 to go when you need a roster spot. Helps TO, hurts FGM and FG%. Steady: 30 minutes and 9.4 points a game.",
 "games_left_week": 2,
 "games_next_week": 4,
 "next_game": "Fri Jan 1 vs LAC"
