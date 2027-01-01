@@ -24,8 +24,8 @@
 },
 {
 "player": "Bones Hyland",
-"date": "2027-01-02",
-"label": "Sat Jan 2",
+"date": "2027-01-05",
+"label": "Tue Jan 5",
 "healthy": 19,
 "size": 15,
 "drop": "Daniel Gafford",
@@ -74,7 +74,7 @@
 "Norman Powell",
 "Jared McCain",
 "Matas Buzelis",
-"Bones Hyland",
+"Neemias Queta",
 "Jaren Jackson Jr."
 ],
 "sit": [],
@@ -90,11 +90,10 @@
 "Domantas Sabonis",
 "Naz Reid",
 "Jared McCain",
-"AJ Dybantsa",
-"Bones Hyland"
+"AJ Dybantsa"
 ],
 "sit": [],
-"open": 2
+"open": 3
 }
 ],
 "stash": [
@@ -130,12 +129,12 @@
 "add": "Grayson Allen",
 "drop": "Bones Hyland",
 "add_status": "Waiver claim, plays from Sat Jan 2",
-"exp_gain": 0.16,
-"next_gain": 0.31,
+"exp_gain": 0.44,
+"next_gain": 0.05,
 "later_gain": 0.03,
-"total_gain": 0.5,
-"games_gain": 0.0,
-"helps": "MIN +6%",
+"total_gain": 0.52,
+"games_gain": 1.0,
+"helps": "MIN +11%, FGM +5%, FTM +4%, 3PM +16%, PTS +8%",
 "team": "CHA",
 "pos": "SG/SF"
 },
@@ -149,7 +148,7 @@
 "next_gain": 0.0,
 "later_gain": 0.56,
 "total_gain": 0.56,
-"games_gain": 0.0,
+"games_gain": 1.0,
 "helps": "Small boost to many categories",
 "team": "DAL",
 "pos": "C"
@@ -264,7 +263,7 @@
 ],
 "odds": {
 "playoffs": 94,
-"bye": 25,
+"bye": 24,
 "title": 15
 }
 }

@@ -1479,7 +1479,7 @@
 "t": "MIN",
 "pos": "PG/SG",
 "inj": "O",
-"ret": "2027-01-02",
+"ret": "2027-01-05",
 "start": null,
 "s": [
 18.235,
@@ -6615,7 +6615,7 @@
 "o": "Growling Carpetbaggers",
 "t": "CLE",
 "pos": "C",
-"inj": "",
+"inj": "DTD",
 "ret": null,
 "start": null,
 "s": [
@@ -9238,7 +9238,7 @@
 "t": "DEN",
 "pos": "SF/PF",
 "inj": "O",
-"ret": "2027-01-02",
+"ret": "2027-01-03",
 "start": null,
 "s": [
 29.145,

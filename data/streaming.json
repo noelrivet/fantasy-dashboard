@@ -8,7 +8,7 @@
 "best_streamers": "Tari Eason (HOU), Tobias Harris (SAS), John Collins (DET)",
 "verdict": "Small gap",
 "best_drop": "Matas Buzelis",
-"drop_note": "or Bones Hyland to keep your tagged players",
+"drop_note": "or Neemias Queta to keep your tagged players",
 "add": "Tari Eason"
 },
 {
@@ -26,24 +26,24 @@
 "date": "2027-01-03",
 "week": "this",
 "nba_games": 8,
-"your_starters": 8,
-"open_slots": 2,
+"your_starters": 7,
+"open_slots": 3,
 "best_streamers": "Grayson Allen (CHA, waiver), Brook Lopez (LAC, waiver), Tari Eason (HOU)",
-"verdict": "Small gap",
-"best_drop": "Matas Buzelis",
-"drop_note": "or Bones Hyland to keep your tagged players",
+"verdict": "Stream",
+"best_drop": "Ja'Kobe Walter",
+"drop_note": "",
 "add": "Grayson Allen"
 },
 {
 "date": "2027-01-04",
 "week": "next",
 "nba_games": 6,
-"your_starters": 6,
-"open_slots": 4,
+"your_starters": 7,
+"open_slots": 3,
 "best_streamers": "Caleb Martin (DAL), Landry Shamet (NYK), Luguentz Dort (ATL)",
 "verdict": "Stream",
-"best_drop": "Bones Hyland",
-"drop_note": "",
+"best_drop": "AJ Dybantsa",
+"drop_note": "or Bones Hyland to keep your tagged players",
 "add": "Caleb Martin"
 },
 {
@@ -99,7 +99,7 @@
 "open_slots": 6,
 "best_streamers": "Grayson Allen (CHA, waiver), Brook Lopez (LAC, waiver), Tari Eason (HOU)",
 "verdict": "Stream",
-"best_drop": "Neemias Queta",
+"best_drop": "Ja'Kobe Walter",
 "drop_note": "",
 "add": "Grayson Allen"
 },

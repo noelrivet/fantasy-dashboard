@@ -4,9 +4,9 @@
 "week": 10,
 "dates": "Dec 28 – Jan 3",
 "now": "4–10–1",
-"games_you": 25.0,
+"games_you": 24.0,
 "games_opp": 20.2,
-"exp_now": 8.1,
+"exp_now": 7.8,
 "exp_safe": 8.3,
 "exp_any": 8.3,
 "games_safe": 25.0,
@@ -15,14 +15,14 @@
 "move_limit": 15,
 "playoff_odds": 94,
 "title_odds": 15,
-"bye_odds": 25,
+"bye_odds": 24,
 "sixth": "Kobe wagyu w/ side of curry",
 "sixth_gap": -3.0,
 "weeks_left": 10,
 "next_opp": "Extra chromosome strength",
 "next_dates": "Jan 4–10",
-"next_games_you": 52.0,
+"next_games_you": 53.0,
 "next_games_opp": 52.8,
-"next_exp": 7.4
+"next_exp": 7.6
 }
 ]

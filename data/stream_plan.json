@@ -12,7 +12,7 @@
 },
 {
 "player": "Bones Hyland",
-"label": "Sat Jan 2"
+"label": "Tue Jan 5"
 }
 ],
 "next_light": [
@@ -26,41 +26,40 @@
 "Ja'Kobe Walter",
 "Charles Bassey"
 ],
-"base_exp": 8.1,
-"plan_exp": 8.1,
-"base_games": 25.0,
+"base_exp": 7.82,
+"plan_exp": 8.21,
+"base_games": 24.0,
 "plan_games": 25.0,
-"adds": 0,
+"adds": 1,
 "swing": [
 "MIN",
 "FG%",
 "FTM",
 "3PM",
 "PTS",
-"REB",
 "DD",
 "TD"
 ],
 "cats": [
 {
 "cat": "MIN",
-"now": 71,
-"plan": 71
+"now": 66,
+"plan": 75
 },
 {
 "cat": "FGM",
-"now": 84,
+"now": 80,
 "plan": 84
 },
 {
 "cat": "FG%",
-"now": 49,
-"plan": 49
+"now": 52,
+"plan": 53
 },
 {
 "cat": "FTM",
-"now": 22,
-"plan": 22
+"now": 21,
+"plan": 24
 },
 {
 "cat": "FT%",
@@ -69,32 +68,32 @@
 },
 {
 "cat": "3PM",
-"now": 64,
-"plan": 64
+"now": 49,
+"plan": 58
 },
 {
 "cat": "3P%",
-"now": 79,
+"now": 78,
 "plan": 79
 },
 {
 "cat": "PTS",
-"now": 70,
+"now": 64,
 "plan": 70
 },
 {
 "cat": "REB",
-"now": 73,
-"plan": 73
+"now": 76,
+"plan": 80
 },
 {
 "cat": "AST",
-"now": 8,
-"plan": 8
+"now": 5,
+"plan": 6
 },
 {
 "cat": "STL",
-"now": 95,
+"now": 94,
 "plan": 95
 },
 {
@@ -104,13 +103,13 @@
 },
 {
 "cat": "TO",
-"now": 98,
+"now": 99,
 "plan": 98
 },
 {
 "cat": "DD",
-"now": 34,
-"plan": 34
+"now": 36,
+"plan": 36
 },
 {
 "cat": "TD",
@@ -144,7 +143,7 @@
 "note": "small",
 "best_small": {
 "add": "John Collins",
-"gain": -0.53
+"gain": -0.01
 },
 "open_after": 2
 },
@@ -204,14 +203,81 @@
 "TOR",
 "WAS"
 ],
-"starters": 8,
-"open": 2,
-"picks": [],
-"note": "small",
-"best_small": {
+"starters": 7,
+"open": 3,
+"picks": [
+{
 "add": "Grayson Allen",
-"gain": -0.03
+"team": "CHA",
+"pos": "SG/SF",
+"opp_tonight": "@ MIL",
+"waiver": true,
+"clears": "Jan 1",
+"games_left": 1,
+"drop": "Charles Bassey",
+"drop_is_streamer": false,
+"drop_loses": [],
+"fills": true,
+"gain": 0.39,
+"games_added": 1.0,
+"helps": [
+[
+"MIN",
+9
+],
+[
+"FGM",
+4
+],
+[
+"FTM",
+3
+],
+[
+"3PM",
+9
+],
+[
+"PTS",
+7
+],
+[
+"REB",
+3
+],
+[
+"AST",
+2
+]
+],
+"hurts": [],
+"line": {
+"pts": 14.9,
+"reb": 3.2,
+"ast": 3.0,
+"st": 1.1,
+"blk": 0.2,
+"tpm": 3.0,
+"ftm": 2.4,
+"dd": 0.0,
+"fg": 0.46,
+"tp": 0.424
 },
+"alts": [
+{
+"add": "Tristan da Silva",
+"team": "ORL",
+"gain": 0.37
+},
+{
+"add": "Wendell Carter Jr.",
+"team": "ORL",
+"gain": 0.36
+}
+]
+}
+],
+"note": "",
 "open_after": 2
 }
 ]
@@ -222,41 +288,40 @@
 "Charles Bassey",
 "Neemias Queta"
 ],
-"base_exp": 8.1,
-"plan_exp": 8.1,
-"base_games": 25.0,
+"base_exp": 7.82,
+"plan_exp": 8.21,
+"base_games": 24.0,
 "plan_games": 25.0,
-"adds": 0,
+"adds": 1,
 "swing": [
 "MIN",
 "FG%",
 "FTM",
 "3PM",
 "PTS",
-"REB",
 "DD",
 "TD"
 ],
 "cats": [
 {
 "cat": "MIN",
-"now": 71,
-"plan": 71
+"now": 66,
+"plan": 75
 },
 {
 "cat": "FGM",
-"now": 84,
+"now": 80,
 "plan": 84
 },
 {
 "cat": "FG%",
-"now": 49,
-"plan": 49
+"now": 52,
+"plan": 53
 },
 {
 "cat": "FTM",
-"now": 22,
-"plan": 22
+"now": 21,
+"plan": 24
 },
 {
 "cat": "FT%",
@@ -265,32 +330,32 @@
 },
 {
 "cat": "3PM",
-"now": 64,
-"plan": 64
+"now": 49,
+"plan": 58
 },
 {
 "cat": "3P%",
-"now": 79,
+"now": 78,
 "plan": 79
 },
 {
 "cat": "PTS",
-"now": 70,
+"now": 64,
 "plan": 70
 },
 {
 "cat": "REB",
-"now": 73,
-"plan": 73
+"now": 76,
+"plan": 80
 },
 {
 "cat": "AST",
-"now": 8,
-"plan": 8
+"now": 5,
+"plan": 6
 },
 {
 "cat": "STL",
-"now": 95,
+"now": 94,
 "plan": 95
 },
 {
@@ -300,13 +365,13 @@
 },
 {
 "cat": "TO",
-"now": 98,
+"now": 99,
 "plan": 98
 },
 {
 "cat": "DD",
-"now": 34,
-"plan": 34
+"now": 36,
+"plan": 36
 },
 {
 "cat": "TD",
@@ -340,7 +405,7 @@
 "note": "small",
 "best_small": {
 "add": "John Collins",
-"gain": -0.53
+"gain": -0.01
 },
 "open_after": 2
 },
@@ -400,14 +465,81 @@
 "TOR",
 "WAS"
 ],
-"starters": 8,
-"open": 2,
-"picks": [],
-"note": "small",
-"best_small": {
+"starters": 7,
+"open": 3,
+"picks": [
+{
 "add": "Grayson Allen",
-"gain": -0.03
+"team": "CHA",
+"pos": "SG/SF",
+"opp_tonight": "@ MIL",
+"waiver": true,
+"clears": "Jan 1",
+"games_left": 1,
+"drop": "Charles Bassey",
+"drop_is_streamer": false,
+"drop_loses": [],
+"fills": true,
+"gain": 0.39,
+"games_added": 1.0,
+"helps": [
+[
+"MIN",
+9
+],
+[
+"FGM",
+4
+],
+[
+"FTM",
+3
+],
+[
+"3PM",
+9
+],
+[
+"PTS",
+7
+],
+[
+"REB",
+3
+],
+[
+"AST",
+2
+]
+],
+"hurts": [],
+"line": {
+"pts": 14.9,
+"reb": 3.2,
+"ast": 3.0,
+"st": 1.1,
+"blk": 0.2,
+"tpm": 3.0,
+"ftm": 2.4,
+"dd": 0.0,
+"fg": 0.46,
+"tp": 0.424
 },
+"alts": [
+{
+"add": "Tristan da Silva",
+"team": "ORL",
+"gain": 0.37
+},
+{
+"add": "Wendell Carter Jr.",
+"team": "ORL",
+"gain": 0.36
+}
+]
+}
+],
+"note": "",
 "open_after": 2
 }
 ]
