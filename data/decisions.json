@@ -116,8 +116,8 @@
 "add_status": "Waiver claim, plays from Sat Jan 1",
 "exp_gain": 0.0,
 "next_gain": 0.0,
-"later_gain": 0.93,
-"total_gain": 0.93,
+"later_gain": 0.95,
+"total_gain": 0.95,
 "games_gain": 0.0,
 "helps": "Small boost to many categories",
 "team": "POR",
@@ -129,12 +129,12 @@
 "add": "Grayson Allen",
 "drop": "Bones Hyland",
 "add_status": "Waiver claim, plays from Sat Jan 2",
-"exp_gain": 0.44,
+"exp_gain": 0.36,
 "next_gain": 0.05,
-"later_gain": 0.03,
-"total_gain": 0.52,
+"later_gain": 0.06,
+"total_gain": 0.48,
 "games_gain": 1.0,
-"helps": "MIN +11%, FGM +5%, FTM +4%, 3PM +16%, PTS +8%",
+"helps": "MIN +7%, FGM +3%, FTM +4%, 3PM +15%, PTS +7%, AST +4%",
 "team": "CHA",
 "pos": "SG/SF"
 },
@@ -146,8 +146,8 @@
 "add_status": "Waiver claim, plays from Fri Dec 31",
 "exp_gain": 0.0,
 "next_gain": 0.0,
-"later_gain": 0.56,
-"total_gain": 0.56,
+"later_gain": 0.57,
+"total_gain": 0.57,
 "games_gain": 1.0,
 "helps": "Small boost to many categories",
 "team": "DAL",
@@ -169,12 +169,12 @@
 "me": false
 },
 {
-"team": "Retirement Home",
-"exp": 8.2,
+"team": "LaOne Seed",
+"exp": 8.1,
 "me": false
 },
 {
-"team": "LaOne Seed",
+"team": "Retirement Home",
 "exp": 8.1,
 "me": false
 },
@@ -218,11 +218,11 @@
 },
 {
 "cat": "FT%",
-"p": 65
+"p": 64
 },
 {
 "cat": "3PM",
-"p": 63
+"p": 62
 },
 {
 "cat": "3P%",
@@ -246,7 +246,7 @@
 },
 {
 "cat": "BLK",
-"p": 37
+"p": 36
 },
 {
 "cat": "TO",
@@ -262,8 +262,8 @@
 }
 ],
 "odds": {
-"playoffs": 94,
-"bye": 24,
+"playoffs": 95,
+"bye": 28,
 "title": 15
 }
 }

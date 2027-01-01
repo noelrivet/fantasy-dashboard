@@ -16,14 +16,10 @@
 "text": "Cooper Flagg is day-to-day. Check his status before his next game."
 },
 {
-"level": "Watch",
-"text": "Immanuel Quickley is day-to-day. Check his status before his next game."
-},
-{
 "level": "Gap",
 "text": "Sun Jan 3: 3 of 10 lineup spots are empty.",
-"changes": "MIN:9|FGM:4|FTM:3|3PM:9|PTS:7|REB:3|AST:2",
-"exp_gain": 0.39,
+"changes": "MIN:6|FGM:3|FTM:4|3PM:9|PTS:5|REB:2|AST:3",
+"exp_gain": 0.32,
 "alt_changes": "",
 "alt_exp_gain": 0,
 "add": "Grayson Allen (CHA, waiver)",
