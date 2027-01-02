@@ -1,36 +1,36 @@
 {
 "crunch": [
 {
-"player": "Joel Embiid",
-"date": "2027-01-01",
+"player": "Cooper Flagg",
+"date": "2027-01-02",
 "label": "Now",
 "healthy": 16,
 "size": 15,
 "drop": "Wendell Carter Jr.",
-"cost": 0.98,
+"cost": 0.69,
 "alt": "Jared McCain",
-"alt_cost": 0.79
+"alt_cost": 0.36
 },
 {
-"player": "Trey Murphy III",
-"date": "2027-01-01",
+"player": "Joel Embiid",
+"date": "2027-01-02",
 "label": "Now",
 "healthy": 17,
 "size": 15,
 "drop": "Jared McCain",
-"cost": 0.79,
+"cost": 0.36,
 "alt": "Mikal Bridges",
 "alt_cost": 0.0
 },
 {
-"player": "Cooper Flagg",
+"player": "Trey Murphy III",
 "date": "2027-01-02",
-"label": "Sat Jan 2",
+"label": "Now",
 "healthy": 18,
 "size": 15,
 "drop": "Mikal Bridges",
 "cost": 0.0,
-"alt": "Jrue Holiday",
+"alt": "Grayson Allen",
 "alt_cost": 0.0
 },
 {
@@ -39,9 +39,9 @@
 "label": "Tue Jan 5",
 "healthy": 19,
 "size": 15,
-"drop": "Jrue Holiday",
+"drop": "Grayson Allen",
 "cost": 0.0,
-"alt": "Grayson Allen",
+"alt": "Jrue Holiday",
 "alt_cost": 0.0
 },
 {
@@ -50,7 +50,7 @@
 "label": "Fri Jan 8",
 "healthy": 20,
 "size": 15,
-"drop": "Grayson Allen",
+"drop": "Jrue Holiday",
 "cost": 0.0,
 "alt": "Jaren Jackson Jr.",
 "alt_cost": 0.0
@@ -64,8 +64,8 @@
 "Cooper Flagg",
 "Bam Adebayo",
 "Trey Murphy III",
-"Domantas Sabonis",
 "Naz Reid",
+"Domantas Sabonis",
 "Jared McCain",
 "Norman Powell",
 "Matas Buzelis",
@@ -81,8 +81,8 @@
 "Ausar Thompson",
 "Desmond Bane",
 "Immanuel Quickley",
-"Domantas Sabonis",
 "Naz Reid",
+"Domantas Sabonis",
 "Jared McCain",
 "Wendell Carter Jr.",
 "AJ Dybantsa"
@@ -116,8 +116,8 @@
 "add_status": "Waiver claim, plays from Sat Jan 1",
 "exp_gain": 0.0,
 "next_gain": 0.0,
-"later_gain": 1.57,
-"total_gain": 1.57,
+"later_gain": 1.62,
+"total_gain": 1.62,
 "games_gain": 0.0,
 "helps": "Small boost to many categories",
 "team": "POR",
@@ -129,12 +129,12 @@
 "add": "Grayson Allen",
 "drop": "Bones Hyland",
 "add_status": "Waiver claim, plays from Sat Jan 2",
-"exp_gain": 0.31,
-"next_gain": 0.3,
-"later_gain": -0.03,
-"total_gain": 0.57,
+"exp_gain": 0.3,
+"next_gain": 0.29,
+"later_gain": -0.1,
+"total_gain": 0.49,
 "games_gain": 1.0,
-"helps": "FTM +5%, 3PM +11%, 3P% +3%, PTS +4%, AST +8%",
+"helps": "FTM +5%, 3PM +11%, PTS +4%, AST +8%",
 "team": "CHA",
 "pos": "SG/SF"
 },
@@ -145,9 +145,9 @@
 "drop": "Dillon Brooks",
 "add_status": "Waiver claim, plays from Mon Jan 4",
 "exp_gain": 0.0,
-"next_gain": 0.29,
+"next_gain": 0.26,
 "later_gain": 0.0,
-"total_gain": 0.29,
+"total_gain": 0.26,
 "games_gain": 1.0,
 "helps": "Small boost to many categories",
 "team": "NYK",
@@ -169,18 +169,23 @@
 "me": false
 },
 {
-"team": "Retirement Home",
-"exp": 8.1,
-"me": false
-},
-{
 "team": "Extra chromosome strength",
 "exp": 8.0,
 "me": false
 },
 {
+"team": "Retirement Home",
+"exp": 8.0,
+"me": false
+},
+{
+"team": "Panathinaikos B.C.",
+"exp": 7.8,
+"me": false
+},
+{
 "team": "LaOne Seed",
-"exp": 7.9,
+"exp": 7.8,
 "me": false
 },
 {
@@ -189,81 +194,76 @@
 "me": false
 },
 {
-"team": "Panathinaikos B.C.",
-"exp": 7.5,
-"me": false
-},
-{
 "team": "Growling Carpetbaggers",
-"exp": 5.2,
+"exp": 5.3,
 "me": false
 }
 ],
 "cats": [
 {
 "cat": "MIN",
-"p": 65
+"p": 62
 },
 {
 "cat": "FGM",
-"p": 57
-},
-{
-"cat": "FG%",
-"p": 39
-},
-{
-"cat": "FTM",
-"p": 79
-},
-{
-"cat": "FT%",
-"p": 60
-},
-{
-"cat": "3PM",
 "p": 58
 },
 {
+"cat": "FG%",
+"p": 41
+},
+{
+"cat": "FTM",
+"p": 78
+},
+{
+"cat": "FT%",
+"p": 59
+},
+{
+"cat": "3PM",
+"p": 55
+},
+{
 "cat": "3P%",
-"p": 49
+"p": 51
 },
 {
 "cat": "PTS",
-"p": 64
+"p": 65
 },
 {
 "cat": "REB",
-"p": 77
+"p": 75
 },
 {
 "cat": "AST",
-"p": 36
+"p": 34
 },
 {
 "cat": "STL",
-"p": 67
+"p": 66
 },
 {
 "cat": "BLK",
-"p": 39
+"p": 36
 },
 {
 "cat": "TO",
-"p": 40
+"p": 42
 },
 {
 "cat": "DD",
-"p": 73
+"p": 71
 },
 {
 "cat": "TD",
-"p": 63
+"p": 64
 }
 ],
 "odds": {
-"playoffs": 96,
-"bye": 31,
-"title": 18
+"playoffs": 95,
+"bye": 30,
+"title": 16
 }
 }

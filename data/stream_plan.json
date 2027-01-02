@@ -1,7 +1,7 @@
 {
 "week": 10,
 "opp": "Kobe wagyu w/ side of curry",
-"today": "2027-01-01",
+"today": "2027-01-02",
 "moves_used": 5,
 "move_limit": 15,
 "adds_left": 10,
@@ -30,8 +30,8 @@
 "Kevin Porter Jr.",
 "Wendell Carter Jr."
 ],
-"base_exp": 9.33,
-"plan_exp": 9.64,
+"base_exp": 9.26,
+"plan_exp": 9.56,
 "base_games": 17.0,
 "plan_games": 18.0,
 "adds": 1,
@@ -52,7 +52,7 @@
 },
 {
 "cat": "FGM",
-"now": 93,
+"now": 92,
 "plan": 95
 },
 {
@@ -62,8 +62,8 @@
 },
 {
 "cat": "FTM",
-"now": 64,
-"plan": 69
+"now": 63,
+"plan": 68
 },
 {
 "cat": "FT%",
@@ -72,8 +72,8 @@
 },
 {
 "cat": "3PM",
-"now": 73,
-"plan": 84
+"now": 71,
+"plan": 83
 },
 {
 "cat": "3P%",
@@ -82,18 +82,18 @@
 },
 {
 "cat": "PTS",
-"now": 90,
-"plan": 93
+"now": 88,
+"plan": 92
 },
 {
 "cat": "REB",
-"now": 90,
-"plan": 88
+"now": 89,
+"plan": 87
 },
 {
 "cat": "AST",
-"now": 34,
-"plan": 43
+"now": 33,
+"plan": 41
 },
 {
 "cat": "STL",
@@ -112,20 +112,20 @@
 },
 {
 "cat": "DD",
-"now": 29,
-"plan": 28
+"now": 28,
+"plan": 27
 },
 {
 "cat": "TD",
-"now": 54,
-"plan": 54
+"now": 55,
+"plan": 55
 }
 ],
 "days": [
 {
 "date": "2027-01-02",
 "label": "Sat 2",
-"today": false,
+"today": true,
 "nba_games": 10,
 "teams": [
 "ATL",
@@ -166,7 +166,7 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.31,
+"gain": 0.3,
 "games_added": 1.0,
 "helps": [
 [
@@ -205,26 +205,26 @@
 ]
 ],
 "line": {
-"pts": 14.9,
+"pts": 14.4,
 "reb": 3.2,
-"ast": 3.0,
+"ast": 2.9,
 "st": 1.1,
 "blk": 0.2,
-"tpm": 3.0,
-"ftm": 2.4,
+"tpm": 2.9,
+"ftm": 2.3,
 "dd": 0.0,
-"fg": 0.46,
-"tp": 0.424
+"fg": 0.454,
+"tp": 0.423
 },
 "alts": [
 {
 "add": "Sam Merrill",
 "team": "CLE",
-"gain": 0.17
+"gain": 0.18
 },
 {
-"add": "Kenrich Williams",
-"team": "OKC",
+"add": "Julian Strawther",
+"team": "DEN",
 "gain": 0.13
 }
 ]
@@ -262,7 +262,7 @@
 "note": "small",
 "best_small": {
 "add": "John Collins",
-"gain": -0.06
+"gain": -0.05
 },
 "open_after": 2
 }
@@ -274,8 +274,8 @@
 "Wendell Carter Jr.",
 "Jared McCain"
 ],
-"base_exp": 9.33,
-"plan_exp": 9.64,
+"base_exp": 9.26,
+"plan_exp": 9.56,
 "base_games": 17.0,
 "plan_games": 18.0,
 "adds": 1,
@@ -296,7 +296,7 @@
 },
 {
 "cat": "FGM",
-"now": 93,
+"now": 92,
 "plan": 95
 },
 {
@@ -306,8 +306,8 @@
 },
 {
 "cat": "FTM",
-"now": 64,
-"plan": 69
+"now": 63,
+"plan": 68
 },
 {
 "cat": "FT%",
@@ -316,8 +316,8 @@
 },
 {
 "cat": "3PM",
-"now": 73,
-"plan": 84
+"now": 71,
+"plan": 83
 },
 {
 "cat": "3P%",
@@ -326,18 +326,18 @@
 },
 {
 "cat": "PTS",
-"now": 90,
-"plan": 93
+"now": 88,
+"plan": 92
 },
 {
 "cat": "REB",
-"now": 90,
-"plan": 88
+"now": 89,
+"plan": 87
 },
 {
 "cat": "AST",
-"now": 34,
-"plan": 43
+"now": 33,
+"plan": 41
 },
 {
 "cat": "STL",
@@ -356,20 +356,20 @@
 },
 {
 "cat": "DD",
-"now": 29,
-"plan": 28
+"now": 28,
+"plan": 27
 },
 {
 "cat": "TD",
-"now": 54,
-"plan": 54
+"now": 55,
+"plan": 55
 }
 ],
 "days": [
 {
 "date": "2027-01-02",
 "label": "Sat 2",
-"today": false,
+"today": true,
 "nba_games": 10,
 "teams": [
 "ATL",
@@ -410,7 +410,7 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.31,
+"gain": 0.3,
 "games_added": 1.0,
 "helps": [
 [
@@ -449,26 +449,26 @@
 ]
 ],
 "line": {
-"pts": 14.9,
+"pts": 14.4,
 "reb": 3.2,
-"ast": 3.0,
+"ast": 2.9,
 "st": 1.1,
 "blk": 0.2,
-"tpm": 3.0,
-"ftm": 2.4,
+"tpm": 2.9,
+"ftm": 2.3,
 "dd": 0.0,
-"fg": 0.46,
-"tp": 0.424
+"fg": 0.454,
+"tp": 0.423
 },
 "alts": [
 {
 "add": "Sam Merrill",
 "team": "CLE",
-"gain": 0.17
+"gain": 0.18
 },
 {
-"add": "Kenrich Williams",
-"team": "OKC",
+"add": "Julian Strawther",
+"team": "DEN",
 "gain": 0.13
 }
 ]
@@ -506,7 +506,7 @@
 "note": "small",
 "best_small": {
 "add": "John Collins",
-"gain": -0.06
+"gain": -0.05
 },
 "open_after": 2
 }
