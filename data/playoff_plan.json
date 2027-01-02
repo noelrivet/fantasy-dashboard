@@ -12,7 +12,7 @@
   "2027-04-01",
   "2027-04-03"
  ],
- "generated": "2027-01-01T23:49",
+ "generated": "2027-01-02T01:20",
  "deadline": "2027-03-04",
  "weeks": [
   {
@@ -677,7 +677,7 @@
    "name": "Cooper Flagg",
    "team": "DAL",
    "pos": "SG/SF/PF",
-   "z": 18.95,
+   "z": 18.97,
    "tag": "core",
    "cells": [
     "S",
@@ -742,7 +742,7 @@
    "name": "Anthony Edwards",
    "team": "MIN",
    "pos": "PG/SG",
-   "z": 11.72,
+   "z": 11.74,
    "tag": "core",
    "cells": [
     "",
@@ -807,7 +807,7 @@
    "name": "Bam Adebayo",
    "team": "MIA",
    "pos": "PF/C",
-   "z": 4.18,
+   "z": 4.19,
    "tag": "core",
    "cells": [
     "",
@@ -872,7 +872,7 @@
    "name": "Joel Embiid",
    "team": "PHI",
    "pos": "C",
-   "z": 3.7,
+   "z": 3.72,
    "tag": "core",
    "cells": [
     "S",
@@ -1002,7 +1002,7 @@
    "name": "Ausar Thompson",
    "team": "DET",
    "pos": "SG/SF/PF",
-   "z": 2.27,
+   "z": 2.28,
    "tag": "core",
    "cells": [
     "",
@@ -1197,7 +1197,7 @@
    "name": "Domantas Sabonis",
    "team": "SAC",
    "pos": "PF/C",
-   "z": 1.32,
+   "z": 1.33,
    "tag": "hold",
    "cells": [
     "",
@@ -1262,7 +1262,7 @@
    "name": "Naz Reid",
    "team": "CHA",
    "pos": "PF/C",
-   "z": 1.2,
+   "z": 1.22,
    "tag": "trade",
    "cells": [
     "",
@@ -1392,7 +1392,7 @@
    "name": "Jared McCain",
    "team": "OKC",
    "pos": "PG/SG",
-   "z": -0.89,
+   "z": -0.9,
    "tag": "",
    "cells": [
     "",
@@ -1457,7 +1457,7 @@
    "name": "AJ Dybantsa",
    "team": "WAS",
    "pos": "SF",
-   "z": -2.68,
+   "z": -2.48,
    "tag": "trade",
    "cells": [
     "",
@@ -1522,7 +1522,7 @@
    "name": "Matas Buzelis",
    "team": "CHI",
    "pos": "SF/PF",
-   "z": -3.28,
+   "z": -3.27,
    "tag": "trade",
    "cells": [
     "S",
@@ -1587,7 +1587,7 @@
    "name": "Dillon Brooks",
    "team": "PHX",
    "pos": "SF/PF",
-   "z": -4.03,
+   "z": -4.04,
    "tag": "",
    "cells": [
     "S",
@@ -2089,17 +2089,17 @@
     0,
     2
    ],
-   "gain": 2.9,
+   "gain": 1.2,
    "tq": "ORL",
    "posq": "PG/SG/SF",
-   "zq": -2.93,
+   "zq": -2.92,
    "wq": [
     4,
     4,
     3
    ],
    "zg": [
-    -2.68
+    -2.48
    ],
    "tg": [
     "WAS"
@@ -2113,8 +2113,8 @@
     "AST"
    ],
    "minus": [
-    "DD",
-    "PTS"
+    "PTS",
+    "DD"
    ],
    "hs": null,
    "hsg": [
@@ -2134,17 +2134,17 @@
     -1,
     2
    ],
-   "gain": 11.1,
+   "gain": 10.9,
    "tq": "IND",
    "posq": "C",
-   "zq": -2.38,
+   "zq": -2.37,
    "wq": [
     4,
     3,
     4
    ],
    "zg": [
-    -3.28
+    -3.27
    ],
    "tg": [
     "CHI"
@@ -2169,67 +2169,12 @@
   {
    "kind": "2for1",
    "give": [
-    "Norman Powell",
+    "AJ Dybantsa",
     "Matas Buzelis"
    ],
-   "get": "Collin Murray-Boyles",
-   "owner": "Extra chromosome strength",
-   "starts": 9,
-   "streams": [
-    7,
-    5,
-    4
-   ],
-   "dw": [
-    5,
-    2,
-    2
-   ],
-   "gain": 19.6,
-   "tq": "TOR",
-   "posq": "PF/C",
-   "zq": 0.7,
-   "wq": [
-    4,
-    4,
-    3
-   ],
-   "zg": [
-    -0.79,
-    -3.28
-   ],
-   "tg": [
-    "CHI",
-    "CHI"
-   ],
-   "tags": [
-    "hold",
-    "trade"
-   ],
-   "plus": [
-    "STL",
-    "BLK",
-    "REB"
-   ],
-   "minus": [
-    "3PM",
-    "PTS"
-   ],
-   "hs": null,
-   "hsg": [
-    "img/5506.webp",
-    "img/10265.webp"
-   ]
-  },
-  {
-   "kind": "2for1",
-   "give": [
-    "Domantas Sabonis",
-    "AJ Dybantsa"
-   ],
-   "get": "Cam Spencer",
-   "owner": "Luka & Bums Co.",
-   "starts": 10,
+   "get": "Isaiah Hartenstein",
+   "owner": "Growling Carpetbaggers",
+   "starts": 11,
    "streams": [
     7,
     5,
@@ -2237,10 +2182,65 @@
    ],
    "dw": [
     4,
+    2,
+    5
+   ],
+   "gain": 20.3,
+   "tq": "OKC",
+   "posq": "C",
+   "zq": -1.11,
+   "wq": [
     3,
+    4,
     3
    ],
-   "gain": 14.3,
+   "zg": [
+    -2.48,
+    -3.27
+   ],
+   "tg": [
+    "WAS",
+    "CHI"
+   ],
+   "tags": [
+    "trade",
+    "trade"
+   ],
+   "plus": [
+    "REB",
+    "FG%",
+    "DD"
+   ],
+   "minus": [
+    "3PM",
+    "PTS"
+   ],
+   "hs": null,
+   "hsg": [
+    "img/10599.webp",
+    "img/10265.webp"
+   ]
+  },
+  {
+   "kind": "2for1",
+   "give": [
+    "Domantas Sabonis",
+    "Norman Powell"
+   ],
+   "get": "Cam Spencer",
+   "owner": "Luka & Bums Co.",
+   "starts": 9,
+   "streams": [
+    7,
+    5,
+    5
+   ],
+   "dw": [
+    4,
+    2,
+    3
+   ],
+   "gain": -7.9,
    "tq": "MEM",
    "posq": "PG/SG",
    "zq": 2.73,
@@ -2250,21 +2250,21 @@
     3
    ],
    "zg": [
-    1.32,
-    -2.68
+    1.33,
+    -0.79
    ],
    "tg": [
     "SAC",
-    "WAS"
+    "CHI"
    ],
    "tags": [
     "hold",
-    "trade"
+    "hold"
    ],
    "plus": [
-    "3P%",
     "AST",
-    "3PM"
+    "3P%",
+    "FT%"
    ],
    "minus": [
     "REB",
@@ -2273,7 +2273,7 @@
    "hs": null,
    "hsg": [
     "img/5642.webp",
-    "img/10599.webp"
+    "img/5506.webp"
    ]
   }
  ],

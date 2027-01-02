@@ -13,6 +13,10 @@
 {
 "player": "Bones Hyland",
 "label": "Tue Jan 5"
+},
+{
+"player": "Cooper Flagg",
+"label": "Sat Jan 2"
 }
 ],
 "next_light": [
@@ -26,10 +30,10 @@
 "Ja'Kobe Walter",
 "Charles Bassey"
 ],
-"base_exp": 8.55,
-"plan_exp": 8.87,
-"base_games": 24.5,
-"plan_games": 25.5,
+"base_exp": 8.23,
+"plan_exp": 8.58,
+"base_games": 24.0,
+"plan_games": 25.0,
 "adds": 1,
 "swing": [
 "FG%",
@@ -42,57 +46,57 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 83,
-"plan": 89
+"now": 79,
+"plan": 85
 },
 {
 "cat": "FGM",
-"now": 88,
-"plan": 91
+"now": 84,
+"plan": 88
 },
 {
 "cat": "FG%",
 "now": 54,
-"plan": 55
+"plan": 54
 },
 {
 "cat": "FTM",
-"now": 26,
-"plan": 30
+"now": 22,
+"plan": 25
 },
 {
 "cat": "FT%",
-"now": 2,
+"now": 1,
 "plan": 2
 },
 {
 "cat": "3PM",
-"now": 57,
-"plan": 65
+"now": 54,
+"plan": 63
 },
 {
 "cat": "3P%",
-"now": 77,
+"now": 78,
 "plan": 79
 },
 {
 "cat": "PTS",
-"now": 75,
-"plan": 80
+"now": 69,
+"plan": 75
 },
 {
 "cat": "REB",
-"now": 87,
-"plan": 89
+"now": 85,
+"plan": 87
 },
 {
 "cat": "AST",
-"now": 9,
-"plan": 12
+"now": 6,
+"plan": 8
 },
 {
 "cat": "STL",
-"now": 97,
+"now": 96,
 "plan": 97
 },
 {
@@ -103,17 +107,17 @@
 {
 "cat": "TO",
 "now": 98,
-"plan": 97
+"plan": 98
 },
 {
 "cat": "DD",
-"now": 41,
-"plan": 41
+"now": 37,
+"plan": 37
 },
 {
 "cat": "TD",
-"now": 61,
-"plan": 61
+"now": 60,
+"plan": 60
 }
 ],
 "days": [
@@ -136,15 +140,11 @@
 "UTA",
 "WAS"
 ],
-"starters": 8,
-"open": 2,
+"starters": 7,
+"open": 3,
 "picks": [],
-"note": "small",
-"best_small": {
-"add": "John Collins",
-"gain": -0.02
-},
-"open_after": 2
+"note": "locked",
+"open_after": 3
 },
 {
 "date": "2027-01-02",
@@ -217,20 +217,20 @@
 "drop_is_streamer": false,
 "drop_loses": [],
 "fills": true,
-"gain": 0.32,
+"gain": 0.35,
 "games_added": 1.0,
 "helps": [
 [
 "MIN",
-6
+7
 ],
 [
 "FGM",
-3
+4
 ],
 [
 "FTM",
-4
+3
 ],
 [
 "3PM",
@@ -238,7 +238,7 @@
 ],
 [
 "PTS",
-5
+6
 ],
 [
 "REB",
@@ -246,7 +246,7 @@
 ],
 [
 "AST",
-3
+2
 ]
 ],
 "hurts": [],
@@ -266,12 +266,12 @@
 {
 "add": "Tristan da Silva",
 "team": "ORL",
-"gain": 0.29
+"gain": 0.32
 },
 {
 "add": "Brook Lopez",
 "team": "LAC",
-"gain": 0.29
+"gain": 0.31
 }
 ]
 }
@@ -287,10 +287,10 @@
 "Charles Bassey",
 "Neemias Queta"
 ],
-"base_exp": 8.55,
-"plan_exp": 8.87,
-"base_games": 24.5,
-"plan_games": 25.5,
+"base_exp": 8.23,
+"plan_exp": 8.58,
+"base_games": 24.0,
+"plan_games": 25.0,
 "adds": 1,
 "swing": [
 "FG%",
@@ -303,57 +303,57 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 83,
-"plan": 89
+"now": 79,
+"plan": 85
 },
 {
 "cat": "FGM",
-"now": 88,
-"plan": 91
+"now": 84,
+"plan": 88
 },
 {
 "cat": "FG%",
 "now": 54,
-"plan": 55
+"plan": 54
 },
 {
 "cat": "FTM",
-"now": 26,
-"plan": 30
+"now": 22,
+"plan": 25
 },
 {
 "cat": "FT%",
-"now": 2,
+"now": 1,
 "plan": 2
 },
 {
 "cat": "3PM",
-"now": 57,
-"plan": 65
+"now": 54,
+"plan": 63
 },
 {
 "cat": "3P%",
-"now": 77,
+"now": 78,
 "plan": 79
 },
 {
 "cat": "PTS",
-"now": 75,
-"plan": 80
+"now": 69,
+"plan": 75
 },
 {
 "cat": "REB",
-"now": 87,
-"plan": 89
+"now": 85,
+"plan": 87
 },
 {
 "cat": "AST",
-"now": 9,
-"plan": 12
+"now": 6,
+"plan": 8
 },
 {
 "cat": "STL",
-"now": 97,
+"now": 96,
 "plan": 97
 },
 {
@@ -364,17 +364,17 @@
 {
 "cat": "TO",
 "now": 98,
-"plan": 97
+"plan": 98
 },
 {
 "cat": "DD",
-"now": 41,
-"plan": 41
+"now": 37,
+"plan": 37
 },
 {
 "cat": "TD",
-"now": 61,
-"plan": 61
+"now": 60,
+"plan": 60
 }
 ],
 "days": [
@@ -397,15 +397,11 @@
 "UTA",
 "WAS"
 ],
-"starters": 8,
-"open": 2,
+"starters": 7,
+"open": 3,
 "picks": [],
-"note": "small",
-"best_small": {
-"add": "John Collins",
-"gain": -0.02
-},
-"open_after": 2
+"note": "locked",
+"open_after": 3
 },
 {
 "date": "2027-01-02",
@@ -478,20 +474,20 @@
 "drop_is_streamer": false,
 "drop_loses": [],
 "fills": true,
-"gain": 0.32,
+"gain": 0.35,
 "games_added": 1.0,
 "helps": [
 [
 "MIN",
-6
+7
 ],
 [
 "FGM",
-3
+4
 ],
 [
 "FTM",
-4
+3
 ],
 [
 "3PM",
@@ -499,7 +495,7 @@
 ],
 [
 "PTS",
-5
+6
 ],
 [
 "REB",
@@ -507,7 +503,7 @@
 ],
 [
 "AST",
-3
+2
 ]
 ],
 "hurts": [],
@@ -527,12 +523,12 @@
 {
 "add": "Tristan da Silva",
 "team": "ORL",
-"gain": 0.29
+"gain": 0.32
 },
 {
 "add": "Brook Lopez",
 "team": "LAC",
-"gain": 0.29
+"gain": 0.31
 }
 ]
 }

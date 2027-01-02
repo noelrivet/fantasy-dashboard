@@ -4,22 +4,33 @@
 "player": "Joel Embiid",
 "date": "2027-01-01",
 "label": "Now",
-"healthy": 17,
+"healthy": 16,
 "size": 15,
-"drop": "Neemias Queta",
+"drop": "Charles Bassey",
 "cost": 0.0,
-"alt": "Jared McCain",
-"alt_cost": 0.8
+"alt": "Neemias Queta",
+"alt_cost": 0.0
 },
 {
 "player": "Trey Murphy III",
 "date": "2027-01-01",
 "label": "Now",
+"healthy": 17,
+"size": 15,
+"drop": "Neemias Queta",
+"cost": 0.0,
+"alt": "Jared McCain",
+"alt_cost": 0.85
+},
+{
+"player": "Cooper Flagg",
+"date": "2027-01-02",
+"label": "Sat Jan 2",
 "healthy": 18,
 "size": 15,
 "drop": "Jared McCain",
-"cost": 0.8,
-"alt": "Daniel Gafford",
+"cost": 0.85,
+"alt": "Jrue Holiday",
 "alt_cost": 0.0
 },
 {
@@ -28,9 +39,9 @@
 "label": "Tue Jan 5",
 "healthy": 19,
 "size": 15,
-"drop": "Daniel Gafford",
+"drop": "Jrue Holiday",
 "cost": 0.0,
-"alt": "Jrue Holiday",
+"alt": "Grayson Allen",
 "alt_cost": 0.0
 },
 {
@@ -39,29 +50,13 @@
 "label": "Fri Jan 8",
 "healthy": 20,
 "size": 15,
-"drop": "Jrue Holiday",
+"drop": "Grayson Allen",
 "cost": 0.0,
-"alt": "Grayson Allen",
+"alt": "Jaren Jackson Jr.",
 "alt_cost": 0.0
 }
 ],
 "nights": [
-{
-"date": "2027-01-01",
-"label": "Fri Jan 1",
-"start": [
-"Cooper Flagg",
-"Joel Embiid",
-"Desmond Bane",
-"Ausar Thompson",
-"Immanuel Quickley",
-"AJ Dybantsa",
-"Neemias Queta",
-"Jaren Jackson Jr."
-],
-"sit": [],
-"open": 2
-},
 {
 "date": "2027-01-02",
 "label": "Sat Jan 2",
@@ -94,6 +89,21 @@
 ],
 "sit": [],
 "open": 3
+},
+{
+"date": "2027-01-04",
+"label": "Mon Jan 4",
+"start": [
+"Cooper Flagg",
+"Joel Embiid",
+"Trey Murphy III",
+"Norman Powell",
+"Matas Buzelis",
+"Neemias Queta",
+"Jaren Jackson Jr."
+],
+"sit": [],
+"open": 3
 }
 ],
 "stash": [
@@ -102,8 +112,8 @@
 "team": "MIN",
 "pos": "SF/PF",
 "back": "Jan 27",
-"value": -4.2,
-"beats": 2
+"value": -4.1,
+"beats": 3
 }
 ],
 "il_open": 0,
@@ -116,8 +126,8 @@
 "add_status": "Waiver claim, plays from Sat Jan 1",
 "exp_gain": 0.0,
 "next_gain": 0.0,
-"later_gain": 0.95,
-"total_gain": 0.95,
+"later_gain": 1.05,
+"total_gain": 1.05,
 "games_gain": 0.0,
 "helps": "Small boost to many categories",
 "team": "POR",
@@ -129,29 +139,14 @@
 "add": "Grayson Allen",
 "drop": "Bones Hyland",
 "add_status": "Waiver claim, plays from Sat Jan 2",
-"exp_gain": 0.36,
+"exp_gain": 0.39,
 "next_gain": 0.05,
-"later_gain": 0.06,
-"total_gain": 0.48,
+"later_gain": 0.28,
+"total_gain": 0.72,
 "games_gain": 1.0,
-"helps": "MIN +7%, FGM +3%, FTM +4%, 3PM +15%, PTS +7%, AST +4%",
+"helps": "MIN +8%, FGM +4%, FTM +4%, 3PM +15%, PTS +8%",
 "team": "CHA",
 "pos": "SG/SF"
-},
-{
-"plan": "Plan A: only drops untagged players",
-"step": 3,
-"add": "Daniel Gafford",
-"drop": "Charles Bassey",
-"add_status": "Waiver claim, plays from Fri Dec 31",
-"exp_gain": 0.0,
-"next_gain": 0.0,
-"later_gain": 0.57,
-"total_gain": 0.57,
-"games_gain": 1.0,
-"helps": "Small boost to many categories",
-"team": "DAL",
-"pos": "C"
 }
 ],
 "adds_left": 13,
@@ -170,7 +165,7 @@
 },
 {
 "team": "LaOne Seed",
-"exp": 8.1,
+"exp": 8.2,
 "me": false
 },
 {
@@ -180,7 +175,7 @@
 },
 {
 "team": "Extra chromosome strength",
-"exp": 7.9,
+"exp": 7.8,
 "me": false
 },
 {
@@ -190,35 +185,35 @@
 },
 {
 "team": "Panathinaikos B.C.",
-"exp": 7.5,
+"exp": 7.4,
 "me": false
 },
 {
 "team": "Growling Carpetbaggers",
-"exp": 5.5,
+"exp": 5.4,
 "me": false
 }
 ],
 "cats": [
 {
 "cat": "MIN",
-"p": 64
+"p": 63
 },
 {
 "cat": "FGM",
-"p": 59
+"p": 58
 },
 {
 "cat": "FG%",
-"p": 33
+"p": 34
 },
 {
 "cat": "FTM",
-"p": 79
+"p": 78
 },
 {
 "cat": "FT%",
-"p": 64
+"p": 65
 },
 {
 "cat": "3PM",
@@ -234,23 +229,23 @@
 },
 {
 "cat": "REB",
-"p": 69
+"p": 70
 },
 {
 "cat": "AST",
-"p": 39
+"p": 38
 },
 {
 "cat": "STL",
-"p": 72
+"p": 70
 },
 {
 "cat": "BLK",
-"p": 36
+"p": 35
 },
 {
 "cat": "TO",
-"p": 36
+"p": 37
 },
 {
 "cat": "DD",
@@ -264,6 +259,6 @@
 "odds": {
 "playoffs": 95,
 "bye": 28,
-"title": 15
+"title": 14
 }
 }

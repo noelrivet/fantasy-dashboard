@@ -5,7 +5,7 @@
 "record": "89-40-6",
 "pct": 0.681,
 "playoff_odds": 100,
-"title_odds": 48,
+"title_odds": 51,
 "bye_odds": 99,
 "avg_finish": 1.0,
 "you": ""
@@ -26,10 +26,10 @@
 "team": "Extra chromosome strength",
 "record": "68-64-3",
 "pct": 0.515,
-"playoff_odds": 90,
-"title_odds": 9,
-"bye_odds": 15,
-"avg_finish": 4.3,
+"playoff_odds": 89,
+"title_odds": 8,
+"bye_odds": 14,
+"avg_finish": 4.4,
 "you": ""
 },
 {
@@ -38,9 +38,9 @@
 "record": "67-65-3",
 "pct": 0.507,
 "playoff_odds": 95,
-"title_odds": 15,
+"title_odds": 14,
 "bye_odds": 28,
-"avg_finish": 3.7,
+"avg_finish": 3.6,
 "you": "Yes"
 },
 {
@@ -59,9 +59,9 @@
 "team": "Kobe wagyu w/ side of curry",
 "record": "61-65-9",
 "pct": 0.485,
-"playoff_odds": 70,
+"playoff_odds": 71,
 "title_odds": 4,
-"bye_odds": 3,
+"bye_odds": 4,
 "avg_finish": 5.5,
 "you": ""
 },
@@ -72,7 +72,7 @@
 "pct": 0.485,
 "playoff_odds": 88,
 "title_odds": 8,
-"bye_odds": 11,
+"bye_odds": 12,
 "avg_finish": 4.5,
 "you": ""
 },
