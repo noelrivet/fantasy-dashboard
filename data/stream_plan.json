@@ -2,9 +2,9 @@
 "week": 10,
 "opp": "Kobe wagyu w/ side of curry",
 "today": "2027-01-01",
-"moves_used": 2,
+"moves_used": 5,
 "move_limit": 15,
-"adds_left": 13,
+"adds_left": 10,
 "returns": [
 {
 "player": "Dillon Brooks",
@@ -27,77 +27,78 @@
 ],
 "safe": {
 "spots": [
-"Ja'Kobe Walter",
-"Charles Bassey"
+"Kevin Porter Jr.",
+"Wendell Carter Jr."
 ],
-"base_exp": 8.23,
-"plan_exp": 8.58,
-"base_games": 24.0,
-"plan_games": 25.0,
+"base_exp": 9.33,
+"plan_exp": 9.64,
+"base_games": 17.0,
+"plan_games": 18.0,
 "adds": 1,
 "swing": [
 "FG%",
 "FTM",
 "3PM",
-"PTS",
+"3P%",
+"AST",
 "DD",
 "TD"
 ],
 "cats": [
 {
 "cat": "MIN",
-"now": 79,
-"plan": 85
+"now": 95,
+"plan": 97
 },
 {
 "cat": "FGM",
-"now": 84,
-"plan": 88
+"now": 93,
+"plan": 95
 },
 {
 "cat": "FG%",
-"now": 54,
-"plan": 54
+"now": 39,
+"plan": 38
 },
 {
 "cat": "FTM",
-"now": 22,
-"plan": 25
+"now": 64,
+"plan": 69
 },
 {
 "cat": "FT%",
-"now": 1,
-"plan": 2
+"now": 0,
+"plan": 0
 },
 {
 "cat": "3PM",
-"now": 54,
-"plan": 63
+"now": 73,
+"plan": 84
 },
 {
 "cat": "3P%",
-"now": 78,
-"plan": 79
+"now": 71,
+"plan": 74
 },
 {
 "cat": "PTS",
-"now": 69,
-"plan": 75
+"now": 90,
+"plan": 93
 },
 {
 "cat": "REB",
-"now": 85,
-"plan": 87
+"now": 90,
+"plan": 88
 },
 {
 "cat": "AST",
-"now": 6,
-"plan": 8
+"now": 34,
+"plan": 43
 },
 {
 "cat": "STL",
-"now": 96,
-"plan": 97
+"now": 100,
+"plan": 100
 },
 {
 "cat": "BLK",
@@ -106,46 +107,21 @@
 },
 {
 "cat": "TO",
-"now": 98,
-"plan": 98
+"now": 99,
+"plan": 99
 },
 {
 "cat": "DD",
-"now": 37,
-"plan": 37
+"now": 29,
+"plan": 28
 },
 {
 "cat": "TD",
-"now": 60,
-"plan": 60
+"now": 54,
+"plan": 54
 }
 ],
 "days": [
-{
-"date": "2027-01-01",
-"label": "Fri 1",
-"today": true,
-"nba_games": 6,
-"teams": [
-"BOS",
-"DAL",
-"DET",
-"HOU",
-"LAC",
-"MIL",
-"ORL",
-"PHI",
-"SAS",
-"TOR",
-"UTA",
-"WAS"
-],
-"starters": 7,
-"open": 3,
-"picks": [],
-"note": "locked",
-"open_after": 3
-},
 {
 "date": "2027-01-02",
 "label": "Sat 2",
@@ -173,10 +149,88 @@
 "SAC",
 "UTA"
 ],
-"starters": 10,
-"open": 0,
-"picks": [],
-"note": "full",
+"starters": 9,
+"open": 1,
+"picks": [
+{
+"add": "Grayson Allen",
+"team": "CHA",
+"pos": "SG/SF",
+"opp_tonight": "vs CLE",
+"waiver": true,
+"clears": "Jan 1",
+"games_left": 2,
+"drop": "Kevin Porter Jr.",
+"drop_is_streamer": false,
+"drop_loses": [
+"Sun"
+],
+"fills": true,
+"gain": 0.31,
+"games_added": 1.0,
+"helps": [
+[
+"MIN",
+2
+],
+[
+"FGM",
+2
+],
+[
+"FTM",
+5
+],
+[
+"3PM",
+11
+],
+[
+"3P%",
+3
+],
+[
+"PTS",
+4
+],
+[
+"AST",
+8
+]
+],
+"hurts": [
+[
+"FG%",
+-2
+]
+],
+"line": {
+"pts": 14.9,
+"reb": 3.2,
+"ast": 3.0,
+"st": 1.1,
+"blk": 0.2,
+"tpm": 3.0,
+"ftm": 2.4,
+"dd": 0.0,
+"fg": 0.46,
+"tp": 0.424
+},
+"alts": [
+{
+"add": "Sam Merrill",
+"team": "CLE",
+"gain": 0.17
+},
+{
+"add": "Kenrich Williams",
+"team": "OKC",
+"gain": 0.13
+}
+]
+}
+],
+"note": "",
 "open_after": 0
 },
 {
@@ -202,159 +256,93 @@
 "TOR",
 "WAS"
 ],
-"starters": 7,
-"open": 3,
-"picks": [
-{
-"add": "Grayson Allen",
-"team": "CHA",
-"pos": "SG/SF",
-"opp_tonight": "@ MIL",
-"waiver": true,
-"clears": "Jan 1",
-"games_left": 1,
-"drop": "Charles Bassey",
-"drop_is_streamer": false,
-"drop_loses": [],
-"fills": true,
-"gain": 0.35,
-"games_added": 1.0,
-"helps": [
-[
-"MIN",
-7
-],
-[
-"FGM",
-4
-],
-[
-"FTM",
-3
-],
-[
-"3PM",
-9
-],
-[
-"PTS",
-6
-],
-[
-"REB",
-2
-],
-[
-"AST",
-2
-]
-],
-"hurts": [],
-"line": {
-"pts": 14.9,
-"reb": 3.2,
-"ast": 3.0,
-"st": 1.1,
-"blk": 0.2,
-"tpm": 3.0,
-"ftm": 2.4,
-"dd": 0.0,
-"fg": 0.46,
-"tp": 0.424
+"starters": 8,
+"open": 2,
+"picks": [],
+"note": "small",
+"best_small": {
+"add": "John Collins",
+"gain": -0.06
 },
-"alts": [
-{
-"add": "Tristan da Silva",
-"team": "ORL",
-"gain": 0.32
-},
-{
-"add": "Brook Lopez",
-"team": "LAC",
-"gain": 0.31
-}
-]
-}
-],
-"note": "",
 "open_after": 2
 }
 ]
 },
 "bold": {
 "spots": [
-"Ja'Kobe Walter",
-"Charles Bassey",
-"Neemias Queta"
+"Kevin Porter Jr.",
+"Wendell Carter Jr.",
+"Jared McCain"
 ],
-"base_exp": 8.23,
-"plan_exp": 8.58,
-"base_games": 24.0,
-"plan_games": 25.0,
+"base_exp": 9.33,
+"plan_exp": 9.64,
+"base_games": 17.0,
+"plan_games": 18.0,
 "adds": 1,
 "swing": [
 "FG%",
 "FTM",
 "3PM",
-"PTS",
+"3P%",
+"AST",
 "DD",
 "TD"
 ],
 "cats": [
 {
 "cat": "MIN",
-"now": 79,
-"plan": 85
+"now": 95,
+"plan": 97
 },
 {
 "cat": "FGM",
-"now": 84,
-"plan": 88
+"now": 93,
+"plan": 95
 },
 {
 "cat": "FG%",
-"now": 54,
-"plan": 54
+"now": 39,
+"plan": 38
 },
 {
 "cat": "FTM",
-"now": 22,
-"plan": 25
+"now": 64,
+"plan": 69
 },
 {
 "cat": "FT%",
-"now": 1,
-"plan": 2
+"now": 0,
+"plan": 0
 },
 {
 "cat": "3PM",
-"now": 54,
-"plan": 63
+"now": 73,
+"plan": 84
 },
 {
 "cat": "3P%",
-"now": 78,
-"plan": 79
+"now": 71,
+"plan": 74
 },
 {
 "cat": "PTS",
-"now": 69,
-"plan": 75
+"now": 90,
+"plan": 93
 },
 {
 "cat": "REB",
-"now": 85,
-"plan": 87
+"now": 90,
+"plan": 88
 },
 {
 "cat": "AST",
-"now": 6,
-"plan": 8
+"now": 34,
+"plan": 43
 },
 {
 "cat": "STL",
-"now": 96,
-"plan": 97
+"now": 100,
+"plan": 100
 },
 {
 "cat": "BLK",
@@ -363,46 +351,21 @@
 },
 {
 "cat": "TO",
-"now": 98,
-"plan": 98
+"now": 99,
+"plan": 99
 },
 {
 "cat": "DD",
-"now": 37,
-"plan": 37
+"now": 29,
+"plan": 28
 },
 {
 "cat": "TD",
-"now": 60,
-"plan": 60
+"now": 54,
+"plan": 54
 }
 ],
 "days": [
-{
-"date": "2027-01-01",
-"label": "Fri 1",
-"today": true,
-"nba_games": 6,
-"teams": [
-"BOS",
-"DAL",
-"DET",
-"HOU",
-"LAC",
-"MIL",
-"ORL",
-"PHI",
-"SAS",
-"TOR",
-"UTA",
-"WAS"
-],
-"starters": 7,
-"open": 3,
-"picks": [],
-"note": "locked",
-"open_after": 3
-},
 {
 "date": "2027-01-02",
 "label": "Sat 2",
@@ -430,10 +393,88 @@
 "SAC",
 "UTA"
 ],
-"starters": 10,
-"open": 0,
-"picks": [],
-"note": "full",
+"starters": 9,
+"open": 1,
+"picks": [
+{
+"add": "Grayson Allen",
+"team": "CHA",
+"pos": "SG/SF",
+"opp_tonight": "vs CLE",
+"waiver": true,
+"clears": "Jan 1",
+"games_left": 2,
+"drop": "Kevin Porter Jr.",
+"drop_is_streamer": false,
+"drop_loses": [
+"Sun"
+],
+"fills": true,
+"gain": 0.31,
+"games_added": 1.0,
+"helps": [
+[
+"MIN",
+2
+],
+[
+"FGM",
+2
+],
+[
+"FTM",
+5
+],
+[
+"3PM",
+11
+],
+[
+"3P%",
+3
+],
+[
+"PTS",
+4
+],
+[
+"AST",
+8
+]
+],
+"hurts": [
+[
+"FG%",
+-2
+]
+],
+"line": {
+"pts": 14.9,
+"reb": 3.2,
+"ast": 3.0,
+"st": 1.1,
+"blk": 0.2,
+"tpm": 3.0,
+"ftm": 2.4,
+"dd": 0.0,
+"fg": 0.46,
+"tp": 0.424
+},
+"alts": [
+{
+"add": "Sam Merrill",
+"team": "CLE",
+"gain": 0.17
+},
+{
+"add": "Kenrich Williams",
+"team": "OKC",
+"gain": 0.13
+}
+]
+}
+],
+"note": "",
 "open_after": 0
 },
 {
@@ -459,81 +500,14 @@
 "TOR",
 "WAS"
 ],
-"starters": 7,
-"open": 3,
-"picks": [
-{
-"add": "Grayson Allen",
-"team": "CHA",
-"pos": "SG/SF",
-"opp_tonight": "@ MIL",
-"waiver": true,
-"clears": "Jan 1",
-"games_left": 1,
-"drop": "Charles Bassey",
-"drop_is_streamer": false,
-"drop_loses": [],
-"fills": true,
-"gain": 0.35,
-"games_added": 1.0,
-"helps": [
-[
-"MIN",
-7
-],
-[
-"FGM",
-4
-],
-[
-"FTM",
-3
-],
-[
-"3PM",
-9
-],
-[
-"PTS",
-6
-],
-[
-"REB",
-2
-],
-[
-"AST",
-2
-]
-],
-"hurts": [],
-"line": {
-"pts": 14.9,
-"reb": 3.2,
-"ast": 3.0,
-"st": 1.1,
-"blk": 0.2,
-"tpm": 3.0,
-"ftm": 2.4,
-"dd": 0.0,
-"fg": 0.46,
-"tp": 0.424
+"starters": 8,
+"open": 2,
+"picks": [],
+"note": "small",
+"best_small": {
+"add": "John Collins",
+"gain": -0.06
 },
-"alts": [
-{
-"add": "Tristan da Silva",
-"team": "ORL",
-"gain": 0.32
-},
-{
-"add": "Brook Lopez",
-"team": "LAC",
-"gain": 0.31
-}
-]
-}
-],
-"note": "",
 "open_after": 2
 }
 ]

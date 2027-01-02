@@ -13,26 +13,10 @@
 },
 {
 "level": "Plan",
-"text": "Cooper Flagg is expected back around Jan 2. You will be over 15 active players, so Jared McCain is the drop that costs least."
-},
-{
-"level": "Gap",
-"text": "Fri Jan 1: 3 of 10 lineup spots are empty, but only 6 NBA games are on and none of the free agents I track play that night."
-},
-{
-"level": "Gap",
-"text": "Sun Jan 3: 3 of 10 lineup spots are empty.",
-"changes": "MIN:12|FGM:6|FG%:-2|FTM:6|3PM:14|PTS:10|REB:5|AST:4|STL:2",
-"exp_gain": 0.55,
-"alt_changes": "",
-"alt_exp_gain": 0,
-"add": "Grayson Allen (CHA, waiver)",
-"drop": "Charles Bassey",
-"drop_alt": "",
-"others": "Brook Lopez (LAC, waiver), Tari Eason (HOU)"
+"text": "Cooper Flagg is expected back around Jan 2. You will be over 15 active players, so Mikal Bridges is the drop that costs least."
 },
 {
 "level": "Info",
-"text": "Moves this week: 2 of 15 used (Bassey Dec 30, Walter Dec 30)."
+"text": "Moves this week: 5 of 15 used (Bassey Dec 30, Walter Dec 30, Porter Jr. Dec 31, Merrill, Carter Jr. Jan 1)."
 }
 ]

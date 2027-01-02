@@ -3,110 +3,110 @@
 "date": "2027-01-01",
 "day": "Fri Jan 1",
 "week": "This week",
-"nba_games": 6,
-"players_with_games": 9,
-"starters": 9,
-"open_slots": 1,
+"nba_games": 0,
+"players_with_games": 0,
+"starters": 0,
+"open_slots": 10,
 "benched_with_game": 0,
-"playing": "Bane, Dybantsa, Embiid, Flagg, Jackson, Queta, Quickley, Thompson, Walter"
+"playing": ""
 },
 {
 "date": "2027-01-02",
 "day": "Sat Jan 2",
 "week": "This week",
 "nba_games": 10,
-"players_with_games": 14,
+"players_with_games": 12,
 "starters": 10,
 "open_slots": 0,
-"benched_with_game": 4,
-"playing": "Adebayo, Bassey, Brooks, Buzelis, Edwards, Flagg, Hyland, Jackson, McCain, Murphy, Powell, Queta, Reid, Sabonis"
+"benched_with_game": 2,
+"playing": "Adebayo, Brooks, Buzelis, Edwards, Flagg, Hyland, Jackson, McCain, Murphy, Powell, Reid, Sabonis"
 },
 {
 "date": "2027-01-03",
 "day": "Sun Jan 3",
 "week": "This week",
 "nba_games": 8,
-"players_with_games": 10,
+"players_with_games": 11,
 "starters": 10,
 "open_slots": 0,
-"benched_with_game": 0,
-"playing": "Bane, Dybantsa, Edwards, Hyland, McCain, Quickley, Reid, Sabonis, Thompson, Walter"
+"benched_with_game": 1,
+"playing": "Bane, Carter, Dybantsa, Edwards, Hyland, McCain, Porter, Quickley, Reid, Sabonis, Thompson"
 },
 {
 "date": "2027-01-04",
 "day": "Mon Jan 4",
 "week": "Next week",
 "nba_games": 6,
-"players_with_games": 8,
-"starters": 8,
-"open_slots": 2,
+"players_with_games": 7,
+"starters": 7,
+"open_slots": 3,
 "benched_with_game": 0,
-"playing": "Brooks, Buzelis, Embiid, Flagg, Jackson, Murphy, Powell, Queta"
+"playing": "Brooks, Buzelis, Embiid, Flagg, Jackson, Murphy, Powell"
 },
 {
 "date": "2027-01-05",
 "day": "Tue Jan 5",
 "week": "Next week",
 "nba_games": 9,
-"players_with_games": 13,
+"players_with_games": 14,
 "starters": 10,
 "open_slots": 0,
-"benched_with_game": 3,
-"playing": "Adebayo, Bane, Brooks, Buzelis, Dybantsa, Edwards, Hyland, Powell, Quickley, Reid, Sabonis, Thompson, Walter"
+"benched_with_game": 4,
+"playing": "Adebayo, Bane, Brooks, Buzelis, Carter, Dybantsa, Edwards, Hyland, Porter, Powell, Quickley, Reid, Sabonis, Thompson"
 },
 {
 "date": "2027-01-06",
 "day": "Wed Jan 6",
 "week": "Next week",
 "nba_games": 5,
-"players_with_games": 5,
-"starters": 5,
-"open_slots": 5,
+"players_with_games": 4,
+"starters": 4,
+"open_slots": 6,
 "benched_with_game": 0,
-"playing": "Bassey, Embiid, Jackson, McCain, Murphy"
+"playing": "Embiid, Jackson, McCain, Murphy"
 },
 {
 "date": "2027-01-07",
 "day": "Thu Jan 7",
 "week": "Next week",
 "nba_games": 12,
-"players_with_games": 17,
+"players_with_games": 16,
 "starters": 10,
 "open_slots": 0,
-"benched_with_game": 7,
-"playing": "Adebayo, Bane, Bassey, Buzelis, Dybantsa, Edwards, Flagg, Hyland, McCain, Murphy, Powell, Queta, Quickley, Reid, Sabonis, Thompson, Walter"
+"benched_with_game": 6,
+"playing": "Adebayo, Bane, Buzelis, Carter, Dybantsa, Edwards, Flagg, Hyland, McCain, Murphy, Porter, Powell, Quickley, Reid, Sabonis, Thompson"
 },
 {
 "date": "2027-01-08",
 "day": "Fri Jan 8",
 "week": "Next week",
 "nba_games": 8,
-"players_with_games": 13,
+"players_with_games": 14,
 "starters": 10,
 "open_slots": 0,
-"benched_with_game": 3,
-"playing": "Adebayo, Bane, Brooks, Dybantsa, Edwards, Embiid, Flagg, Hyland, Jackson, Quickley, Sabonis, Thompson, Walter"
+"benched_with_game": 4,
+"playing": "Adebayo, Bane, Brooks, Carter, Dybantsa, Edwards, Embiid, Flagg, Hyland, Jackson, Porter, Quickley, Sabonis, Thompson"
 },
 {
 "date": "2027-01-09",
 "day": "Sat Jan 9",
 "week": "Next week",
 "nba_games": 6,
-"players_with_games": 6,
-"starters": 6,
-"open_slots": 4,
+"players_with_games": 4,
+"starters": 4,
+"open_slots": 6,
 "benched_with_game": 0,
-"playing": "Bassey, Buzelis, Murphy, Powell, Queta, Reid"
+"playing": "Buzelis, Murphy, Powell, Reid"
 },
 {
 "date": "2027-01-10",
 "day": "Sun Jan 10",
 "week": "Next week",
 "nba_games": 8,
-"players_with_games": 14,
+"players_with_games": 15,
 "starters": 10,
 "open_slots": 0,
-"benched_with_game": 4,
-"playing": "Adebayo, Bane, Brooks, Buzelis, Embiid, Flagg, Jackson, McCain, Powell, Quickley, Reid, Sabonis, Thompson, Walter"
+"benched_with_game": 5,
+"playing": "Adebayo, Bane, Brooks, Buzelis, Carter, Embiid, Flagg, Jackson, McCain, Porter, Powell, Quickley, Reid, Sabonis, Thompson"
 }
 ]
