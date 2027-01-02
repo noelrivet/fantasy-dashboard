@@ -13,10 +13,6 @@
 {
 "player": "Bones Hyland",
 "label": "Tue Jan 5"
-},
-{
-"player": "Cooper Flagg",
-"label": "Sat Jan 2"
 }
 ],
 "next_light": [
@@ -30,10 +26,10 @@
 "Kevin Porter Jr.",
 "Wendell Carter Jr."
 ],
-"base_exp": 9.26,
-"plan_exp": 9.56,
-"base_games": 17.0,
-"plan_games": 18.0,
+"base_exp": 9.07,
+"plan_exp": 9.39,
+"base_games": 16.8,
+"plan_games": 17.8,
 "adds": 1,
 "swing": [
 "FG%",
@@ -47,23 +43,23 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 95,
-"plan": 97
+"now": 94,
+"plan": 96
 },
 {
 "cat": "FGM",
-"now": 92,
-"plan": 95
+"now": 91,
+"plan": 93
 },
 {
 "cat": "FG%",
 "now": 39,
-"plan": 38
+"plan": 37
 },
 {
 "cat": "FTM",
-"now": 63,
-"plan": 68
+"now": 59,
+"plan": 64
 },
 {
 "cat": "FT%",
@@ -72,28 +68,28 @@
 },
 {
 "cat": "3PM",
-"now": 71,
-"plan": 83
+"now": 70,
+"plan": 82
 },
 {
 "cat": "3P%",
-"now": 71,
-"plan": 74
+"now": 72,
+"plan": 75
 },
 {
 "cat": "PTS",
-"now": 88,
-"plan": 92
+"now": 86,
+"plan": 91
 },
 {
 "cat": "REB",
-"now": 89,
-"plan": 87
+"now": 87,
+"plan": 86
 },
 {
 "cat": "AST",
-"now": 33,
-"plan": 41
+"now": 29,
+"plan": 37
 },
 {
 "cat": "STL",
@@ -107,18 +103,18 @@
 },
 {
 "cat": "TO",
-"now": 99,
+"now": 100,
 "plan": 99
 },
 {
 "cat": "DD",
-"now": 28,
-"plan": 27
+"now": 26,
+"plan": 25
 },
 {
 "cat": "TD",
-"now": 55,
-"plan": 55
+"now": 54,
+"plan": 54
 }
 ],
 "days": [
@@ -166,16 +162,16 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.3,
+"gain": 0.32,
 "games_added": 1.0,
 "helps": [
 [
 "MIN",
-2
+3
 ],
 [
 "FGM",
-2
+3
 ],
 [
 "FTM",
@@ -183,7 +179,7 @@
 ],
 [
 "3PM",
-11
+12
 ],
 [
 "3P%",
@@ -220,12 +216,12 @@
 {
 "add": "Sam Merrill",
 "team": "CLE",
-"gain": 0.18
+"gain": 0.19
 },
 {
 "add": "Julian Strawther",
 "team": "DEN",
-"gain": 0.13
+"gain": 0.14
 }
 ]
 }
@@ -262,7 +258,7 @@
 "note": "small",
 "best_small": {
 "add": "John Collins",
-"gain": -0.05
+"gain": -0.06
 },
 "open_after": 2
 }
@@ -274,10 +270,10 @@
 "Wendell Carter Jr.",
 "Jared McCain"
 ],
-"base_exp": 9.26,
-"plan_exp": 9.56,
-"base_games": 17.0,
-"plan_games": 18.0,
+"base_exp": 9.07,
+"plan_exp": 9.39,
+"base_games": 16.8,
+"plan_games": 17.8,
 "adds": 1,
 "swing": [
 "FG%",
@@ -291,23 +287,23 @@
 "cats": [
 {
 "cat": "MIN",
-"now": 95,
-"plan": 97
+"now": 94,
+"plan": 96
 },
 {
 "cat": "FGM",
-"now": 92,
-"plan": 95
+"now": 91,
+"plan": 93
 },
 {
 "cat": "FG%",
 "now": 39,
-"plan": 38
+"plan": 37
 },
 {
 "cat": "FTM",
-"now": 63,
-"plan": 68
+"now": 59,
+"plan": 64
 },
 {
 "cat": "FT%",
@@ -316,28 +312,28 @@
 },
 {
 "cat": "3PM",
-"now": 71,
-"plan": 83
+"now": 70,
+"plan": 82
 },
 {
 "cat": "3P%",
-"now": 71,
-"plan": 74
+"now": 72,
+"plan": 75
 },
 {
 "cat": "PTS",
-"now": 88,
-"plan": 92
+"now": 86,
+"plan": 91
 },
 {
 "cat": "REB",
-"now": 89,
-"plan": 87
+"now": 87,
+"plan": 86
 },
 {
 "cat": "AST",
-"now": 33,
-"plan": 41
+"now": 29,
+"plan": 37
 },
 {
 "cat": "STL",
@@ -351,18 +347,18 @@
 },
 {
 "cat": "TO",
-"now": 99,
+"now": 100,
 "plan": 99
 },
 {
 "cat": "DD",
-"now": 28,
-"plan": 27
+"now": 26,
+"plan": 25
 },
 {
 "cat": "TD",
-"now": 55,
-"plan": 55
+"now": 54,
+"plan": 54
 }
 ],
 "days": [
@@ -410,16 +406,16 @@
 "Sun"
 ],
 "fills": true,
-"gain": 0.3,
+"gain": 0.32,
 "games_added": 1.0,
 "helps": [
 [
 "MIN",
-2
+3
 ],
 [
 "FGM",
-2
+3
 ],
 [
 "FTM",
@@ -427,7 +423,7 @@
 ],
 [
 "3PM",
-11
+12
 ],
 [
 "3P%",
@@ -464,12 +460,12 @@
 {
 "add": "Sam Merrill",
 "team": "CLE",
-"gain": 0.18
+"gain": 0.19
 },
 {
 "add": "Julian Strawther",
 "team": "DEN",
-"gain": 0.13
+"gain": 0.14
 }
 ]
 }
@@ -506,7 +502,7 @@
 "note": "small",
 "best_small": {
 "add": "John Collins",
-"gain": -0.05
+"gain": -0.06
 },
 "open_after": 2
 }

@@ -1,26 +1,15 @@
 {
 "crunch": [
 {
-"player": "Cooper Flagg",
-"date": "2027-01-02",
-"label": "Now",
-"healthy": 16,
-"size": 15,
-"drop": "Wendell Carter Jr.",
-"cost": 0.69,
-"alt": "Jared McCain",
-"alt_cost": 0.36
-},
-{
 "player": "Joel Embiid",
 "date": "2027-01-02",
 "label": "Now",
 "healthy": 17,
 "size": 15,
-"drop": "Jared McCain",
-"cost": 0.36,
-"alt": "Mikal Bridges",
-"alt_cost": 0.0
+"drop": "Wendell Carter Jr.",
+"cost": 0.94,
+"alt": "Jared McCain",
+"alt_cost": 0.71
 },
 {
 "player": "Trey Murphy III",
@@ -28,9 +17,9 @@
 "label": "Now",
 "healthy": 18,
 "size": 15,
-"drop": "Mikal Bridges",
-"cost": 0.0,
-"alt": "Grayson Allen",
+"drop": "Jared McCain",
+"cost": 0.71,
+"alt": "Mikal Bridges",
 "alt_cost": 0.0
 },
 {
@@ -39,9 +28,9 @@
 "label": "Tue Jan 5",
 "healthy": 19,
 "size": 15,
-"drop": "Grayson Allen",
+"drop": "Mikal Bridges",
 "cost": 0.0,
-"alt": "Jrue Holiday",
+"alt": "Grayson Allen",
 "alt_cost": 0.0
 },
 {
@@ -50,9 +39,9 @@
 "label": "Fri Jan 8",
 "healthy": 20,
 "size": 15,
-"drop": "Jrue Holiday",
+"drop": "Grayson Allen",
 "cost": 0.0,
-"alt": "Jaren Jackson Jr.",
+"alt": "Jrue Holiday",
 "alt_cost": 0.0
 }
 ],
@@ -116,8 +105,8 @@
 "add_status": "Waiver claim, plays from Sat Jan 1",
 "exp_gain": 0.0,
 "next_gain": 0.0,
-"later_gain": 1.62,
-"total_gain": 1.62,
+"later_gain": 1.49,
+"total_gain": 1.49,
 "games_gain": 0.0,
 "helps": "Small boost to many categories",
 "team": "POR",
@@ -129,12 +118,12 @@
 "add": "Grayson Allen",
 "drop": "Bones Hyland",
 "add_status": "Waiver claim, plays from Sat Jan 2",
-"exp_gain": 0.3,
-"next_gain": 0.29,
-"later_gain": -0.1,
-"total_gain": 0.49,
+"exp_gain": 0.32,
+"next_gain": 0.3,
+"later_gain": -0.03,
+"total_gain": 0.6,
 "games_gain": 1.0,
-"helps": "FTM +5%, 3PM +11%, PTS +4%, AST +8%",
+"helps": "FTM +5%, 3PM +12%, PTS +4%, AST +8%",
 "team": "CHA",
 "pos": "SG/SF"
 },
@@ -145,9 +134,9 @@
 "drop": "Dillon Brooks",
 "add_status": "Waiver claim, plays from Mon Jan 4",
 "exp_gain": 0.0,
-"next_gain": 0.26,
+"next_gain": 0.27,
 "later_gain": 0.0,
-"total_gain": 0.26,
+"total_gain": 0.27,
 "games_gain": 1.0,
 "helps": "Small boost to many categories",
 "team": "NYK",
@@ -156,20 +145,20 @@
 ],
 "adds_left": 10,
 "later_weeks": 8,
-"season_exp": 8.7,
+"season_exp": 8.6,
 "league": [
 {
 "team": "The Truth.",
-"exp": 8.7,
+"exp": 8.6,
 "me": true
 },
 {
-"team": "Luka & Bums Co.",
-"exp": 8.1,
+"team": "Extra chromosome strength",
+"exp": 8.0,
 "me": false
 },
 {
-"team": "Extra chromosome strength",
+"team": "Luka & Bums Co.",
 "exp": 8.0,
 "me": false
 },
@@ -179,30 +168,30 @@
 "me": false
 },
 {
-"team": "Panathinaikos B.C.",
-"exp": 7.8,
-"me": false
-},
-{
 "team": "LaOne Seed",
 "exp": 7.8,
 "me": false
 },
 {
 "team": "Kobe wagyu w/ side of curry",
+"exp": 7.8,
+"me": false
+},
+{
+"team": "Panathinaikos B.C.",
 "exp": 7.7,
 "me": false
 },
 {
 "team": "Growling Carpetbaggers",
-"exp": 5.3,
+"exp": 5.4,
 "me": false
 }
 ],
 "cats": [
 {
 "cat": "MIN",
-"p": 62
+"p": 60
 },
 {
 "cat": "FGM",
@@ -210,23 +199,23 @@
 },
 {
 "cat": "FG%",
-"p": 41
+"p": 39
 },
 {
 "cat": "FTM",
-"p": 78
+"p": 79
 },
 {
 "cat": "FT%",
-"p": 59
+"p": 61
 },
 {
 "cat": "3PM",
-"p": 55
+"p": 56
 },
 {
 "cat": "3P%",
-"p": 51
+"p": 50
 },
 {
 "cat": "PTS",
@@ -234,23 +223,23 @@
 },
 {
 "cat": "REB",
-"p": 75
+"p": 73
 },
 {
 "cat": "AST",
-"p": 34
+"p": 35
 },
 {
 "cat": "STL",
-"p": 66
+"p": 64
 },
 {
 "cat": "BLK",
-"p": 36
+"p": 33
 },
 {
 "cat": "TO",
-"p": 42
+"p": 41
 },
 {
 "cat": "DD",
@@ -262,8 +251,8 @@
 }
 ],
 "odds": {
-"playoffs": 95,
-"bye": 30,
+"playoffs": 94,
+"bye": 27,
 "title": 16
 }
 }

@@ -1643,8 +1643,8 @@
 "o": "Panathinaikos B.C.",
 "t": "UTA",
 "pos": "SF/PF",
-"inj": "O",
-"ret": "2027-01-02",
+"inj": "DTD",
+"ret": null,
 "start": null,
 "s": [
 31.509,
@@ -1994,8 +1994,8 @@
 "o": "The Truth.",
 "t": "DAL",
 "pos": "SG/SF/PF",
-"inj": "O",
-"ret": "2027-01-02",
+"inj": "DTD",
+"ret": null,
 "start": null,
 "s": [
 36.058,
@@ -4735,7 +4735,7 @@
 "o": "Panathinaikos B.C.",
 "t": "BOS",
 "pos": "SF/PF",
-"inj": "",
+"inj": "DTD",
 "ret": null,
 "start": null,
 "s": [
@@ -7818,8 +7818,8 @@
 "o": "Kobe wagyu w/ side of curry",
 "t": "PHI",
 "pos": "PG/SG",
-"inj": "O",
-"ret": "2027-01-04",
+"inj": "DTD",
+"ret": null,
 "start": null,
 "s": [
 32.977,
@@ -8227,8 +8227,8 @@
 "o": "Retirement Home",
 "t": "BOS",
 "pos": "SF/PF",
-"inj": "O",
-"ret": "2027-01-02",
+"inj": "DTD",
+"ret": null,
 "start": null,
 "s": [
 35.196,
@@ -9219,8 +9219,8 @@
 "o": "FA",
 "t": "DAL",
 "pos": "SF/PF",
-"inj": "O",
-"ret": "2027-01-02",
+"inj": "DTD",
+"ret": null,
 "start": null,
 "s": [
 25.582,
