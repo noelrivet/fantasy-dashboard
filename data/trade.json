@@ -721,7 +721,7 @@
 "o": "LaOne Seed",
 "t": "DET",
 "pos": "PF/C",
-"inj": "",
+"inj": "DTD",
 "ret": null,
 "start": null,
 "s": [
@@ -3169,7 +3169,7 @@
 "o": "LaOne Seed",
 "t": "POR",
 "pos": "PG",
-"inj": "",
+"inj": "DTD",
 "ret": null,
 "start": null,
 "s": [
@@ -4280,8 +4280,8 @@
 "o": "Panathinaikos B.C.",
 "t": "SAS",
 "pos": "PG/SG/SF",
-"inj": "O",
-"ret": "2027-01-03",
+"inj": "DTD",
+"ret": null,
 "start": null,
 "s": [
 32.057,
@@ -9350,8 +9350,8 @@
 "o": "FA",
 "t": "SAS",
 "pos": "SF/PF",
-"inj": "O",
-"ret": "2027-01-03",
+"inj": "DTD",
+"ret": null,
 "start": null,
 "s": [
 30.388,

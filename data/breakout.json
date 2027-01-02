@@ -1,6 +1,137 @@
 {
 "players": [
 {
+"id": "3975",
+"player": "Stephen Curry",
+"team": "GSW",
+"pos": "PG",
+"owner": "Retirement Home",
+"kind": "Next up",
+"new": true,
+"key": "Brandin Podziemski",
+"holder": "Brandin Podziemski",
+"since": "2026-12-31",
+"season": {
+"min": 28.6,
+"pts": 28.4,
+"reb": 4.1,
+"ast": 3.9,
+"st": 0.8,
+"blk": 0.4,
+"tpm": 4.8
+},
+"last3": {
+"min": 31.0,
+"pts": 26.0,
+"reb": 7.0,
+"ast": 3.0,
+"st": 1.3,
+"blk": 1.3,
+"tpm": 4.7
+},
+"expect": {
+"min": 30.9,
+"pts": 30.3,
+"reb": 4.5,
+"ast": 4.3,
+"st": 0.9,
+"blk": 0.4,
+"tpm": 5.1
+},
+"log": [
+[
+"2026-11-11",
+6,
+3,
+1,
+0
+],
+[
+"2026-12-07",
+31,
+47,
+1,
+0
+],
+[
+"2026-12-10",
+27,
+23,
+1,
+0
+],
+[
+"2026-12-12",
+30,
+24,
+1,
+0
+],
+[
+"2026-12-14",
+33,
+40,
+1,
+0
+],
+[
+"2026-12-18",
+34,
+19,
+1,
+0
+],
+[
+"2026-12-20",
+31,
+31,
+1,
+0
+],
+[
+"2026-12-23",
+31,
+32,
+1,
+0
+],
+[
+"2026-12-25",
+30,
+23,
+1,
+0
+],
+[
+"2026-12-27",
+32,
+23,
+1,
+0
+]
+],
+"gp": 19,
+"why": [
+"Brandin Podziemski (34 min a game) was just ruled out.",
+"Too few games to compare with and without him, so this is a projection.",
+"Next in line at PG on ESPN's depth chart."
+],
+"caution": [
+"He is on the injury report himself (knee)."
+],
+"back": "2027-01-15",
+"window": 4,
+"days": [
+"2027-01-02",
+"2027-01-06",
+"2027-01-07",
+"2027-01-09"
+],
+"jump": 4,
+"up": 2.3,
+"score": 10.07
+},
+{
 "id": "5105623",
 "player": "Kel'el Ware",
 "team": "MIL",
@@ -130,138 +261,6 @@
 "jump": 40,
 "up": 7.5,
 "score": 9.74
-},
-{
-"id": "3975",
-"player": "Stephen Curry",
-"team": "GSW",
-"pos": "PG",
-"owner": "Retirement Home",
-"kind": "Next up",
-"new": true,
-"key": "Brandin Podziemski",
-"holder": "Brandin Podziemski",
-"since": "2026-12-31",
-"season": {
-"min": 28.6,
-"pts": 28.4,
-"reb": 4.1,
-"ast": 3.9,
-"st": 0.8,
-"blk": 0.4,
-"tpm": 4.8
-},
-"last3": {
-"min": 31.0,
-"pts": 26.0,
-"reb": 7.0,
-"ast": 3.0,
-"st": 1.3,
-"blk": 1.3,
-"tpm": 4.7
-},
-"expect": {
-"min": 30.3,
-"pts": 29.8,
-"reb": 4.4,
-"ast": 4.2,
-"st": 0.9,
-"blk": 0.4,
-"tpm": 5.0
-},
-"log": [
-[
-"2026-11-11",
-6,
-3,
-1,
-0
-],
-[
-"2026-12-07",
-31,
-47,
-1,
-0
-],
-[
-"2026-12-10",
-27,
-23,
-1,
-0
-],
-[
-"2026-12-12",
-30,
-24,
-1,
-0
-],
-[
-"2026-12-14",
-33,
-40,
-1,
-0
-],
-[
-"2026-12-18",
-34,
-19,
-1,
-0
-],
-[
-"2026-12-20",
-31,
-31,
-1,
-0
-],
-[
-"2026-12-23",
-31,
-32,
-1,
-0
-],
-[
-"2026-12-25",
-30,
-23,
-1,
-0
-],
-[
-"2026-12-27",
-32,
-23,
-1,
-0
-]
-],
-"gp": 19,
-"why": [
-"Brandin Podziemski (34 min a game) was just ruled out.",
-"Too few games to compare with and without him, so this is a projection.",
-"Next in line at PG on ESPN's depth chart."
-],
-"caution": [
-"De'Anthony Melton and Gary Payton II may return and take minutes back.",
-"He is on the injury report himself (knee)."
-],
-"back": "2027-01-15",
-"window": 4,
-"days": [
-"2027-01-02",
-"2027-01-06",
-"2027-01-07",
-"2027-01-09"
-],
-"jump": 2,
-"up": 1.7,
-"score": 9.08
 },
 {
 "id": "4278073",
@@ -2105,6 +2104,139 @@
 "score": 2.63
 },
 {
+"id": "4845367",
+"player": "Stephon Castle",
+"team": "SAS",
+"pos": "SG",
+"owner": "Panathinaikos B.C.",
+"kind": "Next up",
+"new": false,
+"key": "De'Aaron Fox",
+"holder": "De'Aaron Fox",
+"since": "2027-01-01",
+"season": {
+"min": 31.7,
+"pts": 17.9,
+"reb": 5.0,
+"ast": 7.0,
+"st": 1.2,
+"blk": 0.4,
+"tpm": 2.4
+},
+"last3": {
+"min": 30.7,
+"pts": 23.7,
+"reb": 4.0,
+"ast": 8.7,
+"st": 1.3,
+"blk": 0.0,
+"tpm": 3.0
+},
+"expect": {
+"min": 32.8,
+"pts": 18.3,
+"reb": 4.6,
+"ast": 7.8,
+"st": 1.5,
+"blk": 0.4,
+"tpm": 2.5
+},
+"log": [
+[
+"2026-12-15",
+36,
+23,
+1,
+1
+],
+[
+"2026-12-16",
+28,
+21,
+1,
+1
+],
+[
+"2026-12-18",
+36,
+15,
+1,
+1
+],
+[
+"2026-12-20",
+32,
+16,
+1,
+1
+],
+[
+"2026-12-21",
+31,
+25,
+1,
+1
+],
+[
+"2026-12-23",
+33,
+14,
+1,
+1
+],
+[
+"2026-12-25",
+35,
+4,
+1,
+1
+],
+[
+"2026-12-27",
+28,
+24,
+1,
+1
+],
+[
+"2026-12-29",
+29,
+19,
+1,
+1
+],
+[
+"2026-12-31",
+35,
+28,
+1,
+1
+]
+],
+"gp": 36,
+"why": [
+"De'Aaron Fox (30 min a game) has missed 11 games.",
+"In 14 games without him this season: 34 min and 19.6 pts. With him: 30 and 16.8.",
+"Keldon Johnson is out too."
+],
+"caution": [
+"Short window: De'Aaron Fox could be back after 2 games.",
+"He is on the injury report himself (rest)."
+],
+"back": "2027-01-06",
+"window": 2,
+"days": [
+"2027-01-01",
+"2027-01-03",
+"2027-01-06",
+"2027-01-08",
+"2027-01-10"
+],
+"jump": 2,
+"up": 1.7,
+"score": 2.14
+},
+{
 "id": "4396971",
 "player": "Naz Reid",
 "team": "CHA",
@@ -2219,7 +2351,6 @@
 "Producing more over his last 5: +3.5 points, +1.7 rebounds, +1.1 assists, +0.9 blocks and +0.8 threes a game."
 ],
 "caution": [
-"Grant Williams may return and take minutes back.",
 "Hitting 49% over his last 5 (season 40%), which should cool off."
 ],
 "back": null,
@@ -2732,7 +2863,9 @@
 "In 4 games without him this season: 29 min and 3.8 pts. With him: 19 and 6.7.",
 "Rui Hachimura is out too."
 ],
-"caution": [],
+"caution": [
+"He is on the injury report himself (suspension)."
+],
 "back": null,
 "window": null,
 "days": [
@@ -3535,6 +3668,136 @@
 "score": -0.2
 },
 {
+"id": "4397040",
+"player": "Brandon Williams",
+"team": "GSW",
+"pos": "PG",
+"owner": "Retirement Home",
+"kind": "Next up",
+"new": true,
+"key": "Brandin Podziemski",
+"holder": "Brandin Podziemski",
+"since": "2026-12-31",
+"season": {
+"min": 16.6,
+"pts": 11.9,
+"reb": 2.2,
+"ast": 2.3,
+"st": 0.7,
+"blk": 0.3,
+"tpm": 0.8
+},
+"last3": {
+"min": 20.3,
+"pts": 19.7,
+"reb": 3.3,
+"ast": 3.7,
+"st": 0.3,
+"blk": 0.3,
+"tpm": 1.3
+},
+"expect": {
+"min": 21.1,
+"pts": 15.1,
+"reb": 2.8,
+"ast": 2.9,
+"st": 0.9,
+"blk": 0.4,
+"tpm": 1.0
+},
+"log": [
+[
+"2026-12-14",
+15,
+22,
+0,
+0
+],
+[
+"2026-12-16",
+17,
+11,
+0,
+0
+],
+[
+"2026-12-18",
+18,
+12,
+0,
+0
+],
+[
+"2026-12-20",
+19,
+11,
+0,
+0
+],
+[
+"2026-12-22",
+16,
+4,
+0,
+0
+],
+[
+"2026-12-23",
+16,
+17,
+0,
+0
+],
+[
+"2026-12-25",
+20,
+9,
+0,
+0
+],
+[
+"2026-12-27",
+16,
+7,
+0,
+0
+],
+[
+"2026-12-28",
+22,
+34,
+0,
+0
+],
+[
+"2026-12-30",
+23,
+18,
+0,
+0
+]
+],
+"gp": 27,
+"why": [
+"Brandin Podziemski (34 min a game) was just ruled out.",
+"Too few games to compare with and without him, so this is a projection."
+],
+"caution": [
+"Stephen Curry may return and take minutes back."
+],
+"back": "2027-01-15",
+"window": 4,
+"days": [
+"2027-01-02",
+"2027-01-06",
+"2027-01-07",
+"2027-01-09"
+],
+"jump": 31,
+"up": 3.1,
+"score": -0.37
+},
+{
 "id": "4873153",
 "player": "Morez Johnson Jr.",
 "team": "DAL",
@@ -3930,137 +4193,6 @@
 "jump": 17,
 "up": 1.8,
 "score": -0.89
-},
-{
-"id": "5160992",
-"player": "Alex Sarr",
-"team": "WAS",
-"pos": "C",
-"owner": "Retirement Home",
-"kind": "Taking over",
-"new": false,
-"key": "Kyshawn George",
-"holder": "Kyshawn George",
-"since": "2027-01-01",
-"season": {
-"min": 27.0,
-"pts": 11.1,
-"reb": 6.1,
-"ast": 1.5,
-"st": 0.7,
-"blk": 1.6,
-"tpm": 1.4
-},
-"last3": {
-"min": 31.7,
-"pts": 18.0,
-"reb": 6.0,
-"ast": 0.7,
-"st": 1.3,
-"blk": 3.0,
-"tpm": 2.7
-},
-"expect": {
-"min": 29.0,
-"pts": 12.1,
-"reb": 6.3,
-"ast": 1.6,
-"st": 0.7,
-"blk": 1.8,
-"tpm": 1.6
-},
-"log": [
-[
-"2026-12-12",
-27,
-13,
-1,
-0
-],
-[
-"2026-12-14",
-31,
-17,
-1,
-0
-],
-[
-"2026-12-16",
-18,
-5,
-1,
-0
-],
-[
-"2026-12-18",
-29,
-18,
-1,
-0
-],
-[
-"2026-12-20",
-28,
-11,
-1,
-0
-],
-[
-"2026-12-22",
-27,
-12,
-1,
-0
-],
-[
-"2026-12-23",
-31,
-9,
-1,
-0
-],
-[
-"2026-12-26",
-32,
-24,
-1,
-1
-],
-[
-"2026-12-27",
-31,
-6,
-1,
-1
-],
-[
-"2026-12-30",
-32,
-24,
-1,
-1
-]
-],
-"gp": 33,
-"why": [
-"Kyshawn George (34 min a game) has missed 3 games.",
-"In 3 games without him this season: 32 min and 18.0 pts. With him: 27 and 10.4."
-],
-"caution": [
-"Short window: Kyshawn George could be back after 1 game."
-],
-"back": "2027-01-03",
-"window": 1,
-"days": [
-"2027-01-01",
-"2027-01-03",
-"2027-01-05",
-"2027-01-07",
-"2027-01-08"
-],
-"jump": 8,
-"up": 1.7,
-"score": -1.03
 },
 {
 "id": "4432181",
@@ -4701,9 +4833,7 @@
 "Coby White (29 min a game) has missed 4 games.",
 "In 5 games without him this season: 24 min and 12.2 pts. With him: 18 and 8.3."
 ],
-"caution": [
-"Grant Williams may return and take minutes back."
-],
+"caution": [],
 "back": "2027-01-07",
 "window": 3,
 "days": [
@@ -4981,130 +5111,6 @@
 "jump": 22,
 "up": 2.7,
 "score": -1.93
-},
-{
-"id": "6440",
-"player": "Tobias Harris",
-"team": "SAS",
-"pos": "PF",
-"owner": "FA",
-"kind": "Next up",
-"new": true,
-"key": "Julian Champagnie",
-"holder": "Julian Champagnie",
-"since": "2027-01-01",
-"season": {
-"min": 22.8,
-"pts": 10.2,
-"reb": 6.6,
-"ast": 1.7,
-"st": 1.0,
-"blk": 0.4,
-"tpm": 1.2
-},
-"last3": {
-"min": 24.7,
-"pts": 12.0,
-"reb": 6.0,
-"ast": 1.3,
-"st": 0.3,
-"blk": 0.3,
-"tpm": 1.7
-},
-"expect": {
-"min": 24.8,
-"pts": 11.1,
-"reb": 7.2,
-"ast": 1.8,
-"st": 1.1,
-"blk": 0.5,
-"tpm": 1.3
-},
-"log": [
-[
-"2026-12-13",
-15,
-6,
-0,
-0
-],
-[
-"2026-12-15",
-22,
-11,
-0,
-0
-],
-[
-"2026-12-18",
-23,
-10,
-0,
-0
-],
-[
-"2026-12-21",
-26,
-16,
-0,
-0
-],
-[
-"2026-12-23",
-23,
-5,
-0,
-0
-],
-[
-"2026-12-25",
-22,
-8,
-0,
-0
-],
-[
-"2026-12-27",
-28,
-11,
-0,
-0
-],
-[
-"2026-12-29",
-25,
-12,
-0,
-0
-],
-[
-"2026-12-31",
-21,
-13,
-0,
-0
-]
-],
-"gp": 9,
-"why": [
-"Julian Champagnie (32 min a game) was just ruled out.",
-"Too few games to compare with and without him, so this is a projection."
-],
-"caution": [
-"Short window: Julian Champagnie could be back after 1 game."
-],
-"back": "2027-01-03",
-"window": 1,
-"days": [
-"2027-01-01",
-"2027-01-03",
-"2027-01-06",
-"2027-01-08",
-"2027-01-10"
-],
-"jump": 10,
-"up": 1.5,
-"score": -1.96
 },
 {
 "id": "5164559",
@@ -5508,139 +5514,137 @@
 "score": -2.13
 },
 {
-"id": "5061568",
-"player": "Carter Bryant",
-"team": "SAS",
-"pos": "SF/PF",
+"id": "5144126",
+"player": "Will Riley",
+"team": "WAS",
+"pos": "PF/SF/SG",
 "owner": "FA",
 "kind": "Taking over",
 "new": false,
-"key": "Keldon Johnson",
-"holder": "Keldon Johnson",
-"since": "2026-12-26",
+"key": "Kyshawn George",
+"holder": "Kyshawn George",
+"since": "2027-01-01",
 "season": {
-"min": 17.0,
-"pts": 5.5,
-"reb": 2.6,
-"ast": 0.9,
-"st": 0.7,
-"blk": 0.3,
-"tpm": 1.2
+"min": 14.5,
+"pts": 5.4,
+"reb": 1.5,
+"ast": 0.8,
+"st": 0.5,
+"blk": 0.2,
+"tpm": 0.7
 },
 "last3": {
-"min": 24.3,
-"pts": 13.0,
-"reb": 3.7,
-"ast": 1.3,
-"st": 1.3,
-"blk": 0.0,
-"tpm": 2.3
+"min": 30.0,
+"pts": 12.0,
+"reb": 4.0,
+"ast": 2.7,
+"st": 2.0,
+"blk": 0.7,
+"tpm": 2.0
 },
 "expect": {
-"min": 23.0,
-"pts": 7.5,
-"reb": 3.5,
-"ast": 1.2,
-"st": 0.9,
-"blk": 0.4,
-"tpm": 1.6
+"min": 21.8,
+"pts": 8.2,
+"reb": 2.3,
+"ast": 1.3,
+"st": 0.7,
+"blk": 0.3,
+"tpm": 1.1
 },
 "log": [
 [
-"2026-12-15",
-26,
+"2026-12-10",
+15,
 5,
-1,
-1
+0,
+0
+],
+[
+"2026-12-12",
+20,
+6,
+0,
+0
+],
+[
+"2026-12-14",
+18,
+5,
+0,
+0
 ],
 [
 "2026-12-16",
 28,
-10,
+15,
 0,
-1
+0
 ],
 [
 "2026-12-18",
-20,
-3,
-0,
-1
+28,
+10,
+1,
+0
 ],
 [
 "2026-12-20",
-30,
-5,
+22,
+4,
 0,
-1
+0
 ],
 [
-"2026-12-21",
-27,
-19,
+"2026-12-22",
+26,
+13,
+0,
+0
+],
+[
+"2026-12-23",
+26,
+6,
+0,
+0
+],
+[
+"2026-12-26",
+42,
+24,
 1,
 1
 ],
 [
-"2026-12-23",
-17,
-8,
-0,
-1
-],
-[
-"2026-12-25",
-16,
-5,
-0,
-1
-],
-[
 "2026-12-27",
-25,
-21,
-0,
-1
-],
-[
-"2026-12-29",
-21,
-18,
-0,
-1
-],
-[
-"2026-12-31",
-27,
-0,
+22,
+6,
 0,
 1
 ]
 ],
-"gp": 36,
+"gp": 30,
 "why": [
-"Keldon Johnson (22 min a game) has missed 12 games.",
-"In 12 games without him this season: 24 min and 8.9 pts. With him: 13 and 3.8.",
-"Julian Champagnie is out too.",
-"Next in line at SF on ESPN's depth chart.",
-"Shooting more: 7.0 shots a game over his last 5, 4.6 for the season."
+"Kyshawn George (34 min a game) has missed 3 games.",
+"In 2 games without him this season: 32 min and 15.0 pts. With him: 13 and 4.8."
 ],
 "caution": [
-"Short window: Keldon Johnson could be back after 2 games.",
-"Hitting 54% over his last 5 (season 43%), which should cool off."
+"Short window: Kyshawn George could be back after 1 game.",
+"Hitting 58% over his last 5 (season 50%), which should cool off.",
+"He is on the injury report himself (head)."
 ],
-"back": "2027-01-06",
-"window": 2,
+"back": "2027-01-03",
+"window": 1,
 "days": [
 "2027-01-01",
 "2027-01-03",
-"2027-01-06",
-"2027-01-08",
-"2027-01-10"
+"2027-01-05",
+"2027-01-07",
+"2027-01-08"
 ],
-"jump": 44,
-"up": 3.3,
-"score": -2.18
+"jump": 43,
+"up": 4.4,
+"score": -2.31
 },
 {
 "id": "4277919",
@@ -5775,268 +5779,6 @@
 "score": -2.34
 },
 {
-"id": "4997536",
-"player": "Gui Santos",
-"team": "GSW",
-"pos": "SF/PF/SG",
-"owner": "Luka & Bums Co.",
-"kind": "Taking over",
-"new": true,
-"key": "Draymond Green",
-"holder": "Brandin Podziemski",
-"since": "2026-12-31",
-"season": {
-"min": 21.8,
-"pts": 9.0,
-"reb": 3.9,
-"ast": 2.4,
-"st": 0.5,
-"blk": 0.4,
-"tpm": 1.0
-},
-"last3": {
-"min": 28.3,
-"pts": 11.7,
-"reb": 6.0,
-"ast": 4.3,
-"st": 0.0,
-"blk": 1.0,
-"tpm": 2.0
-},
-"expect": {
-"min": 24.6,
-"pts": 10.1,
-"reb": 4.4,
-"ast": 2.7,
-"st": 0.6,
-"blk": 0.4,
-"tpm": 1.2
-},
-"log": [
-[
-"2026-12-14",
-22,
-6,
-1,
-0
-],
-[
-"2026-12-16",
-25,
-16,
-1,
-0
-],
-[
-"2026-12-18",
-27,
-12,
-1,
-1
-],
-[
-"2026-12-20",
-24,
-2,
-1,
-1
-],
-[
-"2026-12-22",
-27,
-18,
-1,
-1
-],
-[
-"2026-12-23",
-23,
-2,
-1,
-0
-],
-[
-"2026-12-25",
-30,
-17,
-1,
-0
-],
-[
-"2026-12-27",
-30,
-14,
-1,
-0
-],
-[
-"2026-12-28",
-28,
-5,
-1,
-1
-],
-[
-"2026-12-30",
-27,
-16,
-1,
-1
-]
-],
-"gp": 31,
-"why": [
-"Draymond Green (26 min a game) has missed 2 games.",
-"In 10 games without him this season: 24 min and 9.4 pts. With him: 21 and 8.8.",
-"Brandin Podziemski is out too."
-],
-"caution": [
-"Draymond Green could be back soon, which would take some minutes away.",
-"Stephen Curry and De'Anthony Melton may return and take minutes back."
-],
-"back": "2027-01-15",
-"window": 4,
-"days": [
-"2027-01-02",
-"2027-01-06",
-"2027-01-07",
-"2027-01-09"
-],
-"jump": 14,
-"up": 1.5,
-"score": -2.36
-},
-{
-"id": "4397040",
-"player": "Brandon Williams",
-"team": "GSW",
-"pos": "PG",
-"owner": "Retirement Home",
-"kind": "Next up",
-"new": true,
-"key": "Brandin Podziemski",
-"holder": "Brandin Podziemski",
-"since": "2026-12-31",
-"season": {
-"min": 16.6,
-"pts": 11.9,
-"reb": 2.2,
-"ast": 2.3,
-"st": 0.7,
-"blk": 0.3,
-"tpm": 0.8
-},
-"last3": {
-"min": 20.3,
-"pts": 19.7,
-"reb": 3.3,
-"ast": 3.7,
-"st": 0.3,
-"blk": 0.3,
-"tpm": 1.3
-},
-"expect": {
-"min": 19.1,
-"pts": 13.6,
-"reb": 2.5,
-"ast": 2.6,
-"st": 0.9,
-"blk": 0.4,
-"tpm": 0.9
-},
-"log": [
-[
-"2026-12-14",
-15,
-22,
-0,
-0
-],
-[
-"2026-12-16",
-17,
-11,
-0,
-0
-],
-[
-"2026-12-18",
-18,
-12,
-0,
-0
-],
-[
-"2026-12-20",
-19,
-11,
-0,
-0
-],
-[
-"2026-12-22",
-16,
-4,
-0,
-0
-],
-[
-"2026-12-23",
-16,
-17,
-0,
-0
-],
-[
-"2026-12-25",
-20,
-9,
-0,
-0
-],
-[
-"2026-12-27",
-16,
-7,
-0,
-0
-],
-[
-"2026-12-28",
-22,
-34,
-0,
-0
-],
-[
-"2026-12-30",
-23,
-18,
-0,
-0
-]
-],
-"gp": 27,
-"why": [
-"Brandin Podziemski (34 min a game) was just ruled out.",
-"Too few games to compare with and without him, so this is a projection."
-],
-"caution": [
-"Stephen Curry and De'Anthony Melton may return and take minutes back."
-],
-"back": "2027-01-15",
-"window": 4,
-"days": [
-"2027-01-02",
-"2027-01-06",
-"2027-01-07",
-"2027-01-09"
-],
-"jump": 20,
-"up": 1.7,
-"score": -2.45
-},
-{
 "id": "4888725",
 "player": "Ryan Dunn",
 "team": "PHX",
@@ -6166,6 +5908,139 @@
 "jump": 21,
 "up": 2.1,
 "score": -2.76
+},
+{
+"id": "5061568",
+"player": "Carter Bryant",
+"team": "SAS",
+"pos": "SF/PF",
+"owner": "FA",
+"kind": "Taking over",
+"new": false,
+"key": "Keldon Johnson",
+"holder": "Keldon Johnson",
+"since": "2026-12-26",
+"season": {
+"min": 17.0,
+"pts": 5.5,
+"reb": 2.6,
+"ast": 0.9,
+"st": 0.7,
+"blk": 0.3,
+"tpm": 1.2
+},
+"last3": {
+"min": 24.3,
+"pts": 13.0,
+"reb": 3.7,
+"ast": 1.3,
+"st": 1.3,
+"blk": 0.0,
+"tpm": 2.3
+},
+"expect": {
+"min": 21.8,
+"pts": 7.3,
+"reb": 3.3,
+"ast": 1.1,
+"st": 1.0,
+"blk": 0.3,
+"tpm": 1.5
+},
+"log": [
+[
+"2026-12-15",
+26,
+5,
+1,
+1
+],
+[
+"2026-12-16",
+28,
+10,
+0,
+1
+],
+[
+"2026-12-18",
+20,
+3,
+0,
+1
+],
+[
+"2026-12-20",
+30,
+5,
+0,
+1
+],
+[
+"2026-12-21",
+27,
+19,
+1,
+1
+],
+[
+"2026-12-23",
+17,
+8,
+0,
+1
+],
+[
+"2026-12-25",
+16,
+5,
+0,
+1
+],
+[
+"2026-12-27",
+25,
+21,
+0,
+1
+],
+[
+"2026-12-29",
+21,
+18,
+0,
+1
+],
+[
+"2026-12-31",
+27,
+0,
+0,
+1
+]
+],
+"gp": 36,
+"why": [
+"Keldon Johnson (22 min a game) has missed 12 games.",
+"In 12 games without him this season: 24 min and 8.9 pts. With him: 13 and 3.8.",
+"Shooting more: 7.0 shots a game over his last 5, 4.6 for the season."
+],
+"caution": [
+"Short window: Keldon Johnson could be back after 2 games.",
+"Hitting 54% over his last 5 (season 43%), which should cool off."
+],
+"back": "2027-01-06",
+"window": 2,
+"days": [
+"2027-01-01",
+"2027-01-03",
+"2027-01-06",
+"2027-01-08",
+"2027-01-10"
+],
+"jump": 25,
+"up": 2.9,
+"score": -2.89
 },
 {
 "id": "4594326",
@@ -6431,6 +6306,268 @@
 "score": -2.95
 },
 {
+"id": "4997536",
+"player": "Gui Santos",
+"team": "GSW",
+"pos": "SF/PF/SG",
+"owner": "Luka & Bums Co.",
+"kind": "Taking over",
+"new": false,
+"key": "De'Anthony Melton",
+"holder": "De'Anthony Melton",
+"since": "2026-12-31",
+"season": {
+"min": 21.8,
+"pts": 9.0,
+"reb": 3.9,
+"ast": 2.4,
+"st": 0.5,
+"blk": 0.4,
+"tpm": 1.0
+},
+"last3": {
+"min": 28.3,
+"pts": 11.7,
+"reb": 6.0,
+"ast": 4.3,
+"st": 0.0,
+"blk": 1.0,
+"tpm": 2.0
+},
+"expect": {
+"min": 25.7,
+"pts": 10.6,
+"reb": 4.6,
+"ast": 2.8,
+"st": 0.6,
+"blk": 0.5,
+"tpm": 1.2
+},
+"log": [
+[
+"2026-12-14",
+22,
+6,
+1,
+0
+],
+[
+"2026-12-16",
+25,
+16,
+1,
+1
+],
+[
+"2026-12-18",
+27,
+12,
+1,
+1
+],
+[
+"2026-12-20",
+24,
+2,
+1,
+1
+],
+[
+"2026-12-22",
+27,
+18,
+1,
+1
+],
+[
+"2026-12-23",
+23,
+2,
+1,
+1
+],
+[
+"2026-12-25",
+30,
+17,
+1,
+1
+],
+[
+"2026-12-27",
+30,
+14,
+1,
+1
+],
+[
+"2026-12-28",
+28,
+5,
+1,
+1
+],
+[
+"2026-12-30",
+27,
+16,
+1,
+1
+]
+],
+"gp": 31,
+"why": [
+"De'Anthony Melton (25 min a game) has missed 9 games.",
+"In 10 games without him this season: 26 min and 11.8 pts. With him: 20 and 7.6.",
+"Draymond Green is out too."
+],
+"caution": [
+"Short window: De'Anthony Melton could be back after 1 game.",
+"Stephen Curry may return and take minutes back."
+],
+"back": "2027-01-06",
+"window": 1,
+"days": [
+"2027-01-02",
+"2027-01-06",
+"2027-01-07",
+"2027-01-09"
+],
+"jump": 19,
+"up": 2.3,
+"score": -3.23
+},
+{
+"id": "4397886",
+"player": "Charles Bassey",
+"team": "GSW",
+"pos": "C",
+"owner": "The Truth.",
+"kind": "Taking over",
+"new": true,
+"key": "Draymond Green",
+"holder": "Draymond Green",
+"since": "2027-01-01",
+"season": {
+"min": 18.4,
+"pts": 9.0,
+"reb": 6.9,
+"ast": 1.2,
+"st": 0.4,
+"blk": 0.8,
+"tpm": 0.0
+},
+"last3": {
+"min": 21.7,
+"pts": 5.3,
+"reb": 8.3,
+"ast": 1.7,
+"st": 0.0,
+"blk": 1.0,
+"tpm": 0.0
+},
+"expect": {
+"min": 20.6,
+"pts": 10.0,
+"reb": 7.7,
+"ast": 1.3,
+"st": 0.4,
+"blk": 0.9,
+"tpm": 0.0
+},
+"log": [
+[
+"2026-12-14",
+15,
+5,
+0,
+0
+],
+[
+"2026-12-16",
+19,
+4,
+1,
+0
+],
+[
+"2026-12-18",
+24,
+8,
+1,
+1
+],
+[
+"2026-12-20",
+29,
+13,
+1,
+1
+],
+[
+"2026-12-22",
+30,
+13,
+1,
+1
+],
+[
+"2026-12-23",
+16,
+12,
+0,
+0
+],
+[
+"2026-12-25",
+5,
+2,
+0,
+0
+],
+[
+"2026-12-27",
+6,
+2,
+0,
+0
+],
+[
+"2026-12-28",
+30,
+6,
+1,
+1
+],
+[
+"2026-12-30",
+29,
+8,
+1,
+1
+]
+],
+"gp": 32,
+"why": [
+"Draymond Green (26 min a game) has missed 2 games.",
+"In 10 games without him this season: 24 min and 10.6 pts. With him: 16 and 8.3."
+],
+"caution": [
+"Short window: Draymond Green could be back after 1 game."
+],
+"back": "2027-01-05",
+"window": 1,
+"days": [
+"2027-01-02",
+"2027-01-06",
+"2027-01-07",
+"2027-01-09"
+],
+"jump": 12,
+"up": 1.6,
+"score": -3.5
+},
+{
 "id": "4683771",
 "player": "Ronald Holland II",
 "team": "DET",
@@ -6562,137 +6699,6 @@
 "jump": 18,
 "up": 2.1,
 "score": -3.57
-},
-{
-"id": "4845374",
-"player": "Bub Carrington",
-"team": "WAS",
-"pos": "PG/SG",
-"owner": null,
-"kind": "Taking over",
-"new": false,
-"key": "Kyshawn George",
-"holder": "Kyshawn George",
-"since": "2026-12-31",
-"season": {
-"min": 15.3,
-"pts": 4.6,
-"reb": 1.5,
-"ast": 1.6,
-"st": 0.5,
-"blk": 0.2,
-"tpm": 1.2
-},
-"last3": {
-"min": 24.3,
-"pts": 9.0,
-"reb": 2.3,
-"ast": 3.3,
-"st": 1.3,
-"blk": 0.3,
-"tpm": 2.3
-},
-"expect": {
-"min": 19.6,
-"pts": 6.0,
-"reb": 1.9,
-"ast": 2.0,
-"st": 0.6,
-"blk": 0.2,
-"tpm": 1.6
-},
-"log": [
-[
-"2026-11-28",
-14,
-0,
-0,
-0
-],
-[
-"2026-12-14",
-17,
-5,
-0,
-0
-],
-[
-"2026-12-16",
-14,
-9,
-0,
-0
-],
-[
-"2026-12-18",
-6,
-3,
-0,
-0
-],
-[
-"2026-12-20",
-15,
-8,
-0,
-0
-],
-[
-"2026-12-22",
-4,
-0,
-0,
-0
-],
-[
-"2026-12-23",
-6,
-0,
-0,
-0
-],
-[
-"2026-12-26",
-23,
-9,
-0,
-1
-],
-[
-"2026-12-27",
-26,
-14,
-1,
-1
-],
-[
-"2026-12-30",
-24,
-4,
-0,
-1
-]
-],
-"gp": 28,
-"why": [
-"Kyshawn George (34 min a game) has missed 3 games.",
-"In 3 games without him this season: 24 min and 9.0 pts. With him: 14 and 4.1."
-],
-"caution": [
-"Short window: Kyshawn George could be back after 1 game."
-],
-"back": "2027-01-03",
-"window": 1,
-"days": [
-"2027-01-01",
-"2027-01-03",
-"2027-01-05",
-"2027-01-07",
-"2027-01-08"
-],
-"jump": 31,
-"up": 2.8,
-"score": -4.17
 },
 {
 "id": "4997526",
@@ -7092,6 +7098,138 @@
 "score": -5.17
 },
 {
+"id": "4845374",
+"player": "Bub Carrington",
+"team": "WAS",
+"pos": "PG/SG",
+"owner": null,
+"kind": "Taking over",
+"new": false,
+"key": "Kyshawn George",
+"holder": "Kyshawn George",
+"since": "2026-12-31",
+"season": {
+"min": 15.3,
+"pts": 4.6,
+"reb": 1.5,
+"ast": 1.6,
+"st": 0.5,
+"blk": 0.2,
+"tpm": 1.2
+},
+"last3": {
+"min": 24.3,
+"pts": 9.0,
+"reb": 2.3,
+"ast": 3.3,
+"st": 1.3,
+"blk": 0.3,
+"tpm": 2.3
+},
+"expect": {
+"min": 18.0,
+"pts": 5.7,
+"reb": 1.8,
+"ast": 1.8,
+"st": 0.6,
+"blk": 0.2,
+"tpm": 1.6
+},
+"log": [
+[
+"2026-11-28",
+14,
+0,
+0,
+0
+],
+[
+"2026-12-14",
+17,
+5,
+0,
+0
+],
+[
+"2026-12-16",
+14,
+9,
+0,
+0
+],
+[
+"2026-12-18",
+6,
+3,
+0,
+0
+],
+[
+"2026-12-20",
+15,
+8,
+0,
+0
+],
+[
+"2026-12-22",
+4,
+0,
+0,
+0
+],
+[
+"2026-12-23",
+6,
+0,
+0,
+0
+],
+[
+"2026-12-26",
+23,
+9,
+0,
+1
+],
+[
+"2026-12-27",
+26,
+14,
+1,
+1
+],
+[
+"2026-12-30",
+24,
+4,
+0,
+1
+]
+],
+"gp": 28,
+"why": [
+"Kyshawn George (34 min a game) has missed 3 games.",
+"In 3 games without him this season: 24 min and 9.0 pts. With him: 14 and 4.1."
+],
+"caution": [
+"Short window: Kyshawn George could be back after 1 game.",
+"Will Riley may return and take minutes back."
+],
+"back": "2027-01-03",
+"window": 1,
+"days": [
+"2027-01-01",
+"2027-01-03",
+"2027-01-05",
+"2027-01-07",
+"2027-01-08"
+],
+"jump": 22,
+"up": 2.1,
+"score": -5.18
+},
+{
 "id": "4432582",
 "player": "Max Christie",
 "team": "DAL",
@@ -7489,138 +7627,6 @@
 "jump": 19,
 "up": 1.6,
 "score": -5.63
-},
-{
-"id": "5238230",
-"player": "Tre Johnson",
-"team": "WAS",
-"pos": "SG/PG/SF",
-"owner": null,
-"kind": "Taking over",
-"new": true,
-"key": "Will Riley",
-"holder": "Will Riley",
-"since": "2027-01-01",
-"season": {
-"min": 19.2,
-"pts": 8.4,
-"reb": 1.8,
-"ast": 1.1,
-"st": 0.5,
-"blk": 0.0,
-"tpm": 1.5
-},
-"last3": {
-"min": 23.0,
-"pts": 10.7,
-"reb": 2.3,
-"ast": 2.7,
-"st": 0.7,
-"blk": 0.0,
-"tpm": 2.0
-},
-"expect": {
-"min": 21.1,
-"pts": 9.3,
-"reb": 2.0,
-"ast": 1.3,
-"st": 0.5,
-"blk": 0.0,
-"tpm": 1.7
-},
-"log": [
-[
-"2026-12-10",
-20,
-11,
-0,
-0
-],
-[
-"2026-12-12",
-15,
-10,
-0,
-0
-],
-[
-"2026-12-14",
-19,
-8,
-0,
-0
-],
-[
-"2026-12-16",
-6,
-0,
-0,
-0
-],
-[
-"2026-12-18",
-20,
-9,
-0,
-0
-],
-[
-"2026-12-22",
-13,
-3,
-0,
-0
-],
-[
-"2026-12-23",
-24,
-15,
-0,
-0
-],
-[
-"2026-12-26",
-23,
-13,
-0,
-0
-],
-[
-"2026-12-27",
-18,
-7,
-0,
-0
-],
-[
-"2026-12-30",
-28,
-12,
-1,
-1
-]
-],
-"gp": 31,
-"why": [
-"Will Riley (25 min a game) has missed 1 game.",
-"In 2 games without him this season: 28 min and 13.5 pts. With him: 18 and 8.1.",
-"Next in line at SG on ESPN's depth chart."
-],
-"caution": [
-"Short window: Will Riley could be back after 1 game."
-],
-"back": "2027-01-03",
-"window": 1,
-"days": [
-"2027-01-01",
-"2027-01-03",
-"2027-01-05",
-"2027-01-07",
-"2027-01-08"
-],
-"jump": 23,
-"up": 0.9,
-"score": -7.17
 }
 ],
 "out": [
@@ -7636,22 +7642,22 @@
 "back": "2027-01-15",
 "fill": [
 {
-"player": "Gary Payton II",
+"player": "Will Richard",
 "owner": null,
-"was": 15,
-"now": 18
-},
-{
-"player": "Stephen Curry",
-"owner": "Retirement Home",
-"was": 29,
-"now": 30
+"was": 17,
+"now": 19
 },
 {
 "player": "Brandon Williams",
 "owner": "Retirement Home",
 "was": 17,
-"now": 19
+"now": 21
+},
+{
+"player": "Stephen Curry",
+"owner": "Retirement Home",
+"was": 29,
+"now": 31
 }
 ]
 },
@@ -7745,68 +7751,6 @@
 "owner": null,
 "was": 8,
 "now": 11
-}
-]
-},
-{
-"player": "Stephon Castle",
-"team": "SAS",
-"pos": "SG",
-"owner": "Panathinaikos B.C.",
-"min": 32,
-"missed": 0,
-"first": "2027-01-01",
-"injury": "Rest",
-"back": "2027-01-03",
-"fill": [
-{
-"player": "Ja'Kobi Gillespie",
-"owner": null,
-"was": 11,
-"now": 16
-},
-{
-"player": "Dylan Harper",
-"owner": "Luka & Bums Co.",
-"was": 31,
-"now": 33
-},
-{
-"player": "Jordan McLaughlin",
-"owner": null,
-"was": 11,
-"now": 13
-}
-]
-},
-{
-"player": "Julian Champagnie",
-"team": "SAS",
-"pos": "SF/SG/PF",
-"owner": "FA",
-"min": 32,
-"missed": 0,
-"first": "2027-01-01",
-"injury": "Rest",
-"back": "2027-01-03",
-"fill": [
-{
-"player": "Harrison Barnes",
-"owner": null,
-"was": 14,
-"now": 16
-},
-{
-"player": "Tobias Harris",
-"owner": "FA",
-"was": 23,
-"now": 25
-},
-{
-"player": "Carter Bryant",
-"owner": "FA",
-"was": 17,
-"now": 23
 }
 ]
 },
@@ -8127,37 +8071,6 @@
 ]
 },
 {
-"player": "Will Riley",
-"team": "WAS",
-"pos": "PF/SF/SG",
-"owner": "FA",
-"min": 25,
-"missed": 1,
-"first": "2026-12-30",
-"injury": "Head",
-"back": "2027-01-03",
-"fill": [
-{
-"player": "Tre Johnson",
-"owner": null,
-"was": 19,
-"now": 21
-},
-{
-"player": "Bub Carrington",
-"owner": null,
-"was": 15,
-"now": 20
-},
-{
-"player": "Tre Mann",
-"owner": null,
-"was": 6,
-"now": 10
-}
-]
-},
-{
 "player": "Jaxson Hayes",
 "team": "UTA",
 "pos": "C",
@@ -8179,6 +8092,31 @@
 "owner": null,
 "was": 21,
 "now": 25
+}
+]
+},
+{
+"player": "Gary Payton II",
+"team": "GSW",
+"pos": "SF/SG",
+"owner": null,
+"min": 16,
+"missed": 1,
+"first": "2026-12-30",
+"injury": "Knee",
+"back": "2027-01-06",
+"fill": [
+{
+"player": "LJ Cryer",
+"owner": null,
+"was": 11,
+"now": 14
+},
+{
+"player": "Malevy Leons",
+"owner": null,
+"was": 9,
+"now": 13
 }
 ]
 },
@@ -8256,22 +8194,22 @@
 "back": "2027-01-05",
 "fill": [
 {
-"player": "Brandon Williams",
-"owner": "Retirement Home",
-"was": 17,
-"now": 19
+"player": "Charles Bassey",
+"owner": "The Truth.",
+"was": 18,
+"now": 21
 },
 {
-"player": "Gui Santos",
-"owner": "Luka & Bums Co.",
-"was": 22,
-"now": 25
-},
-{
-"player": "Gary Payton II",
+"player": "Malevy Leons",
 "owner": null,
-"was": 15,
-"now": 18
+"was": 9,
+"now": 13
+},
+{
+"player": "Graham Ike",
+"owner": null,
+"was": 9,
+"now": 11
 }
 ]
 },
@@ -8380,22 +8318,22 @@
 "back": "2027-01-03",
 "fill": [
 {
-"player": "Tre Mann",
-"owner": null,
-"was": 6,
-"now": 10
+"player": "Will Riley",
+"owner": "FA",
+"was": 14,
+"now": 22
 },
 {
 "player": "Bub Carrington",
 "owner": null,
 "was": 15,
-"now": 20
+"now": 18
 },
 {
-"player": "Khris Middleton",
-"owner": null,
-"was": 14,
-"now": 16
+"player": "Alex Sarr",
+"owner": "Retirement Home",
+"was": 27,
+"now": 29
 }
 ]
 },
@@ -8909,6 +8847,37 @@
 ]
 },
 {
+"player": "De'Anthony Melton",
+"team": "GSW",
+"pos": "SG/PG",
+"owner": null,
+"min": 25,
+"missed": 9,
+"first": "2026-12-16",
+"injury": "Knee",
+"back": "2027-01-06",
+"fill": [
+{
+"player": "Malevy Leons",
+"owner": null,
+"was": 9,
+"now": 13
+},
+{
+"player": "Gui Santos",
+"owner": "Luka & Bums Co.",
+"was": 22,
+"now": 26
+},
+{
+"player": "Graham Ike",
+"owner": null,
+"was": 9,
+"now": 11
+}
+]
+},
+{
 "player": "Joan Beringer",
 "team": "MIN",
 "pos": "C",
@@ -9041,19 +9010,19 @@
 "player": "Carter Bryant",
 "owner": "FA",
 "was": 17,
-"now": 23
-},
-{
-"player": "Jordan McLaughlin",
-"owner": null,
-"was": 11,
-"now": 13
+"now": 22
 },
 {
 "player": "Ja'Kobi Gillespie",
 "owner": null,
 "was": 11,
-"now": 16
+"now": 12
+},
+{
+"player": "Julian Champagnie",
+"owner": "FA",
+"was": 29,
+"now": 31
 }
 ]
 },
@@ -9091,19 +9060,19 @@
 "player": "Carter Bryant",
 "owner": "FA",
 "was": 17,
-"now": 23
+"now": 22
+},
+{
+"player": "Julian Champagnie",
+"owner": "FA",
+"was": 29,
+"now": 31
 },
 {
 "player": "Ja'Kobi Gillespie",
 "owner": null,
 "was": 11,
-"now": 16
-},
-{
-"player": "David Jones Garcia",
-"owner": null,
-"was": 4,
-"now": 5
+"now": 12
 }
 ]
 },
@@ -9273,7 +9242,14 @@
 "first": "2026-10-28",
 "injury": "Foot",
 "back": "2027-02-25",
-"fill": []
+"fill": [
+{
+"player": "Will Riley",
+"owner": "FA",
+"was": 14,
+"now": 22
+}
+]
 },
 {
 "player": "Jalen Williams",

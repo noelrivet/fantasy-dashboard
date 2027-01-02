@@ -20,7 +20,7 @@
 "drop": "Neemias Queta",
 "cost": 0.0,
 "alt": "Jared McCain",
-"alt_cost": 0.85
+"alt_cost": 0.83
 },
 {
 "player": "Cooper Flagg",
@@ -29,7 +29,7 @@
 "healthy": 18,
 "size": 15,
 "drop": "Jared McCain",
-"cost": 0.85,
+"cost": 0.83,
 "alt": "Jrue Holiday",
 "alt_cost": 0.0
 },
@@ -126,8 +126,8 @@
 "add_status": "Waiver claim, plays from Sat Jan 1",
 "exp_gain": 0.0,
 "next_gain": 0.0,
-"later_gain": 1.05,
-"total_gain": 1.05,
+"later_gain": 1.0,
+"total_gain": 1.0,
 "games_gain": 0.0,
 "helps": "Small boost to many categories",
 "team": "POR",
@@ -141,8 +141,8 @@
 "add_status": "Waiver claim, plays from Sat Jan 2",
 "exp_gain": 0.39,
 "next_gain": 0.05,
-"later_gain": 0.28,
-"total_gain": 0.72,
+"later_gain": 0.24,
+"total_gain": 0.68,
 "games_gain": 1.0,
 "helps": "MIN +8%, FGM +4%, FTM +4%, 3PM +15%, PTS +8%",
 "team": "CHA",
@@ -185,19 +185,19 @@
 },
 {
 "team": "Panathinaikos B.C.",
-"exp": 7.4,
+"exp": 7.5,
 "me": false
 },
 {
 "team": "Growling Carpetbaggers",
-"exp": 5.4,
+"exp": 5.5,
 "me": false
 }
 ],
 "cats": [
 {
 "cat": "MIN",
-"p": 63
+"p": 62
 },
 {
 "cat": "FGM",
@@ -217,7 +217,7 @@
 },
 {
 "cat": "3PM",
-"p": 62
+"p": 61
 },
 {
 "cat": "3P%",
@@ -225,11 +225,11 @@
 },
 {
 "cat": "PTS",
-"p": 66
+"p": 65
 },
 {
 "cat": "REB",
-"p": 70
+"p": 69
 },
 {
 "cat": "AST",

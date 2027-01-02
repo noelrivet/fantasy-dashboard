@@ -15,9 +15,9 @@
 "team": "Retirement Home",
 "record": "67-62-6",
 "pct": 0.519,
-"playoff_odds": 98,
-"title_odds": 13,
-"bye_odds": 41,
+"playoff_odds": 97,
+"title_odds": 12,
+"bye_odds": 40,
 "avg_finish": 3.2,
 "you": ""
 },
@@ -28,7 +28,7 @@
 "pct": 0.515,
 "playoff_odds": 89,
 "title_odds": 8,
-"bye_odds": 14,
+"bye_odds": 15,
 "avg_finish": 4.4,
 "you": ""
 },
@@ -48,10 +48,10 @@
 "team": "Panathinaikos B.C.",
 "record": "64-64-7",
 "pct": 0.5,
-"playoff_odds": 58,
+"playoff_odds": 60,
 "title_odds": 2,
-"bye_odds": 2,
-"avg_finish": 5.8,
+"bye_odds": 3,
+"avg_finish": 5.7,
 "you": ""
 },
 {
@@ -59,7 +59,7 @@
 "team": "Kobe wagyu w/ side of curry",
 "record": "61-65-9",
 "pct": 0.485,
-"playoff_odds": 71,
+"playoff_odds": 70,
 "title_odds": 4,
 "bye_odds": 4,
 "avg_finish": 5.5,
@@ -71,7 +71,7 @@
 "record": "60-64-11",
 "pct": 0.485,
 "playoff_odds": 88,
-"title_odds": 8,
+"title_odds": 7,
 "bye_odds": 12,
 "avg_finish": 4.5,
 "you": ""
